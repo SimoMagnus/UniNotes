@@ -1,0 +1,4 @@
+"NSCalendarsFullAccessUsageDescription" = "UniNotes scrive le date di esami, prove in itinere, esoneri e sessioni d'esame nel calendario «UniNotes» e le aggiorna quando le modifichi. Solo se lo attivi in Impostazioni, Calendario.";
+"NSCalendarsUsageDescription" = "UniNotes scrive le date di esami, prove in itinere, esoneri e sessioni d'esame nel calendario «UniNotes» e le aggiorna quando le modifichi. Solo se lo attivi in Impostazioni, Calendario.";
+"NSSpeechRecognitionUsageDescription" = "Il riconoscimento vocale trascrive le lezioni mentre le registri. Quando possibile avviene sul Mac.";
+"NSMicrophoneUsageDescription" = "Il microfono serve a registrare le lezioni. Le registrazioni restano sul Mac finché non scegli di trascriverle o sincronizzarle.";

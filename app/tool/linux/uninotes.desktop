@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=UniNotes
+GenericName=University notes
+GenericName[it]=Appunti universitari
+Comment=Lectures, notes, books and exams for university students
+Comment[it]=Lezioni, appunti, libri ed esami per studenti universitari
+Exec=uninotes %F
+Icon=uninotes
+Terminal=false
+Categories=Education;Office;
+Keywords=university;notes;lecture;exam;transcription;università;appunti;lezioni;esami;
+StartupWMClass=uninotes

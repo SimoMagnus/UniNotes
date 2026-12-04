@@ -1,0 +1,1174 @@
+name: App
+
+# Analisi, test e build di UniNotes per Windows, macOS, Android e iOS.
+# Le build non firmate servono per provare l'app; per la pubblicazione negli
+# store servono i secret di firma del repository.
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - "app/**"
+      - "database/**"
+      - "tools/db_builder/sync_assets.py"
+      - ".github/workflows/app.yml"
+    tags: ["v*"]
+  pull_request:
+    paths: ["app/**"]
+  workflow_dispatch:
+
+# Permessi minimi: il token di ogni job legge soltanto il repository (anche
+# nelle pull request); scrivono solo «ultima-build» e «release», con i propri
+# permessi. Le azioni sono fissate allo SHA del commit (versione nel commento,
+# aggiornata da Dependabot) e checkout non lascia il token nella cartella .git.
+# I secret arrivano ai comandi come variabili d'ambiente, mai scritti nel testo
+# dello script del passo.
+permissions:
+  contents: read
+
+concurrency:
+  group: app-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: "3.47.5"
+
+jobs:
+  test:
+    name: Analisi e test
+    runs-on: ubuntu-latest
+    # Numero di versione di questa esecuzione, uguale per tutte le build:
+    # AAAA.M.N (anno e mese UTC, N = numero progressivo dell'esecuzione del
+    # workflow, sempre crescente) e numero di build N (versionCode di
+    # Android, CFBundleVersion di iOS e macOS). Così ogni build è più nuova
+    # della precedente e l'app riconosce gli aggiornamenti (InstallCheck).
+    outputs:
+      version: ${{ steps.versione.outputs.version }}
+      build: ${{ steps.versione.outputs.build }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Numero di versione
+        id: versione
+        shell: bash
+        # prima del checkout la cartella app/ non c'è ancora
+        working-directory: ${{ github.workspace }}
+        run: |
+          echo "version=$(date -u +%Y).$(date -u +%-m).${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          echo "build=${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  android:
+    name: Android (APK + AAB)
+    needs: test
+    runs-on: ubuntu-latest
+    # «release» con la chiave dei secret, «debug» senza (solo prove): la
+    # descrizione dell'«ultima-build» lo dice, la release dei tag v* e l'AAB per
+    # Google Play non esistono senza la chiave vera
+    outputs:
+      firma: ${{ steps.firma.outputs.firma }}
+    env:
+      # build pubblicate (tag v*): senza la chiave vera Gradle si ferma
+      # (app/android/app/build.gradle.kts)
+      UNINOTES_FIRMA_OBBLIGATORIA: ${{ startsWith(github.ref, 'refs/tags/v') && '1' || '0' }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      # NDK, whisper.cpp, ffmpeg e librerie video occupano molto spazio: si
+      # tolgono dal runner gli strumenti che non servono (.NET, Haskell, CodeQL…).
+      - name: Libera spazio su disco
+        working-directory: /
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL \
+            /usr/local/share/boost /usr/local/lib/node_modules /opt/microsoft /usr/share/swift
+          sudo docker image prune -af > /dev/null 2>&1 || true
+          df -h /
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # Solo i file comuni (atenei, indice dei corsi, meta, corsi sostituiti:
+      # circa 1 MB). I dati di ogni ateneo l'app li scarica da internet per
+      # l'ateneo scelto: niente --completo, la build resta leggera.
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        shell: bash
+        run: python3 ../tools/db_builder/sync_assets.py || python ../tools/db_builder/sync_assets.py
+      - name: Modello Whisper integrato (asset delle build Android e iOS, 57 MiB, non nel repository)
+        shell: bash
+        run: python3 tool/prepara_modello_whisper.py || python tool/prepara_modello_whisper.py
+      - name: Licenze Android SDK e NDK (richiesto da whisper_ggml)
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" --install "ndk;29.0.13113456" > /dev/null
+      # Senza i secret la build di prova usa la chiave di debug del runner,
+      # diversa a ogni esecuzione: quell'APK non si aggiorna con il successivo
+      # né con quello firmato con la chiave vera (va disinstallato, con i dati).
+      - name: Chiave di firma (obbligatoria per i tag v*)
+        id: firma
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$KEYSTORE_PASSWORD" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASSWORD" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > android/app/upload-keystore.jks
+            printf "storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=upload-keystore.jks\n" \
+              "$KEYSTORE_PASSWORD" "$KEY_PASSWORD" "$KEY_ALIAS" > android/key.properties
+            echo "firma=release" >> "$GITHUB_OUTPUT"
+          elif [ "$UNINOTES_FIRMA_OBBLIGATORIA" = "1" ]; then
+            echo "::error title=Firma Android::Mancano i secret ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS o ANDROID_KEY_PASSWORD: una versione pubblicata (tag v*) non si firma con la chiave di debug."
+            exit 1
+          else
+            echo "::warning title=Firma Android::Secret della chiave di firma assenti: APK di prova firmati con la chiave di debug (non aggiornabili con la versione firmata), AAB per Google Play non creato."
+            echo "firma=debug" >> "$GITHUB_OUTPUT"
+          fi
+      # APK per GitHub Releases (link alle donazioni), uno per processore così
+      # ognuno contiene solo le sue librerie native; AAB per Google Play (senza):
+      # lì è lo store a mandare a ogni telefono la parte giusta.
+      - env:
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_ANDROID_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_ANDROID }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build apk --release --build-name=${{ needs.test.outputs.version }} --build-number=${{ needs.test.outputs.build }} --dart-define=APP_VERSION=${{ needs.test.outputs.version }} --split-per-abi --target-platform android-arm,android-arm64,android-x64 "--dart-define=MS_CLIENT_ID=$MS_CLIENT_ID" "--dart-define=GOOGLE_ANDROID_CLIENT_ID=$GOOGLE_ANDROID_CLIENT_ID" --dart-define=DONATIONS=link "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      # AAB per Google Play solo con la chiave vera (Play rifiuta quelli
+      # firmati con la chiave di debug): Gradle lo controlla di nuovo
+      - name: AAB per Google Play (solo con la chiave di firma)
+        if: steps.firma.outputs.firma == 'release'
+        env:
+          UNINOTES_FIRMA_OBBLIGATORIA: "1"
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_ANDROID_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_ANDROID }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build appbundle --release --build-name=${{ needs.test.outputs.version }} --build-number=${{ needs.test.outputs.build }} --dart-define=APP_VERSION=${{ needs.test.outputs.version }} --target-platform android-arm,android-arm64,android-x64 "--dart-define=MS_CLIENT_ID=$MS_CLIENT_ID" "--dart-define=GOOGLE_ANDROID_CLIENT_ID=$GOOGLE_ANDROID_CLIENT_ID" --dart-define=STORE=play "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      # ogni APK: firma valida (con la chiave vera quando c'è, mai quella di
+      # debug), codice dell'app e modello Whisper integrato dentro
+      - name: Controllo degli APK (firma e contenuto)
+        env:
+          FIRMA: ${{ steps.firma.outputs.firma }}
+        run: |
+          signer=$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -n 1)
+          for apk in build/app/outputs/flutter-apk/app-*-release.apk; do
+            echo "== $apk"
+            certs=$("$signer" verify --print-certs "$apk") || { echo "::error title=APK::firma non valida in $apk"; exit 1; }
+            grep -E "Signer #1 certificate (DN|SHA-256)" <<< "$certs" || true
+            if [ "$FIRMA" = "release" ] && grep -q "CN=Android Debug" <<< "$certs"; then
+              echo "::error title=APK::$apk firmato con la chiave di debug"
+              exit 1
+            fi
+            elenco=$(unzip -l "$apk")
+            for f in libapp.so libflutter.so flutter_assets/assets/whisper/; do
+              grep -q "$f" <<< "$elenco" || { echo "::error title=APK::manca $f in $apk"; exit 1; }
+            done
+          done
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uninotes-android
+          retention-days: 3
+          path: |
+            app/build/app/outputs/flutter-apk/app-*-release.apk
+            app/build/app/outputs/bundle/release/app-release.aab
+
+  windows:
+    name: Windows
+    needs: test
+    runs-on: windows-latest
+    env:
+      # firma facoltativa: i passi partono solo se il secret esiste
+      HAS_WINDOWS_CERT: ${{ secrets.WINDOWS_CERT_PFX_BASE64 != '' }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # Conversione audio del microfono grezzo (windows/runner/raw_mic_*): il
+      # job «test» gira su Linux e lì questa prova si salta. Compila con Visual
+      # Studio e non apre il microfono (solo con UNINOTES_TEST_MIC=1).
+      - name: Test del codice nativo del microfono grezzo
+        timeout-minutes: 5
+        run: flutter test --no-pub test/raw_mic_native_test.dart
+      # Solo i file comuni (atenei, indice dei corsi, meta, corsi sostituiti:
+      # circa 1 MB). I dati di ogni ateneo l'app li scarica da internet per
+      # l'ateneo scelto: niente --completo, la build resta leggera.
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        shell: bash
+        run: python3 ../tools/db_builder/sync_assets.py || python ../tools/db_builder/sync_assets.py
+      # Nemotron (NVIDIA, OpenMDW-1.1) incluso nell'app desktop: l'archivio
+      # (475 MB) si scarica una volta dalle release di sherpa-onnx con lo
+      # SHA-256 controllato, se ne estraggono i quattro file (682 MB), poi
+      # presi dalla cache (mai nel repository). Su Windows li installa CMake
+      # in data/nemotron accanto a uninotes.exe.
+      - name: Cache del modello Nemotron
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/nemotron
+          key: nemotron-3.5-asr-streaming-0.6b-1120ms-int8-2fff2166
+      - name: Modello Nemotron (incluso nell'app, 682 MB, non nel repository)
+        shell: bash
+        run: python3 tool/prepara_modello_nemotron.py || python tool/prepara_modello_nemotron.py
+      # Whisper small q5_1 (OpenAI e whisper.cpp, MIT) incluso nell'app
+      # desktop: ripiego del testo dal vivo quando Nemotron non può girare.
+      # 181 MiB, stessa cache e stesso controllo dello SHA-256; CMake lo
+      # installa in data/whisper.
+      - name: Cache del modello Whisper small q5_1
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/whisper
+          key: whisper-small-q5_1-ae85e4a9
+      - name: Modello Whisper small q5_1 (incluso nell'app, 181 MiB, non nel repository)
+        shell: bash
+        run: python3 tool/prepara_modello_whisper_desktop.py || python tool/prepara_modello_whisper_desktop.py
+      - env:
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_DESKTOP }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET_DESKTOP }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build windows --release --build-name=${{ needs.test.outputs.version }} --build-number=${{ needs.test.outputs.build }} --dart-define=APP_VERSION=${{ needs.test.outputs.version }} "--dart-define=MS_CLIENT_ID=$env:MS_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_ID=$env:GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$env:GOOGLE_CLIENT_SECRET" --dart-define=DONATIONS=link "--dart-define=GOOGLE_PICKER_API_KEY=$env:GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$env:GOOGLE_CLOUD_PROJECT_NUMBER"
+      # Firma facoltativa del programma (certificato di firma del codice .pfx
+      # in base64 nei secret): senza, il passo non parte e SmartScreen avvisa
+      # al primo avvio.
+      - name: Firma uninotes.exe (solo con il certificato nei secret)
+        if: env.HAS_WINDOWS_CERT == 'true'
+        shell: pwsh
+        env:
+          WINDOWS_CERT_PFX_BASE64: ${{ secrets.WINDOWS_CERT_PFX_BASE64 }}
+          WINDOWS_CERT_PASSWORD: ${{ secrets.WINDOWS_CERT_PASSWORD }}
+        run: |
+          [IO.File]::WriteAllBytes("$env:RUNNER_TEMP\cert.pfx", [Convert]::FromBase64String($env:WINDOWS_CERT_PFX_BASE64))
+          $signtool = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\signtool.exe" | Select-Object -Last 1
+          & $signtool.FullName sign /f "$env:RUNNER_TEMP\cert.pfx" /p $env:WINDOWS_CERT_PASSWORD /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 build/windows/x64/runner/Release/uninotes.exe
+      - name: Comprimi
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath uninotes-windows.zip
+      # Installatore UniNotes_setup.exe con Inno Setup (gratuito): versione
+      # letta da pubspec.yaml, script in app/windows/installer/uninotes.iss.
+      - name: Installatore (Inno Setup)
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            # versione fissa, installatore ufficiale (release di jrsoftware su
+            # GitHub) controllato con lo SHA-256 prima di avviarlo. Il pacchetto
+            # di Chocolatey non lo controlla: contiene l'installatore, e
+            # l'impronta è solo nel suo VERIFICATION.txt
+            $ProgressPreference = 'SilentlyContinue'
+            $setup = "$env:RUNNER_TEMP\innosetup-6.7.1.exe"
+            Invoke-WebRequest -Uri 'https://github.com/jrsoftware/issrc/releases/download/is-6_7_1/innosetup-6.7.1.exe' -OutFile $setup
+            $sha = (Get-FileHash -Algorithm SHA256 $setup).Hash
+            if ($sha -ne '4D11E8050B6185E0D49BD9E8CC661A7A59F44959A621D31D11033124C4E8A7B0') {
+              Write-Output "::error title=Inno Setup::impronta dell'installatore diversa da quella attesa ($sha)"
+              exit 1
+            }
+            $p = Start-Process -FilePath $setup -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/SP-', '/ALLUSERS' -Wait -PassThru
+            if ($p.ExitCode -ne 0) { exit $p.ExitCode }
+            if (-not (Test-Path $iscc)) {
+              Write-Output "::error title=Inno Setup::ISCC.exe non trovato dopo l'installazione"
+              exit 1
+            }
+          }
+          # il compilatore deve avere una firma digitale valida (solo un avviso
+          # se Windows non la riconosce: l'installatore preinstallato del runner
+          # resta usabile)
+          $firma = Get-AuthenticodeSignature $iscc
+          if ($firma.Status -ne 'Valid') {
+            Write-Output "::warning title=Inno Setup::firma di ISCC.exe non valida ($($firma.Status))"
+          } else {
+            Write-Output "ISCC.exe firmato da: $($firma.SignerCertificate.Subject)"
+          }
+          $version = '${{ needs.test.outputs.version }}'
+          & $iscc "/DAppVersion=$version" windows\installer\uninotes.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item build\installer\UniNotes_setup.exe UniNotes_setup.exe
+      - name: Firma l'installatore (solo con il certificato nei secret)
+        if: env.HAS_WINDOWS_CERT == 'true'
+        shell: pwsh
+        env:
+          WINDOWS_CERT_PASSWORD: ${{ secrets.WINDOWS_CERT_PASSWORD }}
+        run: |
+          $signtool = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\signtool.exe" | Select-Object -Last 1
+          & $signtool.FullName sign /f "$env:RUNNER_TEMP\cert.pfx" /p $env:WINDOWS_CERT_PASSWORD /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 UniNotes_setup.exe
+      # come la usa chi la scarica: zip estratto e installatore installato in
+      # silenzio, file e modelli presenti, UniNotes avviata per 25 s
+      - name: Controllo di uninotes-windows.zip e UniNotes_setup.exe (file e avvio)
+        timeout-minutes: 20
+        shell: pwsh
+        run: ./tool/controlla_build_windows.ps1 -Zip uninotes-windows.zip -Setup UniNotes_setup.exe
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uninotes-windows
+          retention-days: 3
+          path: |
+            app/uninotes-windows.zip
+            app/UniNotes_setup.exe
+
+  # Pacchetto MSIX per il Microsoft Store, dallo stesso codice della build del
+  # sito ma con STORE=microsoft (niente disinstallatore né aggiornamenti
+  # dell'app fuori dallo Store). Solo per le versioni definitive: tag v* o
+  # avvio manuale del workflow, mai a ogni push. Non firmato (lo firma lo
+  # Store); non va nelle release né sul sito: UniNotes.msix si scarica
+  # dall'artifact e si carica a mano in Partner Center. Senza i tre secret di
+  # Partner Center il job si ferma con un avviso.
+  microsoft-store:
+    name: Microsoft Store (MSIX)
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: windows-latest
+    env:
+      HAS_MSSTORE_IDENTITY: ${{ secrets.MSSTORE_IDENTITY_NAME != '' && secrets.MSSTORE_PUBLISHER != '' && secrets.MSSTORE_PUBLISHER_DISPLAY_NAME != '' }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Secret di Partner Center
+        if: env.HAS_MSSTORE_IDENTITY != 'true'
+        working-directory: .
+        shell: bash
+        run: |
+          echo "::warning title=Microsoft Store::Mancano i secret MSSTORE_IDENTITY_NAME, MSSTORE_PUBLISHER o MSSTORE_PUBLISHER_DISPLAY_NAME (Partner Center → Gestione prodotti → Identità prodotto): pacchetto MSIX non creato."
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - if: env.HAS_MSSTORE_IDENTITY == 'true'
+        run: flutter pub get
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        shell: bash
+        run: python3 ../tools/db_builder/sync_assets.py || python ../tools/db_builder/sync_assets.py
+      # Link alle donazioni ammesso (policy 10.8.2: donazioni volontarie con
+      # un servizio di pagamento esterno, da dichiarare in Partner Center).
+      # MSSTORE_ID (facoltativo): ID dello Store per «Lascia una recensione».
+      # WINDOWS_FOCUS_LAF_TOKEN e WINDOWS_FOCUS_LAF_ATTESTATION (facoltativi): token di
+      # Microsoft per avviare la sessione di concentrazione di Windows (docs/focus.md).
+      # Nemotron (NVIDIA, OpenMDW-1.1) incluso nell'app desktop: l'archivio
+      # (475 MB) si scarica una volta dalle release di sherpa-onnx con lo
+      # SHA-256 controllato, se ne estraggono i quattro file (682 MB), poi
+      # presi dalla cache (mai nel repository). Su Windows li installa CMake
+      # in data/nemotron accanto a uninotes.exe.
+      - name: Cache del modello Nemotron
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/nemotron
+          key: nemotron-3.5-asr-streaming-0.6b-1120ms-int8-2fff2166
+      - name: Modello Nemotron (incluso nell'app, 682 MB, non nel repository)
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        shell: bash
+        run: python3 tool/prepara_modello_nemotron.py || python tool/prepara_modello_nemotron.py
+      # Whisper small q5_1 incluso (181 MiB, MIT): CMake lo installa in data/whisper.
+      - name: Cache del modello Whisper small q5_1
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/whisper
+          key: whisper-small-q5_1-ae85e4a9
+      - name: Modello Whisper small q5_1 (incluso nell'app, 181 MiB, non nel repository)
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        shell: bash
+        run: python3 tool/prepara_modello_whisper_desktop.py || python tool/prepara_modello_whisper_desktop.py
+      - name: Build Windows per lo Store
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        env:
+          MSSTORE_ID: ${{ secrets.MSSTORE_ID }}
+          WINDOWS_FOCUS_LAF_TOKEN: ${{ secrets.WINDOWS_FOCUS_LAF_TOKEN }}
+          WINDOWS_FOCUS_LAF_ATTESTATION: ${{ secrets.WINDOWS_FOCUS_LAF_ATTESTATION }}
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_DESKTOP }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET_DESKTOP }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build windows --release --build-name=${{ needs.test.outputs.version }} --build-number=${{ needs.test.outputs.build }} --dart-define=APP_VERSION=${{ needs.test.outputs.version }} --dart-define=STORE=microsoft "--dart-define=MSSTORE_ID=$env:MSSTORE_ID" "--dart-define=WINDOWS_FOCUS_LAF_TOKEN=$env:WINDOWS_FOCUS_LAF_TOKEN" "--dart-define=WINDOWS_FOCUS_LAF_ATTESTATION=$env:WINDOWS_FOCUS_LAF_ATTESTATION" "--dart-define=MS_CLIENT_ID=$env:MS_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_ID=$env:GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$env:GOOGLE_CLIENT_SECRET" --dart-define=DONATIONS=link "--dart-define=GOOGLE_PICKER_API_KEY=$env:GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$env:GOOGLE_CLOUD_PROJECT_NUMBER"
+      # Manifest (app/windows/msix/AppxManifest.xml) con identità e versione,
+      # icone, resources.pri e makeappx del Windows SDK del runner.
+      - name: Pacchetto UniNotes.msix (non firmato)
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        shell: pwsh
+        env:
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          MSSTORE_IDENTITY_NAME: ${{ secrets.MSSTORE_IDENTITY_NAME }}
+          MSSTORE_PUBLISHER: ${{ secrets.MSSTORE_PUBLISHER }}
+          MSSTORE_PUBLISHER_DISPLAY_NAME: ${{ secrets.MSSTORE_PUBLISHER_DISPLAY_NAME }}
+          # nome prenotato in Partner Center (facoltativo: senza, «UniNotes»)
+          MSSTORE_DISPLAY_NAME: ${{ secrets.MSSTORE_DISPLAY_NAME }}
+        run: ./windows/msix/crea_msix.ps1 -Release build/windows/x64/runner/Release -Output UniNotes.msix
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: env.HAS_MSSTORE_IDENTITY == 'true'
+        with:
+          name: uninotes-microsoft-store
+          retention-days: 30
+          path: app/UniNotes.msix
+
+  macos:
+    name: macOS
+    needs: test
+    runs-on: macos-latest
+    env:
+      # firma e notarizzazione: i passi partono solo se i secret esistono
+      HAS_MACOS_CERT: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 != '' }}
+      HAS_APPLE_NOTARY: ${{ secrets.APPLE_NOTARY_PASSWORD != '' }}
+      # notarizzazione con la chiave API di App Store Connect (senza Apple ID
+      # e password per app): solo per i push su main, i tag v* e l'avvio
+      # manuale, mai per le pull request
+      HAS_ASC_KEY: ${{ secrets.ASC_KEY_ID != '' && secrets.ASC_ISSUER_ID != '' && secrets.ASC_KEY_P8_BASE64 != '' }}
+      RAMO_PUBBLICATO: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))) }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # Solo i file comuni (atenei, indice dei corsi, meta, corsi sostituiti:
+      # circa 1 MB). I dati di ogni ateneo l'app li scarica da internet per
+      # l'ateneo scelto: niente --completo, la build resta leggera.
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        shell: bash
+        run: python3 ../tools/db_builder/sync_assets.py || python ../tools/db_builder/sync_assets.py
+      # Nemotron (NVIDIA, OpenMDW-1.1) incluso nell'app desktop: l'archivio
+      # (475 MB) si scarica una volta dalle release di sherpa-onnx con lo
+      # SHA-256 controllato, se ne estraggono i quattro file (682 MB), poi
+      # presi dalla cache (mai nel repository). Sul Mac vanno in
+      # UniNotes.app/Contents/Resources/nemotron, prima della firma.
+      - name: Cache del modello Nemotron
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/nemotron
+          key: nemotron-3.5-asr-streaming-0.6b-1120ms-int8-2fff2166
+      - name: Modello Nemotron (incluso nell'app, 682 MB, non nel repository)
+        shell: bash
+        run: python3 tool/prepara_modello_nemotron.py || python tool/prepara_modello_nemotron.py
+      # Whisper small q5_1 (OpenAI e whisper.cpp, MIT, 181 MiB) incluso
+      # nell'app: ripiego del testo dal vivo quando Nemotron non può girare.
+      # Va in UniNotes.app/Contents/Resources/whisper,
+      # prima della firma. (L'asset base q5_1 di Whisper è solo per Android e iOS.)
+      - name: Cache del modello Whisper small q5_1
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/whisper
+          key: whisper-small-q5_1-ae85e4a9
+      - name: Modello Whisper small q5_1 (incluso nell'app, 181 MiB, non nel repository)
+        shell: bash
+        run: python3 tool/prepara_modello_whisper_desktop.py || python tool/prepara_modello_whisper_desktop.py
+      - env:
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_DESKTOP }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET_DESKTOP }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build macos --release --build-name=${{ needs.test.outputs.version }} --build-number=${{ needs.test.outputs.build }} --dart-define=APP_VERSION=${{ needs.test.outputs.version }} "--dart-define=MS_CLIENT_ID=$MS_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" --dart-define=DONATIONS=link "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      - name: Nemotron dentro UniNotes.app (modello e licenze)
+        shell: bash
+        run: python3 tool/prepara_modello_nemotron.py --installa build/macos/Build/Products/Release/UniNotes.app/Contents/Resources/nemotron
+      - name: Whisper small q5_1 dentro UniNotes.app (modello e licenze)
+        shell: bash
+        run: python3 tool/prepara_modello_whisper_desktop.py --installa build/macos/Build/Products/Release/UniNotes.app/Contents/Resources/whisper
+      # Firma con il certificato «Developer ID Application» e notarizzazione
+      # di Apple: richiedono l'account Apple Developer. Senza i secret questi
+      # passi non partono e la build resta non firmata.
+      - name: Firma UniNotes.app (solo con il certificato nei secret)
+        if: env.HAS_MACOS_CERT == 'true'
+        env:
+          MACOS_CERTIFICATE_P12_BASE64: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
+          MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+        run: |
+          KEYCHAIN="$RUNNER_TEMP/firma.keychain-db"
+          echo "$MACOS_CERTIFICATE_P12_BASE64" | base64 --decode > "$RUNNER_TEMP/cert.p12"
+          security create-keychain -p temporanea "$KEYCHAIN"
+          security set-keychain-settings -lut 3600 "$KEYCHAIN"
+          security unlock-keychain -p temporanea "$KEYCHAIN"
+          security import "$RUNNER_TEMP/cert.p12" -P "$MACOS_CERTIFICATE_PASSWORD" -A -t cert -f pkcs12 -k "$KEYCHAIN"
+          security set-key-partition-list -S apple-tool:,apple: -k temporanea "$KEYCHAIN" > /dev/null
+          security list-keychains -d user -s "$KEYCHAIN" $(security list-keychains -d user | tr -d '"')
+          codesign --force --deep --options runtime --timestamp \
+            --entitlements macos/Runner/Release.entitlements \
+            --sign "$MACOS_SIGN_IDENTITY" build/macos/Build/Products/Release/UniNotes.app
+      # Senza certificato: firma locale «-» DOPO aver aggiunto Nemotron e
+      # Whisper. flutter build firma il pacchetto prima che entrino i modelli
+      # e i file in più rompono il sigillo: su un Mac con Apple Silicon
+      # l'app risultava «danneggiata» e non si apriva neanche con «Apri
+      # comunque» (build fino al 30/10/2026). Con la firma locale valida
+      # resta solo l'avviso dell'app non notarizzata.
+      - name: Firma locale di UniNotes.app (senza certificato)
+        if: env.HAS_MACOS_CERT != 'true'
+        run: |
+          app=build/macos/Build/Products/Release/UniNotes.app
+          codesign --force --sign - --entitlements macos/Runner/Release.entitlements "$app"
+      - name: Controllo di UniNotes.app (firma intera e avvio)
+        timeout-minutes: 10
+        run: bash tool/controlla_build_macos.sh app build/macos/Build/Products/Release/UniNotes.app
+      - name: Comprimi
+        run: |
+          cd build/macos/Build/Products/Release
+          ditto -c -k --keepParent "UniNotes.app" "$GITHUB_WORKSPACE/app/uninotes-macos.zip"
+      # UniNotes.dmg: si apre e si trascina UniNotes in Applicazioni.
+      - name: Immagine disco UniNotes.dmg
+        run: |
+          STAGE="$RUNNER_TEMP/dmg"
+          rm -rf "$STAGE" && mkdir -p "$STAGE"
+          ditto build/macos/Build/Products/Release/UniNotes.app "$STAGE/UniNotes.app"
+          ln -s /Applications "$STAGE/Applicazioni"
+          # icona del disco: quella dell'app (AppIcon.icns nel pacchetto). Se
+          # un passo non riesce si crea il disco senza icona, come prima.
+          if cp "$STAGE/UniNotes.app/Contents/Resources/AppIcon.icns" "$STAGE/.VolumeIcon.icns" \
+            && hdiutil create -volname "UniNotes" -srcfolder "$STAGE" -ov -format UDRW "$RUNNER_TEMP/rw.dmg" \
+            && MNT=$(hdiutil attach -readwrite -noverify -noautoopen "$RUNNER_TEMP/rw.dmg" | awk -F'\t' '/\/Volumes\//{print $NF}') \
+            && [ -n "$MNT" ]; then
+            xcrun SetFile -a C "$MNT" || SetFile -a C "$MNT" || echo "icona del disco non impostata"
+            hdiutil detach "$MNT"
+            hdiutil convert "$RUNNER_TEMP/rw.dmg" -format UDZO -o UniNotes.dmg -ov
+          else
+            rm -f "$STAGE/.VolumeIcon.icns"
+            hdiutil create -volname "UniNotes" -srcfolder "$STAGE" -ov -format UDZO UniNotes.dmg
+          fi
+      - name: Firma e notarizzazione di UniNotes.dmg (solo con i secret)
+        if: env.HAS_MACOS_CERT == 'true' && env.HAS_APPLE_NOTARY == 'true'
+        env:
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_NOTARY_PASSWORD: ${{ secrets.APPLE_NOTARY_PASSWORD }}
+        run: |
+          codesign --force --timestamp --sign "$MACOS_SIGN_IDENTITY" UniNotes.dmg
+          xcrun notarytool submit UniNotes.dmg --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" \
+            --password "$APPLE_NOTARY_PASSWORD" --wait
+          xcrun stapler staple UniNotes.dmg
+      # Stessa notarizzazione con la chiave API di App Store Connect (gli stessi
+      # secret di TestFlight) quando mancano Apple ID e password per app. La
+      # firma «Developer ID» resta quella del certificato .p12: Apple non
+      # permette di usare il Developer ID gestito nel cloud con una chiave API
+      # (guida alla pubblicazione §7.2).
+      - name: Firma e notarizzazione di UniNotes.dmg con la chiave API (solo con i secret)
+        if: env.HAS_MACOS_CERT == 'true' && env.HAS_APPLE_NOTARY != 'true' && env.HAS_ASC_KEY == 'true' && env.RAMO_PUBBLICATO == 'true'
+        env:
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+        run: |
+          codesign --force --timestamp --sign "$MACOS_SIGN_IDENTITY" UniNotes.dmg
+          bash tool/app_store_connect.sh chiave
+          bash tool/app_store_connect.sh notarizza UniNotes.dmg
+      # i file che si scaricano: l'app dentro lo zip e dentro il DMG deve
+      # avere la firma intera come quella appena costruita
+      - name: Controllo di uninotes-macos.zip e UniNotes.dmg
+        timeout-minutes: 15
+        run: |
+          bash tool/controlla_build_macos.sh zip uninotes-macos.zip
+          bash tool/controlla_build_macos.sh dmg UniNotes.dmg
+      - name: Cancella la chiave API, il certificato e i file temporanei
+        if: always()
+        working-directory: .
+        run: |
+          rm -rf "$HOME/.appstoreconnect/private_keys" "$RUNNER_TEMP/asc" "$RUNNER_TEMP/cert.p12"
+          if [ -f "$RUNNER_TEMP/firma.keychain-db" ]; then
+            security delete-keychain "$RUNNER_TEMP/firma.keychain-db" || true
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uninotes-macos
+          retention-days: 3
+          path: |
+            app/uninotes-macos.zip
+            app/UniNotes.dmg
+
+  ios:
+    name: iOS (non firmata)
+    needs: test
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # Solo i file comuni (atenei, indice dei corsi, meta, corsi sostituiti:
+      # circa 1 MB). I dati di ogni ateneo l'app li scarica da internet per
+      # l'ateneo scelto: niente --completo, la build resta leggera.
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        shell: bash
+        run: python3 ../tools/db_builder/sync_assets.py || python ../tools/db_builder/sync_assets.py
+      - name: Modello Whisper integrato (asset delle build Android e iOS, 57 MiB, non nel repository)
+        shell: bash
+        run: python3 tool/prepara_modello_whisper.py || python tool/prepara_modello_whisper.py
+      - env:
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_IOS_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_IOS }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build ios --release --build-name=${{ needs.test.outputs.version }} --build-number=${{ needs.test.outputs.build }} --dart-define=APP_VERSION=${{ needs.test.outputs.version }} --no-codesign "--dart-define=MS_CLIENT_ID=$MS_CLIENT_ID" "--dart-define=GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID" "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      - name: Comprimi (IPA non firmato, da firmare con il proprio account Apple)
+        run: |
+          mkdir -p Payload && cp -R build/ios/iphoneos/Runner.app Payload/
+          zip -qr uninotes-ios-unsigned.ipa Payload
+      - name: Controllo dell'IPA non firmato (contenuto)
+        run: |
+          elenco=$(unzip -l uninotes-ios-unsigned.ipa)
+          for f in Payload/Runner.app/Info.plist Payload/Runner.app/Runner Payload/Runner.app/Frameworks/App.framework/App Payload/Runner.app/Frameworks/Flutter.framework/Flutter Payload/Runner.app/Frameworks/App.framework/flutter_assets/assets/whisper/; do
+            grep -q "$f" <<< "$elenco" || { echo "::error title=IPA::manca $f"; exit 1; }
+          done
+          plutil -lint Payload/Runner.app/Info.plist
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uninotes-ios-unsigned
+          retention-days: 3
+          path: app/uninotes-ios-unsigned.ipa
+
+  # TestFlight per iPhone e iPad, senza Mac: archivio non firmato, firma
+  # automatica nel cloud di Apple con la chiave API di App Store Connect
+  # (nessun certificato né profilo nei secret) e caricamento su App Store
+  # Connect, dove dopo l'elaborazione (10–30 min) la build compare in
+  # TestFlight. Solo per i push sul ramo main e l'avvio manuale, mai per le
+  # pull request; senza i quattro secret il job si ferma con un avviso. Build
+  # per l'App Store: STORE=appstore e DONATIONS=none (linea guida 3.1.1).
+  # Chiave, firma e caricamento: app/tool/app_store_connect.sh; passi per
+  # l'utente in guida alla pubblicazione §6.4. Dallo stesso archivio anche
+  # l'IPA ad hoc per gli iPhone registrati (installazione da Safari, facoltativa).
+  # Widget e Live Activity (estensione WidgetUniNotes) aggiunti al progetto
+  # durante la build; con un problema in qualsiasi passo (aggiunta, archivio,
+  # firma) la build ricade senza estensioni, con un avviso.
+  testflight:
+    name: iOS (TestFlight)
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    needs: test
+    runs-on: macos-latest
+    timeout-minutes: 90
+    outputs:
+      testflight: ${{ steps.testflight.outputs.testflight }}
+    defaults:
+      run:
+        working-directory: app
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Secret di App Store Connect
+        id: testflight
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPSTORE_ID: ${{ secrets.APPSTORE_ID }}
+        run: bash tool/app_store_connect.sh controlla testflight
+      # App Store Connect accetta solo build fatte con Xcode 26 o successivo
+      - name: Versione di Xcode
+        if: steps.testflight.outputs.testflight == 'si'
+        run: |
+          xcodebuild -version
+          major=$(xcodebuild -version | awk 'NR == 1 { split($2, v, "."); print v[1] }')
+          if [ "${major:-0}" -lt 26 ]; then
+            echo "::error title=TestFlight::Xcode $major: App Store Connect accetta solo build fatte con Xcode 26 o successivo."
+            exit 1
+          fi
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        if: steps.testflight.outputs.testflight == 'si'
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - if: steps.testflight.outputs.testflight == 'si'
+        run: flutter pub get
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        if: steps.testflight.outputs.testflight == 'si'
+        run: python3 ../tools/db_builder/sync_assets.py
+      - name: Modello Whisper integrato (asset delle build Android e iOS, 57 MiB, non nel repository)
+        if: steps.testflight.outputs.testflight == 'si'
+        run: python3 tool/prepara_modello_whisper.py
+      - name: Chiave API di App Store Connect (file temporaneo)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+        run: bash tool/app_store_connect.sh chiave
+      # Solo la configurazione del progetto Xcode (versione, numero di build,
+      # --dart-define): Dart si compila dentro xcodebuild archive.
+      # CFBundleShortVersionString = AAAA.M.N, CFBundleVersion = N (sempre
+      # crescente, dal job di test).
+      - name: Progetto Xcode con versione e opzioni dell'App Store
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          APP_BUILD: ${{ needs.test.outputs.build }}
+          APPSTORE_ID: ${{ secrets.APPSTORE_ID }}
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_IOS_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_IOS }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build ios --release --config-only --no-codesign "--build-name=$APP_VERSION" "--build-number=$APP_BUILD" "--dart-define=APP_VERSION=$APP_VERSION" --dart-define=STORE=appstore --dart-define=DONATIONS=none "--dart-define=APPSTORE_ID=$APPSTORE_ID" "--dart-define=MS_CLIENT_ID=$MS_CLIENT_ID" "--dart-define=GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID" "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      # Widget della schermata Home e Live Activity della registrazione:
+      # estensione WidgetKit «WidgetUniNotes» aggiunta qui al progetto Xcode
+      # (app/tool/aggiungi_estensioni_ios.rb, gemma xcodeproj di versione
+      # fissa con lo SHA-256 controllato), mai nel project.pbxproj del
+      # repository. Facoltativa: se non riesce, la build va avanti senza
+      # estensioni come prima (solo un avviso). docs/widget.md.
+      - name: Widget e Live Activity nel progetto Xcode (estensione WidgetUniNotes, facoltativa)
+        id: estensioni
+        if: steps.testflight.outputs.testflight == 'si'
+        run: |
+          copia="$RUNNER_TEMP/estensioni"
+          rm -rf "$copia" && mkdir -p "$copia"
+          # progetto senza estensioni, per la ricaduta anche dopo l'archivio
+          cp ios/Runner.xcodeproj/project.pbxproj "$copia/project.pbxproj"
+          gemma="$copia/xcodeproj-1.28.1.gem"
+          # nella condizione di if ogni errore porta all'avviso, mai al
+          # fallimento del job
+          if (cd "$copia" && gem fetch xcodeproj -v 1.28.1 --clear-sources --source https://rubygems.org/) \
+            && echo "6f12670f00739d9817ca27ac89d6ef01cc86050e22a0bc08a3131487e5b5cddc  $gemma" | shasum -a 256 -c - \
+            && gem install "$gemma" --user-install --no-document \
+            && ruby tool/aggiungi_estensioni_ios.rb; then
+            echo "estensioni=si" >> "$GITHUB_OUTPUT"
+          else
+            cp "$copia/project.pbxproj" ios/Runner.xcodeproj/project.pbxproj
+            echo "::warning title=Widget iOS::estensione WidgetUniNotes non aggiunta al progetto (leggi l'errore qui sopra): build senza widget né Live Activity, come le precedenti. TestFlight e ad hoc non cambiano."
+            echo "estensioni=no" >> "$GITHUB_OUTPUT"
+          fi
+      # Archivio senza firma: la firma la fa -exportArchive con i certificati
+      # gestiti nel cloud. Un archivio firmato con la firma automatica
+      # creerebbe a ogni esecuzione un certificato «Apple Development» nuovo
+      # (runner sempre pulito) e dalla seconda si fermerebbe («private key is
+      # not installed»). Con l'estensione dei widget, app ed estensione si
+      # firmano poi in locale con «-» (senza certificati) per conservare gli
+      # entitlement dell'App Group, che -exportArchive legge dalla firma
+      # dell'archivio (come la build per il Mac App Store). Se l'archivio con
+      # l'estensione non riesce si rifà con il progetto senza estensioni
+      # (unica seconda compilazione, solo in caso di errore).
+      - name: Archivio dell'app (xcodebuild archive)
+        id: archivio
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          APP_BUILD: ${{ needs.test.outputs.build }}
+          ESTENSIONI: ${{ steps.estensioni.outputs.estensioni }}
+        run: |
+          archivio="$RUNNER_TEMP/asc/Runner.xcarchive"
+          archivia() {
+            rm -rf "$archivio"
+            xcodebuild archive -quiet \
+              -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
+              -destination 'generic/platform=iOS' -archivePath "$archivio" \
+              "DEVELOPMENT_TEAM=$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic CODE_SIGNING_ALLOWED=NO
+          }
+          estensioni="${ESTENSIONI:-no}"
+          if [ "$estensioni" != "si" ]; then
+            archivia
+          elif ! archivia; then
+            echo "::warning title=Widget iOS::archivio con i widget non riuscito (errore di xcodebuild qui sopra, di solito nel codice Swift di ios/WidgetUniNotes): rifatto senza widget né Live Activity, come le build precedenti."
+            cp "$RUNNER_TEMP/estensioni/project.pbxproj" ios/Runner.xcodeproj/project.pbxproj
+            estensioni=no
+            archivia
+          fi
+          plist="$archivio/Products/Applications/Runner.app/Info.plist"
+          for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion MinimumOSVersion ITSAppUsesNonExemptEncryption; do
+            echo "$k = $(/usr/libexec/PlistBuddy -c "Print :$k" "$plist" 2> /dev/null || echo '(assente)')"
+          done
+          if [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" != "$APP_BUILD" ] \
+            || [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" != "$APP_VERSION" ]; then
+            echo "::error title=TestFlight::versione o numero di build dell'archivio diversi da $APP_VERSION ($APP_BUILD)"
+            exit 1
+          fi
+          if [ ! -f "$archivio/Products/Applications/Runner.app/PrivacyInfo.xcprivacy" ]; then
+            echo "::error title=TestFlight::PrivacyInfo.xcprivacy non incluso nell'app"
+            exit 1
+          fi
+          # ActivityKit e AppIntents facoltativi (l'app parte su iOS 15): qui
+          # solo nel log, per l'estensione lo controlla anche firma-locale
+          bash tool/app_store_connect.sh collegamenti "$archivio/Products/Applications/Runner.app/Runner" || true
+          # estensione: bundle ID, stessa versione e build dell'app, firma
+          # locale con l'App Group; se qualcosa non va, archivio senza
+          # estensioni (come le build precedenti)
+          if [ "$estensioni" = "si" ] \
+            && ! bash tool/app_store_connect.sh firma-locale "$archivio" "$APP_VERSION" "$APP_BUILD"; then
+            echo "::warning title=Widget iOS::estensione WidgetUniNotes non pronta per la firma nel cloud (qui sopra il motivo): archivio senza widget né Live Activity, come le build precedenti."
+            bash tool/app_store_connect.sh senza-estensioni "$archivio"
+            estensioni=no
+          fi
+          echo "Estensioni nell'archivio (widget e Live Activity): $estensioni"
+          echo "estensioni=$estensioni" >> "$GITHUB_OUTPUT"
+      - name: Firma nel cloud di Apple (UniNotes.ipa per l'App Store)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: bash tool/app_store_connect.sh esporta "$RUNNER_TEMP/asc/Runner.xcarchive" "$RUNNER_TEMP/asc/ios" app-store-connect
+      # Ad hoc per gli iPhone registrati nel team (developer.apple.com →
+      # Devices), da installare con Safari senza TestFlight (per gli iPhone
+      # fermi a iOS 15, dove l'app TestFlight non si installa): stesso
+      # archivio (stesse --dart-define, STORE=appstore: niente controllo degli
+      # aggiornamenti dal sito, che su iPhone non servirebbe), stessa versione
+      # e stesso numero di build (l'ad hoc non va su App Store Connect, nessun
+      # conflitto). Metodo «release-testing» (nome di «ad-hoc» da Xcode 15.3):
+      # firma nel cloud con il profilo ad hoc gestito da Xcode, che contiene i
+      # dispositivi registrati. Senza dispositivi l'esportazione non riesce:
+      # solo un avviso, il caricamento su TestFlight va avanti. IPA e manifest
+      # vanno nella release «ultima-build»; pagina di installazione
+      # sito/ios-prova/.
+      - name: Firma nel cloud di Apple (UniNotes-ios-adhoc.ipa per gli iPhone registrati, facoltativa)
+        id: adhoc
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APP_VERSION: ${{ needs.test.outputs.version }}
+        run: |
+          uscita="$RUNNER_TEMP/asc/adhoc"
+          # nella condizione di if ogni errore porta all'avviso, mai al
+          # fallimento del job
+          if bash tool/app_store_connect.sh esporta "$RUNNER_TEMP/asc/Runner.xcarchive" "$RUNNER_TEMP/asc/ios-adhoc" release-testing \
+            && ipa=$(ls "$RUNNER_TEMP"/asc/ios-adhoc/*.ipa | head -n 1) && [ -n "$ipa" ] \
+            && mkdir -p "$uscita" && cp "$ipa" "$uscita/UniNotes-ios-adhoc.ipa" \
+            && bash tool/app_store_connect.sh manifesto "$uscita/UniNotes-ios-adhoc-manifest.plist" io.github.simomagnus.universitynotes "$APP_VERSION" "https://github.com/$GITHUB_REPOSITORY/releases/download/ultima-build/UniNotes-ios-adhoc.ipa"; then
+            bash tool/app_store_connect.sh profilo "$uscita/UniNotes-ios-adhoc.ipa" || echo "::warning title=Ad hoc::profilo dell'IPA ad hoc non leggibile"
+            ls -l "$uscita"
+            echo "adhoc=si" >> "$GITHUB_OUTPUT"
+          else
+            rm -rf "$uscita"
+            echo "::warning title=Ad hoc::IPA ad hoc non creato (di solito nessun iPhone registrato in developer.apple.com → Devices: leggi l'errore di xcodebuild qui sopra). TestFlight non cambia; la pagina di installazione da Safari resta senza l'app di questa build."
+            echo "adhoc=no" >> "$GITHUB_OUTPUT"
+          fi
+      # l'artefatto lo pubblica il job «ultima-build»; un problema qui non
+      # ferma il caricamento su TestFlight
+      - name: IPA ad hoc e manifest per la release «ultima-build»
+        if: steps.testflight.outputs.testflight == 'si' && steps.adhoc.outputs.adhoc == 'si'
+        continue-on-error: true
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uninotes-ios-adhoc
+          retention-days: 3
+          path: ${{ runner.temp }}/asc/adhoc/
+      - name: Caricamento su App Store Connect (TestFlight)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPSTORE_ID: ${{ secrets.APPSTORE_ID }}
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          APP_BUILD: ${{ needs.test.outputs.build }}
+        run: |
+          ipa=$(ls "$RUNNER_TEMP"/asc/ios/*.ipa | head -n 1)
+          bash tool/app_store_connect.sh carica "$ipa" ios io.github.simomagnus.universitynotes "$APP_VERSION" "$APP_BUILD"
+      # anche se un passo prima non è riuscito o il job è stato annullato
+      - name: Cancella la chiave API e i file temporanei
+        if: always()
+        working-directory: .
+        # stesse cartelle di «app_store_connect.sh pulisci», senza dipendere
+        # dal checkout
+        run: rm -rf "$HOME/.appstoreconnect/private_keys" "$RUNNER_TEMP/asc"
+
+  # Mac App Store e TestFlight per Mac, senza Mac: stessa app di App Store
+  # Connect dell'iPhone (stesso bundle ID, acquisto universale: piattaforma
+  # macOS aggiunta all'app). Archivio con la firma locale «-» (conserva gli
+  # entitlement della sandbox, Release.entitlements, senza certificati), poi
+  # firma nel cloud con la chiave API e pacchetto UniNotes.pkg caricato su App
+  # Store Connect. Stesse condizioni e stessi secret del job «testflight».
+  # Numero di build N.1: diverso da quello dell'iPhone (N) e sempre crescente
+  # anche considerando le due piattaforme insieme. guida alla pubblicazione §7.5.
+  mac-app-store:
+    name: macOS (Mac App Store, TestFlight)
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    needs: test
+    runs-on: macos-latest
+    timeout-minutes: 90
+    outputs:
+      testflight: ${{ steps.testflight.outputs.testflight }}
+    defaults:
+      run:
+        working-directory: app
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Secret di App Store Connect
+        id: testflight
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPSTORE_ID: ${{ secrets.APPSTORE_ID }}
+        run: bash tool/app_store_connect.sh controlla testflight
+      - name: Versione di Xcode
+        if: steps.testflight.outputs.testflight == 'si'
+        run: |
+          xcodebuild -version
+          major=$(xcodebuild -version | awk 'NR == 1 { split($2, v, "."); print v[1] }')
+          if [ "${major:-0}" -lt 26 ]; then
+            echo "::error title=Mac App Store::Xcode $major: App Store Connect accetta solo build fatte con Xcode 26 o successivo."
+            exit 1
+          fi
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        if: steps.testflight.outputs.testflight == 'si'
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - if: steps.testflight.outputs.testflight == 'si'
+        run: flutter pub get
+      - name: Elenco degli atenei e dei corsi nell'app (i dati dell'ateneo si scaricano)
+        if: steps.testflight.outputs.testflight == 'si'
+        run: python3 ../tools/db_builder/sync_assets.py
+      # Nemotron e Whisper small inclusi come nel DMG (stesse cache e stesso
+      # controllo dello SHA-256)
+      - name: Cache del modello Nemotron
+        if: steps.testflight.outputs.testflight == 'si'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/nemotron
+          key: nemotron-3.5-asr-streaming-0.6b-1120ms-int8-2fff2166
+      - name: Modello Nemotron (incluso nell'app, 682 MB, non nel repository)
+        if: steps.testflight.outputs.testflight == 'si'
+        run: python3 tool/prepara_modello_nemotron.py
+      - name: Cache del modello Whisper small q5_1
+        if: steps.testflight.outputs.testflight == 'si'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: app/build/whisper
+          key: whisper-small-q5_1-ae85e4a9
+      - name: Modello Whisper small q5_1 (incluso nell'app, 181 MiB, non nel repository)
+        if: steps.testflight.outputs.testflight == 'si'
+        run: python3 tool/prepara_modello_whisper_desktop.py
+      - name: Chiave API di App Store Connect (file temporaneo)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+        run: bash tool/app_store_connect.sh chiave
+      - name: Progetto Xcode con versione e opzioni dell'App Store
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          APP_BUILD: ${{ needs.test.outputs.build }}
+          APPSTORE_ID: ${{ secrets.APPSTORE_ID }}
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID_DESKTOP }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET_DESKTOP }}
+          GOOGLE_PICKER_API_KEY: ${{ secrets.GOOGLE_PICKER_API_KEY }}
+          GOOGLE_CLOUD_PROJECT_NUMBER: ${{ secrets.GOOGLE_CLOUD_PROJECT_NUMBER }}
+        run: flutter build macos --release --config-only "--build-name=$APP_VERSION" "--build-number=$APP_BUILD.1" "--dart-define=APP_VERSION=$APP_VERSION" --dart-define=STORE=appstore --dart-define=DONATIONS=none "--dart-define=APPSTORE_ID=$APPSTORE_ID" "--dart-define=MS_CLIENT_ID=$MS_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      # Firma locale «-» (Sign to Run Locally, come flutter build macos): gli
+      # entitlement della sandbox restano nell'archivio senza certificati;
+      # -exportArchive firma di nuovo tutto con i certificati del cloud. I
+      # modelli entrano in Contents/Resources prima della nuova firma locale.
+      - name: Archivio dell'app (xcodebuild archive)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          APP_BUILD: ${{ needs.test.outputs.build }}
+        run: |
+          archivio="$RUNNER_TEMP/asc/UniNotes.xcarchive"
+          xcodebuild archive -quiet \
+            -workspace macos/Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination 'generic/platform=macOS' -archivePath "$archivio" \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER=
+          app="$archivio/Products/Applications/UniNotes.app"
+          python3 tool/prepara_modello_nemotron.py --installa "$app/Contents/Resources/nemotron"
+          python3 tool/prepara_modello_whisper_desktop.py --installa "$app/Contents/Resources/whisper"
+          codesign --force --sign - --entitlements macos/Runner/Release.entitlements "$app"
+          plist="$app/Contents/Info.plist"
+          for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion LSMinimumSystemVersion LSApplicationCategoryType ITSAppUsesNonExemptEncryption; do
+            echo "$k = $(/usr/libexec/PlistBuddy -c "Print :$k" "$plist" 2> /dev/null || echo '(assente)')"
+          done
+          codesign -d --entitlements - "$app"
+          if [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" != "$APP_BUILD.1" ] \
+            || [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" != "$APP_VERSION" ]; then
+            echo "::error title=Mac App Store::versione o numero di build dell'archivio diversi da $APP_VERSION ($APP_BUILD.1)"
+            exit 1
+          fi
+          if [ ! -f "$app/Contents/Resources/PrivacyInfo.xcprivacy" ]; then
+            echo "::error title=Mac App Store::PrivacyInfo.xcprivacy non incluso nell'app"
+            exit 1
+          fi
+      - name: Firma nel cloud di Apple (UniNotes.pkg per il Mac App Store)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: bash tool/app_store_connect.sh esporta "$RUNNER_TEMP/asc/UniNotes.xcarchive" "$RUNNER_TEMP/asc/macos" app-store-connect
+      - name: Caricamento su App Store Connect (TestFlight per Mac)
+        if: steps.testflight.outputs.testflight == 'si'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPSTORE_ID: ${{ secrets.APPSTORE_ID }}
+          APP_VERSION: ${{ needs.test.outputs.version }}
+          APP_BUILD: ${{ needs.test.outputs.build }}
+        run: |
+          pkg=$(ls "$RUNNER_TEMP"/asc/macos/*.pkg | head -n 1)
+          bash tool/app_store_connect.sh carica "$pkg" macos io.github.simomagnus.universitynotes "$APP_VERSION" "$APP_BUILD.1"
+      - name: Cancella la chiave API e i file temporanei
+        if: always()
+        working-directory: .
+        # stesse cartelle di «app_store_connect.sh pulisci», senza dipendere
+        # dal checkout
+        run: rm -rf "$HOME/.appstoreconnect/private_keys" "$RUNNER_TEMP/asc"
+
+  # «Ultima build»: a ogni modifica del ramo principale una release di prova
+  # (sempre la stessa, sostituita) con i file di tutte le piattaforme,
+  # scaricabili da chiunque senza account GitHub. Aspetta anche il job
+# «testflight» per l'IPA ad hoc (installazione da Safari sugli iPhone
+# registrati), ma non dipende dal suo esito: senza secret, senza dispositivi
+# registrati o con un errore di TestFlight la release esce lo stesso, senza
+# quell'IPA. Le altre build invece devono essere riuscite.
+  ultima-build:
+    name: Ultima build (release scaricabile)
+    if: >-
+      !cancelled() && github.event_name != 'pull_request'
+      && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+      && needs.android.result == 'success' && needs.windows.result == 'success'
+      && needs.macos.result == 'success' && needs.ios.result == 'success'
+    needs: [android, windows, macos, ios, testflight]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: dist
+      - name: File con nomi chiari
+        env:
+          TESTFLIGHT_ESITO: ${{ needs.testflight.result }}
+        run: |
+          mkdir out
+          # arm64: quasi tutti i telefoni (stesso nome di prima, i link restano validi)
+          cp dist/uninotes-android/flutter-apk/app-arm64-v8a-release.apk out/UniNotes-android.apk
+          cp dist/uninotes-android/flutter-apk/app-armeabi-v7a-release.apk out/UniNotes-android-32bit.apk
+          cp dist/uninotes-android/flutter-apk/app-x86_64-release.apk out/UniNotes-android-x86_64.apk
+          cp dist/uninotes-windows/uninotes-windows.zip out/UniNotes-windows.zip
+          cp dist/uninotes-windows/UniNotes_setup.exe out/UniNotes_setup.exe
+          cp dist/uninotes-macos/uninotes-macos.zip out/UniNotes-macos.zip
+          cp dist/uninotes-macos/UniNotes.dmg out/UniNotes.dmg
+          cp dist/uninotes-ios-unsigned/uninotes-ios-unsigned.ipa out/UniNotes-ios-non-firmata.ipa
+          # ad hoc (job «testflight»): l'URL dell'IPA nei manifest è fisso,
+          # releases/download/ultima-build/UniNotes-ios-adhoc.ipa, e porta
+          # sempre all'IPA di questa release
+          if [ -f dist/uninotes-ios-adhoc/UniNotes-ios-adhoc.ipa ] && [ -f dist/uninotes-ios-adhoc/UniNotes-ios-adhoc-manifest.plist ]; then
+            cp dist/uninotes-ios-adhoc/UniNotes-ios-adhoc.ipa out/UniNotes-ios-adhoc.ipa
+            cp dist/uninotes-ios-adhoc/UniNotes-ios-adhoc-manifest.plist out/UniNotes-ios-adhoc-manifest.plist
+          else
+            echo "::warning title=Ad hoc::nessun IPA ad hoc in questa build (esito del job TestFlight: $TESTFLIGHT_ESITO): la pagina di installazione da Safari non funziona fino alla prossima build con l'IPA."
+          fi
+      - name: Sostituisci la release «ultima-build»
+        run: gh release delete ultima-build --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        with:
+          tag_name: ultima-build
+          target_commitish: ${{ github.sha }}
+          name: ${{ needs.android.outputs.firma == 'release' && 'Ultima build (versione di prova)' || 'Ultima build (versione di prova, Android con chiave di prova)' }}
+          prerelease: true
+          make_latest: false
+          body: |
+            Versione di prova creata automaticamente dall'ultima modifica (commit ${{ github.sha }}).
+            Non è firmata: Windows e macOS mostrano un avviso al primo avvio.
+            ${{ needs.android.outputs.firma != 'release' && '> **Android: APK firmati con una chiave di prova**, diversa a ogni build. Non si aggiornano con l''APK di un''altra build né con la versione definitiva: per installarne un altro bisogna prima disinstallare questo, e i dati dell''app sul telefono si perdono. Prima esporta i dati (UniNotes → Impostazioni → Esporta/importa dati) o usa la sincronizzazione con il cloud.' || '' }}
+
+            - **Windows**: `UniNotes_setup.exe` → avvialo e segui l'installazione (senza permessi di amministratore; collegamento nel menu Start, disinstallazione da «App installate»). Alternativa senza installazione: `UniNotes-windows.zip` → estrai la cartella e apri `uninotes.exe`.
+            - **macOS**: `UniNotes.dmg` → aprilo e trascina UniNotes in Applicazioni; al primo avvio Impostazioni di Sistema → Privacy e sicurezza → Apri comunque (l'app non è ancora firmata). Alternativa: `UniNotes-macos.zip`.
+            - **Android**: `UniNotes-android.apk` (quasi tutti i telefoni, processore a 64 bit) → apri il file sul telefono e consenti l'installazione.
+              Telefoni vecchi a 32 bit: `UniNotes-android-32bit.apk`; Chromebook ed emulatori x86: `UniNotes-android-x86_64.apk`.
+            - **iPhone/iPad**: `UniNotes-ios-non-firmata.ipa` → va firmata con il proprio account Apple (es. Sideloadly o AltStore).
+              `UniNotes-ios-adhoc.ipa` (se c'è) è firmata solo per gli iPhone di prova registrati dallo sviluppatore: sugli altri non si installa.
+
+            Per togliere l'app con tutti i suoi dati (anche nel cloud e nel calendario): prima in UniNotes *Impostazioni → Privacy e informazioni → Elimina tutti i dati*, poi disinstalla l'app con il sistema.
+
+            Istruzioni complete: [INSTALLAZIONE.md](https://github.com/${{ github.repository }}/blob/${{ github.sha }}/INSTALLAZIONE.md)
+          files: out/*
+      # Le versioni vecchie non restano: si eliminano gli artefatti delle build
+      # precedenti (la versione aggiornata è nella release «ultima-build»),
+      # tranne il pacchetto per il Microsoft Store, che resta finché non scade
+      # (30 giorni) per caricarlo in Partner Center.
+      - name: Elimina le versioni vecchie
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.workflow_run.id != '"$GITHUB_RUN_ID"' and .name != "uninotes-microsoft-store") | .id' |
+          while read -r id; do
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$id" || true
+          done
+
+  release:
+    name: Release (solo tag v*)
+    # mai con gli APK firmati con la chiave di debug (il job android si ferma già)
+    if: startsWith(github.ref, 'refs/tags/v') && needs.android.outputs.firma == 'release'
+    needs: [android, windows, macos, ios]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: dist
+      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        with:
+          # i tag con "-" (es. v2026.9.0-beta.1) sono versioni di prova
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          generate_release_notes: true
+          body: |
+            Come installare ogni versione: [INSTALLAZIONE.md](https://github.com/${{ github.repository }}/blob/${{ github.ref_name }}/INSTALLAZIONE.md)
+          files: |
+            dist/uninotes-android/flutter-apk/app-*-release.apk
+            dist/uninotes-windows/uninotes-windows.zip
+            dist/uninotes-windows/UniNotes_setup.exe
+            dist/uninotes-macos/uninotes-macos.zip
+            dist/uninotes-macos/UniNotes.dmg
+            dist/uninotes-ios-unsigned/uninotes-ios-unsigned.ipa

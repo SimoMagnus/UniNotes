@@ -1,0 +1,53 @@
+.dart_tool/
+build/
+.idea/
+.vscode/
+*.iml
+__pycache__/
+.venv/
+.DS_Store
+database/contrib/auto/
+# percorso locale delle cache dei semestri (tools/db_builder/adapters/periodi.py)
+tools/db_builder/cartella_lavoro.txt
+data/raw/probe/
+# file per ateneo negli asset: solo nelle build locali (sync_assets.py --completo); le build pubblicate li scaricano nell'app
+app/assets/database/corsi/*.json*
+app/assets/database/sessioni/*.json
+app/assets/database/moduli/*.json
+data/verifica_db.json
+data/verifica_fonti.json
+
+# tabella libri per insegnamento: oltre 100 MB, nel repository va la copia .csv.gz
+docs/libri/libri_obbligatori_per_insegnamento.csv
+database/.ricostruzione.lock
+
+# file di lavoro temporanei nella radice (mappe di id, prove, copie di riserva):
+# mai nel repository né nella copia pubblica
+/nuovi_ids.json
+/ct_mapping.json
+/x
+/red_backup/
+
+# chiavi di Google per le build locali (mai nel repository)
+/privato/dart_defines_google.json
+# token dei bot per gli script lanciati dal PC (mai nel repository)
+/privato/bot/segreti_locali.env
+
+# cache dello strumento delle liste del bot
+/privato/bot/liste/strumenti/.cache/
+# stato del protocollo Omni-Projects (solo locale)
+/.omni/
+# file di lavoro di wrangler (Cloudflare) del bot
+/privato/bot/worker/.wrangler/
+/privato/bot/worker/node_modules/
+# calendario generato (si rifà con genera_calendario.py, stesso seme)
+/privato/bot/calendario/calendario.json
+/privato/bot/calendario/calendario.sql
+/privato/bot/strumenti_bot/__pycache__/
+/privato/bot/stato_database_messaggi_prova.json
+
+/privato/bot/faq.sql
+# chiavi dello Store e build locali del pacchetto MSIX (mai nel repository)
+/privato/dart_defines_store.json
+# chiavi di firma Apple e Windows per le build senza GitHub (mai nel repository)
+/privato/chiavi_firma.json

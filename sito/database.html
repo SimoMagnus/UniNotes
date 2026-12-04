@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://uninotes.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Database dei corsi universitari italiani · UniNotes</title>
+<meta name="description" content="Database pubblico e gratuito dei corsi universitari italiani: atenei, corsi di laurea, piani di studio, insegnamenti, libri di testo e sessioni d'esame. Scaricabile in JSON o in un unico archivio ZIP.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bg: #02060f; --card: #0a1628; --text: #dcebf7; --muted: #9db4c8; --c2: #38BDF8; --line: #16304a; }
+  html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--c2); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.35rem; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+  code { background: var(--card); padding: 1px 5px; border-radius: 4px; font-size: .92em; overflow-wrap: anywhere; }
+  ul, ol { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .torna { display: inline-block; margin-bottom: 20px; color: var(--muted); text-decoration: none; }
+  .scarica { display: inline-block; margin: 8px 0 4px; padding: 12px 18px; border-radius: 12px; background: var(--card);
+             border: 1px solid var(--line); font-weight: 600; text-decoration: none; }
+</style>
+<script>
+(function () {
+  try {
+    if (navigator.sendBeacon && !navigator.webdriver && document.visibilityState !== 'prerender' &&
+        localStorage.getItem('skipgc') !== 't') {
+      var e = encodeURIComponent;
+      navigator.sendBeacon('https://uninotes.goatcounter.com/count?p=' + e(location.pathname) + '&t=' + e(document.title) +
+        '&r=' + e(document.referrer) + '&s=' + screen.width + '&rnd=' + Math.random().toString(36).slice(2, 7));
+    }
+  } catch (err) {}
+})();
+</script>
+</head>
+<body>
+<main>
+<a class="torna" href="./">← UniNotes</a>
+<h1>Database dei corsi universitari italiani</h1>
+<p>Il database pubblico che UniNotes usa per i piani di studio: più di 100 atenei italiani, quasi 6.000 corsi di
+laurea e oltre 260.000 insegnamenti, con i libri di testo indicati dai docenti e le sessioni d'esame. È gratuito e
+chiunque può scaricarlo, anche senza usare l'app.</p>
+
+<a class="scarica" href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database/uninotes-database.zip">Scarica tutto il database (ZIP)</a>
+<p>Oppure sfoglia i singoli file dalla
+<a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database">pagina del database</a>.</p>
+
+<h2>Che cosa contiene</h2>
+<ul>
+  <li><a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database/universita.json"><code>universita.json</code></a>: gli atenei, con tipo, regioni e sedi.</li>
+  <li><a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database/indice_corsi.json"><code>indice_corsi.json</code></a>: tutti i corsi di laurea (ateneo, classe, durata, sede, lingua).</li>
+  <li><code>per_corso/&lt;ateneo&gt;/&lt;corso&gt;.json</code>: il piano di studi di ogni corso, con insegnamenti per anno e
+    semestre, CFU, obbligatori e a scelta, percorsi, docenti, libri e date d'esame. L'elenco dei corsi di un ateneo è in
+    <code>per_corso/&lt;ateneo&gt;/indice.json</code> (per esempio
+    <a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database/per_corso/polito/indice.json"><code>per_corso/polito/indice.json</code></a>).</li>
+  <li><code>sessioni/&lt;ateneo&gt;.json</code>: le sessioni d'esame dei corsi.</li>
+  <li><a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database/meta.json"><code>meta.json</code></a>: la versione del database e, per ogni ateneo, quanti corsi, insegnamenti e libri contiene, con le impronte SHA-256 dei file.</li>
+</ul>
+<p>I dati vengono dai siti ufficiali degli atenei e sono aggiornati periodicamente. Possono contenere errori: per
+segnalarne uno scrivi a uninotes-supporto@googlegroups.com.</p>
+
+<h2>Licenza</h2>
+<p>Il database è distribuito con la licenza
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">Creative Commons Attribuzione - Non commerciale -
+Condividi allo stesso modo 4.0 Internazionale (CC BY-NC-SA 4.0)</a>: puoi scaricarlo, usarlo, condividerlo e
+modificarlo per scopi non commerciali (studio, ricerca, progetti personali), citando l'autore (Simo-Magnus, UniNotes)
+e la fonte (UniNotes, <a href="https://uninotes-c47.pages.dev/database">uninotes-c47.pages.dev/database</a>) e indicando se
+hai fatto modifiche. Chi ridistribuisce il database, anche modificato, deve farlo con la stessa licenza. Non può
+essere venduto. Il codice dell'app ha invece la licenza PolyForm Noncommercial 1.0.0.</p>
+
+<h2 lang="en">English</h2>
+<p lang="en">UniNotes' free public database of Italian university courses: over 100 universities, almost 6,000 degree
+programmes and more than 260,000 courses, with textbooks and exam sessions, in JSON.
+<a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/database/uninotes-database.zip">Download the full database (ZIP)</a>.
+Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use
+with attribution, and redistributions must use the same license.</p>
+</main>
+</body>
+</html>

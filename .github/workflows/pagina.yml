@@ -1,0 +1,55 @@
+# Pagina di download (GitHub Pages): pubblica la cartella sito/ a ogni modifica.
+# Nella pagina per gli amministratori IT (sito/amministratori.html) il
+# segnaposto __MS_CLIENT_ID__ diventa l'ID applicazione Microsoft: il secret
+# MS_CLIENT_ID se c'è, altrimenti quello incluso nell'app
+# (MicrosoftOAuth.defaultClientId), come nelle build. L'ID non è segreto.
+name: Pagina di download
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sito/**"
+      - ".github/workflows/pagina.yml"
+      - "app/lib/features/cloud/microsoft_oauth.dart"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pagina
+  cancel-in-progress: true
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: ID applicazione nella pagina per gli amministratori
+        env:
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+        run: |
+          id="$(printf '%s' "$MS_CLIENT_ID" | tr -d '[:space:]')"
+          if [ -z "$id" ]; then
+            id="$(grep -oE "defaultClientId = '[0-9a-fA-F-]{36}'" app/lib/features/cloud/microsoft_oauth.dart | grep -oE '[0-9a-fA-F-]{36}' || true)"
+          fi
+          if printf '%s' "$id" | grep -qE '^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$'; then
+            sed -i "s/__MS_CLIENT_ID__/$id/g" sito/amministratori.html
+          else
+            # la pagina nasconde il link di consenso invece di mostrarlo rotto
+            echo "::warning::ID applicazione Microsoft non valido: pagina senza ID"
+          fi
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: sito
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

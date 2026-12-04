@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home screen widgets -->
+    <string name="widget_prossime_prove_nome">Upcoming exams</string>
+    <string name="widget_prossime_prove_descrizione">Your next exams with the days left (one to six, depending on the widget size). Tap an exam to open it.</string>
+    <string name="widget_prossime_prove_vuoto">No exams scheduled</string>
+    <string name="widget_prossima_prova">Next exam</string>
+    <string name="widget_registra_nome">Record lecture</string>
+    <string name="widget_registra_descrizione">One tap starts recording the lecture; while recording it shows the time with Pause, Save and Delete.</string>
+    <string name="widget_registra_testo">Record</string>
+    <string name="widget_registra_avvia">Start recording the lecture</string>
+    <string name="widget_registra_in_corso">Recording</string>
+    <string name="widget_registra_in_pausa">Paused</string>
+    <string name="widget_registra_pausa">Pause</string>
+    <string name="widget_registra_riprendi">Resume</string>
+    <string name="widget_registra_salva">Save</string>
+    <string name="widget_registra_salva_descrizione">Stop and save the recording</string>
+    <string name="widget_registra_elimina">Delete</string>
+    <string name="widget_registra_elimina_descrizione">Delete the recording: it goes to Recently deleted</string>
+    <string name="widget_registra_conferma">Tap «Delete» again to delete</string>
+    <string name="widget_registra_conferma_breve">Tap again to delete</string>
+    <string name="widget_registra_conferma_tasto">Confirm</string>
+    <string name="widget_registra_conferma_descrizione">Tap again to move the recording to Recently deleted</string>
+    <string name="widget_registra_apri">Open the recorder</string>
+    <!-- Recording notification (channel) and app chooser -->
+    <string name="canale_registrazione_nome">Lecture recording</string>
+    <string name="canale_registrazione_descrizione">Shown while you record a lecture, with the time and the Pause and Save buttons.</string>
+    <string name="apri_con">Open with</string>
+    <plurals name="widget_altre_prove">
+        <item quantity="one">One more exam</item>
+        <item quantity="other">%d more exams</item>
+    </plurals>
+</resources>

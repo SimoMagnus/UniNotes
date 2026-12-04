@@ -1,0 +1,4 @@
+"NSCalendarsFullAccessUsageDescription" = "UniNotes writes the dates of exams, midterms, partial exams and exam sessions to the «UniNotes» calendar and updates them when you edit them. Only if you turn it on in Settings, Calendar.";
+"NSCalendarsUsageDescription" = "UniNotes writes the dates of exams, midterms, partial exams and exam sessions to the «UniNotes» calendar and updates them when you edit them. Only if you turn it on in Settings, Calendar.";
+"NSSpeechRecognitionUsageDescription" = "Speech recognition transcribes lectures while you record them. When possible it happens on the Mac.";
+"NSMicrophoneUsageDescription" = "The microphone is used to record lectures. Recordings stay on the Mac until you choose to transcribe or sync them.";

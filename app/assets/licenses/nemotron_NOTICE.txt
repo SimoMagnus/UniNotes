@@ -1,0 +1,39 @@
+NVIDIA Nemotron 3.5 ASR Streaming 0.6B
+Autore: NVIDIA Corporation.
+
+Opera originale: «nemotron-3.5-asr-streaming-0.6b» di NVIDIA,
+https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b
+«Governing Terms: Use of the model is governed by the OpenMDW-1.1 license.»
+
+Licenza: OpenMDW License Agreement, version 1.1 (OpenMDW-1.1),
+https://openmdw.ai/license/1-1/
+(testo completo in LICENSE.txt accanto al modello e nella pagina Licenze
+dell'app, come la licenza chiede a chi distribuisce il modello).
+
+Versione inclusa: la conversione in formato ONNX quantizzata int8 fatta da
+k2-fsa/sherpa-onnx (https://github.com/k2-fsa/sherpa-onnx), archivio
+sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-1120ms-int8-2026-06-11.tar.bz2
+delle release «asr-models» di sherpa-onnx: encoder.int8.onnx,
+decoder.int8.onnx, joiner.int8.onnx, tokens.txt. Avviso di provenienza
+dell'archivio (README.md): «This model is from
+https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b. The chunk
+size is 1120ms for the exported ONNX model.» UniNotes non ha cambiato altro:
+usa questi file così come sono pubblicati.
+
+Su PC e Mac il modello è incluso nell'app (Windows: cartella data\nemotron
+accanto a uninotes.exe; macOS: UniNotes.app/Contents/Resources/nemotron).
+
+UniNotes non è affiliata a NVIDIA, né sponsorizzata o approvata da NVIDIA.
+I nomi NVIDIA e Nemotron servono solo a indicare l'autore e l'opera.
+
+Nessuna restrizione aggiuntiva: UniNotes non aggiunge condizioni né misure
+tecnologiche che limitino quanto la licenza OpenMDW-1.1 permette a chi
+riceve il modello. Il testo trascritto dal modello è di chi registra: la
+licenza non pone obblighi sui risultati.
+
+Esclusione di garanzia (come nella licenza): il modello è fornito «così
+com'è», senza garanzie di alcun tipo, espresse o implicite, comprese
+garanzie di commerciabilità, idoneità a uno scopo, titolo, assenza di
+violazioni, accuratezza, assenza di difetti o di errori; nei limiti
+consentiti dalla legge chi lo fornisce non è responsabile di danni derivanti
+dal suo uso.

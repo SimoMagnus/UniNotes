@@ -1,0 +1,2583 @@
+{
+ "aggiornato": "02/12/2026",
+ "perTutti": [
+  {
+   "nome": "DOAB – Directory of Open Access Books",
+   "cosa": "Oltre 80.000 libri accademici peer-reviewed di editori universitari internazionali, anche di matematica applicata e informatica.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, EPUB",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://www.doabooks.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "OAPEN Library",
+   "cosa": "Biblioteca digitale ad accesso aperto di monografie accademiche e testi di ricerca, scaricabili per intero.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://library.oapen.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "AMS Open Math Notes",
+   "cosa": "Dispense avanzate, appunti di corsi e testi di matematica curati dall'American Mathematical Society.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://www.ams.org/open-math-notes",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "SpringerLink – libri Open Access",
+   "cosa": "Monografie e manuali di matematica, statistica, ottimizzazione e informatica pubblicati ad accesso aperto (filtrare per «Books» e «Open Access»).",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, EPUB",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://link.springer.com",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "arXiv",
+   "cosa": "Archivio aperto di preprint e manoscritti scientifici: molti autori vi pubblicano versioni complete o capitoli dei propri libri.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://arxiv.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "HAL Open Science",
+   "cosa": "Archivio scientifico aperto europeo (CNRS, INRIA) con corsi di dottorato, dispense e libri di matematica applicata e calcolo scientifico.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://hal.science",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Project Euclid",
+   "cosa": "Monografie, atti e riviste ad accesso aperto di matematica teorica e applicata e di statistica.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://projecteuclid.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "OpenStax",
+   "cosa": "Manuali universitari peer-reviewed con licenza aperta: calcolo, algebra lineare, probabilità, statistica, fisica e altro.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, EPUB, web",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://openstax.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Open Textbook Library",
+   "cosa": "Catalogo dell'Università del Minnesota con oltre 1.400 libri di testo universitari recensiti e scaricabili.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, EPUB",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://open.umn.edu/opentextbooks",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "LibreTexts Mathematics",
+   "cosa": "Piattaforma collaborativa ad accesso aperto con corsi universitari di matematica, analisi numerica e ingegneria.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, web",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://math.libretexts.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "MIT OpenCourseWare",
+   "cosa": "Libri di testo e dispense ufficiali dei corsi del MIT (algoritmi, calcolo scientifico, algebra lineare, ottimizzazione e molto altro).",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, web",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://ocw.mit.edu",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Project Gutenberg",
+   "cosa": "Oltre 70.000 e-book di pubblico dominio, compresi classici della letteratura, della scienza e della matematica.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · EPUB, Kindle, HTML, TXT",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://www.gutenberg.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Standard Ebooks",
+   "cosa": "Edizioni senza DRM di opere di pubblico dominio, impaginate con cura per gli e-reader.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · EPUB, AZW3",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://standardebooks.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Internet Archive e Open Library",
+   "cosa": "Milioni di volumi digitalizzati: scaricabili se di pubblico dominio, altrimenti consultabili con il prestito digitale.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · PDF, EPUB, prestito digitale",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo. Per il prestito digitale serve un account gratuito.",
+   "url": "https://openlibrary.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Liber Liber – Progetto Manuzio",
+   "cosa": "La principale biblioteca digitale gratuita in italiano: classici della letteratura e saggistica.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · EPUB, PDF, TXT",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://www.liberliber.it",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Wikisource",
+   "cosa": "Biblioteca digitale libera e multilingue di testi di pubblico dominio, esportabili in più formati.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · EPUB, MOBI, PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://it.wikisource.org",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  },
+  {
+   "nome": "Europeana",
+   "cosa": "Portale europeo del patrimonio culturale digitalizzato: libri storici, manoscritti e collezioni scientifiche ad accesso aperto.",
+   "prezzo": "Gratis, ad accesso aperto",
+   "breve": "Accesso aperto · web, immagini, PDF",
+   "verifica": "Accesso libero dal sito, senza credenziali dell'ateneo.",
+   "url": "https://www.europeana.eu",
+   "ufficiale": true,
+   "data": "02/12/2026"
+  }
+ ],
+ "atenei": {
+  "gssi": [
+   {
+    "nome": "Risorse elettroniche della Biblioteca Grillo",
+    "cosa": "Riviste e banche dati su ACM, Cambridge Core, ScienceDirect, IEEE Xplore, IOP, Wiley, SAGE, JSTOR, Springer Nature, OUP, SIAM, Scopus, Web of Science, MathSciNet; tra gli e-book MementoPiù e la collezione JSTOR Mathematics & Statistics.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso riconosciuto dagli indirizzi IP del GSSI; per Scopus si crea un account personale con l'email GSSI. Da fuori sede contattare la biblioteca.",
+    "url": "https://library.gssi.it/electronic-resources/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "hunimed": [
+   {
+    "nome": "Catalogo online (OPAC) della Biblioteca",
+    "cosa": "Catalogo della biblioteca di Humanitas University.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Accesso dal link OPAC indicato nella pagina della Biblioteca.",
+    "url": "https://www.hunimed.eu/services/library/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse elettroniche della Biblioteca",
+    "cosa": "Riviste elettroniche, e-book e banche dati, compreso UpToDate Anywhere.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Consultabili anche da fuori biblioteca; la pagina non descrive la procedura (si accede con le credenziali dell'ateneo tramite il catalogo).",
+    "url": "https://www.hunimed.eu/services/library/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "imt": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche",
+    "cosa": "Riviste, banche dati ed e-book della biblioteca fuori dalla rete della Scuola.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Login istituzionale IDEM GARR: sul sito della risorsa scegliere «Italy - IDEM GARR», poi Scuola IMT, e usare le credenziali IMT.",
+    "url": "https://library.imtlucca.it/en/remote-access-to-electronic-resources-0",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL - MediaLibraryOnLine",
+    "cosa": "E-book (prestito 14 giorni), quotidiani e riviste, audiolibri, musica e film.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Credenziali MLOL da richiedere alla biblioteca; accesso da medialibrary.it scegliendo l'ente indicato nella pagina.",
+    "url": "https://library.imtlucca.it/en/digital-library-mlol",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book in abbonamento",
+    "cosa": "EBSCO eBook Academic Collection (oltre 170.000 titoli), DarwinBooks (Il Mulino e Carocci), Elsevier ScienceDirect Reference Works, Springer LNCS.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da remoto con Proxy o IDEM GARR a seconda della piattaforma (DarwinBooks solo Proxy).",
+    "url": "https://library.imtlucca.it/en/books-2",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "iuav": [
+   {
+    "nome": "Risorse digitali in abbonamento da fuori rete",
+    "cosa": "Riviste, e-book e banche dati in abbonamento, riservati all'utenza Iuav.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali di ateneo (le stesse della posta elettronica), anche da fuori rete di ateneo.",
+    "url": "https://www.iuav.it/it/biblioteca/e-journal-e-book",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Primo (e-journal e e-book)",
+    "cosa": "Ricerca di e-journal ed e-book nel discovery della Biblioteca, con lista A-Z dei periodici elettronici.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Login con le credenziali di ateneo.",
+    "url": "https://primo.iuav.it/primo-explore/search?tab=articoli&search_scope=e-books&vid=iuav_new_ui&offset=0",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse multidisciplinari",
+    "cosa": "Darwin Books (e-book Il Mulino e Carocci), ProQuest Ebook Central (Open Access Complete), Torrossa, Scopus, Web of Science, ProQuest Dissertations & Theses.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali di ateneo.",
+    "url": "https://www.iuav.it/it/biblioteca/risorse-digitali-risorse-multidisciplinari",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "iulm": [
+   {
+    "nome": "DIGGER, catalogo della Biblioteca IULM",
+    "cosa": "Catalogo per ricerche bibliografiche, prenotazioni, rinnovi e richieste di prestito interbibliotecario.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Per prenotare o rinnovare si accede come utente IULM con le credenziali istituzionali.",
+    "url": "https://www.iulm.it/it/vivere-in-iulm/biblioteca",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati e riviste elettroniche",
+    "cosa": "Elenco di circa 51 banche dati e riviste elettroniche consultabili dalla ricerca Primo della biblioteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "La pagina ufficiale indica la consultazione dalle postazioni multimediali della biblioteca; l'accesso da remoto non è descritto.",
+    "url": "https://iulm.primo.exlibrisgroup.com/discovery/search?vid=39IUL_INST:39IULM_ERVIEW&lang=en",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "liuc": [
+   {
+    "nome": "Discovery LIUC",
+    "cosa": "Ricerca di libri, riviste e banche dati della biblioteca, con materiali digitali, audio e video.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca dal catalogo online; per le risorse riservate si accede con le credenziali LIUC.",
+    "url": "https://liuc.primo.exlibrisgroup.com/discovery/search?vid=39LUCC_INST:VU1&lang=it&sortby=rank",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati ed e-book della Biblioteca LIUC",
+    "cosa": "Banche dati tra cui ABI/Inform Complete, JSTOR, Scopus, Emerald, ProQuest One Business, Statista, Wiley; e-book su Springer (Business-Economics e Computer science), Cambridge, Ebook Central, EBSCOhost, Torrossa e Wiley.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla pagina si apre la risorsa tramite il link di accesso LIUC (proxy), con login; alcune banche dati solo in sede su prenotazione.",
+    "url": "https://biblio.liuc.it/pagineita.asp?codice=353",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "luiss": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche",
+    "cosa": "La maggior parte delle risorse elettroniche della Biblioteca è consultabile anche da casa. Alcune banche dati usano invece il login federato IDEM-GARR, come indicato nella scheda di ciascuna risorsa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "OpenAthens: aprire la risorsa da Luiss Library Discovery o dall'elenco A-Z e scegliere «Luiss Active Directory» con le credenziali d'ateneo. Alcune risorse: IDEM-GARR.",
+    "url": "https://biblioteca.luiss.it/en/how-access-electronic-resources",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati, e-book ed edicola digitale",
+    "cosa": "La pagina cita tra le risorse Bloomberg Professional, Egea Digitabook, LSEG Workspace e Datastream, le banche dati Moody's Analytics (Aida, Orbis) e l'edicola digitale MLOL; la ricerca parte da Luiss Library Discovery o dall'elenco A-Z.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali d'ateneo tramite OpenAthens (MLOL Digital Newsstand) o IDEM-GARR (Egea Digitabook).",
+    "url": "https://biblioteca.luiss.it/en/how-access-electronic-resources",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "lumsa": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche (PROXYBIB)",
+    "cosa": "Consultazione da casa delle banche dati e delle risorse elettroniche del Sistema bibliotecario di Ateneo, come se si fosse nella rete LUMSA.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Si configura il proxy del browser (guida PDF), si apre la pagina delle risorse, si sceglie la banca dati e si accede con le credenziali dei servizi studenti (Mi@LUMSA / Esse3); al termine si ripristina il proxy originale.",
+    "url": "https://lumsa.it/it/banche-dati-periodici-e-altre-risorse-digitali-trial-in-corso",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati, periodici e altre risorse digitali",
+    "cosa": "Pagina del Sistema bibliotecario con l'elenco delle banche dati, dei periodici e delle altre risorse digitali (comprese le prove in corso).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da casa si usa il servizio PROXYBIB con le credenziali dei servizi studenti.",
+    "url": "https://lumsa.it/it/banche-dati-periodici-e-altre-risorse-digitali-trial-in-corso",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "poliba": [
+   {
+    "nome": "Risorse elettroniche e PoLibSearch",
+    "cosa": "Pagina del Sistema bibliotecario con banche dati, periodici elettronici ed e-book e ricerca PoLibSearch.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Uso riservato agli utenti autorizzati (studenti, docenti, personale); per problemi di accesso scrivere all'assistenza della biblioteca digitale.",
+    "url": "https://www.poliba.it/it/risorse-elettroniche-sba",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book in abbonamento",
+    "cosa": "E-book su Wolters Kluwer, ScienceDirect, IEEE Xplore, Taylor & Francis, ACS Publications, EBSCOhost, SpringerLink, IOP Science, Wiley Online Library e JSTOR.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo o da remoto con login istituzionale / autenticazione federata, piattaforma per piattaforma.",
+    "url": "https://www.poliba.it/it/e-books",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati del Sistema bibliotecario",
+    "cosa": "Banche dati bibliografiche e di citazioni (es. Scopus, Web of Science, MathSciNet, Statista) con istruzioni di accesso remoto per ciascuna.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo o da remoto tramite autenticazione federata (login istituzionale).",
+    "url": "https://www.poliba.it/it/banche-dati-sba",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "polimi": [
+   {
+    "nome": "Accesso da fuori Politecnico: proxy e accesso federato",
+    "cosa": "Accesso alle risorse in abbonamento (e-book, banche dati, periodici) da fuori sede per studenti e personale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Servizio proxy con credenziali proxy da generare apposta (diverse da quelle d'ateneo), oppure accesso federato Shibboleth scegliendo Politecnico di Milano (solo per alcune risorse, es. Elsevier e ProQuest).",
+    "url": "https://www.ict.polimi.it/network/proxy/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "BIBLIOSEARCH",
+    "cosa": "Motore di ricerca principale di articoli, e-journal, e-book e banche dati, con LibKey e BrowZine per aprire gli articoli.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per il testo completo serve l'accesso istituzionale (proxy o federato).",
+    "url": "https://www.polimi.it/campus-e-servizi/biblioteche-e-archivi/biblioteche/servizi/accedere-a-una-risorsa-elettronica",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book e banche dati in abbonamento",
+    "cosa": "E-book su EBSCO e ProQuest Ebook Central (download o prestito digitale), banche dati come Scopus e Web of Science, norme tecniche UNI, BSOL e ASTM Compass.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da fuori sede tramite proxy; le norme UNI richiedono la registrazione come utente istituzionale.",
+    "url": "https://www.polimi.it/campus-e-servizi/biblioteche-e-archivi/biblioteche/servizi/accedere-a-una-risorsa-elettronica",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "polito": [
+   {
+    "nome": "DigProxy: accesso da fuori sede",
+    "cosa": "Consultazione da casa delle risorse elettroniche in abbonamento della biblioteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Registrazione gratuita la prima volta con il modulo online, poi accesso con l'email istituzionale (sXXXXXX@studenti.polito.it) dalla pagina delle Risorse elettroniche.",
+    "url": "https://www.polito.it/impatto-sociale/biblioteche-di-ateneo/servizi/digproxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book in abbonamento",
+    "cosa": "Elenco di e-book su Cambridge University Press, ProQuest Ebook Central, Elsevier, Wiley, Springer, Taylor & Francis, Knovel, Torrossa e Il Mulino Darwinebooks.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da dentro l'ateneo direttamente, da fuori tramite DigProxy con le credenziali d'ateneo.",
+    "url": "https://www.polito.it/impatto-sociale/biblioteche-di-ateneo/risorse-elettroniche/e-book-in-abbonamento",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "santanna": [
+   {
+    "nome": "Accesso off-campus con VPN",
+    "cosa": "Risorse online della biblioteca in testo completo da fuori della rete della Scuola.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Client FortiClient VPN (PC, Mac, Linux, iOS, Android) con le credenziali istituzionali n.cognome.",
+    "url": "https://www.santannapisa.it/it/biblioteca/vpn-virtual-private-network",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OneSearch",
+    "cosa": "Ricerca unica di libri, riviste, articoli ed e-book della biblioteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca; il testo completo con le credenziali istituzionali.",
+    "url": "https://onesearch.santannapisa.it/discovery/search?vid=39SUP_INST:39SUP_V1&lang=it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL – Edicola online",
+    "cosa": "Quotidiani e riviste online.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Credenziali istituzionali.",
+    "url": "https://santannapisa.medialibrary.it/home/index.aspx",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati",
+    "cosa": "Elenco delle banche dati e degli e-book in abbonamento, tra cui Torrossa (Casalini) con oltre 2.500 e-book di scienze sociali, giuridiche, economiche e filosofia.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete della Scuola (accesso per indirizzo IP) o da fuori con la VPN.",
+    "url": "https://www.santannapisa.it/it/biblioteca/banche-dati",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "sissa": [
+   {
+    "nome": "Accesso alle risorse elettroniche da rete interna o VPN",
+    "cosa": "Risorse elettroniche in abbonamento (e-book, riviste, banche dati) consultabili dalla rete SISSA o da fuori sede con la VPN.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN d'ateneo con le credenziali SISSA.",
+    "url": "https://library.sissa.it/node/78",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book Springer di matematica e statistica",
+    "cosa": "7.365 e-book Springer (1850-2004) acquisiti in via permanente, in PDF, ricercabili nell'OPAC e nel SISSA Discovery Service.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso riservato agli utenti interni dall'indirizzo IP SISSA; la pagina non descrive l'accesso da fuori sede.",
+    "url": "https://library.sissa.it/node/109",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "sns": [
+   {
+    "nome": "Accesso remoto sicuro (IDEM/GARR e VPN)",
+    "cosa": "Accesso da fuori rete alle piattaforme in abbonamento, tra cui Elsevier, JSTOR, Springer Nature, Wiley e Web of Science, e alle risorse riservate della biblioteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "IDEM/GARR: nella piattaforma scegliere «Institution login», poi «Italy - IDEM GARR» e la Scuola, con le credenziali SNS. In alternativa VPN della Scuola.",
+    "url": "https://biblio.sns.it/en/node/30",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Catalogo SEARCH (Primo), banche dati e riviste online",
+    "cosa": "Catalogo e discovery della biblioteca, elenco delle banche dati selezionate e lista A-Z delle riviste elettroniche.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Pagina della biblioteca; per le risorse riservate da fuori rete si usa l'accesso remoto.",
+    "url": "https://biblio.sns.it/it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale MLOL",
+    "cosa": "Prestito digitale gratuito di e-book, audiolibri, musica e giornali, con edicola digitale per la comunità della Scuola.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Accesso riservato alla comunità SNS; le istruzioni sono nella pagina «Scopri come accedere» del portale.",
+    "url": "https://sns.medialibrary.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "ssm": [
+   {
+    "nome": "Accesso IDEM alle risorse editoriali",
+    "cosa": "Le risorse delle federazioni editoriali sono accessibili anche fuori sede con le stesse credenziali usate per la Scuola. La pagina indica anche un manuale di accesso via proxy.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "IDEM (GARR AAI): si sceglie la Scuola Superiore Meridionale e si accede con le credenziali della Scuola.",
+    "url": "https://www.ssmeridionale.it/servizi-informatici/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Primo VE",
+    "cosa": "Discovery della biblioteca, raggiungibile dall'Area Riservata del sito.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Accesso dall'Area Riservata con le credenziali della Scuola.",
+    "url": "https://ssmeridionale.primo.exlibrisgroup.com",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Editori e banche dati in abbonamento",
+    "cosa": "La pagina nomina tra le altre Torrossa, Scopus, Web of Science, ScienceDirect, Springer Nature, Wiley Online Library, Cambridge University Press, De Gruyter, Taylor & Francis, ProQuest, EBSCO, IEEE.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso IDEM con le credenziali della Scuola.",
+    "url": "https://www.ssmeridionale.it/servizi-informatici/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniba": [
+   {
+    "nome": "Accesso alle risorse elettroniche da UniBA e da remoto",
+    "cosa": "Risorse elettroniche del Sistema bibliotecario, utilizzabili anche da casa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Autenticazione federata IDEM-GARR (Shibboleth): nella finestra «via Institution» si usano le credenziali Esse3 per gli studenti; dalla rete UniBA l'accesso è per indirizzo IP.",
+    "url": "https://www.uniba.it/it/siba/risorse-elettroniche/accesso-alle-risorse",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Libri elettronici (MLOL e altre collezioni)",
+    "cosa": "E-book su MLOL, Springer Nature, ProQuest Ebook Central, Wiley Online Books, CABI, Oxford Handbooks Online e altre.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "MLOL e altre piattaforme da qualsiasi luogo con autenticazione IDEM-GARR (Shibboleth); Springer dal sito SpringerLink scegliendo l'Università di Bari.",
+    "url": "https://www.uniba.it/it/siba/risorse-elettroniche/libri-elettronici",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unibas": [
+   {
+    "nome": "OpenAthens (accesso da remoto)",
+    "cosa": "Accesso con Single Sign-On alle risorse elettroniche degli editori, senza dipendere dall'indirizzo IP e senza VPN, anche da casa o da dispositivi mobili.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali d'ateneo tramite OpenAthens (SSO).",
+    "url": "https://biblioteca.unibas.it/site/home/risorse/openathens.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Ricerca nelle risorse elettroniche e nel catalogo",
+    "cosa": "Ricerca unica su risorse elettroniche e catalogo della Biblioteca centrale di ateneo (EBSCO) e strumento di discovery Nexus@unibas.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca dalla home della biblioteca; per le risorse a pagamento si accede con le credenziali d'ateneo.",
+    "url": "https://biblioteca.unibas.it/site/home.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse elettroniche, banche dati ed e-book",
+    "cosa": "Periodici di ACS, Elsevier (ScienceDirect), JSTOR, Springer, Taylor & Francis, Wiley; banche dati come Scopus, Web of Science, IEEE Electronic Library, MathSciNet, Torrossa, NEJM; collezione eBook su piattaforma EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo con riconoscimento IP; da remoto con il Single Sign-On istituzionale (IDEM) sui portali degli editori aderenti, oppure con la VPN dell'università.",
+    "url": "https://biblioteca.unibas.it/site/home/risorse/risorse-elettroniche.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unibg": [
+   {
+    "nome": "BiGsearch e risorse elettroniche",
+    "cosa": "Il discovery BiGsearch permette di cercare banche dati, riviste elettroniche, enciclopedie e quotidiani online ed e-book (piattaforme diverse).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Da fuori ateneo con userid e password d'ateneo; accesso riservato a studenti, docenti e personale.",
+    "url": "https://servizibibliotecari.unibg.it/en/finding-resources/electronic-resources",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unibo": [
+   {
+    "nome": "Proxy EZproxy per AlmaRE",
+    "cosa": "Accesso da fuori rete alle risorse elettroniche riservate (e-book, riviste, banche dati) dell'Ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Accesso a ezproxy.unibo.it con le credenziali istituzionali (@studio.unibo.it); non serve installare software.",
+    "url": "https://sba.unibo.it/en/almare/almare-tools-and-services/ezproxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "AlmaStart e AlmaRE",
+    "cosa": "AlmaRE è la biblioteca delle risorse elettroniche; AlmaStart è lo strumento di ricerca unico per e-book, riviste, banche dati e altro.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca da AlmaStart; per le risorse riservate da fuori si usa il proxy con le credenziali istituzionali.",
+    "url": "https://sba.unibo.it/en/almare",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book, riviste e banche dati AlmaRE",
+    "cosa": "Elenchi di e-book, riviste elettroniche, banche dati ed enciclopedie in abbonamento, anche con modello EBA.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Si consultano da AlmaStart o dal catalogo SBA (biblioteca AlmaRE); da fuori con proxy.",
+    "url": "https://sba.unibo.it/en/almare/collections/e-books",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unibocconi": [
+   {
+    "nome": "Accesso off-campus alle risorse online",
+    "cosa": "Banche dati, e-journal ed e-book del Sistema bibliotecario Bocconi anche fuori dal campus (con alcune eccezioni).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Autenticazione con OpenAthens per studenti iscritti, master e dottorandi.",
+    "url": "https://www.unibocconi.it/it/studenti-iscritti/biblioteca-archivi/come-fare/usare-le-risorse-online",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "SearchLib",
+    "cosa": "Strumento di ricerca per libri, riviste e articoli in tutte le collezioni fisiche e online; permette anche di prenotare libri.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dal sito della biblioteca; per le risorse online da fuori campus si accede con OpenAthens.",
+    "url": "https://www.unibocconi.it/it/studenti-iscritti/biblioteca-archivi/come-fare/usare-le-risorse-online",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Lista A-Z delle banche dati",
+    "cosa": "Elenco alfabetico di tutte le banche dati sottoscritte, bibliografiche e numeriche, con le indicazioni di accesso.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla lista; fuori campus autenticazione OpenAthens.",
+    "url": "https://unibocconi.libguides.com/az.php?q=",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unibs": [
+   {
+    "nome": "Accesso off-campus alle risorse elettroniche",
+    "cosa": "Le risorse in abbonamento si consultano da fuori sede; le risorse ad accesso libero sono aperte a tutti. Alcune risorse sono limitate alle postazioni delle biblioteche per vincoli di licenza.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "EZproxy con le credenziali d'ateneo (aperto a tutti gli utenti istituzionali). L'OpenVPN è riservato a docenti, ricercatori, dottorandi e personale, non agli studenti.",
+    "url": "https://www.unibs.it/it/ateneo/organizzazione/biblioteche/biblioteca-digitale/informazioni-accesso-off-campus",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UniBS Discovery e Publication Finder",
+    "cosa": "Ricerca unica su risorse cartacee ed elettroniche (EBSCO EDS); Publication Finder per e-book e riviste elettroniche.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Accesso libero per la ricerca; per il testo completo delle risorse in abbonamento servono le credenziali d'ateneo (EZproxy).",
+    "url": "https://www.unibs.it/it/ateneo/organizzazione/biblioteche/strumenti-di-ricerca",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL - MediaLibraryOnLine",
+    "cosa": "Circa 70.000 e-book in prestito digitale tramite un portale dedicato, elencato nella Biblioteca digitale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Dal portale indicato nella scheda MLOL della Biblioteca digitale.",
+    "url": "https://www.unibs.it/it/ateneo/organizzazione/biblioteche/biblioteca-digitale",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale: e-book e banche dati",
+    "cosa": "E-book su ProQuest Ebook Central, EBSCO eBook Academic Collection, SpringerLink, Darwinbooks, Giappichelli e MLOL; banche dati come Scopus, ScienceDirect, IEEE Xplore, AIDA, Orbis, DeJure, HeinOnline e Statista.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Per lo più EZproxy con credenziali d'ateneo; alcune piattaforme con IDEM/SSO o con account personale.",
+    "url": "https://www.unibs.it/it/ateneo/organizzazione/biblioteche/biblioteca-digitale",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unibz": [
+   {
+    "nome": "Catalogo della biblioteca (Primo)",
+    "cosa": "Ricerca unificata di libri, e-book, articoli e riviste elettroniche della biblioteca unibz.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; con l'account unibz si accede a «My Account» per prestiti e richieste.",
+    "url": "https://unibz.primo.exlibrisgroup.com/discovery/search?vid=39UBZ_INST:UNIBZ&lang=en",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book della biblioteca",
+    "cosa": "Collezioni di e-book su molte piattaforme, tra cui Springer, Wiley Online Books, Cambridge Core, Oxford, Taylor & Francis, JSTOR, ProQuest Ebook Central, SAGE, De Gruyter Brill, Elsevier ed EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla pagina si apre ogni piattaforma, per lo più tramite il proxy della biblioteca con l'account unibz; per alcune collezioni (es. Giuffrè Francis Lefebvre) da fuori sede serve la VPN d'ateneo.",
+    "url": "https://www.unibz.it/en/services/library/ebooks",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Elenco banche dati",
+    "cosa": "Elenco A-Z e per categoria delle banche dati in abbonamento (economia, ingegneria, psicologia, agraria e altre).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Si consulta dalla pagina della biblioteca; per l'accesso da fuori sede contattare la biblioteca.",
+    "url": "https://www.unibz.it/en/services/library/databases",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unica": [
+   {
+    "nome": "Accesso alle risorse elettroniche da fuori ateneo",
+    "cosa": "Riviste, e-book e banche dati in abbonamento da casa tramite proxy EZproxy o IDEM-GARR; la VPN è per docenti e ricercatori (agli studenti solo su richiesta di un docente).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Proxy: credenziali Esse3 (studenti) senza «@unica.it»; IDEM-GARR: «Institutional login», poi Università di Cagliari.",
+    "url": "https://web.unica.it/unica/en/sba_connettersi.page",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UniCASearch",
+    "cosa": "Discovery del Sistema bibliotecario: cerca da un unico campo nelle risorse acquisite dall'ateneo, nelle banche dati con testo completo, nell'open access e nell'OPAC; ha anche app per iOS e Android.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Da fuori ateneo si accede con IDEM-GARR (credenziali Esse3).",
+    "url": "https://web.unica.it/unica/en/sba_unicasearch.page",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL (MediaLibraryOnLine)",
+    "cosa": "Elencata tra le risorse accessibili con IDEM-GARR insieme a tutte le banche dati EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "IDEM-GARR con credenziali Esse3 (senza dominio).",
+    "url": "https://web.unica.it/unica/en/sba_connettersi.page",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unical": [
+   {
+    "nome": "Servizio Proxy",
+    "cosa": "Consultazione da fuori ateneo delle risorse elettroniche riservate; per docenti, ricercatori, dottorandi, studenti (anche master) e personale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Accesso con le credenziali UNICAL ID da proxy.biblioteche.unical.it.",
+    "url": "https://sba.unical.it/servizio-proxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UniCalSearch",
+    "cosa": "Discovery basato su EBSCO Discovery Service: libri, riviste, articoli, e-book e tesi in un'unica ricerca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dal sito sba.unical.it; per le risorse in abbonamento da fuori ateneo si usa il Servizio Proxy.",
+    "url": "https://sba.unical.it/unicalsearch",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book",
+    "cosa": "Piattaforme tra cui EBSCO eBook Academic Collection (circa 150.000 titoli), ProQuest, Torrossa, Oxford Scholarship Online, Springer, Wiley e Cambridge Companions; per Springer e Wiley solo i titoli acquistati.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete di ateneo o con il Servizio Proxy.",
+    "url": "https://sba.unical.it/ebook",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicam": [
+   {
+    "nome": "Accesso da casa alle risorse elettroniche (UnicamProxy)",
+    "cosa": "Banche dati, periodici e libri elettronici dell'Ateneo da fuori rete.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Si configura il proxy del browser; studenti con nome utente nel formato studenti\\nome.cognome e password di dominio (la stessa della mail @studenti.unicam.it).",
+    "url": "https://biblioteche.unicam.it/node/279",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Accesso con IDEM GARR",
+    "cosa": "Accesso senza proxy a piattaforme come ScienceDirect, Scopus, Web of Science, Wiley Online Library, Nature.com, Ebsco eBooks, Torrossa, ACS, RSC, IOP e JoVE.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Alla risorsa si sceglie accesso istituzionale, poi Italy - IDEM GARR e Università di Camerino, con email istituzionale (@unicam.it o @studenti.unicam.it) e password.",
+    "url": "https://biblioteche.unicam.it/rete-idemgarr",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "EBSCO eBooks",
+    "cosa": "Libri elettronici accademici multidisciplinari, consultabili online o scaricabili in prestito digitale da 1 a 4 settimane (con DRM, Adobe Digital Editions).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Riservato agli utenti istituzionali: rete di Ateneo, UnicamProxy o IDEM GARR.",
+    "url": "https://biblioteche.unicam.it/banche-dati/ebsco-ebooks",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicamillus": [
+   {
+    "nome": "Risorse digitali e banche dati",
+    "cosa": "MEDLINE Ultimate, Scopus e la piattaforma Ovid (Ovid Medline, Emcare, Acland's Video Atlas of Human Anatomy, GIDEON, Health Library: Exercise Science, Bates Visual Guide, Visible Body).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso tramite la WebApp UniCamillus (credenziali d'ateneo); la pagina non descrive altre procedure di autenticazione.",
+    "url": "https://unicamillus.org/en/students/digital-resources/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicampania": [
+   {
+    "nome": "Accesso da remoto: proxy di ateneo e IDEM/GARR",
+    "cosa": "Permette di consultare da casa le risorse elettroniche ad accesso riservato (banche dati, periodici, e-book) del Sistema Bibliotecario.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Servizio proxy del Sistema Bibliotecario (guida PDF) oppure federazione IDEM/GARR (Shibboleth) con le credenziali d'ateneo, senza configurare il proxy.",
+    "url": "https://unicampania.it/index.php/biblioteche/366-biblioteche/9891-sistema-bibliotecario-a-to-z",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Catalogo Sebina e EBSCO Discovery Service",
+    "cosa": "Ricerca di libri, e-book e articoli nelle collezioni dell'Ateneo tramite OPAC Sebina e discovery EBSCO (EDS).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera dal sito; per il testo completo delle risorse riservate serve l'accesso da remoto (proxy o IDEM).",
+    "url": "https://unicampania.it/index.php/biblioteche/366-biblioteche/9891-sistema-bibliotecario-a-to-z",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Lista A-Z delle banche dati e e-book d'Ateneo",
+    "cosa": "Elenco A-Z delle banche dati in abbonamento e ad accesso libero, elenco dei periodici elettronici e degli e-book acquistati dall'Ateneo, divisi per disciplina.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Consultazione dall'elenco; risorse riservate da rete d'ateneo o con accesso da remoto (proxy o IDEM).",
+    "url": "https://unicampania.it/index.php/biblioteche/366-biblioteche/9891-sistema-bibliotecario-a-to-z",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicampus": [
+   {
+    "nome": "Accesso alle risorse in abbonamento",
+    "cosa": "Banche dati, riviste ed e-book in abbonamento (es. EBSCO con MEDLINE e selezione di e-book, Elsevier, IEEE Xplore, Ovid, Karger, VitalSource, Cochrane Library).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Dalla rete d'ateneo o da remoto con le credenziali istituzionali tramite single sign-on OpenAthens (dal giugno 2025).",
+    "url": "https://www.unicampus.it/en/servizi/biblioteca/biblioteca-digitale/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Catalogo d'ateneo (OPAC)",
+    "cosa": "Catalogo delle collezioni della biblioteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera dal catalogo online.",
+    "url": "https://opac.unicampus.it/SebinaOpac/Opac.do?sysb=",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse didattiche medico-scientifiche",
+    "cosa": "ClinicalKey Student, Osmosis, JoVE, Ovid (Acland's Anatomy, Bates) e Complete Anatomy.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso via OpenAthens o con le credenziali / l'email istituzionale, come indicato per ciascuna risorsa.",
+    "url": "https://www.unicampus.it/en/servizi/biblioteca/biblioteca-digitale/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicas": [
+   {
+    "nome": "MLOL MediaLibraryOnLine",
+    "cosa": "Prestito digitale: fino a 4 e-book e 3 audiolibri al mese, prestito interbibliotecario digitale per altri e-book, molti titoli in formato ad alta accessibilità.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Dal sito unicas.medialibrary.it, scegliere il logo SBA - Unicas e accedere con le credenziali Unicas.",
+    "url": "https://www.unicas.it/sba/servizi-e-risorse/mlol-medialibraryonline/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicatt": [
+   {
+    "nome": "Accesso off-campus alle risorse elettroniche",
+    "cosa": "Gli studenti possono consultare da fuori campus le risorse elettroniche del Sistema bibliotecario e documentale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Accesso con le credenziali dell'ateneo; la procedura è nella sezione Off-campus del sito delle biblioteche (esclusi gli utenti esterni con permessi temporanei).",
+    "url": "https://biblioteche.unicatt.it/biblioteca/sbda-servizi-per-studenti-e-laureandi-accesso-off-campus-alle-risorse-elettroniche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Catalogo d'Ateneo",
+    "cosa": "Ricerca di libri, e-book e riviste del Sistema bibliotecario, anche con lo strumento di ricerca SUMMON.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; area personale (My Library) con le credenziali dell'ateneo.",
+    "url": "https://biblioteche.unicatt.it/biblioteca/sbda-home",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse elettroniche (e-book, riviste, banche dati)",
+    "cosa": "Collezione in crescita con piattaforme di Brepols, Cambridge University Press, Ebsco, Elsevier, Oxford University Press, ProQuest, Springer, Thomson e Wiley-Blackwell.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Si cercano nel Catalogo d'Ateneo; da fuori sede si usa l'accesso off-campus.",
+    "url": "https://biblioteche.unicatt.it/biblioteca/sbda-patrimonio-le-risorse-elettroniche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unich": [
+   {
+    "nome": "EzProxy – accesso da casa alle collezioni digitali",
+    "cosa": "Banche dati, e-book e periodici elettronici in abbonamento da fuori della rete d'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Logo «Proxy» del portale UdaLibrary, poi accesso con SPID, CIE o le credenziali istituzionali Ud'A; non serve installare nulla.",
+    "url": "https://polouda.sebina.it/SebinaOpacChieti/article/ezproxy-accesso-da-casa-alle-collezioni-digitali-di-ateneo/polo-ezproxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UdaLibrary – Portale delle biblioteche",
+    "cosa": "Catalogo e sezione «Biblioteca Digitale» con periodici elettronici, banche dati e discovery su piattaforma EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca; le risorse in abbonamento con EzProxy.",
+    "url": "https://polouda.sebina.it/SebinaOpacChieti/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unict": [
+   {
+    "nome": "VPN d'ateneo per le risorse elettroniche",
+    "cosa": "Consente di consultare da fuori rete banche dati, periodici, e-book ed enciclopedie in abbonamento.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Per gli studenti la VPN è su richiesta: tesisti (con autorizzazione del relatore), studenti con particolari esigenze di studio autorizzati da un docente, dottorandi e specializzandi; modulo da inviare via email.",
+    "url": "https://www.unict.it/it/servizi/come-richiedere-un-accesso-vpn",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Catalogo d'Ateneo (discovery)",
+    "cosa": "Ricerca unica su libri, e-book e articoli del Sistema Bibliotecario (Primo).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca aperta a tutti; per le risorse riservate servono la rete d'ateneo o la VPN.",
+    "url": "https://www.sida.unict.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale: banche dati, riviste ed e-book",
+    "cosa": "Piattaforme in abbonamento: Elsevier, Springer Nature, Wiley, Taylor & Francis, Oxford e Cambridge University Press, JSTOR, IEEE Xplore, Scopus, Web of Science; e-book su Torrossa (EIO), Darwinbooks (Il Mulino) e ESA.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo o da remoto con VPN.",
+    "url": "https://www.sida.unict.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicusano": [
+   {
+    "nome": "Biblioteca virtuale",
+    "cosa": "Banche dati per area: EBSCO (tra cui Business Source Complete), Wolters Kluwer (La mia Biblioteca, Leggi d'Italia), ScienceDirect/Elsevier, Taylor & Francis Social Science & Humanities Library, APA.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Gratis dal Wi-Fi dell'ateneo; da fuori si chiede l'abilitazione alla biblioteca e si configura il proxy (Leggi d'Italia anche da fuori senza abilitazione).",
+    "url": "https://www.unicusano.it/studenti/biblioteca-virtuale",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unicz": [
+   {
+    "nome": "Summon, ricerca unificata",
+    "cosa": "Ricerca nelle collezioni della biblioteca e in altri archivi.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dal link Summon indicato sul sito del Sistema bibliotecario.",
+    "url": "https://sba.unicz.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book gratuiti e accesso da remoto",
+    "cosa": "E-book gratuiti per l'area biomedica (Edra, Idelson Gnocchi, Springer) e giuridico-economica (Giappichelli, Wolters Kluwer).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da remoto con il proxy del Sistema bibliotecario; Giappichelli con email istituzionale e codice OTP, Wolters Kluwer con IDEM-GARR.",
+    "url": "https://sba.unicz.it/servizi-studenti/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Collezioni e banche dati",
+    "cosa": "E-book (Darwinbooks, Elsevier Major Reference Works) e banche dati (SpringerLink, Wiley-Blackwell, Elsevier, ProQuest, HeinOnline, Ovid e altre).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo o tramite proxy.",
+    "url": "https://sba.unicz.it/cataloghi-e-collezioni/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unidarc": [
+   {
+    "nome": "Banche dati della Biblioteca d'Ateneo",
+    "cosa": "La pagina Banche dati della biblioteca elenca PLURIS (servizio di aggiornamento e documentazione giuridica) e Diritto Online (enciclopedia giuridica Treccani).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Pagina pubblica con l'elenco; le credenziali di accesso non sono indicate, per i dettagli ci si rivolge alla biblioteca.",
+    "url": "https://www.unistrada.it/biblioteca/it/component/content/article/2-non-categorizzato/29-banche-dati-2?Itemid=101",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniecampus": [
+   {
+    "nome": "MediaLibraryOnLine (MLOL)",
+    "cosa": "E-book, musica, film, audiolibri, quotidiani, riviste e banche dati online, 24 ore su 24.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Con le stesse credenziali del portale universitario.",
+    "url": "https://www.uniecampus.it/en/university/multimedia-academic-library/online-digital-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale: e-book, riviste e banche dati",
+    "cosa": "Torrossa (Casalini), DarwinBooks (Il Mulino), De Gruyter, JSTOR, EBSCO, Rivisteweb, Il Foro Italiano, De Jure, Ovid (MEDLINE), Mirabile; Web of Science e Scopus riservati a professori e ricercatori.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali del portale universitario; da remoto tramite il servizio Proxy riservato agli utenti autorizzati.",
+    "url": "https://www.uniecampus.it/en/university/multimedia-academic-library/online-digital-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unife": [
+   {
+    "nome": "VPN d'ateneo (configurazione biblioteche)",
+    "cosa": "Le risorse elettroniche riservate a Unife si consultano dalla rete d'ateneo o da casa attivando la VPN.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Software OpenVPN con la configurazione «biblioteche»; istruzioni di installazione nella pagina VPN.",
+    "url": "https://www.unife.it/it/studiare/servizi-online/vpn",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Doc Search Unife",
+    "cosa": "Motore di ricerca per libri, articoli e riviste del sistema bibliotecario integrato di Unife.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dalla rete d'ateneo o da fuori con la VPN.",
+    "url": "https://biblioteche.unife.it/SebinaOpac/article/doc-search-unife/docsearchunife",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati, e-journal ed e-book (EBSCO)",
+    "cosa": "Elenchi di banche dati, riviste elettroniche ed e-book in abbonamento consultabili su piattaforma EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo o da casa con la VPN.",
+    "url": "https://biblioteche.unife.it/SebinaOpac/article/risorse-elettroniche?locale=eng",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unifg": [
+   {
+    "nome": "Accesso federato IDEM/GARR",
+    "cosa": "Risorse elettroniche in abbonamento consultabili anche da fuori rete, senza installare software.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Dal link «login accesso federato» della risorsa si sceglie Università di Foggia e si usano le credenziali UniFG.",
+    "url": "https://opac.unifg.it/SebinaOpac/news/accesso-alle-risorse-elettroniche-tramite-idemgarr/1626",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati ed e-book",
+    "cosa": "Circa 50 risorse, tra cui EBSCO Ebook Academic Collection, ScienceDirect, Springer, Wiley, JSTOR, Torrossa, Taylor & Francis, IEEE Xplore, PandoraCampus, MLOL (edicola digitale), Scopus e Web of Science.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete di Ateneo o con VPN, oppure con credenziali IDEM-GARR a seconda della risorsa.",
+    "url": "https://opac.unifg.it/SebinaOpac/article/banche-dati/banche_dati",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unifi": [
+   {
+    "nome": "Accesso alle risorse online dall'esterno dell'Ateneo",
+    "cosa": "Consente di usare da casa banche dati, riviste ed e-book in abbonamento.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Con le credenziali d'ateneo tramite proxy, VPN UniFi (FortiClient) oppure IDEM/GARR (Institution login, scegliendo Universita' di Firenze; non copre tutte le risorse).",
+    "url": "https://sba.unifi.it/p66.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OneSearch",
+    "cosa": "Strumento di ricerca per libri, riviste, articoli ed e-book, anche delle banche dati.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Accesso con le credenziali d'ateneo per i servizi personali.",
+    "url": "https://onesearch.unifi.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MediaLibraryOnLine (MLOL) Unifi",
+    "cosa": "Prestito di e-book di piu' editori: fino a 2 al mese per 21 giorni, piu' collezione open.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Dalla home MLOL scegliere Universita' degli Studi di Firenze e accedere con le credenziali d'ateneo.",
+    "url": "https://sba.unifi.it/p136.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book su piu' piattaforme",
+    "cosa": "Pandoracampus, McGraw-Hill e Pearson (VitalSource), EBSCO eBooks, ProQuest Ebook Central, Zanichelli.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali d'ateneo; alcune piattaforme richiedono rete d'ateneo/proxy o IDEM/GARR.",
+    "url": "https://sba.unifi.it/p136.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unifortunato": [
+   {
+    "nome": "Catalogo online del Sistema bibliotecario (OPAC)",
+    "cosa": "Catalogo dei volumi dell'ateneo con prestito e prenotazione; collegamento all'OPAC SBN.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Consultazione via Internet; area studenti con le credenziali d'ateneo.",
+    "url": "https://www.unifortunato.eu/servizi-studenti/biblioteca/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banca dati giuridica DE JURE",
+    "cosa": "Giurisprudenza, legislazione, prassi e dottrina (Giuffrè). Altre banche dati giuridiche (Il Foro Italiano, InfoLEGES) solo da postazioni dell'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da fuori sede con credenziali da richiedere alla segreteria.",
+    "url": "https://www.unifortunato.eu/servizi-studenti/biblioteca/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unige": [
+   {
+    "nome": "Accedere da casa alle risorse in abbonamento",
+    "cosa": "Consultazione da casa dei testi completi delle risorse in abbonamento.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Proxy tramite file proxy.pac nel browser, oppure login federato con UniGePass per gli editori che lo consentono.",
+    "url": "https://biblioteche.unige.it/accedere_da_casa",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UNOpertutto e Trova Banche Dati",
+    "cosa": "Catalogo del Sistema bibliotecario per risorse cartacee ed elettroniche, con ricerca di banche dati e riviste in abbonamento.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dalla home del Sistema bibliotecario di ateneo.",
+    "url": "https://biblioteche.unige.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Prestito digitale (MLOL, PandoraCampus, e-book)",
+    "cosa": "Prestito digitale tramite MLOL (anche edicola con quotidiani e riviste), PandoraCampus ed e-book del catalogo UNOpertutto; il volume si scarica sul proprio dispositivo per un periodo stabilito.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Riservato a studenti, docenti e personale; i passaggi di registrazione sono sul portale MLOL d'ateneo.",
+    "url": "https://biblioteche.unige.it/prestitodigitale",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unikore": [
+   {
+    "nome": "Accesso da remoto con EzProxy",
+    "cosa": "Studenti, docenti e personale possono consultare da reti esterne le risorse elettroniche in abbonamento (banche dati, riviste, e-book). Alcune risorse sono consultabili solo in biblioteca per limiti contrattuali.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali d'ateneo tramite proxy EzProxy.",
+    "url": "https://uke.it/sistema-bibliotecario",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Discovery e lista A-Z delle risorse elettroniche (WorldCat)",
+    "cosa": "Portale di ricerca dell'ateneo per trovare banche dati, riviste, e-book e risorse open access; sono presenti anche le banche dati per dipartimento.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Si cerca dal portale; l'accesso alle risorse in abbonamento da fuori sede avviene con EzProxy.",
+    "url": "https://unikore.on.worldcat.org/atoztitles/browse/collections",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unilink": [
+   {
+    "nome": "Catalogo della biblioteca centrale",
+    "cosa": "Catalogo della biblioteca dell'ateneo (codice ICCU IT-RM1479).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca.",
+    "url": "https://unilink.biblioteche.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca online (Online Library)",
+    "cosa": "E-book, quotidiani, testi, manuali, dizionari, riviste scientifiche e materiali multimediali per la ricerca online.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dall'area riservata del sito con l'account di studente Link Campus.",
+    "url": "https://www.unilink.it/en/university/link-campus-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unimarconi": [
+   {
+    "nome": "Catalogo della biblioteca (OPAC)",
+    "cosa": "Catalogo di libri, riviste, banche dati online e periodici elettronici.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Accesso libero dal sito della biblioteca.",
+    "url": "https://biblioteca.unimarconi.it/biblio/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-Library Unimarconi",
+    "cosa": "Raccolta di e-book, riviste scientifiche e banche dati, consultabili con un unico Discovery Service (EBSCO).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali dell'account istituzionale (email @studenti.unimarconi.it o @unimarconi.it).",
+    "url": "https://biblioteca.unimarconi.it/biblio/en/elibrary-en.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unimc": [
+   {
+    "nome": "Proxy IANUS",
+    "cosa": "Accesso da casa a banche dati, periodici ed e-book ad accesso riservato; non funziona per le risorse che richiedono password proprie.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Account istituzionale DSA, poi richiesta di attivazione «Proxy/taTOO» dal sito CASB (attivo in circa due giorni lavorativi); accesso da ianus.unimc.it o login.unimc.it.",
+    "url": "https://biblioteche.unimc.it/en/services/ianus-and-tatoo-proxies/ianus-proxy-server",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OPAC e discovery EDS",
+    "cosa": "Catalogo online delle biblioteche e strumento di ricerca EBSCO Discovery Service sulle risorse dell'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Link dalla pagina delle risorse elettroniche; da fuori sede con il proxy.",
+    "url": "https://biblioteche.unimc.it/en/research/electronic-resources/info-on-electronic-resources",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale: banche dati, e-book e riviste",
+    "cosa": "37 banche dati e piattaforme editoriali (tra cui Giuffrè, Wolters Kluwer, Ebsco, Elsevier, Thomson Reuters, Wiley-Blackwell); e-book e riviste cercabili per titolo con verifica del testo completo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla sede o da casa con il proxy IANUS.",
+    "url": "https://biblioteche.unimc.it/en/research/electronic-resources/info-on-electronic-resources",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unime": [
+   {
+    "nome": "Discovery Tool e banche dati del SiBA",
+    "cosa": "Ricerca unica in catalogo, periodici, e-book e banche dati (EBSCO Discovery). Tra le banche dati: Scopus, Web of Science, JSTOR, IEEE Xplore, PubMed, One Legale e altre.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "La ricerca è libera; per aprire i documenti elettronici serve la rete di Ateneo, la VPN o IDEM-GARR con credenziali Unime.",
+    "url": "https://antonello.unime.it/banche-dati/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL - MediaLibraryOnLine",
+    "cosa": "Prestito digitale di e-book (fino a 2 al mese per 14 giorni) e quotidiani e riviste.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Accesso dal portale dell'Ateneo; serve un Adobe ID e Adobe Digital Editions.",
+    "url": "https://unime.medialibrary.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Collezioni di e-book",
+    "cosa": "Torrossa, Pandoracampus (Il Mulino), VitalSource Bookshelf (manuali Pearson), La Mia Biblioteca (One Legale) ed EBSCOhost eBook Collection.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da fuori rete con VPN o IDEM-GARR e credenziali Unime; VitalSource con le credenziali istituzionali dal portale SBA.",
+    "url": "https://antonello.unime.it/ebooks/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unimi": [
+   {
+    "nome": "Accesso alle risorse elettroniche da fuori rete",
+    "cosa": "Da fuori sede si accede alle risorse della Biblioteca digitale (e-book, banche dati, testi completi) dopo il login su Minerva.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Login con le credenziali di posta d'ateneo (@studenti.unimi.it per gli studenti, compresi Erasmus), tramite l'opzione «View Online» di Minerva.",
+    "url": "https://sba.unimi.it/en/services/digital-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Minerva, catalogo d'Ateneo",
+    "cosa": "Punto di ingresso unico per cercare e aprire libri, e-book, riviste e banche dati; filtro «Disponibile online».",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per aprire le risorse online da fuori rete si accede con le credenziali d'ateneo.",
+    "url": "https://sba.unimi.it/en/services/digital-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MediaLibraryOnLine (MLOL)",
+    "cosa": "Prestito di e-book in italiano (circa 9.000 titoli di editori come Giunti, Bompiani, Einaudi, Adelphi) e collezione open di opere di pubblico dominio.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Dalla pagina di accesso d'ateneo di MLOL scegliere Università degli Studi di Milano e accedere con le credenziali UniMi; non serve il proxy.",
+    "url": "https://sba.unimi.it/en/collections/medialibraryonline-mlol",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unimib": [
+   {
+    "nome": "Accesso da remoto alle risorse",
+    "cosa": "E-book, riviste elettroniche e banche dati accessibili anche fuori sede, senza VPN; alcune banche dati con password dedicata sono consultabili solo in biblioteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali della webmail d'ateneo (@campus.unimib.it o @unimib.it) tramite proxy EZproxy, partendo da Prometeo o dalla lista delle riviste elettroniche.",
+    "url": "https://www.biblio.unimib.it/it/risorse/accesso-alle-risorse-remoto",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Prometeo (catalogo e discovery)",
+    "cosa": "Ricerca unica su libri, e-book, articoli e riviste elettroniche della Biblioteca di Ateneo; sono presenti anche banche dati per disciplina.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per aprire le risorse online si accede con le credenziali di ateneo.",
+    "url": "https://www.biblio.unimib.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Prestito di libri ed e-book",
+    "cosa": "Prestito digitale su EBSCO eBook Collection (fino a 10 libri per 30 giorni) e su MediaLibraryOnLine (fino a 10 libri al mese per 14 giorni).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Credenziali d'ateneo (indirizzo @unimib.it o @campus.unimib.it); servono Adobe Digital Editions, MLOL Reader o Thorium Reader secondo il tipo di libro.",
+    "url": "https://www.biblio.unimib.it/it/servizi/prestito-libri-e-ebook",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unimol": [
+   {
+    "nome": "Risorse digitali della Biblioteca di Ateneo",
+    "cosa": "Periodici elettronici, e-book e banche dati in abbonamento per gli utenti istituzionali.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Con le credenziali della rete di Ateneo, dalle postazioni e dal wireless dell'Ateneo o da remoto in modalita' VPN.",
+    "url": "https://www3.unimol.it/biblioteche/regolamento",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unimore": [
+   {
+    "nome": "Accesso da fuori rete: VPN e Shibboleth",
+    "cosa": "Banche dati, periodici elettronici ed e-book in abbonamento dell'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN d'ateneo con le credenziali Unimore, oppure Shibboleth/IDEM scegliendo Universita' di Modena e Reggio Emilia dove la piattaforma lo supporta.",
+    "url": "https://www.sba.unimore.it/site/home/risorse/condizioni-di-accesso-e-vpn.html",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OneClick, discovery d'ateneo",
+    "cosa": "Un'unica interfaccia per banche dati, periodici elettronici ed e-book full text.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Funzioni complete dalla rete d'ateneo; da fuori con VPN o single sign-on con le credenziali Unimore.",
+    "url": "https://www.oneclick.unimore.it/help/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unina": [
+   {
+    "nome": "Come accedere da casa",
+    "cosa": "Accesso off-campus alle risorse elettroniche del Centro di Ateneo per le Biblioteche.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Proxy (configurato nel browser, per tutte le risorse in abbonamento) oppure IDEM/GARR con credenziali istituzionali (nome.utente@unina.it).",
+    "url": "https://www.sba.unina.it/index.php/come-accedere-da-casa/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Elenco risorse accessibili via IDEM/GARR",
+    "cosa": "Elenco alfabetico di banche dati e collezioni, tra cui Ebook Central ProQuest, De Gruyter, Brill e Casalini Torrossa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "IDEM/GARR: scegliere l'Universita' Federico II e accedere con credenziali istituzionali.",
+    "url": "https://www.sba.unina.it/index.php/elenco-risorse-accessibili-via-idem-garr",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uninettuno": [
+   {
+    "nome": "Biblioteca virtuale (Sistema Bibliografico Intelligente)",
+    "cosa": "Materiali didattici e selezioni bibliografiche collegate agli argomenti delle videolezioni, in più lingue.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Gratuita per gli studenti, dal cyberspazio didattico con il proprio account.",
+    "url": "https://www.uninettunouniversity.net/it/biblioteca-universitaria-online.aspx",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uninsubria": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche (SiBA)",
+    "cosa": "Consultazione da fuori rete di banche dati, riviste e libri elettronici dell'Ateneo tramite il portale InsuBRE.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Abilitazione una tantum con la posta d'Ateneo (conferma via e-mail entro 24 ore); poi login con nome utente della mail senza dominio e password della posta, oppure dal portale di login del proxy.",
+    "url": "https://uninsubria.libguides.com/siba/accesso-remoto",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unint": [
+   {
+    "nome": "Accesso alle banche dati bibliografiche",
+    "cosa": "Guida del Centro assistenza UNINT: dalla pagina della Biblioteca si sceglie la banca dati e si accede da qualsiasi luogo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali istituzionali al momento dell'accesso; per alcune banche dati serve una password personale richiesta alla Biblioteca.",
+    "url": "https://helpdesk.unint.eu/portal/it/kb/articles/l-accesso-alle-banche-dati-bibliografiche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati e EBSCO Ebook Collection",
+    "cosa": "La Biblioteca elenca le banche dati Statista, EBSCO (Business Source Complete, Political Science Complete, EBSCO Ebook Collection), CNKI, Infopédia e Frantext. L'unica raccolta di e-book nominata è la EBSCO Ebook Collection.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali istituzionali (le stesse dei servizi online d'ateneo); per alcune banche dati la password va chiesta alla Biblioteca.",
+    "url": "https://www.unint.eu/biblioteca/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unior": [
+   {
+    "nome": "Servizio Proxy",
+    "cosa": "Risorse elettroniche in abbonamento dell'ateneo per studio e ricerca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Si configura il browser per il proxy e si accede con le credenziali di posta @studenti.unior.it.",
+    "url": "https://www.unior.it/it/servizio-proxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Cataloghi online SiBA",
+    "cosa": "Cataloghi delle biblioteche dell'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca.",
+    "url": "https://www.unior.it/it/biblioteche/servizi-gli-utenti/cataloghi",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unipa": [
+   {
+    "nome": "Consultare da casa le risorse elettroniche",
+    "cosa": "Banche dati, riviste scientifiche ed e-book in abbonamento, da qualsiasi dispositivo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali istituzionali UniPa: VPN GlobalProtect, oppure sulle piattaforme degli editori l'accesso «via Institution» / Shibboleth / IDEM GARR scegliendo l'Università di Palermo; oppure dalla rete Wi-Fi UniPa o Eduroam.",
+    "url": "https://www.unipa.it/biblioteche/scopri-i-servizi/Consultare-da-casa-le-risorse-elettroniche/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Unipa Discovery Service",
+    "cosa": "Ricerca unica di libri, riviste, articoli ed e-book delle biblioteche dell'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca; il testo completo delle risorse in abbonamento con le credenziali istituzionali.",
+    "url": "https://sba-unipa.primo.exlibrisgroup.com/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Edicola MLOL",
+    "cosa": "Migliaia di quotidiani e riviste italiane e internazionali, da browser o con l'app PressReader.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Credenziali istituzionali UniPa.",
+    "url": "https://www.unipa.it/biblioteche/Edicola-MLOL-riviste-e-quotidiani-da-tutto-il-mondo/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Collezioni digitali per disciplina",
+    "cosa": "Banche dati, riviste online, e-book e audiolibri in abbonamento e risorse open access, divisi per tipologia e ambito disciplinare.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali istituzionali UniPa (da casa con VPN o IDEM/Shibboleth).",
+    "url": "https://www.unipa.it/biblioteche/collezioni/cataloghi-strumenti/collezioni-digitali-per-disciplina/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniparthenope": [
+   {
+    "nome": "Catalogo e ricerca della Biblioteca Centrale",
+    "cosa": "Catalogo online e cartaceo (EBSCO discovery), OPAC d'ateneo ed elenchi di periodici e banche dati; la pagina rimanda a una guida PDF per configurare il proxy.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per l'accesso da casa si segue la guida alla configurazione del proxy.",
+    "url": "https://biblioteca.uniparthenope.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Elenco per editori e aggregatori",
+    "cosa": "Banche dati e piattaforme in abbonamento: tra le altre ACM, JSTOR, Scopus, Web of Science, Torrossa, De Gruyter, Emerald, Springer, Oxford University Press, AIDA e Orbis. Per ciascuna è indicata la modalità di accesso.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da casa con proxy (De Gruyter, Emerald, Giappichelli, IOP, Springer) o IDEM (AIDA, Orbis, Oxford University Press, Scopus, Web of Science); alcune risorse solo da postazioni d'ateneo.",
+    "url": "https://biblioteca.uniparthenope.it/editori_aggregatori.htm",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unipd": [
+   {
+    "nome": "Accesso off-campus: eduVPN e Single Sign-On",
+    "cosa": "E-book, e-journal e banche dati in perpetuo o in abbonamento da fuori sede.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Con l'app eduVPN configurata con le credenziali istituzionali (@studenti.unipd.it), oppure SSO: nella piattaforma scegliere Institutional Login, poi Idem e University of Padua.",
+    "url": "https://biblio.unipd.it/en/search-tools/off-campus-connection",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "GalileoDiscovery",
+    "cosa": "Un'unica interfaccia per cercare risorse cartacee ed elettroniche delle biblioteche del Sistema Bibliotecario Padovano, anche da casa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per il testo completo da fuori sede si usa eduVPN o SSO.",
+    "url": "https://www.unipd.it/biblioteche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unipg": [
+   {
+    "nome": "Come accedere alle risorse da rete esterna",
+    "cosa": "Banche dati, riviste elettroniche ed e-book disponibili anche fuori dalla rete d'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN d'ateneo (app FortiClient) oppure IDEM-GARR: scegliere Università degli studi di Perugia e accedere con le Credenziali Uniche di Ateneo.",
+    "url": "https://csb.unipg.it/files/webmaster/infografiche/unipg_csb_comeaccedere_alle_risorse_unipg_da_rete_esterna_2026.pdf",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL Università di Perugia",
+    "cosa": "Prestito gratuito di e-book, audiolibri, musica e quotidiani, con app MLOL Reader.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Accesso dal portale MLOL d'ateneo, con registrazione (pagina «Scopri come accedere»).",
+    "url": "https://unipg.medialibrary.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Guida ai testi d'esame in e-book",
+    "cosa": "La guida del Centro Servizi Bibliotecari rimanda a ProQuest Ebook Central, MLOL e Darwin Books; l'ingresso alle risorse è il portale Unico.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali d'ateneo; da casa con VPN o IDEM.",
+    "url": "https://csb.unipg.it/files/webmaster/risorse_elettroniche/guida_ricerca_testi_accessibili_tra_le_risorse_csb_giu2024.pdf",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unipi": [
+   {
+    "nome": "Accesso da remoto: IDEM GARR e VPN di ateneo",
+    "cosa": "Accesso alle risorse elettroniche in abbonamento da fuori rete senza installare software; la VPN unipiVPN è un'alternativa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "IDEM GARR: «Institution login», poi «Italy - IDEM GARR» e Università di Pisa, con le credenziali d'ateneo.",
+    "url": "https://www.sba.unipi.it/it/servizi/accesso-risorse-elettroniche/servizio-idemgarr",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OneSearchUNIPI",
+    "cosa": "Discovery del Sistema bibliotecario di ateneo per cercare libri, articoli e risorse digitali, con collezioni digitali.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dal portale; per le risorse a pagamento da fuori rete serve IDEM GARR o VPN.",
+    "url": "https://onesearch.unipi.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati, riviste ed e-book in programma d'esame",
+    "cosa": "Elenchi di banche dati e riviste e pagina degli e-book in programma d'esame.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dal sito del Sistema bibliotecario; accesso da fuori rete con IDEM GARR o VPN.",
+    "url": "https://www.sba.unipi.it/it/risorse/banche-dati",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unipr": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche",
+    "cosa": "Banche dati, riviste elettroniche ed e-book del Sistema bibliotecario fuori dalla rete d'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN d'ateneo (FortiClient con autenticazione a due fattori) oppure IDEM-GARR, non disponibile per tutte le risorse.",
+    "url": "https://biblioteche.unipr.it/servizi/accesso-da-remoto",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati e catalogo degli e-book",
+    "cosa": "Elenco delle banche dati e catalogo e-book (E-book SFX); DiscoveryUNIPR per cercare articoli, libri e riviste.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Alcuni testi completi richiedono WiFi d'ateneo, credenziali universitarie o VPN.",
+    "url": "https://biblioteche.unipr.it/catalogo-degli-ebook",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unipv": [
+   {
+    "nome": "Accesso fuori campus",
+    "cosa": "Banche dati, riviste elettroniche e fonti di consultazione da fuori rete, riservate a studenti iscritti.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "ProxyBib (browser configurato, credenziali dei servizi di Ateneo) oppure login istituzionale IDEM Garr Italy scegliendo l'Università di Pavia.",
+    "url": "https://libraries.unipv.it/services/off-campus-access/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "LOOK UP",
+    "cosa": "Punto di accesso unico a e-book, e-journal e banche dati dell'Ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca su lookup.unipv.it; per le risorse riservate da fuori rete si usa ProxyBib o login istituzionale.",
+    "url": "https://lookup.unipv.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Prestito digitale",
+    "cosa": "E-book e testi digitali su Pandoracampus, Zanichelli, Pearson, EBSCO ebook, Edra e Perlego.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Zanichelli, Pearson ed Edra con login istituzionale; EBSCO ebook da rete di Ateneo o ProxyBib; Perlego con credenziali richieste alla biblioteca.",
+    "url": "https://biblioteche.unipv.it/home/servizi/prestito-e-prestito-digitale",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unirc": [
+   {
+    "nome": "OPAC di Ateneo",
+    "cosa": "Catalogo del patrimonio bibliografico dell'Ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera.",
+    "url": "https://www.bibliotechecalabria.it/SebinaOpac/Opac.do?sysb=RCAUNIRC",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Elenco delle risorse elettroniche del Sistema bibliotecario",
+    "cosa": "Pagina con l'elenco di banche dati e piattaforme in abbonamento, tra cui ScienceDirect, Springer Link, Wiley Online Library, IEEE Xplore, JSTOR, Oxford Academic, Scopus e Web of Science.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete di Ateneo, con VPN o IDEM GARR e credenziali istituzionali; per alcune risorse l'accesso istituzionale va richiesto alla biblioteca.",
+    "url": "https://www.unirc.it/ateneo/sistema-bibliotecario-di-ateneo/cataloghi/risorse-elettroniche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniroma1": [
+   {
+    "nome": "Accesso da casa con A-Z proxy",
+    "cosa": "Periodici elettronici, e-book e banche dati del Sistema bibliotecario.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Accesso con le credenziali istituzionali tramite A-Z proxy (EZproxy), usando i link del sito del Centro Sistema bibliotecario.",
+    "url": "https://csb.web.uniroma1.it/en/campus-access-z-proxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "DiscoverySapienza e catalogo",
+    "cosa": "Ricerca nelle risorse elettroniche e nel Catalogo Biblioteche Sapienza.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dal sito del Centro Sistema bibliotecario; da casa con le credenziali istituzionali.",
+    "url": "https://www.uniroma1.it/it/pagina/sistema-bibliotecario-sapienza",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse elettroniche Sapienza",
+    "cosa": "Oltre 20.000 e-book, piu' di 44.000 riviste elettroniche e oltre 170 banche dati; lista A-Z su EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Consultabili da casa con le credenziali istituzionali (proxy o login diretto).",
+    "url": "https://csb.web.uniroma1.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniroma2": [
+   {
+    "nome": "Accesso da casa: IDEM, proxy o VPN",
+    "cosa": "Consultazione da casa delle risorse elettroniche, tra cui Science Direct, Wiley, JSTOR, Taylor & Francis, EBSCO e Rivisteweb.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Accesso IDEM, oppure proxy o VPN di ateneo con le stesse credenziali della posta e del Wi-Fi d'ateneo (pagina della biblioteca di Economia).",
+    "url": "https://economia.uniroma2.it/biblioteca/accesso-via-proxy-server-o-idem/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Tor Vergata Library Search",
+    "cosa": "Ricerca unica su articoli di riviste elettroniche (in abbonamento e open access), banche dati full text, catalogo bibliografico e archivio della ricerca; con elenco delle banche dati in PDF.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera su librarysearch.uniroma2.it o con l'app Unitorvergata; l'accesso da fuori ateneo non è spiegato su questa pagina.",
+    "url": "https://web.uniroma2.it/it/percorso/il_sistema_bibliotecario_di_ateneo/sezione/tor_vergata_library_search",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniroma3": [
+   {
+    "nome": "RomaTreDiscovery",
+    "cosa": "Motore di ricerca unico per quasi tutte le risorse online e il materiale delle biblioteche, con una sezione dedicata ai periodici elettronici.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca da discovery.sba.uniroma3.it; accesso alle risorse con le credenziali Roma3Pass.",
+    "url": "https://sba.uniroma3.it/risorse/risorse-elettroniche/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL Media Library OnLine",
+    "cosa": "E-book in prestito (5 al mese), audiolibri (2 al mese), film in streaming e oltre due milioni di oggetti digitali ad accesso libero.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Pulsante IDEM GARR e credenziali d'ateneo (GOMP/Roma3Pass).",
+    "url": "https://sba.uniroma3.it/risorse/mlol-media-library-online/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse elettroniche (banche dati, riviste, e-book)",
+    "cosa": "Elenco, alfabetico e per disciplina, di banche dati, piattaforme di periodici dei grandi editori, grandi collezioni di e-book e risorse open access.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da ateneo e da remoto con le credenziali Roma3Pass (GOMP, portale dello studente).",
+    "url": "https://sba.uniroma3.it/risorse/risorse-elettroniche/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniroma4": [
+   {
+    "nome": "Banche dati della biblioteca",
+    "cosa": "Abbonamenti a SPORTDiscus with Full Text, PsycARTICLES (EBSCOhost), Scopus, Web of Science, Journal Citation Reports e ONE Legal (diritto italiano ed europeo); servizio NILDE per articoli mancanti.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo; da remoto con le credenziali istituzionali per EBSCOhost, scegliendo «Università di Roma Foro Italico» in «Find your organization» per Scopus; Web of Science con account creato dalla rete d'ateneo.",
+    "url": "https://www.uniroma4.it/index.php/how-to/accessing-library-resources/consult-databases/?lang=en",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniroma5": [
+   {
+    "nome": "Biblioteca digitale d'Ateneo",
+    "cosa": "Biblioteca digitale con ricerca Summon e banche dati come ScienceDirect (Elsevier College Edition), Clarivate Art, Design and Architecture Collection e DeJure.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Si accede da qualsiasi luogo tramite la piattaforma didattica, con le credenziali d'ateneo, senza configurazioni.",
+    "url": "https://www.uniroma5.it/biblioteca-e-patrimonio-bibliografico",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisa": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche",
+    "cosa": "Banche dati, riviste ed e-book riservati agli utenti UNISA, consultabili da fuori ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Dalla pagina Banche dati o dal Catalogo si clicca «Accedi» e ci si autentica con SPID o credenziali CAU (EZProxy).",
+    "url": "https://www.biblioteche.unisa.it/servizi?id=247",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "ARIEL Discovery UNISA",
+    "cosa": "Catalogo di ricerca unificato dell'ateneo, con biblioteca digitale ed emeroteca.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dal portale delle biblioteche; risorse riservate con SPID o CAU.",
+    "url": "https://www.biblioteche.unisa.it/cataloghi-e-risorse/banche-dati",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL - prestito digitale",
+    "cosa": "E-book in prestito per 14 giorni, audiolibri, musica e oltre 560.000 risorse open.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Si sceglie «Università degli studi di Salerno» su MLOL; gli studenti accedono con SPID o CIE.",
+    "url": "https://www.biblioteche.unisa.it/servizi?id=46",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati ed e-book",
+    "cosa": "Elenco con Torrossa, Springer, Wiley, Brill, De Gruyter, Oxford Academic, Scopus, Web of Science, JSTOR, ScienceDirect, IEEE e ACM.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "«Accedi» con SPID o credenziali CAU.",
+    "url": "https://www.biblioteche.unisa.it/cataloghi-e-risorse/banche-dati",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisalento": [
+   {
+    "nome": "Accesso remoto alle banche dati via proxy",
+    "cosa": "Elenco di banche dati e piattaforme accessibili da casa, tra cui Springer, Elsevier, Wiley, Scopus, Web of Science, JSTOR, Torrossa, Taylor & Francis, De Gruyter, Emerald, Giappichelli ed EBSCOhost ebook collection.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Si sceglie la risorsa dall'elenco e si accede con le credenziali istituzionali (@studenti.unisalento.it) tramite proxy; nessun software da installare.",
+    "url": "https://sba.unisalento.it/accesso-remoto-via-proxy",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisannio": [
+   {
+    "nome": "Risorse elettroniche e accesso da remoto con Proxy",
+    "cosa": "Riviste scientifiche, banche dati bibliografiche, giuridiche, economiche e statistiche, opere di consultazione ed e-book ad accesso riservato, disponibili 24 ore su 24 da fuori rete.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Proxy Server di ateneo con credenziali istituzionali (guida in PDF sulla pagina); l'email d'ateneo abilita l'accesso a gran parte delle risorse.",
+    "url": "https://www.unisannio.it/en/node/31047",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "SHARE Discovery e cataloghi della biblioteca",
+    "cosa": "Ricerca federata sulle collezioni fisiche e digitali delle biblioteche partner, catalogo SBN e catalogo collettivo SHARE; la biblioteca indica 139 riviste elettroniche, e-book e banche dati.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dalla pagina della biblioteca; da fuori rete le risorse si aprono con il Proxy.",
+    "url": "https://www.unisannio.it/en/content/university-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisg": [
+   {
+    "nome": "Biblioteca online: riviste elettroniche e banche dati",
+    "cosa": "La biblioteca online offre accesso a riviste elettroniche e banche dati, con motore di ricerca e elenco alfabetico degli abbonamenti su piattaforma EBSCO.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da qualsiasi connessione internet con username e password dell'universita'.",
+    "url": "https://www.unisg.it/en/campus/library/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisi": [
+   {
+    "nome": "VPN d'Ateneo per le risorse riservate",
+    "cosa": "Banche dati, libri e periodici elettronici in abbonamento, consultabili da fuori rete.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Si attiva la VPN d'Ateneo con le credenziali UnisiPass, poi si usa OneSearch.",
+    "url": "https://www.uet.unisi.it/vpn/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OneSearch SBS",
+    "cosa": "Ricerca unica su libri, e-book, articoli e banche dati del Sistema bibliotecario senese.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Si usa da rete di Ateneo o da fuori; le risorse riservate richiedono la VPN.",
+    "url": "https://onesearch.unisi.it/primo-explore/search?vid=39SBS_V1&lang=it_IT",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisob": [
+   {
+    "nome": "Risorse elettroniche in abbonamento",
+    "cosa": "Banche dati, monografie e periodici in abbonamento, riservati a chi ha le credenziali istituzionali; alcune risorse sono accessibili con autenticazione IDEM.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali istituzionali; per le risorse federate autenticazione IDEM (si veda l'avviso della Biblioteca).",
+    "url": "https://www.unisob.na.it/universita/biblioteca/risorse_elettroniche.htm?vr=1",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UNISOB Discovery (EBSCO Discovery Service)",
+    "cosa": "Con una sola ricerca si trovano le risorse bibliografiche dell'Ateneo, cartacee ed elettroniche, compresi contenuti open access.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Per usare tutte le funzioni e consultare l'intero catalogo si accede con le credenziali istituzionali.",
+    "url": "https://www.unisob.na.it/universita/biblioteca/discovery.htm",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unisr": [
+   {
+    "nome": "Eureka, ricerca unica nella Biblioteca",
+    "cosa": "Cerca con un'unica interrogazione monografie, periodici, articoli, tesi di laurea e di dottorato, in formato cartaceo e digitale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca dalla pagina Eureka; gli utenti autenticati con le credenziali UniSR hanno funzioni in più.",
+    "url": "https://www.unisr.it/en/biblioteca/eureka",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniss": [
+   {
+    "nome": "Accedi da casa alle risorse online",
+    "cosa": "E-book, riviste elettroniche e banche dati si consultano da casa partendo da UniSSearch.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Cercare la risorsa su UniSSearch, aprire «Fulltext online» e autenticarsi con credenziali di banda larga o Self Studenti.",
+    "url": "https://sba.uniss.it/it/strumenti-di-ricerca/accedi-alle-risorse-online",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale",
+    "cosa": "E-book in prestito digitale: Edra (medicina), Giappichelli (diritto, economia), Zanichelli (scienze), Pandoracampus (manuali).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Email istituzionale e password di banda larga; Zanichelli via IDEM GARR; Pandoracampus con registrazione @studenti.uniss.it e accesso da UniSSearch.",
+    "url": "https://sba.uniss.it/it/servizi/accesso-consultazione-e-prestito/biblioteca-digitale",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unistrapg": [
+   {
+    "nome": "Cataloghi della biblioteca",
+    "cosa": "OPAC SBN della biblioteca, catalogo ACNP delle riviste e collegamenti ai cataloghi dell'Università di Perugia e della Regione Umbria.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Consultazione libera online.",
+    "url": "https://www.unistrapg.it/it/biblioteca",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale: banche dati ed e-book",
+    "cosa": "MLA International Bibliography e Academic Search Premier (EBSCO), LLBA, Communication Source, collezione e-book EBSCOhost con circa 3.400 e-book gratuiti; app EBSCO Mobile.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da fuori rete si accede con le credenziali d'ateneo; per Communication Source le credenziali sono fornite via Teams.",
+    "url": "https://www.unistrapg.it/en/university/headquarters-and-branches/classrooms-and-university-facilities/library/digital-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unistrasi": [
+   {
+    "nome": "Accesso da remoto via VPN",
+    "cosa": "Le risorse riservate della biblioteca (riviste elettroniche, banche dati) si consultano da fuori sede collegandosi alla rete d'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN con software FortiClient e credenziali d'ateneo.",
+    "url": "https://www.unistrasi.it/1/103/5243/Accesso_remoto_via_VPN.htm",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "OneSearch SBS",
+    "cosa": "Catalogo condiviso con Università di Siena e Rete Documentaria Senese; esiste anche OneSearch SBART (Siena, Pisa, Firenze).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; login con le credenziali d'ateneo (guida PDF).",
+    "url": "https://onesearch.unisi.it/discovery/search?vid=39SBART_SBS_MAIN:39SBS_V1",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Riviste elettroniche e risorse della Biblioteca",
+    "cosa": "Elenco di riviste cartacee ed elettroniche, comprese quelle su JSTOR, Rivisteweb e Casalini-Torrossa; MLOL per riviste open access e ad accesso riservato.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dalla rete d'ateneo o con VPN; per alcune risorse password da richiedere in biblioteca.",
+    "url": "https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unite": [
+   {
+    "nome": "Risorse elettroniche: accesso da campus e da remoto",
+    "cosa": "Elenco di risorse con la modalità di accesso: ScienceDirect, Scopus, Web of Science, JSTOR, Torrossa (Franco Angeli), HeinOnline, Il Sole 24 Ore, RivisteWeb, One Legale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Da remoto con Shibboleth o IDEM-GARR (scegliere Università degli Studi di Teramo) usando le credenziali d'ateneo; per DeJure servono credenziali dedicate su richiesta.",
+    "url": "https://www.unite.it/UniTE/Risorse_Biblioteca_informazioni_generali",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Risorse della biblioteca",
+    "cosa": "Elenco delle banche dati e delle enciclopedie online in abbonamento, tra cui ScienceDirect, JSTOR, Scopus, Web of Science, HeinOnline e Torrossa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali d'ateneo da remoto (Shibboleth o IDEM-GARR).",
+    "url": "https://www.unite.it/English/Libraries/Library_Resources",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unitelma": [
+   {
+    "nome": "Risorse elettroniche del Sapienza Library System",
+    "cosa": "In base a un accordo con Sapienza, studenti e docenti usano le risorse elettroniche e i servizi bibliografici online del Sapienza Library System tramite Discovery Sapienza.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Da casa si entra dal banner «Utente Sapienza? Accedi con le tue credenziali istituzionali» nella home di Discovery Sapienza, con l'email d'ateneo Unitelma Sapienza (dominio completo nel campo username).",
+    "url": "https://www.unitelmasapienza.it/en/library/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unitn": [
+   {
+    "nome": "UniTrento Discovery",
+    "cosa": "Ricerca nelle risorse della biblioteca (libri, riviste, e-book, banche dati).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Utenti interni possono raggiungere le risorse anche da fuori sede con le credenziali di ateneo.",
+    "url": "https://www.biblioteca.unitn.it/en/345/bud-university-digital-library",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati e risorse online",
+    "cosa": "Elenco A-Z delle banche dati, riviste online e collezioni di e-book delle Biblioteche UniTrento.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso tramite proxy riservato agli utenti UniTrento, login istituzionale o accesso libero, a seconda della risorsa.",
+    "url": "https://libguides.unitn.it/az/databases",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unito": [
+   {
+    "nome": "Accedi da casa alle risorse elettroniche",
+    "cosa": "E-book, riviste e banche dati in abbonamento da casa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Da Eureka si sceglie la risorsa e si accede con le credenziali SCU; per i neoiscritti dopo il pagamento della prima rata.",
+    "url": "https://www.sba.unito.it/it/strumenti/accedi-da-casa",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Eureka (discovery)",
+    "cosa": "Piattaforma principale di ricerca di e-book, riviste e banche dati dell'ateneo (circa 363 mila e-book, 117 mila riviste e 236 banche dati secondo la pagina dell'ateneo).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Credenziali SCU d'ateneo.",
+    "url": "https://unito.on.worldcat.org/discovery",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL Unito",
+    "cosa": "Prestito digitale: fino a due e-book al mese per 14 giorni, con prenotazioni.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Credenziali SCU su unito.medialibrary.it; per leggere servono Adobe ID e Adobe Digital Editions o l'app MLOL Reader.",
+    "url": "https://unito.medialibrary.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book per lo studio: VitalSource, Pandoracampus, ProQuest Ebook Central",
+    "cosa": "VitalSource (McGraw Hill e Pearson) tramite Bibliopass, Pandoracampus (editori italiani come Il Mulino e Carocci) e ProQuest Ebook Central tramite Eureka.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali SCU; Pandoracampus con registrazione tramite email MyUniTo.",
+    "url": "https://www.bibliosdn.unito.it/en/search-and-find/ebooks-exam-papers",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book SIAM (Polo di Scienze della Natura)",
+    "cosa": "Oltre 600 e-book della Society for Industrial and Applied Mathematics in PDF senza DRM, scaricabili per capitolo o per volume.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Si cerca il titolo in Eureka e si apre il testo completo con le credenziali SCU (Bibliopass); dalla rete d'ateneo l'accesso è automatico.",
+    "url": "https://www.bibliosdn.unito.it/en/node/257",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "units": [
+   {
+    "nome": "Accesso da remoto a banche dati, e-book e riviste elettroniche",
+    "cosa": "Risorse elettroniche in abbonamento (banche dati, e-book, riviste, tesi elettroniche) per studenti, docenti e personale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Da casa con EZproxy (o, in caso di problemi, con il client VPN); in ateneo dalla rete cablata o da eduroam con il proxy del browser.",
+    "url": "https://www.biblio.units.it/SebinaOpac/article/access-remotely-to-databases-ebooks-and-ejournals/serv-accesso",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "BiblioUniTS",
+    "cosa": "Catalogo delle biblioteche dell'ateneo, banche dati per area disciplinare e biblioteca digitale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca; le risorse in abbonamento con le credenziali d'ateneo.",
+    "url": "https://www.biblio.units.it/SebinaOpac/.do",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MLOL – MediaLibraryOnline",
+    "cosa": "E-book da scaricare gratis e giornali e riviste da tutto il mondo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Bisogna essere iscritti a una biblioteca del polo e fare il login in BiblioUniTS.",
+    "url": "https://www.biblio.units.it/SebinaOpac/article/portale-mlol-universita-degli-studi-di-trieste/mlol",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unitus": [
+   {
+    "nome": "Accesso da remoto alle risorse elettroniche",
+    "cosa": "Periodici elettronici e banche dati ad accesso riservato (es. Wiley Online Library, ScienceDirect, Springer Nature, Business Source Complete).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Da fuori rete con EZProxy o VPN d'ateneo, oppure IDEM-GARR dove previsto, con le credenziali di ateneo; per ogni risorsa e' indicata la modalita'.",
+    "url": "https://www.unitus.it/ateneo/strutture-e-servizi/cia/biblioteca/cataloghi-e-banche-dati/periodici-elettronici",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Unitus WorldCat Discovery",
+    "cosa": "Catalogo unico per cercare libri, riviste e articoli posseduti dalle biblioteche dell'ateneo, cartacei ed elettronici.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Dalla rete d'ateneo o da fuori con le credenziali di ateneo (login del proxy).",
+    "url": "https://www.unitus.it/ateneo/strutture-e-servizi/cia/biblioteca/cataloghi-e-banche-dati/cataloghi/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "MediaLibraryOnline (MLOL)",
+    "cosa": "E-book scelti dall'ateneo tra i principali editori italiani, film, due quotidiani e risorse open; 4 prestiti di e-book al mese.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Accesso con le credenziali uniche di ateneo (le stesse di posta, EZProxy e VPN).",
+    "url": "https://www.unitus.it/ateneo/strutture-e-servizi/cia/biblioteca/cataloghi-e-banche-dati/medialibraryonline/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati ad accesso riservato",
+    "cosa": "Elenco delle banche dati in abbonamento (Business Source Complete, norme UNI e altre), con la modalita' di accesso da remoto di ciascuna.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "EZProxy o IDEM-GARR con le credenziali di ateneo, partendo dai link della pagina.",
+    "url": "https://www.unitus.it/ateneo/strutture-e-servizi/cia/biblioteca/cataloghi-e-banche-dati/banche-dati/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniud": [
+   {
+    "nome": "Accesso da remoto alla Biblioteca digitale",
+    "cosa": "Da fuori sede si consultano le risorse della biblioteca digitale (banche dati, pacchetti di e-book e riviste).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali d'ateneo (@uniud.it o @spes.uniud.it); guida dedicata sul sito.",
+    "url": "https://www.uniud.it/it/servizi/servizi-studiare/biblioteche/biblioteca_digitale/teche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UDiscover",
+    "cosa": "Discovery per cercare insieme collezioni cartacee ed elettroniche dell'Ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per le risorse riservate si accede con le credenziali d'ateneo.",
+    "url": "https://udiscover.uniud.it/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "TECHE.uniud: banche dati e risorse elettroniche",
+    "cosa": "Biblioteca digitale con banche dati, pacchetti di e-book e riviste e collezioni digitali.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali d'ateneo anche da casa.",
+    "url": "https://www.uniud.it/it/servizi/servizi-studiare/biblioteche/biblioteca_digitale/risorse_elettroniche_disponibili",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniupo": [
+   {
+    "nome": "Accesso alla biblioteca digitale con credenziali di Ateneo",
+    "cosa": "Periodici, banche dati ed e-book (ScienceDirect, Springer, Wiley, Scopus, Web of Science, Taylor & Francis, Nature, JSTOR e altri).",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Sul sito della risorsa: Accedi/Login, scegliere «Università del Piemonte Orientale» o IDEM-GARR e usare le credenziali di Ateneo (le stesse della posta); alcune risorse da fuori con VPN.",
+    "url": "https://sba.uniupo.it/biblioteca-digitale/modalit%C3%A0-di-accesso-alla-biblioteca-digitale/accesso-tramite-credenziali-di/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UPO Finder e BiblioUPO",
+    "cosa": "UPO Finder (EBSCO) per cercare le risorse elettroniche; BiblioUPO per il catalogo delle biblioteche.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Da UPO Finder si sceglie «Italian Higher Education and Research» e poi l'Università del Piemonte Orientale.",
+    "url": "https://sba.uniupo.it",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Prestito digitale MLOL",
+    "cosa": "Prestito gratuito di e-book e quotidiani: fino a 4 prestiti contemporanei di 14 giorni.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Accesso a uniupo.medialibrary.it con le credenziali di Ateneo.",
+    "url": "https://sba.uniupo.it/servizi/prestito-digitale/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book in abbonamento",
+    "cosa": "21 piattaforme, tra cui MLOL, Pearson e McGraw-Hill (VitalSource), Zanichelli, Taylor&Francis, Wiley, ScienceDirect, Oxford Scholarship Online, Pandoracampus Il Mulino.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Credenziali di Ateneo per alcune piattaforme; per le altre rete di Ateneo o VPN.",
+    "url": "https://sba.uniupo.it/biblioteca-digitale/e-book/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "uniurb": [
+   {
+    "nome": "Proxy di biblioteca",
+    "cosa": "Risorse elettroniche acquistate dall'ateneo (banche dati, riviste, e-book) da fuori sede.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Si configura il proxy sul PC o sul browser (indirizzo vpnbox.bib.uniurb.it, porta 8080) con le credenziali istituzionali e il gruppo di appartenenza, per gli studenti @stud.",
+    "url": "https://sba.uniurb.it/proxy-di-biblioteca",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Urbis, discovery d'ateneo",
+    "cosa": "Con una sola ricerca si trovano i documenti disponibili in biblioteca o accessibili online.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca dal sito del Sistema bibliotecario.",
+    "url": "https://www.uniurb.it/ateneo/persone-e-strutture/biblioteche",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book per gli studenti",
+    "cosa": "Molti libri di testo in formato elettronico su Pandoracampus, Edra e Zanichelli.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Dai link della pagina dedicata agli studenti.",
+    "url": "https://sba.uniurb.it/for-students",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "univaq": [
+   {
+    "nome": "Accesso remoto con EZproxy",
+    "cosa": "Le risorse in abbonamento sono consultabili da fuori campus per studenti, docenti e personale.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Il server proxy EZproxy mostra la schermata di accesso dell'ateneo: si entra con le credenziali d'ateneo.",
+    "url": "https://www.univaq.it/en/section.php?id=306",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "CercAQ",
+    "cosa": "Ricerca unica in banche dati, e-journal, e-book (in abbonamento e open access) e cataloghi cartacei.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca libera; per le risorse in abbonamento da fuori sede si usa EZproxy.",
+    "url": "https://www.univaq.it/en/section.php?id=1486",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Biblioteca digitale: banche dati, e-journal, e-book",
+    "cosa": "Indice A-Z delle risorse elettroniche, elenchi per tipo e per area disciplinare (economia, ingegneria, lettere, medicina, scienze), più risorse open access.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Da fuori campus tramite EZproxy con le credenziali d'ateneo.",
+    "url": "https://www.univaq.it/en/section.php?id=306",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "univda": [
+   {
+    "nome": "Risorse online e accesso con IDEM",
+    "cosa": "Banche dati in abbonamento: da remoto Rivisteweb, EBSCOHost (ERIC, PBSC, PsycINFO, anche con l'app EBSCO) e JSTOR.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Credenziali d'ateneo tramite IDEM (scegliere l'Università della Valle d'Aosta); in sede dalla rete o dal Wi-Fi dell'ateneo.",
+    "url": "https://www.univda.it/servizi/biblioteca/risorse-online/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Catalogo online (OPAC)",
+    "cosa": "Catalogo e portale della biblioteca d'ateneo.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Libero per la ricerca.",
+    "url": "https://univda.sebina.it/opac/.do",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "E-book dei testi d'esame (ReteINDACO)",
+    "cosa": "Versioni e-book di alcuni testi d'esame in prestito digitale per 14 giorni.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Si cercano i titoli nel catalogo online e si scaricano secondo le istruzioni di ReteINDACO.",
+    "url": "https://www.univda.it/servizi/biblioteca/risorse-online/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "unive": [
+   {
+    "nome": "Accesso da remoto: VPN e IDEM GARR",
+    "cosa": "Consultazione da casa di banche dati, periodici elettronici ed e-book.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN d'ateneo con username e password di Ca' Foscari, oppure IDEM GARR: scegliere Institution o Shibboleth, poi la federazione IDEM e Università Ca' Foscari Venezia. Il metodo valido per ogni risorsa è indicato nella pagina Banche dati.",
+    "url": "https://www.unive.it/pag/4759/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Prestito digitale e libri di testo online",
+    "cosa": "Circa 600 e-book e manuali su Pandoracampus (Il Mulino), prestito di 5 e-book alla volta per un massimo di 3 mesi; anche libri Taylor & Francis.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Prestito digitale",
+    "verifica": "Registrazione a Pandoracampus con IDEM (Ca' Foscari) o con l'email @stud.unive.it; da casa risorse via VPN o IDEM GARR.",
+    "url": "https://www.unive.it/pag/49719/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Banche dati SBA e Biblioteca Digitale di Ateneo",
+    "cosa": "Circa 100 banche dati (bibliografiche, full text, fattuali, citazionali), con elenco alfabetico e per disciplina e modalità di accesso per ciascuna.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accesso da remoto con VPN o IDEM GARR secondo la scheda di ogni risorsa.",
+    "url": "https://www.unive.it/pag/10913/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "universitaeuropea": [
+   {
+    "nome": "Banche dati e biblioteca digitale",
+    "cosa": "JSTOR, Perlego (un milione di testi accademici), DeJure con l'archivio riviste Giuffrè, One Legale, Medline Ultimate, PsycInfo, PsycArticles e altre.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "E-book e banche dati",
+    "verifica": "Accessi personali creati dalla biblioteca per i suoi utenti, anche da remoto.",
+    "url": "https://www.uer.it/ateneo/biblioteca/",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "univpm": [
+   {
+    "nome": "Servizio proxy del CAD",
+    "cosa": "Banche dati, periodici ed e-book ad accesso riservato dell'ateneo, da reti esterne.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "Servizio proxy riservato a docenti, studenti, personale e dottorandi; istruzioni nella pagina informativa del Centro di Ateneo di Documentazione.",
+    "url": "https://www.econ.univpm.it/node/11095",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ],
+  "univr": [
+   {
+    "nome": "Biblioteca da casa: VPN",
+    "cosa": "Banche dati, riviste elettroniche ed e-book consultabili da casa.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Accesso da casa",
+    "verifica": "VPN d'ateneo (Pulse Secure) con le credenziali istituzionali, poi si apre il link al testo completo.",
+    "url": "https://www.univr.it/faq-lamiabibliotecadacasa",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "UniVerSe (University of Verona Search)",
+    "cosa": "Portale di ricerca per e-book (oltre 200.000), oltre 100 banche dati e oltre 40.000 riviste elettroniche.",
+    "prezzo": "Gratis con le credenziali dell'ateneo",
+    "breve": "Catalogo e ricerca",
+    "verifica": "Ricerca per titolo o autore; da fuori sede con la VPN.",
+    "url": "https://www.univr.it/faq-lamiabibliotecadacasa",
+    "ufficiale": true,
+    "data": "02/12/2026"
+   }
+  ]
+ }
+}
