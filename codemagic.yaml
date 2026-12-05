@@ -36,6 +36,19 @@ definitions:
         #!/usr/bin/env bash
         set -euo pipefail
         mkdir -p "$RUNNER_TEMP"
+        # valori incollati nell'interfaccia di Codemagic con uno spazio o un a capo in fondo: si
+        # tolgono qui e valgono così anche per i passi successivi (CM_ENV)
+        for k in ASC_KEY_ID ASC_ISSUER_ID APPLE_TEAM_ID APPSTORE_ID GOOGLE_IOS_CLIENT_ID GOOGLE_CLIENT_ID \
+          GOOGLE_CLIENT_SECRET GOOGLE_PICKER_API_KEY GOOGLE_CLOUD_PROJECT_NUMBER MS_CLIENT_ID \
+          MACOS_CERTIFICATE_PASSWORD MACOS_SIGN_IDENTITY APPLE_ID APPLE_NOTARY_PASSWORD; do
+          v="${!k:-}"
+          pulito="$(printf '%s' "$v" | tr -d '\r\n' | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')"
+          if [ "$pulito" != "$v" ]; then
+            export "$k=$pulito"
+            echo "$k=$pulito" >> "$CM_ENV"
+            echo "$k: tolti spazi o a capo all'inizio o alla fine"
+          fi
+        done
         bash tool/app_store_connect.sh chiave
         chiave="$HOME/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8"
         # le build del 13/11 sono già su App Store Connect: se il numero non si legge la build si
