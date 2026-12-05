@@ -422,7 +422,14 @@ carica() {
   local stato=${PIPESTATUS[0]}
   set -e
   # con Xcode 26 altool può uscire con 0 anche se il caricamento non è
-  # riuscito: si legge anche il testo
+  # riuscito: si legge anche il testo. Con Xcode 27 altool stampa anche
+  # una riga «ERROR: … CDUploaderStateInfoResumeFilePath» innocua prima di
+  # «UPLOAD SUCCEEDED»: con codice 0 e la conferma il caricamento è riuscito.
+  if [ "$stato" -eq 0 ] && ! grep -Eiq 'UPLOAD FAILED' "$log" \
+    && grep -Eiq 'UPLOAD SUCCEEDED|No errors uploading' "$log"; then
+    echo "Caricata la build $versione ($build) per $tipo: in TestFlight dopo l'elaborazione di Apple (10–30 minuti)."
+    return 0
+  fi
   if [ "$stato" -ne 0 ] || grep -Eiq 'UPLOAD FAILED|(^|[^a-z])error[: ]' "$log"; then
     errore "caricamento di $(basename "$file") non riuscito (codice $stato): leggi le righe con «ERROR» qui sopra (PUBBLICAZIONE.md §6.4, «Se qualcosa va storto»)."
     exit 1
