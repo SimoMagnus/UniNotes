@@ -336,14 +336,20 @@ workflows:
           dmg="$CM_BUILD_DIR/uscita/UniNotes.dmg"
           if [ -z "${MACOS_CERTIFICATE_P12_BASE64:-}" ]; then
             echo "Certificato assente: DMG non firmato né notarizzato."
-          elif [ -n "${APPLE_ID:-}" ] && [ -n "${APPLE_NOTARY_PASSWORD:-}" ]; then
-            codesign --force --timestamp --sign "$MACOS_SIGN_IDENTITY" "$dmg"
-            xcrun notarytool submit "$dmg" --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" \
-              --password "$APPLE_NOTARY_PASSWORD" --wait
-            xcrun stapler staple "$dmg"
           else
             codesign --force --timestamp --sign "$MACOS_SIGN_IDENTITY" "$dmg"
-            bash tool/app_store_connect.sh notarizza "$dmg"
+            # prima con la chiave API di App Store Connect (la stessa dei caricamenti), poi, se non
+            # riesce, con Apple ID e password per app (la password può essere stata revocata)
+            if bash tool/app_store_connect.sh notarizza "$dmg"; then
+              echo "DMG notarizzato con la chiave API."
+            elif [ -n "${APPLE_ID:-}" ] && [ -n "${APPLE_NOTARY_PASSWORD:-}" ]; then
+              echo "Notarizzazione con la chiave API non riuscita: riprovo con Apple ID e password per app."
+              xcrun notarytool submit "$dmg" --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" \
+                --password "$APPLE_NOTARY_PASSWORD" --wait
+              xcrun stapler staple "$dmg"
+            else
+              exit 1
+            fi
           fi
           bash tool/controlla_build_macos.sh zip "$CM_BUILD_DIR/uscita/uninotes-macos.zip"
           bash tool/controlla_build_macos.sh dmg "$dmg"
