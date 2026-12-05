@@ -1,0 +1,339 @@
+# Build Apple di UniNotes su Codemagic (codemagic.io), solo ad avvio manuale:
+#   ios-app-store    iPhone e iPad (app universale): IPA per l'App Store, caricato su TestFlight
+#   macos-app-store  Mac App Store: UniNotes.pkg caricato su TestFlight per Mac
+#   macos-dmg        UniNotes.dmg e uninotes-macos.zip per il sito (Developer ID e notarizzazione)
+# Stessi passi dei job «testflight», «mac-app-store» e «macos» di .github/workflows/app.yml e
+# stesso script app/tool/app_store_connect.sh: firma nel cloud di Apple con la chiave API di App
+# Store Connect, senza certificati né profili per l'App Store.
+#
+# Variabili nel gruppo «uninotes_variables_for_codemagic» (Codemagic → app → Environment variables, «Secret»),
+# mai nel repository:
+#   ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8_BASE64 (base64 del file AuthKey_….p8), APPLE_TEAM_ID,
+#   APPSTORE_ID (Apple ID numerico dell'app)
+#   GOOGLE_IOS_CLIENT_ID, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_PICKER_API_KEY,
+#   GOOGLE_CLOUD_PROJECT_NUMBER, MS_CLIENT_ID (OneDrive)
+#   solo macos-dmg: MACOS_CERTIFICATE_P12_BASE64, MACOS_CERTIFICATE_PASSWORD, MACOS_SIGN_IDENTITY,
+#   APPLE_ID e APPLE_NOTARY_PASSWORD (senza questi due si notarizza con la chiave API)
+# Facoltativa: UNINOTES_BUILD forza il numero di build (altrimenti: ultimo su App Store Connect + 1).
+#
+# Versione: UNINOTES_VERSION qui sotto, la stessa della release del sito e di Google Play (così il
+# DMG confronta bene gli aggiornamenti); va aggiornata a ogni release. Numero di build N (iPhone e
+# DMG) o N.1 (Mac App Store): il numero più alto già caricato su App Store Connect più uno.
+
+definitions:
+  ambiente: &ambiente
+    groups:
+      - uninotes_variables_for_codemagic
+    vars:
+      RUNNER_TEMP: /tmp/uninotes
+      UNINOTES_VERSION: "2026.12.4"
+    flutter: 3.47.5
+    xcode: latest
+  script:
+    - &numero
+      name: Numero di versione e di build
+      script: |
+        #!/usr/bin/env bash
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP"
+        bash tool/app_store_connect.sh chiave
+        chiave="$HOME/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8"
+        # le build del 13/11 sono già su App Store Connect: se il numero non si legge la build si
+        # ferma qui (non dopo mezz'ora, al caricamento), salvo UNINOTES_BUILD impostato a mano
+        ultimo() {
+          local n
+          n=$(app-store-connect get-latest-testflight-build-number "$APPSTORE_ID" --platform "$1" \
+            --issuer-id "$ASC_ISSUER_ID" --key-id "$ASC_KEY_ID" --private-key "@file:$chiave" \
+            2> "$RUNNER_TEMP/numero-$1.log" | tail -n 1 | sed -E 's/^([0-9]+).*/\1/') || true
+          if [[ "$n" =~ ^[0-9]+$ ]]; then echo "$n"; else
+            echo "Numero di build $1 non letto da App Store Connect:" >&2
+            tail -n 5 "$RUNNER_TEMP/numero-$1.log" >&2
+            echo "Imposta UNINOTES_BUILD (numero più alto in TestFlight + 1) e riavvia." >&2
+            return 1
+          fi
+        }
+        if [[ "${UNINOTES_BUILD:-}" =~ ^[0-9]+$ ]]; then
+          n="$UNINOTES_BUILD"
+        else
+          a=$(ultimo IOS)
+          b=$(ultimo MAC_OS)
+          n=$(( (a > b ? a : b) + 1 ))
+          echo "Ultimo numero di build su App Store Connect: iPhone $a, Mac $b"
+        fi
+        [ "$n" -ge 18 ] || n=18
+        if [[ "${UNINOTES_VERSION:-}" =~ ^[0-9]{4}\.[0-9]{1,2}\.[0-9]+$ ]]; then
+          versione="$UNINOTES_VERSION"
+        else
+          versione="$(date -u +%Y).$(date -u +%-m).$n"
+        fi
+        echo "APP_BUILD=$n" >> "$CM_ENV"
+        echo "APP_VERSION=$versione" >> "$CM_ENV"
+        echo "Versione $versione, numero di build $n"
+    - &dipendenze
+      name: Dipendenze ed elenco degli atenei nell'app
+      script: |
+        #!/usr/bin/env bash
+        set -euo pipefail
+        flutter pub get
+        python3 ../tools/db_builder/sync_assets.py
+    - &xcode26
+      name: Versione di Xcode (App Store Connect accetta solo Xcode 26 o successivo)
+      script: |
+        #!/usr/bin/env bash
+        xcodebuild -version
+        major=$(xcodebuild -version | awk 'NR == 1 { split($2, v, "."); print v[1] }')
+        [ "${major:-0}" -ge 26 ] || { echo "Xcode $major: serve Xcode 26 o successivo"; exit 1; }
+    - &modelli_desktop
+      name: Modelli Nemotron (682 MB) e Whisper small (181 MiB), non nel repository
+      script: |
+        #!/usr/bin/env bash
+        set -euo pipefail
+        python3 tool/prepara_modello_nemotron.py
+        python3 tool/prepara_modello_whisper_desktop.py
+
+workflows:
+  ios-app-store:
+    name: iPhone e iPad (App Store, TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    working_directory: app
+    environment: *ambiente
+    scripts:
+      - *xcode26
+      - *numero
+      - *dipendenze
+      - name: Modello Whisper integrato (57 MiB, non nel repository)
+        script: python3 tool/prepara_modello_whisper.py
+      - name: Progetto Xcode con versione e opzioni dell'App Store
+        script: |
+          #!/usr/bin/env bash
+          flutter build ios --release --config-only --no-codesign \
+            "--build-name=$APP_VERSION" "--build-number=$APP_BUILD" \
+            "--dart-define=APP_VERSION=$APP_VERSION" --dart-define=STORE=appstore --dart-define=DONATIONS=none \
+            "--dart-define=APPSTORE_ID=$APPSTORE_ID" "--dart-define=MS_CLIENT_ID=${MS_CLIENT_ID:-}" \
+            "--dart-define=GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID" \
+            "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" \
+            "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      # Widget e Live Activity (estensione WidgetUniNotes, facoltativa): se un passo non riesce,
+      # archivio senza estensioni come le build precedenti. Archivio senza firma: la firma la fa
+      # -exportArchive con i certificati gestiti nel cloud di Apple.
+      - name: Archivio dell'app (xcodebuild archive, con i widget se possibile)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          copia="$RUNNER_TEMP/estensioni"
+          rm -rf "$copia" && mkdir -p "$copia"
+          cp ios/Runner.xcodeproj/project.pbxproj "$copia/project.pbxproj"
+          gemma="$copia/xcodeproj-1.28.1.gem"
+          if (cd "$copia" && gem fetch xcodeproj -v 1.28.1 --clear-sources --source https://rubygems.org/) \
+            && echo "6f12670f00739d9817ca27ac89d6ef01cc86050e22a0bc08a3131487e5b5cddc  $gemma" | shasum -a 256 -c - \
+            && gem install "$gemma" --user-install --no-document \
+            && ruby tool/aggiungi_estensioni_ios.rb; then
+            estensioni=si
+          else
+            cp "$copia/project.pbxproj" ios/Runner.xcodeproj/project.pbxproj
+            echo "AVVISO: estensione WidgetUniNotes non aggiunta: build senza widget né Live Activity."
+            estensioni=no
+          fi
+          archivio="$RUNNER_TEMP/asc/Runner.xcarchive"
+          archivia() {
+            rm -rf "$archivio"
+            xcodebuild archive -quiet \
+              -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
+              -destination 'generic/platform=iOS' -archivePath "$archivio" \
+              "DEVELOPMENT_TEAM=$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic CODE_SIGNING_ALLOWED=NO
+          }
+          if [ "$estensioni" != "si" ]; then
+            archivia
+          elif ! archivia; then
+            echo "AVVISO: archivio con i widget non riuscito: rifatto senza widget né Live Activity."
+            cp "$copia/project.pbxproj" ios/Runner.xcodeproj/project.pbxproj
+            estensioni=no
+            archivia
+          fi
+          plist="$archivio/Products/Applications/Runner.app/Info.plist"
+          for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion MinimumOSVersion UIDeviceFamily ITSAppUsesNonExemptEncryption; do
+            echo "$k = $(/usr/libexec/PlistBuddy -c "Print :$k" "$plist" 2> /dev/null | tr '\n' ' ' || echo '(assente)')"
+          done
+          if [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" != "$APP_BUILD" ] \
+            || [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" != "$APP_VERSION" ]; then
+            echo "versione o numero di build dell'archivio diversi da $APP_VERSION ($APP_BUILD)"
+            exit 1
+          fi
+          [ -f "$archivio/Products/Applications/Runner.app/PrivacyInfo.xcprivacy" ] \
+            || { echo "PrivacyInfo.xcprivacy non incluso nell'app"; exit 1; }
+          bash tool/app_store_connect.sh collegamenti "$archivio/Products/Applications/Runner.app/Runner" || true
+          if [ "$estensioni" = "si" ] \
+            && ! bash tool/app_store_connect.sh firma-locale "$archivio" "$APP_VERSION" "$APP_BUILD"; then
+            echo "AVVISO: estensione non pronta per la firma nel cloud: archivio senza widget né Live Activity."
+            bash tool/app_store_connect.sh senza-estensioni "$archivio"
+            estensioni=no
+          fi
+          echo "Estensioni nell'archivio (widget e Live Activity): $estensioni"
+      - name: Firma nel cloud di Apple (UniNotes.ipa per l'App Store)
+        script: bash tool/app_store_connect.sh esporta "$RUNNER_TEMP/asc/Runner.xcarchive" "$RUNNER_TEMP/asc/ios" app-store-connect
+      - name: Caricamento su App Store Connect (TestFlight)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          ipa=$(ls "$RUNNER_TEMP"/asc/ios/*.ipa | head -n 1)
+          bash tool/app_store_connect.sh carica "$ipa" ios io.github.simomagnus.universitynotes "$APP_VERSION" "$APP_BUILD"
+    artifacts:
+      - /tmp/uninotes/asc/ios/*.ipa
+      - /tmp/uninotes/asc/ios/*.plist
+
+  macos-app-store:
+    name: macOS (Mac App Store, TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    working_directory: app
+    environment: *ambiente
+    cache:
+      cache_paths:
+        - $CM_BUILD_DIR/app/build/nemotron
+        - $CM_BUILD_DIR/app/build/whisper
+    scripts:
+      - *xcode26
+      - *numero
+      - *dipendenze
+      - *modelli_desktop
+      - name: Progetto Xcode con versione e opzioni dell'App Store
+        script: |
+          #!/usr/bin/env bash
+          flutter build macos --release --config-only \
+            "--build-name=$APP_VERSION" "--build-number=$APP_BUILD.1" \
+            "--dart-define=APP_VERSION=$APP_VERSION" --dart-define=STORE=appstore --dart-define=DONATIONS=none \
+            "--dart-define=APPSTORE_ID=$APPSTORE_ID" "--dart-define=MS_CLIENT_ID=${MS_CLIENT_ID:-}" \
+            "--dart-define=GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" \
+            "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" \
+            "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      # Firma locale «-»: gli entitlement della sandbox restano nell'archivio senza certificati;
+      # -exportArchive firma di nuovo tutto con i certificati del cloud. I modelli entrano in
+      # Contents/Resources prima della nuova firma locale.
+      - name: Archivio dell'app (xcodebuild archive)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          archivio="$RUNNER_TEMP/asc/UniNotes.xcarchive"
+          xcodebuild archive -quiet \
+            -workspace macos/Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination 'generic/platform=macOS' -archivePath "$archivio" \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER=
+          app="$archivio/Products/Applications/UniNotes.app"
+          python3 tool/prepara_modello_nemotron.py --installa "$app/Contents/Resources/nemotron"
+          python3 tool/prepara_modello_whisper_desktop.py --installa "$app/Contents/Resources/whisper"
+          codesign --force --sign - --entitlements macos/Runner/Release.entitlements "$app"
+          plist="$app/Contents/Info.plist"
+          for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion LSMinimumSystemVersion LSApplicationCategoryType ITSAppUsesNonExemptEncryption; do
+            echo "$k = $(/usr/libexec/PlistBuddy -c "Print :$k" "$plist" 2> /dev/null || echo '(assente)')"
+          done
+          codesign -d --entitlements - "$app"
+          if [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" != "$APP_BUILD.1" ] \
+            || [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" != "$APP_VERSION" ]; then
+            echo "versione o numero di build dell'archivio diversi da $APP_VERSION ($APP_BUILD.1)"
+            exit 1
+          fi
+          [ -f "$app/Contents/Resources/PrivacyInfo.xcprivacy" ] \
+            || { echo "PrivacyInfo.xcprivacy non incluso nell'app"; exit 1; }
+      - name: Firma nel cloud di Apple (UniNotes.pkg per il Mac App Store)
+        script: bash tool/app_store_connect.sh esporta "$RUNNER_TEMP/asc/UniNotes.xcarchive" "$RUNNER_TEMP/asc/macos" app-store-connect
+      - name: Caricamento su App Store Connect (TestFlight per Mac)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          pkg=$(ls "$RUNNER_TEMP"/asc/macos/*.pkg | head -n 1)
+          bash tool/app_store_connect.sh carica "$pkg" macos io.github.simomagnus.universitynotes "$APP_VERSION" "$APP_BUILD.1"
+    artifacts:
+      - /tmp/uninotes/asc/macos/*.pkg
+
+  macos-dmg:
+    name: macOS (DMG per il sito, Developer ID)
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    working_directory: app
+    environment: *ambiente
+    cache:
+      cache_paths:
+        - $CM_BUILD_DIR/app/build/nemotron
+        - $CM_BUILD_DIR/app/build/whisper
+    scripts:
+      - *numero
+      - *dipendenze
+      - *modelli_desktop
+      - name: Build di UniNotes.app
+        script: |
+          #!/usr/bin/env bash
+          flutter build macos --release "--build-name=$APP_VERSION" "--build-number=$APP_BUILD" \
+            "--dart-define=APP_VERSION=$APP_VERSION" --dart-define=DONATIONS=link \
+            --dart-define=CODE_URL=https://github.com/SimoMagnus/UniNotes \
+            "--dart-define=MS_CLIENT_ID=${MS_CLIENT_ID:-}" \
+            "--dart-define=GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" \
+            "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" \
+            "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
+      - name: Modelli dentro UniNotes.app e firma (Developer ID se c'è il certificato)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          app=build/macos/Build/Products/Release/UniNotes.app
+          python3 tool/prepara_modello_nemotron.py --installa "$app/Contents/Resources/nemotron"
+          python3 tool/prepara_modello_whisper_desktop.py --installa "$app/Contents/Resources/whisper"
+          if [ -n "${MACOS_CERTIFICATE_P12_BASE64:-}" ]; then
+            KEYCHAIN="$RUNNER_TEMP/firma.keychain-db"
+            printf '%s' "$MACOS_CERTIFICATE_P12_BASE64" | base64 --decode > "$RUNNER_TEMP/cert.p12"
+            security create-keychain -p temporanea "$KEYCHAIN"
+            security set-keychain-settings -lut 3600 "$KEYCHAIN"
+            security unlock-keychain -p temporanea "$KEYCHAIN"
+            security import "$RUNNER_TEMP/cert.p12" -P "$MACOS_CERTIFICATE_PASSWORD" -A -t cert -f pkcs12 -k "$KEYCHAIN"
+            rm -f "$RUNNER_TEMP/cert.p12"
+            security set-key-partition-list -S apple-tool:,apple: -k temporanea "$KEYCHAIN" > /dev/null
+            security list-keychains -d user -s "$KEYCHAIN" $(security list-keychains -d user | tr -d '"')
+            codesign --force --deep --options runtime --timestamp \
+              --entitlements macos/Runner/Release.entitlements --sign "$MACOS_SIGN_IDENTITY" "$app"
+          else
+            echo "AVVISO: certificato Developer ID assente: firma locale, DMG non notarizzato."
+            codesign --force --sign - --entitlements macos/Runner/Release.entitlements "$app"
+          fi
+          bash tool/controlla_build_macos.sh app "$app"
+      - name: uninotes-macos.zip e UniNotes.dmg
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          mkdir -p "$CM_BUILD_DIR/uscita"
+          (cd build/macos/Build/Products/Release && ditto -c -k --keepParent UniNotes.app "$CM_BUILD_DIR/uscita/uninotes-macos.zip")
+          STAGE="$RUNNER_TEMP/dmg"
+          rm -rf "$STAGE" && mkdir -p "$STAGE"
+          ditto build/macos/Build/Products/Release/UniNotes.app "$STAGE/UniNotes.app"
+          ln -s /Applications "$STAGE/Applicazioni"
+          dmg="$CM_BUILD_DIR/uscita/UniNotes.dmg"
+          if cp "$STAGE/UniNotes.app/Contents/Resources/AppIcon.icns" "$STAGE/.VolumeIcon.icns" \
+            && hdiutil create -volname "UniNotes" -srcfolder "$STAGE" -ov -format UDRW "$RUNNER_TEMP/rw.dmg" \
+            && MNT=$(hdiutil attach -readwrite -noverify -noautoopen "$RUNNER_TEMP/rw.dmg" | awk -F'\t' '/\/Volumes\//{print $NF}') \
+            && [ -n "$MNT" ]; then
+            xcrun SetFile -a C "$MNT" || SetFile -a C "$MNT" || echo "icona del disco non impostata"
+            hdiutil detach "$MNT"
+            hdiutil convert "$RUNNER_TEMP/rw.dmg" -format UDZO -o "$dmg" -ov
+          else
+            rm -f "$STAGE/.VolumeIcon.icns"
+            hdiutil create -volname "UniNotes" -srcfolder "$STAGE" -ov -format UDZO "$dmg"
+          fi
+      - name: Firma e notarizzazione di UniNotes.dmg (solo con il certificato)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          dmg="$CM_BUILD_DIR/uscita/UniNotes.dmg"
+          if [ -z "${MACOS_CERTIFICATE_P12_BASE64:-}" ]; then
+            echo "Certificato assente: DMG non firmato né notarizzato."
+          elif [ -n "${APPLE_ID:-}" ] && [ -n "${APPLE_NOTARY_PASSWORD:-}" ]; then
+            codesign --force --timestamp --sign "$MACOS_SIGN_IDENTITY" "$dmg"
+            xcrun notarytool submit "$dmg" --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" \
+              --password "$APPLE_NOTARY_PASSWORD" --wait
+            xcrun stapler staple "$dmg"
+          else
+            codesign --force --timestamp --sign "$MACOS_SIGN_IDENTITY" "$dmg"
+            bash tool/app_store_connect.sh notarizza "$dmg"
+          fi
+          bash tool/controlla_build_macos.sh zip "$CM_BUILD_DIR/uscita/uninotes-macos.zip"
+          bash tool/controlla_build_macos.sh dmg "$dmg"
+    artifacts:
+      - $CM_BUILD_DIR/uscita/UniNotes.dmg
+      - $CM_BUILD_DIR/uscita/uninotes-macos.zip
