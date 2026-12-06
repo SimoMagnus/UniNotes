@@ -179,62 +179,67 @@ class _ExamsScreenState extends State<ExamsScreen>
                   SizedBox(width: paneWidth),
                 ],
               );
-              return Stack(
-                children: [
-                  Positioned.fill(
-                    // le liste che scorrono fra «Da sostenere» e
-                    // «Sostenuti» non passano sotto il pannello: il suo
-                    // rettangolo è tagliato via dal disegno delle schede
-                    child: ClipPath(
-                      clipper: _PaneHole(_shift, paneWidth),
-                      // rettangoli dritti: niente antialias su tutta la
-                      // superficie delle schede
-                      clipBehavior: Clip.hardEdge,
-                      child: NotificationListener<ScrollNotification>(
-                        onNotification: _shift.onScroll,
-                        child: TabBarView(
-                          controller: _tabs,
+              // il pannello che scorre via è solo traslato (Transform): lo
+              // Stack non lo vede uscire e senza questo taglio il pannello
+              // si disegnava sopra la barra delle sezioni a sinistra
+              return ClipRect(
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      // le liste che scorrono fra «Da sostenere» e
+                      // «Sostenuti» non passano sotto il pannello: il suo
+                      // rettangolo è tagliato via dal disegno delle schede
+                      child: ClipPath(
+                        clipper: _PaneHole(_shift, paneWidth),
+                        // rettangoli dritti: niente antialias su tutta la
+                        // superficie delle schede
+                        clipBehavior: Clip.hardEdge,
+                        child: NotificationListener<ScrollNotification>(
+                          onNotification: _shift.onScroll,
+                          child: TabBarView(
+                            controller: _tabs,
+                            children: [
+                              leaveRoom(pending),
+                              leaveRoom(taken),
+                              averages,
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                    Positioned(
+                      top: 0,
+                      bottom: 0,
+                      right: 0,
+                      width: paneWidth,
+                      child: _DetailPane(
+                        shift: _shift,
+                        pageWidth: box.maxWidth,
+                        child: Row(
                           children: [
-                            leaveRoom(pending),
-                            leaveRoom(taken),
-                            averages,
+                            const VerticalDivider(width: 1),
+                            Expanded(
+                              child: _selectedId == null
+                                  ? EmptyState(
+                                      icon: Icons.touch_app_outlined,
+                                      message: tr(
+                                        'Seleziona un esame o una prova per vederne il dettaglio.',
+                                        'Select an exam or a test to see its details.',
+                                      ),
+                                    )
+                                  : ExamDetailView(
+                                      key: ValueKey(_selectedId),
+                                      examId: _selectedId!,
+                                      onDeleted: () =>
+                                          setState(() => _selectedId = null),
+                                    ),
+                            ),
                           ],
                         ),
                       ),
                     ),
-                  ),
-                  Positioned(
-                    top: 0,
-                    bottom: 0,
-                    right: 0,
-                    width: paneWidth,
-                    child: _DetailPane(
-                      shift: _shift,
-                      pageWidth: box.maxWidth,
-                      child: Row(
-                        children: [
-                          const VerticalDivider(width: 1),
-                          Expanded(
-                            child: _selectedId == null
-                                ? EmptyState(
-                                    icon: Icons.touch_app_outlined,
-                                    message: tr(
-                                      'Seleziona un esame o una prova per vederne il dettaglio.',
-                                      'Select an exam or a test to see its details.',
-                                    ),
-                                  )
-                                : ExamDetailView(
-                                    key: ValueKey(_selectedId),
-                                    examId: _selectedId!,
-                                    onDeleted: () =>
-                                        setState(() => _selectedId = null),
-                                  ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
+                  ],
+                ),
               );
             },
           );

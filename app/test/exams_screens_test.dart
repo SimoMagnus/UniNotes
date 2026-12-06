@@ -531,6 +531,17 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 150));
     expect(tester.getTopLeft(hint).dx, lessThan(start - 200));
+    // il pannello traslato non si disegna fuori dall'area delle schede
+    // (06/12/2026: il suo testo finiva sopra la barra delle sezioni)
+    final clip = find.ancestor(
+      of: hint,
+      matching: find.ancestor(
+        of: find.byType(TabBarView),
+        matching: find.byType(ClipRect),
+      ),
+    );
+    expect(clip, findsWidgets);
+    expect(tester.getRect(clip.first), tester.getRect(find.byType(TabBarView)));
     // passaggio interrotto da un altro tocco («Sostenuti», scheda vicina):
     // il pannello resta attaccato alla pagina di «Sostenuti» mentre scorre
     await tester.tap(find.widgetWithText(Tab, 'Sostenuti'));

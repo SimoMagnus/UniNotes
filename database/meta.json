@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "anno_accademico": "2026/27",
- "versione": "2026.12.05.2",
- "generato_il": "2026-12-05T19:36:30Z",
+ "versione": "2026.12.06",
+ "generato_il": "2026-12-06T13:33:22Z",
  "atenei": {
   "hunimed": {
    "corsi": 15,
@@ -327,12 +327,12 @@
   "polito": {
    "corsi": 57,
    "insegnamenti": 5490,
-   "libri": 15622,
+   "libri": 15605,
    "esami": 12813,
    "file": "corsi/polito.json",
-   "sha256": "68367dba92b0a20d7334154086e638aafc427ceb36f9b4394cf0462fb5e75103",
+   "sha256": "eadac41b473eac4e7e2e72688cfb927ca687835807b26ac9ef344ca29fecae33",
    "per_corso": "per_corso/polito/indice.json",
-   "sha256_per_corso": "28f705984c33ee6bde094621afc690bf99c6ddca20a68c1464c72e99643f613b"
+   "sha256_per_corso": "12741c8f95d68bb90f22b242f93d32c1a3b2b27aaa48b2f0036e1f19e79f0320"
   },
   "unimol": {
    "corsi": 44,
