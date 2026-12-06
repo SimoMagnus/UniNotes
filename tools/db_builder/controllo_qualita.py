@@ -10,7 +10,9 @@ Controlli:
   periodo non normalizzato, SSD non valido, doppioni nello stesso anno (stesso nome con CFU
   diversi a parte, `omonimo_cfu_diversi`: i nomi non hanno più «(N CFU)»), testo con
   caratteri rovinati (mojibake), docenti non validi, obbligatorietà mancante;
-- libri: ISBN non valido, anno impossibile, titolo mancante o sospetto, doppioni;
+- libri: ISBN non valido, anno impossibile, titolo mancante o sospetto, doppioni, apostrofo o
+  virgolette isolati all'inizio di titolo/citazione/autori/editore (`libro_segno_iniziale`,
+  stessa regola di pulizia.segno_iniziale, che li toglie nella build);
 - appelli: data non valida, appelli vecchi (prima dell'anno accademico precedente),
   date troppo lontane, ora impossibile, doppioni, iscrizioni chiuse dopo l'appello;
 - coerenza: meta.json, indice_corsi.json e file per corso rispetto a corsi/<ateneo>.json,
@@ -30,6 +32,8 @@ import re
 import sys
 from collections import Counter, defaultdict
 
+from pulizia import CAMPI_SEGNO, segno_iniziale
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DB = ROOT / "database"
 OGGI = dt.date.today()
@@ -42,7 +46,7 @@ GRAVITA = {
     "ssd_non_valido": "info", "doppione_anno": "avviso", "omonimo_cfu_diversi": "info", "mojibake": "errore",
     "docente_non_valido": "avviso", "obbligatorio_mancante": "info",
     "isbn_non_valido": "errore", "libro_anno_impossibile": "errore", "libro_titolo": "avviso",
-    "libro_doppione": "info", "appello_data_non_valida": "errore", "appello_vecchio": "info",
+    "libro_doppione": "info", "libro_segno_iniziale": "errore", "appello_data_non_valida": "errore", "appello_vecchio": "info",
     "appello_lontano": "avviso", "appello_ora": "avviso", "appello_doppione": "info",
     "iscrizioni_dopo_appello": "avviso",
     "meta_incoerente": "errore", "indice_incoerente": "errore", "per_corso_incoerente": "errore",
@@ -149,6 +153,9 @@ def controlla_ateneo(uid: str, doc: dict, r: Risultati) -> None:
                     r.add("libro_titolo", uid, f"{iid}: libro senza titolo né citazione")
                 elif t and (len(t) < 3 or t.lower() == (lb.get("autori") or "").strip().lower()):
                     r.add("libro_titolo", uid, f"{iid}: «{t}»")
+                for k in CAMPI_SEGNO:
+                    if segno_iniziale(lb.get(k)):  # «' P. Atkins, …», «” Wiley»: punto elenco o virgoletta rimasta
+                        r.add("libro_segno_iniziale", uid, f"{iid} ({k}): «{lb[k][:60]}»")
                 if MOJIBAKE.search(t + (lb.get("autori") or "") + (lb.get("citazione") or "")):
                     r.add("mojibake", uid, f"{iid} (libro): «{(t or lb.get('citazione') or '')[:60]}»")
                 k = (t.lower(), (lb.get("autori") or "").lower(), lb.get("citazione"))

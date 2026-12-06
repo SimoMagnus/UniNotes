@@ -377,7 +377,16 @@ void main() {
           r'/^com\.googleusercontent\.apps\.[A-Za-z0-9-]+:\/picker$/.test(ret)',
         ),
       );
-      expect(picker, contains('<meta name="referrer" content="no-referrer">'));
+      // solo l'origine del sito, mai percorso né frammento (con il token): la
+      // chiave API del Picker è limitata ai siti del progetto e Google la
+      // verifica dal referrer; con «no-referrer» il selettore rifiutava la
+      // chiave (05/12/2026)
+      expect(
+        picker,
+        contains('<meta name="referrer" content="strict-origin">'),
+      );
+      expect(picker, isNot(contains('content="no-referrer"')));
+      expect(picker, isNot(contains('unsafe-url')));
       expect(picker, isNot(contains('goatcounter')));
     });
 

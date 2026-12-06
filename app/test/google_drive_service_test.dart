@@ -11,8 +11,6 @@ import 'package:university_notes/features/cloud/google_drive_client.dart';
 import 'package:university_notes/features/cloud/google_drive_service.dart';
 import 'package:university_notes/features/cloud/google_oauth.dart'
     show GoogleOAuth;
-import 'package:university_notes/features/cloud/graph_client.dart'
-    show GraphException;
 import 'package:university_notes/features/cloud/onedrive_service.dart'
     show OneDriveService;
 import 'package:university_notes/features/notes/notes_store.dart';
@@ -174,15 +172,14 @@ void main() {
     expect(gd.tokens, isNull);
   });
 
-  test('Scollega revoca il token presso Google; senza rete si scollega '
-      'comunque', () async {
+  // 05/12/2026: la revoca presso Google toglieva l'accesso dell'app a tutto
+  // l'account e scollegava anche gli altri dispositivi. «Scollega» toglie
+  // solo l'accesso salvato qui, senza chiamare Google (anche senza rete).
+  test('Scollega toglie solo l\'accesso di questo dispositivo: nessuna '
+      'revoca presso Google', () async {
     final revokes = <String>[];
-    var offline = false;
     final gd = withTransport((m, u, {headers = const {}, body}) async {
       if (u == GoogleOAuth.revokeEndpoint) {
-        if (offline) {
-          throw GraphException(0, 'Google non raggiungibile (offline).');
-        }
         revokes.add('$m ${utf8.decode(body!)}');
         return GraphResponse(200, Uint8List(0));
       }
@@ -190,12 +187,7 @@ void main() {
     });
     await gd.signIn();
     expect(await gd.signOut(), isTrue);
-    expect(revokes, ['POST token=r']);
-    expect(await gd.connected(), isFalse);
-
-    await gd.signIn();
-    offline = true;
-    expect(await gd.signOut(), isFalse);
+    expect(revokes, isEmpty);
     expect(await gd.connected(), isFalse);
     expect(await gd.account(), isNull);
   });

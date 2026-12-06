@@ -126,9 +126,12 @@ sincronizzazione dei dati e dei file con il cloud.
   scegliere la cartella di sincronizzazione in qualsiasi punto di OneDrive
   (dichiarato in `PRIVACY.md`); `Calendars.ReadWrite` solo quando si attiva il
   calendario di Outlook, con un token separato.
-- **Revoca**: Google revoca il refresh token (nel corpo della richiesta, non
-  nell'indirizzo); Microsoft non ha una revoca per singola app dei client
-  pubblici, il token si cancella dal dispositivo. Tenant e id applicazione
+- **Revoca**: «Scollega» cancella il token dal dispositivo, sia per Google
+  sia per Microsoft. Google non revoca più presso il servizio (dal
+  05/12/2026): la revoca valeva per tutto l'account e scollegava anche gli
+  altri dispositivi; la conferma indica la pagina dell'account per togliere
+  l'accesso dappertutto. Microsoft non ha una revoca per singola app dei
+  client pubblici. Tenant e id applicazione
   arrivati da un backup non si usano (impostazioni protette); il tenant si
   normalizza, quindi l'accesso va sempre a `login.microsoftonline.com`.
 - **HTTPS e certificati**: nessun `badCertificateCallback` né

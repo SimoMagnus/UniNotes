@@ -397,6 +397,7 @@ void main() {
     List<Map<String, Object>>? handlers;
     String launchReply = 'ok';
     String chooserReply = 'ok';
+    Map<String, Object>? iconsReply;
     int viewers = 0;
 
     Future<void> settle(WidgetTester t, [int n = 8]) async {
@@ -415,6 +416,8 @@ void main() {
       handlers = [_word, _acrobat, _vlc];
       launchReply = 'ok';
       chooserReply = 'ok';
+      iconsReply = null;
+      resetOpenChoiceIcons();
       tmp = Directory.systemTemp.createTempSync('um_choice_ui_');
       pdf = File(p.join(tmp.path, 'Dispensa.pdf'))..writeAsStringSync('x');
       final m =
@@ -433,6 +436,8 @@ void main() {
             return launchReply;
           case 'openWith':
             return chooserReply;
+          case 'handlerIcons':
+            return iconsReply;
         }
         return null;
       });
@@ -555,6 +560,39 @@ void main() {
       await t.tap(find.byKey(const Key('open-more-apps')));
       await t.pump();
       expect(app(_vlc), findsOneWidget);
+      expect(t.takeException(), isNull);
+    });
+
+    testWidgets('icone vere dei programmi dopo l\'apertura, chieste una volta '
+        'per tipo; generiche dove mancano', (t) async {
+      iconsReply = {'w1:word': _png1x1};
+      await pump(t);
+      await tap(t, pdf);
+      // le icone si chiedono a scheda aperta (fine dell'animazione)
+      await settle(t);
+      expect(card(), findsOneWidget);
+      expect(
+        find.descendant(of: app(_word), matching: find.byType(Image)),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(
+          of: app(_acrobat),
+          matching: find.byIcon(Icons.apps_rounded),
+        ),
+        findsOneWidget,
+      );
+      expect(calls.where((c) => c.method == 'handlerIcons').length, 1);
+      // seconda apertura: icone dalla cache, nessuna nuova richiesta
+      await t.tap(find.text('Annulla'));
+      await settle(t);
+      await tap(t, pdf);
+      await settle(t);
+      expect(
+        find.descendant(of: app(_word), matching: find.byType(Image)),
+        findsOneWidget,
+      );
+      expect(calls.where((c) => c.method == 'handlerIcons').length, 1);
       expect(t.takeException(), isNull);
     });
 
@@ -1325,3 +1363,74 @@ void main() {
     );
   });
 }
+
+/// PNG di 1×1 pixel trasparente (icona finta di un programma).
+final _png1x1 = Uint8List.fromList(const [
+  0x89,
+  0x50,
+  0x4E,
+  0x47,
+  0x0D,
+  0x0A,
+  0x1A,
+  0x0A,
+  0x00,
+  0x00,
+  0x00,
+  0x0D,
+  0x49,
+  0x48,
+  0x44,
+  0x52,
+  0x00,
+  0x00,
+  0x00,
+  0x01,
+  0x00,
+  0x00,
+  0x00,
+  0x01,
+  0x08,
+  0x06,
+  0x00,
+  0x00,
+  0x00,
+  0x1F,
+  0x15,
+  0xC4,
+  0x89,
+  0x00,
+  0x00,
+  0x00,
+  0x0D,
+  0x49,
+  0x44,
+  0x41,
+  0x54,
+  0x78,
+  0x9C,
+  0x63,
+  0x00,
+  0x01,
+  0x00,
+  0x00,
+  0x05,
+  0x00,
+  0x01,
+  0x0D,
+  0x0A,
+  0x2D,
+  0xB4,
+  0x00,
+  0x00,
+  0x00,
+  0x00,
+  0x49,
+  0x45,
+  0x4E,
+  0x44,
+  0xAE,
+  0x42,
+  0x60,
+  0x82,
+]);

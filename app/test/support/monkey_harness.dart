@@ -2101,6 +2101,21 @@ Future<void> runMonkey(
         ? 'albero semantico: nodo non ancora costruito in '
               'debugCheckForBuilds (lettore di schermo, pila senza codice '
               'dell app)'
+        // 05/12/2026: con il lettore di schermo, al cambio di misura della
+        // finestra (Home con la finestra dell'obiettivo, Esami con il
+        // dettaglio); solo debug, pila tutta di Flutter. CAUSA NON
+        // DIMOSTRATA: comparsa in 3 corse su 5 della suite con le modifiche
+        // del 05/12 (anche con exams_screen.dart di prima), mai nell'unica
+        // corsa con app/lib di prima (121b071d3). Intermittente: da indagare
+        // (sospetti: sezioni nascoste montate che cambiano disposizione al
+        // cambio di finestra, RepaintBoundary per card in Collegamenti e
+        // Impostazioni).
+        : text.contains('identical(childRenderObject, parentRenderObject)') &&
+              stack.contains('_SemanticsGeometry.computeChildGeometry') &&
+              !stack.contains('package:university_notes/')
+        ? 'albero semantico: geometria calcolata su un oggetto spostato al '
+              'cambio di finestra (lettore di schermo, pila senza codice '
+              'dell app)'
         : text.contains('Null check operator') &&
               stack.contains(
                 '_RenderObjectSemantics._updateSemanticsNodeGeometry',

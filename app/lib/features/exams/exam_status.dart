@@ -405,41 +405,69 @@ class _GradeDialogState extends State<GradeDialog> {
     ],
   );
 
-  Widget _finalFields() => Row(
-    children: [
-      Expanded(
-        // Pulsante senza InputDecoration: niente rientro del tema (alignedDropdown).
-        child: ButtonTheme.fromButtonThemeData(
-          data: ButtonTheme.of(context).copyWith(alignedDropdown: false),
-          child: DropdownButton<int>(
-            key: const Key('grade-dropdown'),
-            style: Theme.of(context).textTheme.bodyLarge,
-            value: _code,
-            isExpanded: true,
-            items: [
-              for (final code in kOutcomeCodes)
-                DropdownMenuItem<int>(
-                  key: ValueKey('grade-$code'),
-                  value: code,
-                  child: Text(
-                    outcomeLabel(code, widget.status),
-                    overflow: TextOverflow.ellipsis,
-                  ),
+  /// Voto (menu) e lode. Con poco spazio (telefono stretto, caratteri
+  /// grandi, inglese) «Lode» e l'interruttore vanno sotto: nella stessa riga
+  /// il menu restava più stretto della sua freccia e usciva dal riquadro
+  /// (scimmia del 05/12/2026: 360 px, caratteri ×1,3).
+  Widget _finalFields() => Builder(
+    builder: (context) {
+      final grade = ButtonTheme.fromButtonThemeData(
+        // Pulsante senza InputDecoration: niente rientro del tema
+        // (alignedDropdown).
+        data: ButtonTheme.of(context).copyWith(alignedDropdown: false),
+        child: DropdownButton<int>(
+          key: const Key('grade-dropdown'),
+          style: Theme.of(context).textTheme.bodyLarge,
+          value: _code,
+          isExpanded: true,
+          items: [
+            for (final code in kOutcomeCodes)
+              DropdownMenuItem<int>(
+                key: ValueKey('grade-$code'),
+                value: code,
+                child: Text(
+                  outcomeLabel(code, widget.status),
+                  overflow: TextOverflow.ellipsis,
                 ),
-            ],
-            onChanged: (v) => setState(() {
-              _code = v ?? kOutcomeNone;
-              if (_code != 30) _laude = false;
-            }),
-          ),
+              ),
+          ],
+          onChanged: (v) => setState(() {
+            _code = v ?? kOutcomeNone;
+            if (_code != 30) _laude = false;
+          }),
         ),
-      ),
-      const SizedBox(width: 12),
-      Text(tr('Lode', 'Cum laude')),
-      Switch(
-        value: _laude,
-        onChanged: _code == 30 ? (v) => setState(() => _laude = v) : null,
-      ),
-    ],
+      );
+      final laude = [
+        Flexible(
+          child: Text(tr('Lode', 'Cum laude'), overflow: TextOverflow.ellipsis),
+        ),
+        Switch(
+          value: _laude,
+          onChanged: _code == 30 ? (v) => setState(() => _laude = v) : null,
+        ),
+      ];
+      // larghezza del riquadro stimata dallo schermo (margini della
+      // finestra e del contenuto): il contenuto di un AlertDialog si misura
+      // con IntrinsicWidth, dove un LayoutBuilder non è ammesso
+      final available = MediaQuery.sizeOf(context).width - 128;
+      final textScale = MediaQuery.textScalerOf(context).scale(1);
+      if (available < 300 * textScale.clamp(1.0, 2.0)) {
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            grade,
+            Row(mainAxisAlignment: MainAxisAlignment.end, children: laude),
+          ],
+        );
+      }
+      return Row(
+        children: [
+          Expanded(child: grade),
+          const SizedBox(width: 12),
+          ...laude,
+        ],
+      );
+    },
   );
 }

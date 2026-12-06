@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:university_notes/core/constants/enums.dart';
@@ -13,6 +14,7 @@ import 'package:university_notes/features/exams/exam_detail.dart';
 import 'package:university_notes/features/exams/exam_form.dart';
 import 'package:university_notes/features/exams/exam_ui.dart';
 import 'package:university_notes/features/exams/exams_screen.dart';
+import 'package:university_notes/features/exams/taken_exams_tab.dart';
 import 'package:university_notes/models/book.dart';
 import 'package:university_notes/models/course.dart';
 import 'package:university_notes/models/exam.dart';
@@ -503,6 +505,144 @@ void main() {
           .first,
     );
     expect(find.text('Scegli il corso'), findsOneWidget);
+    await tester.runAsync(() => s.database.close());
+  });
+
+  // Scatto su Windows (05/12/2026): andando su «Medie» il corpo passava da
+  // Row(schede, dettaglio) alle sole schede e tutto il TabBarView si
+  // ricostruiva da capo, con la larghezza che saltava alla fine
+  // dell'animazione. Ora le schede restano le stesse e il pannello scorre via.
+  testWidgets('Esami largo: verso «Medie» le schede restano e il dettaglio '
+      'scorre via', (tester) async {
+    final s = (await tester.runAsync(_seed))!;
+    await _pump(tester, s, const ExamsScreen(), size: const Size(1400, 900));
+    final view = tester.element(find.byType(TabBarView));
+    final pending = tester.state(find.byType(PageView));
+    Future<void> goTo(String tab) async {
+      await tester.tap(find.widgetWithText(Tab, tab));
+      await tester.pumpAndSettle();
+    }
+
+    // a metà del salto «Da sostenere» → «Medie» (due schede, una sola
+    // pagina di scorrimento) il pannello si è già spostato con la scheda
+    final hint = find.textContaining('Seleziona un esame');
+    final start = tester.getTopLeft(hint).dx;
+    await tester.tap(find.widgetWithText(Tab, 'Medie'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 150));
+    expect(tester.getTopLeft(hint).dx, lessThan(start - 200));
+    // passaggio interrotto da un altro tocco («Sostenuti», scheda vicina):
+    // il pannello resta attaccato alla pagina di «Sostenuti» mentre scorre
+    await tester.tap(find.widgetWithText(Tab, 'Sostenuti'));
+    await tester.pump();
+    for (var i = 0; i < 6; i++) {
+      await tester.pump(const Duration(milliseconds: 40));
+      final page = find.byType(TakenExamsTab);
+      if (page.evaluate().isEmpty) continue;
+      final pageLeft = tester.getTopLeft(page).dx;
+      expect(
+        tester.getTopLeft(hint).dx - start,
+        moreOrLessEquals(pageLeft, epsilon: 2),
+        reason: 'fotogramma $i',
+      );
+    }
+    await tester.pumpAndSettle();
+    expect(tester.getTopLeft(hint).dx, start);
+    await tester.tap(find.widgetWithText(Tab, 'Medie'));
+    await tester.pumpAndSettle();
+    expect(identical(tester.element(find.byType(TabBarView)), view), isTrue);
+    expect(identical(tester.state(find.byType(PageView)), pending), isTrue);
+    // pannello nascosto (fuori scena) e quindi non toccabile
+    expect(find.textContaining('Seleziona un esame'), findsNothing);
+    await goTo('Sostenuti');
+    expect(find.textContaining('Seleziona un esame'), findsOneWidget);
+    await goTo('Da sostenere');
+    expect(identical(tester.element(find.byType(TabBarView)), view), isTrue);
+    expect(find.textContaining('Seleziona un esame'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.runAsync(() => s.database.close());
+  });
+
+  // Scimmia del 05/12/2026: in Esami a finestra larga, finestra ridotta a
+  // 360×640 → asserzione della semantica (identical(childRenderObject,
+  // parentRenderObject)) nel passaggio fra le due disposizioni.
+  testWidgets('Esami: da largo a stretto e ritorno, in ogni scheda e a metà '
+      'passaggio, con la semantica attiva', (tester) async {
+    final semantics = tester.ensureSemantics();
+    Future<void> settle() async {
+      for (var i = 0; i < 8; i++) {
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 20)),
+        );
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    final s = (await tester.runAsync(_seed))!;
+    await _pump(tester, s, const ExamsScreen(), size: const Size(1400, 900));
+    await tester.tap(find.text('Analisi matematica I').first);
+    for (var i = 0; i < 5; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pump();
+    }
+    for (final tab in ['Medie', 'Sostenuti', 'Da sostenere', 'Medie']) {
+      await tester.tap(find.widgetWithText(Tab, tab));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 120));
+      // a metà passaggio: stretto, poi di nuovo largo
+      tester.view.physicalSize = const Size(360, 640);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 16));
+      tester.view.physicalSize = const Size(1400, 900);
+      await tester.pump();
+      await settle();
+      expect(tester.takeException(), isNull, reason: tab);
+      // a passaggio finito
+      tester.view.physicalSize = const Size(360, 640);
+      await settle();
+      expect(tester.takeException(), isNull, reason: '$tab stretto');
+      tester.view.physicalSize = const Size(1400, 900);
+      await settle();
+      expect(tester.takeException(), isNull, reason: '$tab largo');
+    }
+    semantics.dispose();
+    await tester.runAsync(() => s.database.close());
+  });
+
+  // Revisione del 05/12/2026: su «Medie» il pannello del dettaglio è
+  // nascosto ma resta montato; con Tab il fuoco non deve finirci dentro.
+  testWidgets('Esami largo: su «Medie» Tab non entra nel dettaglio nascosto', (
+    tester,
+  ) async {
+    final s = (await tester.runAsync(_seed))!;
+    await _pump(tester, s, const ExamsScreen(), size: const Size(1400, 900));
+    await tester.tap(find.text('Analisi matematica I').first);
+    for (var i = 0; i < 5; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pump();
+    }
+    expect(find.byType(ExamDetailView), findsOneWidget);
+    await tester.tap(find.widgetWithText(Tab, 'Medie'));
+    await tester.pumpAndSettle();
+    final detail = find.byType(ExamDetailView, skipOffstage: false);
+    expect(detail, findsOneWidget);
+    for (var i = 0; i < 40; i++) {
+      await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+      await tester.pump();
+      final focused = FocusManager.instance.primaryFocus?.context;
+      if (focused == null) continue;
+      var inside = false;
+      focused.visitAncestorElements((e) {
+        if (e.widget is ExamDetailView) inside = true;
+        return !inside;
+      });
+      expect(inside, isFalse, reason: 'Tab n. ${i + 1}');
+    }
+    expect(tester.takeException(), isNull);
     await tester.runAsync(() => s.database.close());
   });
 

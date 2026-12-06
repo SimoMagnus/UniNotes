@@ -230,6 +230,21 @@ def scomponi_citazione(cit: str) -> dict | None:
             "anno": int(anni.pop()) if len(anni) == 1 else None}
 
 
+_VIRGOLETTA_INIZIALE = re.compile(r"^[\"“”„'‘’`´]\s+(?=\S)")
+_CHIUDE_DOPPIA = re.compile(r"[\"“”„]")
+_CHIUDE_SINGOLA = re.compile(r"(?<![^\W\d_])['‘’`´]|['‘’`´](?![^\W\d_])")
+
+
+def _senza_virgoletta_iniziale(p: str) -> str:
+    """«" Wiley» → «Wiley»; «" Manuale" Piccin» resta (la virgoletta apre una citazione).
+    Stessa regola di pulizia.segno_iniziale."""
+    m = _VIRGOLETTA_INIZIALE.match(p)
+    if not m:
+        return p
+    chiude = _CHIUDE_DOPPIA if p[0] in "\"“”„" else _CHIUDE_SINGOLA
+    return p if chiude.search(p, m.end()) else p[m.end():]
+
+
 def _libero(line: str) -> dict:
     """Riferimento in testo libero: il titolo si separa se è tra virgolette o se la
     citazione ha una forma chiara (`scomponi_citazione`), altrimenti titolo =
@@ -239,12 +254,19 @@ def _libero(line: str) -> dict:
     autori, titolo = None, line
     q = re.search(r"[“\"«]([^”\"»]{4,200})[”\"»]", line)
     if q:
-        titolo = q.group(1).strip()
+        titolo = q.group(1).strip().rstrip(" ,;:")  # «"Principles of Unit Operation," Wiley»: senza la virgola
         before = line[:q.start()].strip(" ,:;.-–")
         if 2 <= len(before) <= 120:
             autori = before
-    parts = [p.strip(" .") for p in re.split(r",\s*|;\s*", line)]
+    # con la virgola tra le virgolette («"Titolo," Wiley») il pezzo dopo la virgola inizia con la
+    # virgoletta che chiude il titolo («" Wiley»): si toglie se è isolata (nessun'altra che chiude)
+    parts = [_senza_virgoletta_iniziale(p.strip(" .")) for p in re.split(r",\s*|;\s*", line)]
     editore = next((p for p in parts if _EDITORI_RE.search(p.lower())), None)
+    if q and editore and q.group(0) in editore:
+        # titolo e editore senza virgola in mezzo («"Statistica per le scienze sociali". McGraw Hill»):
+        # l'editore è il testo fuori dalle virgolette; un nome solo nel titolo («“Oxford Textbook …”») no
+        prima, dopo = (x.strip(" .,;:-–()") for x in editore.split(q.group(0), 1))
+        editore = next((x for x in (dopo, prima) if x and _EDITORI_RE.search(x.lower())), None)
     if editore and len(editore) > 60:
         editore = None
     sc = None if q else scomponi_citazione(line)

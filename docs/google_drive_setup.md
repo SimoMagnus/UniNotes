@@ -23,10 +23,11 @@ con la stessa dimensione si confronta con l'MD5 di Drive (`md5Checksum`): se il
 contenuto è diverso si tengono entrambe le versioni, come per un conflitto. I
 download si scrivono a pezzi in `nome.part` e sostituiscono il file solo alla
 fine. Se dopo l'accesso non riescono la lettura dell'account o la creazione
-della cartella, l'accesso non resta salvato. «Scollega» revoca anche il token
-presso Google (`https://oauth2.googleapis.com/revoke`); senza rete o con un
-errore l'app si scollega comunque sul dispositivo e indica
-<https://myaccount.google.com/permissions> per togliere l'accesso a mano.
+della cartella, l'accesso non resta salvato. «Scollega» toglie solo l'accesso
+salvato su questo dispositivo (dal 05/12/2026): la revoca presso Google
+(`oauth2.googleapis.com/revoke`) toglieva l'accesso dell'app a tutto l'account
+e scollegava anche gli altri dispositivi. La conferma indica
+<https://myaccount.google.com/permissions> per togliere l'accesso da tutti.
 
 ### Scope `drive.file`: niente verifica a pagamento
 

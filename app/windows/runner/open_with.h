@@ -8,6 +8,9 @@
 
 #include <memory>
 
+// Esito di "handlerIcons", letto in un altro thread (lParam: IconsJob*).
+constexpr UINT kOpenWithIconsMessage = WM_APP + 0x53;
+
 // «Apri con…» dell'app (canale "io.github.simomagnus.universitynotes/apri_con",
 // vedi lib/core/services/external_launcher.dart):
 // - "openWith" {path}: la finestra di Windows «Come vuoi aprire questo
@@ -19,10 +22,18 @@
 //   ({id, name, recommended}, vedi assoc_handlers.h). Non avvia niente.
 // - "openWithHandler" {path, id}: apre il file con il programma `id`, se è
 //   ancora in quell'elenco. Risponde "ok", "sconosciuto" o "errore".
+// - "handlerIcons" {path, size}: icone dei programmi di listHandlers
+//   ({id: PNG}). Si leggono in un thread a parte (estrarre e convertire le
+//   icone di 10-30 programmi richiede tempo: sul thread della finestra la
+//   bloccherebbe proprio mentre si apre la scheda); la risposta torna sul
+//   thread della finestra con kOpenWithIconsMessage.
 class OpenWithChannel {
  public:
   OpenWithChannel(flutter::BinaryMessenger* messenger, HWND window);
   ~OpenWithChannel();
+
+  // Messaggi della finestra: true se era la risposta di "handlerIcons".
+  bool HandleMessage(UINT message, WPARAM wparam, LPARAM lparam);
 
  private:
   void HandleMethodCall(

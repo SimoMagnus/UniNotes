@@ -228,6 +228,21 @@ class MainActivity : FlutterActivity() {
                         result.success(OpenWith.handlers(this, path))
                     call.method == "openWithHandler" && id != null ->
                         result.success(OpenWith.openHandler(this, path, id))
+                    call.method == "handlerIcons" -> {
+                        // disegnare le icone richiede tempo: fuori dal thread
+                        // principale, risposta di nuovo su quello
+                        val size = call.argument<Number>("size")?.toInt() ?: 48
+                        Thread {
+                            val icons = try {
+                                OpenWith.icons(this, path, size)
+                            } catch (e: Throwable) {
+                                // anche memoria esaurita: risposta vuota
+                                // (icone generiche), mai l'app chiusa
+                                emptyMap()
+                            }
+                            runOnUiThread { result.success(icons) }
+                        }.start()
+                    }
                     else -> result.notImplemented()
                 }
             }

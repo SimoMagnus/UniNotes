@@ -1,4 +1,3 @@
-import 'dart:convert';
 import 'dart:io';
 
 import 'package:path/path.dart' as p;
@@ -11,7 +10,6 @@ import 'drive_picker.dart';
 import 'google_drive_client.dart';
 import 'google_drive_sync.dart';
 import 'google_oauth.dart';
-import 'graph_client.dart' show ioTransport;
 import 'incoming_files.dart';
 import 'microsoft_oauth.dart' show OAuthRedirectMode;
 
@@ -156,20 +154,12 @@ class GoogleDriveService extends CloudDriveService {
     noticeKey,
   ];
 
-  /// Revoca del refresh token presso Google (`oauth2.googleapis.com/revoke`):
-  /// l'app sparisce anche da myaccount.google.com/permissions. Un token già
-  /// non valido (`invalid_token`) per Google non dà più accesso: vale come
-  /// revocato.
-  @override
-  Future<bool> revoke(String refreshToken) async {
-    final r = await (transport ?? ioTransport)(
-      'POST',
-      GoogleOAuth.revokeEndpoint,
-      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-      body: utf8.encode(Uri(queryParameters: {'token': refreshToken}).query),
-    );
-    return r.ok || (r.status == 400 && r.text.contains('invalid_token'));
-  }
+  // «Scollega» non revoca il token presso Google (05/12/2026): la revoca di
+  // Google toglie l'accesso dell'app a tutto l'account, quindi scollegava
+  // anche gli altri dispositivi (PC e telefono si ritrovavano «collegamento
+  // interrotto»). Come per OneDrive si toglie solo l'accesso salvato su
+  // questo dispositivo; per toglierlo dappertutto la conferma indica la
+  // pagina dell'account (kGoogleRevokeNote).
 
   String get noticeShownKey => '${noticeKey}_shown';
 

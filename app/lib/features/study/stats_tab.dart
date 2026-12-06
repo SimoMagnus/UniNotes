@@ -10,6 +10,7 @@ import '../../widgets/glass.dart';
 import 'course_catalog.dart';
 import 'minutes_bar_chart.dart';
 import 'sessions_tab.dart';
+import 'stats_empty.dart';
 import 'study_stats.dart';
 import 'study_widgets.dart';
 import '../../utils/dates.dart';
@@ -62,21 +63,8 @@ class _StatsTabState extends State<StatsTab> {
             if (widget.catalog.shows(x.courseId)) x,
         ], all.topicNames);
         if (data.sessions.isEmpty) {
-          // lo storico resta, con «Aggiungi» per una sessione a mano
-          return ListView(
-            padding: const EdgeInsets.only(top: 8, bottom: 24),
-            children: [
-              EmptyState(
-                icon: Icons.insights_outlined,
-                message: tr(
-                  'Ancora nessuna sessione di studio: le statistiche '
-                      'compariranno qui.',
-                  'No study sessions yet: your statistics will show up here.',
-                ),
-              ),
-              SessionHistory(catalog: widget.catalog),
-            ],
-          );
+          // una card sola, con «Inizia una sessione» e «Aggiungi a mano»
+          return StatsEmptyState(catalog: widget.catalog);
         }
         return _content(context, data);
       },

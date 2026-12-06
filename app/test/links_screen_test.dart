@@ -266,9 +266,8 @@ void main() {
       });
     });
 
-    testWidgets('Google Drive: revoca non riuscita, pagina dell\'account', (
-      tester,
-    ) async {
+    testWidgets('Google Drive: Scollega solo questo dispositivo, la pagina '
+        'dell\'account nella conferma', (tester) async {
       final (s, tmp) = (await tester.runAsync(
         () => connected(
           (m, u, {headers = const {}, body}) async =>
@@ -282,17 +281,17 @@ void main() {
         const Size(1000, 3000),
       );
       await scollega(tester);
-      // la pagina dell'account solo se la revoca non riesce
-      expect(find.textContaining('myaccount.google.com'), findsNothing);
-      await tester.tap(find.text('Conferma'));
-      await _settle(tester, 40);
-      expect(find.text('Google Drive scollegato'), findsOneWidget);
+      // la conferma dice che gli altri dispositivi restano collegati e dove
+      // togliere l'accesso da tutti
+      expect(find.textContaining('solo questo dispositivo'), findsOneWidget);
       expect(
         find.textContaining('https://myaccount.google.com/permissions'),
         findsOneWidget,
       );
-      await tester.tap(find.text('Chiudi'));
-      await _settle(tester, 20);
+      await tester.tap(find.text('Conferma'));
+      await _settle(tester, 40);
+      // nessuna revoca presso Google: niente avviso «non riuscita»
+      expect(find.text('Google Drive scollegato'), findsNothing);
       expect(await tester.runAsync(s.googleDrive.connected), isFalse);
       expect(tester.takeException(), isNull);
       await tester.runAsync(() async {

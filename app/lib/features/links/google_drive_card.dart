@@ -10,6 +10,16 @@ import 'cloud_drive_card.dart';
 import 'links_widgets.dart';
 import 'onedrive_card.dart' show showOneDriveFolderPicker;
 
+/// Nota della conferma di «Scollega»: si scollega solo questo dispositivo.
+String get kGoogleRevokeNote => tr(
+  'Si scollega solo questo dispositivo: gli altri restano collegati. Per '
+      "togliere l'accesso di UniNotes al tuo account Google da tutti i "
+      'dispositivi: ${GoogleOAuth.permissionsPage}',
+  'Only this device is disconnected: the others stay connected. To remove '
+      "UniNotes' access to your Google account from all devices: "
+      '${GoogleOAuth.permissionsPage}',
+);
+
 /// Google Drive: le stesse funzioni di OneDrive, con l'accesso ai soli file
 /// dell'app (`drive.file`) e «Importa da Drive» per quelli caricati a mano.
 class GoogleDriveCard extends StatelessWidget {
@@ -56,9 +66,10 @@ class GoogleDriveCard extends StatelessWidget {
       ),
       extra: (context, connected) =>
           _DriveExtras(service: gd, connected: connected),
-      // alla disconnessione l'accesso si revoca presso Google; se non
-      // riesce, la pagina dell'account dove toglierlo
-      revokeHelpUrl: GoogleOAuth.permissionsPage,
+      // «Scollega» toglie l'accesso solo da questo dispositivo (la revoca
+      // presso Google scollegava tutti): la conferma dice dove toglierlo
+      // dall'account
+      signOutNote: kGoogleRevokeNote,
       onChanged: onChanged,
     );
   }

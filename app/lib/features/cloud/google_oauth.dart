@@ -62,7 +62,9 @@ class GoogleOAuth extends LoopbackOAuth {
   final OAuthRedirectMode mode;
   final WebAuthenticator _webAuth;
 
-  /// Revoca di un token (alla disconnessione, [GoogleDriveService.revoke]).
+  /// Revoca di un token presso Google. L'app non la usa più (05/12/2026):
+  /// «Scollega» toglie l'accesso solo dal dispositivo, la revoca valeva per
+  /// tutto l'account; resta per le prove che verificano che non si chiami.
   static final revokeEndpoint = Uri.https('oauth2.googleapis.com', '/revoke');
 
   /// Pagina dell'account dove togliere l'accesso a mano.

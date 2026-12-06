@@ -1,10 +1,12 @@
 import 'dart:async';
+import 'dart:io';
+
+import 'package:connectivity_plus/connectivity_plus.dart';
 
 import 'package:flutter/material.dart';
 
 import '../../core/feedback/app_modals.dart';
 import '../../core/i18n/lang.dart';
-import '../../core/services/external_launcher.dart';
 import '../../core/services/power.dart';
 import '../../widgets/common.dart';
 import '../../widgets/section_active.dart';
@@ -82,7 +84,6 @@ class CloudDriveCard extends StatefulWidget {
     this.extra,
     this.signInHelp,
     this.signOutNote,
-    this.revokeHelpUrl,
     this.primary = false,
     this.onChanged,
   });
@@ -115,9 +116,6 @@ class CloudDriveCard extends StatefulWidget {
   /// l'accesso dall'account, perché l'app non può revocarlo).
   final String? signOutNote;
 
-  /// Pagina dell'account dove togliere l'accesso a mano, proposta solo se
-  /// la revoca alla disconnessione non riesce (Google).
-  final String? revokeHelpUrl;
   final bool primary;
   final VoidCallback? onChanged;
 
@@ -176,6 +174,37 @@ class _CloudDriveCardState extends State<CloudDriveCard>
   /// Accesso nel browser in corso (stato «collegamento in corso»).
   bool _connecting = false;
 
+  /// Nessuna rete: il sistema non ne vede **e** il servizio di accesso non
+  /// risponde. Su Windows connectivity_plus si basa sulla prova di internet
+  /// del sistema (NCSI), che dice «niente internet» anche con il browser
+  /// funzionante (proxy dell'ateneo, reti filtrate, alcune VPN): da solo
+  /// avrebbe bloccato l'accesso per sempre. Se non si sa dire (test,
+  /// piattaforma senza il plugin, tempo scaduto) si prova lo stesso.
+  Future<bool> _noNetwork() async {
+    try {
+      final r = await Connectivity().checkConnectivity().timeout(
+        const Duration(seconds: 3),
+      );
+      if (r.isEmpty || r.any((x) => x != ConnectivityResult.none)) {
+        return false;
+      }
+    } catch (_) {
+      return false;
+    }
+    final host = _sv.serviceName.toLowerCase().contains('google')
+        ? 'accounts.google.com'
+        : 'login.microsoftonline.com';
+    try {
+      final a = await InternetAddress.lookup(host)
+          .timeout(const Duration(seconds: 3));
+      return a.isEmpty;
+    } on SocketException {
+      return true; // nome non risolto: davvero senza rete
+    } catch (_) {
+      return false;
+    }
+  }
+
   /// Accesso. Riuscito: messaggio di successo, card aggiornata e prima
   /// sincronizzazione. Non riuscito: se l'errore ha una scheda dedicata
   /// ([SignInHelp], ateneo che blocca l'account) la mostra, altrimenti un
@@ -183,6 +212,12 @@ class _CloudDriveCardState extends State<CloudDriveCard>
   Future<void> _signIn(Future<void> Function() attempt) async {
     setState(() => _connecting = true);
     try {
+      // senza nessuna rete il browser aprirebbe solo la sua pagina d'errore
+      // (e chiudendola l'app direbbe «accesso annullato»): si dice subito
+      // che manca la connessione, con «Riprova»
+      if (await _noNetwork()) {
+        throw const SocketException('nessuna rete');
+      }
       await attempt();
     } catch (e) {
       if (mounted) setState(() => _connecting = false);
@@ -302,46 +337,6 @@ class _CloudDriveCardState extends State<CloudDriveCard>
         ),
       );
     }
-  }
-
-  /// Scollegato sul dispositivo, ma la revoca presso il servizio non è
-  /// riuscita (senza rete, errore): la pagina dove togliere l'accesso.
-  Future<void> _revokeFailed(String url) async {
-    final open = await showAppDialog<bool>(
-      context: context,
-      builder: (c) => AlertDialog(
-        scrollable: true,
-        title: Text(
-          tr(
-            '${_sv.serviceName} scollegato',
-            '${_sv.serviceName} disconnected',
-          ),
-        ),
-        content: Text(
-          tr(
-            'Su questo dispositivo l\'accesso è tolto, ma non è stato possibile '
-                'revocarlo anche presso ${_sv.serviceName} (serve la connessione). '
-                'Puoi toglierlo dal tuo account: $url',
-            'On this device access has been removed, but it could not be '
-                'revoked at ${_sv.serviceName} as well (a connection is '
-                'needed). You can remove it from your account: $url',
-          ),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(c, false),
-            child: Text(tr('Chiudi', 'Close')),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(c, true),
-            child: Text(tr('Apri la pagina', 'Open the page')),
-          ),
-        ],
-      ),
-    );
-    if (open != true) return;
-    final r = await ExternalLauncher.openUrl(url);
-    if (mounted) showLaunchResult(context, r);
   }
 
   Future<void> _pickFolder(String current) async {
@@ -534,12 +529,8 @@ class _CloudDriveCardState extends State<CloudDriveCard>
                         'syncing.${note == null ? '' : '\n\n$note'}',
                   ),
                 )) {
-                  final revoked = await _sv.signOut();
+                  await _sv.signOut();
                   _reload();
-                  final url = widget.revokeHelpUrl;
-                  if (!revoked && url != null && context.mounted) {
-                    await _revokeFailed(url);
-                  }
                 }
               },
             ),

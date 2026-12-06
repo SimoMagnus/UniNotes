@@ -65,9 +65,19 @@ class SettingsScreen extends StatelessWidget {
           return Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 760),
-              child: ListView(
+              // non un ListView: butterebbe le sezioni uscite dallo schermo, e
+              // Calendario e Notifiche rileggono il loro stato a ogni nuova
+              // costruzione (scatti e salti scorrendo, come in Collegamenti).
+              // Sono poche: costruite una volta e tenute.
+              child: SingleChildScrollView(
                 padding: const EdgeInsets.symmetric(vertical: 8),
-                children: const [..._left, ..._right],
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (final c in [..._left, ..._right])
+                      RepaintBoundary(child: c),
+                  ],
+                ),
               ),
             ),
           );

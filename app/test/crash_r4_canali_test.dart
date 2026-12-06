@@ -727,12 +727,14 @@ const _contracts = <_Contract>[
       // elenco» (ExternalLauncher.listHandlers), e c'è la scelta del sistema
       'listHandlers': [_android, _macos, _windows],
       'openWithHandler': [_android, _macos, _windows],
+      // icone dei programmi per la scheda «Apri con» (iOS: nessun elenco)
+      'handlerIcons': [_android, _macos, _windows],
     },
     args: {
-      _android: ['path', 'id'],
+      _android: ['path', 'id', 'size'],
       _ios: ['path'],
-      _macos: ['path', 'id'],
-      _windows: ['path', 'id'],
+      _macos: ['path', 'id', 'size'],
+      _windows: ['path', 'id', 'size'],
     },
     receivers: ['openWithChannel'],
   ),

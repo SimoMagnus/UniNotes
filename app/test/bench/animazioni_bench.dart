@@ -41,6 +41,7 @@ import 'package:intl/intl.dart';
 import 'package:path/path.dart' as p;
 import 'package:university_notes/core/database/app_database.dart';
 import 'package:university_notes/core/feedback/app_modals.dart';
+import 'package:university_notes/core/i18n/lang.dart';
 import 'package:university_notes/core/services/app_services.dart';
 import 'package:university_notes/core/services/test_data_dir.dart';
 import 'package:university_notes/features/courses/course_detail_screen.dart';
@@ -147,6 +148,9 @@ class _Misura {
 
   void inizia(String nome) {
     scena = nome;
+    // Sullo stesso flusso degli errori del motore: si vede in che scena
+    // nascono (es. quelli dell'albero di accessibilità di Windows)
+    stderr.writeln('BENCH_SCENA $nome');
     if (!ordine.contains(nome)) ordine.add(nome);
     if (!ordine.contains('$nome · mouse')) ordine.add('$nome · mouse');
   }
@@ -602,6 +606,14 @@ Future<void> _pilota(_Misura m) async {
     await _pausa(500);
   }
   _primoPiano = await windowManager.isFocused();
+  // le scene cercano i testi italiani: senza scelta salvata la cartella di
+  // prova segue la lingua di Windows (inglese su molti PC) e la misura non
+  // trovava più le sezioni (dal 7eb40ef8a, lingua inglese; visto il
+  // 05/12/2026)
+  if (AppLang.current.value != AppLanguage.it) {
+    await AppLang.apply(AppLanguage.it);
+    await _pausa(1500);
+  }
   if (kTema.isNotEmpty) {
     s.themeMode.value = kTema == 'chiaro' ? ThemeMode.light : ThemeMode.dark;
     await _pausa(1500);
@@ -663,6 +675,7 @@ Future<void> _pilota(_Misura m) async {
     'Esami',
     'Libri',
     'Insegnamenti',
+    'Collegamenti',
     'Vantaggi',
     'Impostazioni',
   ]) {

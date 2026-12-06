@@ -24,6 +24,18 @@ struct AssocHandlerInfo {
 // file non ha estensione o Windows non ne indica. Serve COM già inizializzato.
 std::vector<AssocHandlerInfo> ListAssocHandlers(const std::wstring& path);
 
+struct AssocHandlerIcon {
+  std::wstring id;
+  std::vector<unsigned char> png;
+};
+
+// Icone (PNG di circa `size` pixel) dei programmi di ListAssocHandlers per
+// l'estensione di `path`, con lo stesso identificativo. I programmi senza
+// un'icona leggibile non ci sono (la scheda usa quella generica). Solo
+// lettura; serve COM già inizializzato.
+std::vector<AssocHandlerIcon> ListAssocHandlerIcons(const std::wstring& path,
+                                                    int size);
+
 enum class AssocOpenResult { kOk, kUnknownHandler, kError };
 
 // Apre `path` con il programma `id`, se è ancora nell'elenco di

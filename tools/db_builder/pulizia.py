@@ -12,7 +12,9 @@ scartano ciò che è certamente sbagliato (vedi verifica_db.py per i controlli).
   frammenti senza titolo ("Carocci, 2019.") e righe di prosa senza editore né anno tolti,
   ripetizioni nello stesso insegnamento tolte; le citazioni in testo libero con tutta la
   citazione nel titolo si scompongono in autori, titolo, editore e anno quando la forma è
-  chiara (`_scomponi`);
+  chiara (`_scomponi`); apostrofo o virgolette isolati all'inizio di titolo, citazione, autori
+  ed editore (punto elenco «' », virgoletta rimasta da un titolo spezzato) tolti
+  (`senza_segno_iniziale`);
 - esami: date ripetute nello stesso insegnamento tolte;
 - anno di corso oltre la durata (piani part-time del Course Catalogue): l'insegnamento si toglie se
   c'è già lo stesso insegnamento con un anno valido, altrimenti l'anno diventa null;
@@ -426,6 +428,41 @@ def docenti(lst):
 INVISIBILI = re.compile("[\u200b\u200e\u200f\u202a-\u202e\u2060\ufeff]")
 CONTROLLO = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f]")
 
+# Segno iniziale isolato: un apostrofo o delle virgolette seguiti da uno spazio all'inizio del
+# campo, senza la virgoletta che chiude (PoliTO usa \u00ab' \u00bb come punto elenco: \u00ab' P. Atkins, L. Jones,
+# Principi di Chimica, Zanichelli\u00bb; altri atenei lasciano \u00ab\u201d Wiley\u00bb nell'editore quando il titolo
+# \u00ab"Titolo," Editore\u00bb si spezza). Le citazioni vere restano: \u00ab"The origins\u2026", in Dodds K.\u00bb,
+# \u00ab\u2018 Speaking about Drawing \u2026 \u2019 di \u2026\u00bb, \u00ab" Manuale di diagnostica per immagini" (P. Torricelli)\u00bb.
+# L'apostrofo tra due lettere \u00e8 un'elisione (\u00abper l'ingegneria\u00bb), non una virgoletta che chiude.
+_SEGNO_SINGOLO = re.compile(r"^\s*['\u2018\u2019`\u00b4]\s+(?=\S)")
+_SEGNO_DOPPIO = re.compile(r"^\s*[\"\u201c\u201d\u201e]\s+(?=\S)")
+_CHIUDE_SINGOLO = re.compile(r"(?<![^\W\d_])['\u2018\u2019`\u00b4]|['\u2018\u2019`\u00b4](?![^\W\d_])")
+_CHIUDE_DOPPIO = re.compile(r"[\"\u201c\u201d\u201e]")
+CAMPI_SEGNO = ("titolo", "citazione", "autori", "editore")
+
+
+def segno_iniziale(s) -> int:
+    """Lunghezza del segno iniziale isolato di `s` (0 se non c'\u00e8 o \u00e8 l'inizio di una citazione)."""
+    if not isinstance(s, str):
+        return 0
+    for segno, chiude in ((_SEGNO_SINGOLO, _CHIUDE_SINGOLO), (_SEGNO_DOPPIO, _CHIUDE_DOPPIO)):
+        m = segno.match(s)
+        if m:
+            return 0 if chiude.search(s, m.end()) else m.end()
+    return 0
+
+
+def senza_segno_iniziale(lb: dict) -> dict:
+    """Il libro senza il segno iniziale isolato nei campi di testo (una copia, se cambia)."""
+    if not any(segno_iniziale(lb.get(k)) for k in CAMPI_SEGNO):
+        return lb
+    lb = dict(lb)
+    for k in CAMPI_SEGNO:
+        n = segno_iniziale(lb.get(k))
+        if n:
+            lb[k] = lb[k][n:]
+    return lb
+
 
 def testo_spostato(s: str) -> str:
     """Testo copiato da un PDF con il font \u00abspostato\u00bb (spazio = 0x03, \u00abQHOOD\u00bb = \u00abnella\u00bb, \u00ab\u00b6\u00bb =
@@ -659,7 +696,7 @@ def rifinisci_libri(lst: list[dict]) -> list[dict]:
 
 def libri(lst, anno_max: int):
     out, viste = [], set()
-    for lb in rifinisci_libri(lst or []):
+    for lb in rifinisci_libri([senza_segno_iniziale(x) for x in lst or []]):
         lb = dict(lb)
         for k in ("titolo", "autori", "editore", "citazione", "note", "edizione"):
             if isinstance(lb.get(k), str):
@@ -811,6 +848,9 @@ def pulisci_corsi(corsi: list[dict], oggi: dt.date | None = None) -> None:
                 i["libri"] = libri(i["libri"], anno_max)
                 if not i["libri"] and i.get("stato_libri") == "completo":
                     i["stato_libri"] = "da_aggiungere"
+            for v in i.get("varianti") or []:
+                if v.get("libri"):
+                    v["libri"] = [senza_segno_iniziale(lb) for lb in v["libri"]]
             if "esami" in i:
                 i["esami"] = esami(i["esami"])
             tenuti.append(i)

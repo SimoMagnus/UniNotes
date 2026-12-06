@@ -245,7 +245,7 @@ void main() {
     test('avanzamento, testo e obiettivo salvato', () {
       expect(goalProgress(30, 60), 0.5);
       expect(goalProgress(90, 60), 1);
-      expect(goalCaption(45, 60), 'Ancora 15 min');
+      expect(goalCaption(45, 60), isNull);
       expect(goalCaption(60, 60), 'Obiettivo raggiunto');
       expect(parseDailyGoal('90'), 90);
       expect(parseDailyGoal('3'), kDefaultDailyGoal);
@@ -555,7 +555,16 @@ void main() {
     await tester.pump();
     expect(s.focus.dnd, DndChoice.never);
     expect(await tester.runAsync(() => s.settings.get(FocusKeys.dnd)), 'mai');
-    expect(find.byKey(const Key('focus-dnd-access')), findsNothing);
+    // con tutta la suite in corso la sezione si aggiorna dopo i 50 ms
+    // (05/12/2026): si aspetta, entro un limite
+    final access = find.byKey(const Key('focus-dnd-access'));
+    for (var i = 0; i < 40 && access.evaluate().isNotEmpty; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 25)),
+      );
+      await tester.pump();
+    }
+    expect(access, findsNothing);
 
     // iOS/macOS: il comando da creare
     await pump(

@@ -44,7 +44,7 @@ Esiti delle azioni:
 | Sincronizza ora | riuscita | snackbar «*Servizio*: *esito*» (es. «2 caricati, 5 dati aggiornati dagli altri dispositivi») |
 | Sincronizza ora | senza rete | «Senza connessione: *servizio* non è raggiungibile. La sincronizzazione riparte da sola quando torna internet.» |
 | Sincronizza ora | errore | «Sincronizzazione con *servizio* non riuscita: *causa*. Riprova tra poco.» |
-| Scollega | | dialogo di conferma; Google: se la revoca non riesce, «*Servizio* scollegato» con la pagina dell'account |
+| Scollega | | dialogo di conferma con la pagina dell'account per togliere l'accesso da tutti i dispositivi; si scollega solo questo dispositivo (nessuna revoca presso il servizio, che per Google scollegava anche gli altri) |
 
 ### Ritorno nell'app dopo l'accesso
 

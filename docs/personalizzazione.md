@@ -246,6 +246,95 @@ Rifare la misura: istruzioni in testa a `test/bench/animazioni_bench.dart`
 `UNINOTES_CARTELLA_PROVA`, cartella dei dati nuova a ogni giro); risultati
 in `%TEMP%\uninotes_bench\risultati_<ora>.json` e `.csv`.
 
+### Scatti tornati (05/12/2026): cause e regole
+
+Segnalazione sullo zip per Windows: scatti passando da «Da sostenere» o
+«Sostenuti» a «Medie» in Esami, e scorrendo su e giù in Collegamenti. Non
+era il motore (Skia e `FrameKeepAlive` erano ancora attivi): erano
+**ricostruzioni e cambi di misura** introdotti nelle schermate, che il
+fotogramma per fotogramma non sempre mostra (un salto di larghezza costa
+poco al motore ma si vede).
+
+1. **Esami → Medie**: con la finestra larga il corpo era
+   `Row(schede, dettaglio)` su «Da sostenere» e «Sostenuti» e le sole
+   schede su «Medie», scelto con un `setState` alla *fine* dell'animazione.
+   Cambiando il genitore, Flutter buttava e ricreava tutto il `TabBarView`
+   (tre schede, stato e scorrimento persi) e la larghezza saltava da 3/5 a
+   tutta la finestra subito dopo lo scorrimento. Ora la struttura è sempre
+   la stessa (`exams_screen.dart`): le schede occupano tutta la larghezza,
+   «Da sostenere» e «Sostenuti» lasciano libero lo spazio del pannello, che
+   sta sopra e scorre via con un solo `Transform`, con un buco nel disegno
+   delle schede (`ClipPath`) perché le liste non gli passino sotto. Lo
+   spostamento si legge dalla **posizione vera delle pagine** (eventi di
+   scorrimento del TabBarView: posizione - 1, fra 0 e 1), non dal valore
+   di `TabController.animation`: con un tocco su una scheda a due posti
+   («Da sostenere» → «Medie») il valore va da 0 a 2 mentre il TabBarView
+   scorre di una sola pagina, e con un tocco a metà di un altro passaggio
+   pagina e valore non vanno più insieme (le prime due versioni della
+   correzione lasciavano il pannello fuori posto). In più
+   il tocco su un corso in «Medie» apre
+   il dettaglio a pagina intera (prima non mostrava niente). Prova:
+   `exams_screens_test.dart`, «Esami largo: verso «Medie» le schede
+   restano…».
+2. **Collegamenti**: le card stavano in un `ListView`, che costruisce solo
+   ciò che entra nello schermo e butta ciò che esce. Le card di OneDrive,
+   Google Drive e Whisper, a ogni nuova costruzione, rileggono il loro stato
+   in modo asincrono, mostrano la rotellina e poi cambiano altezza: scorrendo
+   la pagina saltava. Ora sono in un `SingleChildScrollView` con una
+   `Column` (costruite una volta, tenute) dentro un `RepaintBoundary`. Lo
+   stesso schema c'era in Impostazioni a una colonna (telefono, finestra
+   stretta: Calendario e Notifiche): corretto allo stesso modo.
+
+Misura dopo le correzioni (05/12/2026 22:02, stessa macchina e stessa
+misura di sopra; media / p99 / peggiore in ms, nessun fotogramma oltre
+50 ms in queste scene): schede di Esami 4,1 / 11,6 / 28,9; Esami, dettaglio
+a destra 4,1 / 7,8 / 11,6; scorri Collegamenti (scena nuova) 2,5 / 4,3 /
+8,4; scorri Impostazioni 3,8 / 5,7 / 6,4. Il salto di larghezza e la
+ricostruzione non si vedono nei tempi dei fotogrammi (costano poco al
+motore): li controllano la prova in `exams_screens_test.dart` e lo sguardo
+sulla finestra vera. La misura ora imposta l'italiano all'avvio: dalla
+lingua inglese (7eb40ef8a) la cartella di prova seguiva la lingua di
+Windows e le scene non trovavano più le sezioni.
+
+Misura sulla versione finale del pannello (06/12/2026 04:08, pannello
+guidato dalla posizione vera delle pagine): schede di Esami 4,1 / 14,2 /
+30,1 (2 fotogrammi oltre 16,7 ms su 366, come i 1–2 dei giri precedenti);
+dettaglio a destra 4,1 / 8,0 / 9,9; scorri Collegamenti 2,8 / 4,5 / 8,9;
+scorri Impostazioni 4,0 / 6,7 / 11,3; nessun fotogramma oltre 50 ms.
+
+Nella stessa misura il motore scrive su stderr circa 3.400 righe
+«Failed to update ui::AXTree … will not be in the tree» (albero di
+accessibilità di Windows), circa 200 per scena e sempre sullo stesso nodo
+dall'avvio. Ci sono uguali con `app/lib` di prima delle correzioni
+(121b071d3: 3.352 righe), quindi non vengono da queste modifiche; la causa
+è da cercare (riguarda chi usa l'Assistente vocale). La misura scrive ora
+`BENCH_SCENA <nome>` su stderr, per vedere in che scena nascono.
+
+Regole per le modifiche future:
+
+- non cambiare il **genitore** di un sottoalbero grande in base a uno stato
+  (`if (x) return a; return Row(children: [a, b])`): il sottoalbero si
+  ricrea. Tenere la stessa struttura e nascondere o spostare il resto
+  (`Offstage`, `Visibility(maintainState)`, `Transform`), oppure dare al
+  sottoalbero una `GlobalKey`;
+- niente `setState` di tutta la schermata in un listener del
+  `TabController` (ricostruisce tutte le schede alla fine di ogni
+  passaggio): ciò che segue le schede ascolta la posizione vera delle
+  pagine (eventi di scorrimento del TabBarView, `depth == 0`) con un
+  `ListenableBuilder` piccolo; `controller.animation` non coincide con la
+  pagina nei salti di più schede e nei passaggi interrotti;
+- nelle animazioni cambiare **posizione o opacità**, non la larghezza o
+  l'altezza di contenuti grandi (che si rimisurano a ogni fotogramma);
+- un elenco **corto** di card con stato proprio (caricamenti, `Future`,
+  abbonamenti) va in `SingleChildScrollView` + `Column`, non in
+  `ListView(children: …)`; un elenco **lungo** resta pigro
+  (`ListView.builder`), ma i suoi elementi non devono caricare nulla in
+  `initState` che ne cambi l'altezza (o usano `AutomaticKeepAliveClientMixin`
+  e un'altezza riservata);
+- il lavoro nativo che si può fare dopo (icone dei programmi nella scheda
+  «Apri con») si chiede **dopo** l'animazione d'apertura e si tiene in
+  cache.
+
 ## Aspetto
 
 Contrasto e grandezza del testo si scelgono già nel **primo passo

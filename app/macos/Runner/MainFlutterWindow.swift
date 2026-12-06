@@ -623,6 +623,9 @@ final class UniNotesOpenWith: NSObject {
         self?.open(path, args: args, result: result)
       case "listHandlers":
         result(UniNotesOpenWith.handlers(for: path))
+      case "handlerIcons":
+        let size = args["size"] as? Int ?? 32
+        result(UniNotesOpenWith.icons(for: path, size: size))
       case "openWithHandler":
         guard let id = args["id"] as? String else {
           result(FlutterMethodNotImplemented)
@@ -658,6 +661,38 @@ final class UniNotesOpenWith: NSObject {
       if name.hasSuffix(".app") { name = String(name.dropLast(4)) }
       return ["id": app.id, "name": name, "recommended": true]
     }
+  }
+
+  /// Icone delle app di [handlers] per la scheda: bundle identifier → PNG di
+  /// `size` pixel (le app senza icona non ci sono: icona generica).
+  private static func icons(for path: String, size: Int) -> [String: Any] {
+    let file = URL(fileURLWithPath: path)
+    let px = max(16, min(size, 256))
+    var out: [String: Any] = [:]
+    for app in applications(for: file) {
+      let image = NSWorkspace.shared.icon(forFile: app.url.path)
+      if let png = pngData(image, size: px) {
+        out[app.id] = FlutterStandardTypedData(bytes: png)
+      }
+    }
+    return out
+  }
+
+  private static func pngData(_ image: NSImage, size: Int) -> Data? {
+    guard
+      let rep = NSBitmapImageRep(
+        bitmapDataPlanes: nil, pixelsWide: size, pixelsHigh: size,
+        bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
+        colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)
+    else { return nil }
+    rep.size = NSSize(width: size, height: size)
+    NSGraphicsContext.saveGraphicsState()
+    NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
+    image.draw(
+      in: NSRect(x: 0, y: 0, width: size, height: size), from: .zero,
+      operation: .copy, fraction: 1)
+    NSGraphicsContext.restoreGraphicsState()
+    return rep.representation(using: .png, properties: [:])
   }
 
   private static func open(_ path: String, handler id: String, result: @escaping FlutterResult) {

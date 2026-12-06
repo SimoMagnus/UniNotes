@@ -407,6 +407,11 @@ FlutterWindow::MessageHandler(HWND hwnd, UINT const message,
       speech_channel_->HandleMessage(message, wparam, lparam)) {
     return 0;
   }
+  // Icone dei programmi per «Apri con» (lette in un altro thread).
+  if (open_with_channel_ &&
+      open_with_channel_->HandleMessage(message, wparam, lparam)) {
+    return 0;
+  }
   // Audio del microfono grezzo (arriva dal suo thread).
   if (raw_mic_channel_ &&
       raw_mic_channel_->HandleMessage(message, wparam, lparam)) {

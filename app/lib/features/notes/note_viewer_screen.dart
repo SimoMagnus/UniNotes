@@ -230,20 +230,51 @@ class _NoteEditorScreenState extends State<NoteEditorScreen>
   final _body = TextEditingController();
   bool _loaded = false;
 
+  /// Testi all'apertura (o all'ultimo salvataggio): per chiedere prima di
+  /// chiudere con modifiche non salvate.
+  String _savedTitle = '';
+  String _savedBody = '';
+
+  bool get _dirty =>
+      _loaded && (_title.text != _savedTitle || _body.text != _savedBody);
+
+  /// Chiusura con la X, Indietro o Esc: con testo non salvato si chiede
+  /// prima (05/12/2026: chiudendo si perdeva tutto senza avviso).
+  Future<void> _close() async {
+    // salvataggio in corso: chiude lui la pagina (la domanda resterebbe
+    // aperta sopra la pagina di prima)
+    if (_saving) return;
+    if (_dirty) {
+      final discard = await confirmDialog(
+        context,
+        tr('Uscire senza salvare?', 'Leave without saving?'),
+        tr(
+          'Le modifiche a questa nota non sono salvate e andranno perse.',
+          'The changes to this note are not saved and will be lost.',
+        ),
+      );
+      if (!discard || !mounted) return;
+    }
+    popIfCurrent(context);
+  }
+
   @override
   void initState() {
     super.initState();
     final n = widget.note;
     if (n == null) {
-      // «2026-10-05 08:30 Nota»: il titolo mostra i due punti, nel nome del
-      // file diventano «꞉» (writeText)
+      // «2026-10-05 08:30 Nota» («Note» in inglese: prima restava in
+      // italiano): il titolo mostra i due punti, nel nome del file diventano
+      // «꞉» (writeText)
       _title.text =
           '${NotesStore.displayName(NotesStore.lessonBaseName(DateTime.now()))}'
-          ' Nota';
+          ' ${tr('Nota', 'Note')}';
+      _savedTitle = _title.text;
       _loaded = true;
       enableSpellCheck();
     } else {
       _title.text = n.title;
+      _savedTitle = n.title;
       // file non in UTF-8 si legge lo stesso; file sparito: si dice e si
       // torna indietro (prima la rotella girava per sempre)
       n.file
@@ -254,6 +285,7 @@ class _NoteEditorScreenState extends State<NoteEditorScreen>
               _body.text = stripTranscriptTimes(
                 utf8.decode(b, allowMalformed: true),
               );
+              _savedBody = _body.text;
               _loaded = true;
             });
             enableSpellCheck();
@@ -344,68 +376,77 @@ class _NoteEditorScreenState extends State<NoteEditorScreen>
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          widget.note == null
-              ? tr('Nuova nota', 'New note')
-              : tr('Modifica', 'Edit'),
+    return PopScope(
+      // la chiusura passa sempre da [_close] (che chiede se c'è testo non
+      // salvato); il salvataggio chiude con popIfCurrent, che non passa da
+      // qui
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _close();
+      },
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(
+            widget.note == null
+                ? tr('Nuova nota', 'New note')
+                : tr('Modifica', 'Edit'),
+          ),
+          actions: [
+            IconButton(
+              tooltip: tr('Inserisci formula', 'Insert formula'),
+              icon: const Icon(Icons.functions),
+              onPressed: _loaded ? _formula : null,
+            ),
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: Pressable(
+                child: FilledButton(
+                  onPressed: _loaded ? _save : null,
+                  child: Text(tr('Salva', 'Save')),
+                ),
+              ),
+            ),
+          ],
         ),
-        actions: [
-          IconButton(
-            tooltip: tr('Inserisci formula', 'Insert formula'),
-            icon: const Icon(Icons.functions),
-            onPressed: _loaded ? _formula : null,
-          ),
-          Padding(
-            padding: const EdgeInsets.only(right: 8),
-            child: Pressable(
-              child: FilledButton(
-                onPressed: _loaded ? _save : null,
-                child: Text(tr('Salva', 'Save')),
-              ),
-            ),
-          ),
-        ],
-      ),
-      body: !_loaded
-          ? const Center(child: CircularProgressIndicator())
-          : Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                children: [
-                  if (widget.note == null)
-                    TextField(
-                      controller: _title,
-                      inputFormatters: TextLimits.max(TextLimits.noteTitle),
-                      decoration: InputDecoration(
-                        labelText: tr('Titolo', 'Title'),
-                      ),
-                    ),
-                  const SizedBox(height: 12),
-                  Expanded(
-                    child: TextField(
-                      controller: _body,
-                      expands: true,
-                      maxLines: null,
-                      keyboardType: TextInputType.multiline,
-                      textAlignVertical: TextAlignVertical.top,
-                      spellCheckConfiguration: spellCheck,
-                      contextMenuBuilder: spellCheckContextMenu,
-                      decoration: InputDecoration(
-                        hintText: tr(
-                          'Scrivi in Markdown: # titolo, **grassetto**, '
-                              '==evidenziato==, - elenco, formule \$x^2\$',
-                          'Write in Markdown: # title, **bold**, '
-                              '==highlighted==, - list, formulas \$x^2\$',
+        body: !_loaded
+            ? const Center(child: CircularProgressIndicator())
+            : Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  children: [
+                    if (widget.note == null)
+                      TextField(
+                        controller: _title,
+                        inputFormatters: TextLimits.max(TextLimits.noteTitle),
+                        decoration: InputDecoration(
+                          labelText: tr('Titolo', 'Title'),
                         ),
-                        border: const OutlineInputBorder(),
+                      ),
+                    const SizedBox(height: 12),
+                    Expanded(
+                      child: TextField(
+                        controller: _body,
+                        expands: true,
+                        maxLines: null,
+                        keyboardType: TextInputType.multiline,
+                        textAlignVertical: TextAlignVertical.top,
+                        spellCheckConfiguration: spellCheck,
+                        contextMenuBuilder: spellCheckContextMenu,
+                        decoration: InputDecoration(
+                          hintText: tr(
+                            'Scrivi in Markdown: # titolo, **grassetto**, '
+                                '==evidenziato==, - elenco, formule \$x^2\$',
+                            'Write in Markdown: # title, **bold**, '
+                                '==highlighted==, - list, formulas \$x^2\$',
+                          ),
+                          border: const OutlineInputBorder(),
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
-            ),
+      ),
     );
   }
 }

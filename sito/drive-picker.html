@@ -6,7 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
-<meta name="referrer" content="no-referrer">
+<!-- strict-origin, non no-referrer: la chiave API del Picker è limitata ai siti
+     del progetto e Google la verifica dal referrer; senza referrer il selettore
+     risponde «La chiave sviluppatore API non è valida» (05/12/2026). Si invia
+     solo l'origine (https://uninotes-c47.pages.dev/), mai il percorso; il
+     frammento con il token non entra mai nel referrer. -->
+<meta name="referrer" content="strict-origin">
 <title>Importa da Google Drive · UniNotes</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">

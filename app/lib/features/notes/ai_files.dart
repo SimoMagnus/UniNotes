@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:path/path.dart' as p;
 
+import '../../core/i18n/lang.dart';
 import '../../core/services/app_services.dart';
 import '../../models/course.dart';
 import '../../models/study.dart';
@@ -87,7 +88,7 @@ Future<List<File>> collectAiFiles(
     final bundle = File(
       p.join(
         (await _aiTempDir()).path,
-        'Appunti - ${NotesStore.folderName(course)}.md',
+        '${tr('Appunti', 'Notes')} - ${NotesStore.folderName(course)}.md',
       ),
     );
     await bundle.writeAsString(md.toString());

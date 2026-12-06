@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 
 import '../../core/constants/enums.dart';
 import '../../core/feedback/app_modals.dart';
@@ -26,21 +27,29 @@ class ExamsScreen extends StatefulWidget {
 
 class _ExamsScreenState extends State<ExamsScreen>
     with SingleTickerProviderStateMixin {
-  late final TabController _tabs = TabController(length: 3, vsync: this)
-    ..addListener(() {
-      if (!_tabs.indexIsChanging) setState(() {});
-    });
+  // Niente setState al cambio di scheda: prima, alla fine dell'animazione
+  // verso o da «Medie», il pannello del dettaglio spariva o tornava e il
+  // corpo passava da Row(…schede…) alle sole schede. Così tutto il TabBarView
+  // si ricostruiva da capo (stato e scorrimento persi) e la larghezza saltava
+  // da 3/5 a tutta la finestra: lo scatto visto su Windows. Ora la struttura
+  // resta la stessa e il pannello segue l'animazione delle schede
+  // ([_DetailPane]).
+  late final TabController _tabs = TabController(length: 3, vsync: this);
+  late final _PaneShift _shift = _PaneShift(_tabs.index);
   int? _selectedId;
 
   @override
   void dispose() {
+    _shift.dispose();
     _tabs.dispose();
     super.dispose();
   }
 
   void _select(Exam e) {
     if (e.id == null) return;
-    if (context.isWide) {
+    // in «Medie» il pannello a destra non c'è: il dettaglio si apre a pagina
+    // intera come sul telefono (prima il tocco non mostrava niente)
+    if (context.isWide && _tabs.index != 2) {
       setState(() => _selectedId = e.id);
     } else {
       Navigator.of(context).push(
@@ -91,7 +100,6 @@ class _ExamsScreenState extends State<ExamsScreen>
   @override
   Widget build(BuildContext context) {
     final wide = context.isWide;
-    final showDetail = wide && _tabs.index != 2;
     final scrollTabs = tabsNeedScroll(context, [
       tr('Da sostenere', 'To take'),
       tr('Sostenuti', 'Taken'),
@@ -138,47 +146,229 @@ class _ExamsScreenState extends State<ExamsScreen>
               ),
             );
           }
-          final tabs = TabBarView(
-            controller: _tabs,
-            children: [
-              PendingExamsTab(
-                data: data,
-                selectedId: wide ? _selectedId : null,
-                onSelect: _select,
-              ),
-              TakenExamsTab(
-                data: data,
-                selectedId: wide ? _selectedId : null,
-                onSelect: _select,
-              ),
-              AveragesTab(data: data, onSelect: _select),
-            ],
+          final pending = PendingExamsTab(
+            data: data,
+            selectedId: wide ? _selectedId : null,
+            onSelect: _select,
           );
-          if (!showDetail) return tabs;
-          return Row(
-            children: [
-              Expanded(flex: 3, child: tabs),
-              const VerticalDivider(width: 1),
-              Expanded(
-                flex: 2,
-                child: _selectedId == null
-                    ? EmptyState(
-                        icon: Icons.touch_app_outlined,
-                        message: tr(
-                          'Seleziona un esame o una prova per vederne il dettaglio.',
-                          'Select an exam or a test to see its details.',
+          final taken = TakenExamsTab(
+            data: data,
+            selectedId: wide ? _selectedId : null,
+            onSelect: _select,
+          );
+          final averages = AveragesTab(data: data, onSelect: _select);
+          if (!wide) {
+            // tornando larghi il TabBarView nuovo parte dalla scheda attuale
+            _shift.reset(_tabs.index);
+            return TabBarView(
+              controller: _tabs,
+              children: [pending, taken, averages],
+            );
+          }
+          // PC: «Da sostenere» e «Sostenuti» lasciano libera a destra la
+          // larghezza del pannello (2/5), che sta sopra le schede e scorre
+          // via insieme a «Sostenuti» quando entra «Medie» (a tutta
+          // larghezza). Durante il passaggio cambia solo la traslazione del
+          // pannello: nessuna ricostruzione e nessuna nuova misura.
+          return LayoutBuilder(
+            builder: (context, box) {
+              final paneWidth = (box.maxWidth - 1) * 2 / 5 + 1;
+              Widget leaveRoom(Widget tab) => Row(
+                children: [
+                  Expanded(child: tab),
+                  SizedBox(width: paneWidth),
+                ],
+              );
+              return Stack(
+                children: [
+                  Positioned.fill(
+                    // le liste che scorrono fra «Da sostenere» e
+                    // «Sostenuti» non passano sotto il pannello: il suo
+                    // rettangolo è tagliato via dal disegno delle schede
+                    child: ClipPath(
+                      clipper: _PaneHole(_shift, paneWidth),
+                      // rettangoli dritti: niente antialias su tutta la
+                      // superficie delle schede
+                      clipBehavior: Clip.hardEdge,
+                      child: NotificationListener<ScrollNotification>(
+                        onNotification: _shift.onScroll,
+                        child: TabBarView(
+                          controller: _tabs,
+                          children: [
+                            leaveRoom(pending),
+                            leaveRoom(taken),
+                            averages,
+                          ],
                         ),
-                      )
-                    : ExamDetailView(
-                        key: ValueKey(_selectedId),
-                        examId: _selectedId!,
-                        onDeleted: () => setState(() => _selectedId = null),
                       ),
-              ),
-            ],
+                    ),
+                  ),
+                  Positioned(
+                    top: 0,
+                    bottom: 0,
+                    right: 0,
+                    width: paneWidth,
+                    child: _DetailPane(
+                      shift: _shift,
+                      pageWidth: box.maxWidth,
+                      child: Row(
+                        children: [
+                          const VerticalDivider(width: 1),
+                          Expanded(
+                            child: _selectedId == null
+                                ? EmptyState(
+                                    icon: Icons.touch_app_outlined,
+                                    message: tr(
+                                      'Seleziona un esame o una prova per vederne il dettaglio.',
+                                      'Select an exam or a test to see its details.',
+                                    ),
+                                  )
+                                : ExamDetailView(
+                                    key: ValueKey(_selectedId),
+                                    examId: _selectedId!,
+                                    onDeleted: () =>
+                                        setState(() => _selectedId = null),
+                                  ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+              );
+            },
           );
         },
       ),
+    );
+  }
+}
+
+/// Quanto il pannello del dettaglio è uscito: 0 al suo posto (accanto a «Da
+/// sostenere» e «Sostenuti»), 1 fuori (su «Medie»).
+///
+/// Si legge dalla posizione vera delle pagine del TabBarView (eventi di
+/// scorrimento), non dal valore dell'animazione del TabController: con un
+/// tocco su una scheda a due posti il TabBarView mette la pagina di partenza
+/// accanto a «Medie» e scorre di una sola larghezza, e con un tocco a metà
+/// di un altro passaggio pagina e valore non vanno più insieme (05/12/2026:
+/// pannello fuori posto di centinaia di pixel). «Medie» è sempre la terza
+/// pagina e il pannello appartiene a quella subito prima: spostamento =
+/// posizione - 1, fra 0 e 1, in ogni caso (trascinamento, tocco, salto,
+/// passaggio interrotto).
+class _PaneShift extends ChangeNotifier {
+  _PaneShift(int index) : _page = index.toDouble();
+
+  double _page;
+  bool _disposed = false;
+
+  @override
+  void dispose() {
+    _disposed = true;
+    super.dispose();
+  }
+
+  double get value => (_page - 1).clamp(0.0, 1.0);
+
+  /// Disposizione stretta: senza pannello; alla prossima larga si riparte
+  /// dalla scheda [index] (nessun avviso: si sta costruendo).
+  void reset(int index) => _page = index.toDouble();
+
+  /// Scorrimento del TabBarView (solo il suo, non quello delle liste dentro).
+  bool onScroll(ScrollNotification n) {
+    final m = n.metrics;
+    if (n.depth != 0 ||
+        m.axis != Axis.horizontal ||
+        !m.hasContentDimensions ||
+        !m.hasViewportDimension ||
+        m.viewportDimension <= 0) {
+      return false;
+    }
+    final page = m.pixels / m.viewportDimension;
+    if (page == _page) return false;
+    _page = page;
+    // un salto di pagina può arrivare durante la costruzione o la
+    // disposizione (TabBarView che si allinea alla scheda): l'avviso allora
+    // va dopo il fotogramma
+    final phase = SchedulerBinding.instance.schedulerPhase;
+    if (phase == SchedulerPhase.persistentCallbacks ||
+        phase == SchedulerPhase.midFrameMicrotasks) {
+      SchedulerBinding.instance.addPostFrameCallback((_) {
+        if (!_disposed) notifyListeners();
+      });
+    } else {
+      notifyListeners();
+    }
+    return false;
+  }
+}
+
+/// Disegno delle schede con un buco dove sta il pannello (che si sposta con
+/// [_PaneShift]): le liste non gli passano sotto.
+class _PaneHole extends CustomClipper<Path> {
+  _PaneHole(this.shift, this.paneWidth) : super(reclip: shift);
+
+  final _PaneShift shift;
+  final double paneWidth;
+
+  @override
+  Path getClip(Size size) {
+    final left = size.width - paneWidth - shift.value * size.width;
+    return Path()
+      ..fillType = PathFillType.evenOdd
+      ..addRect(Offset.zero & size)
+      ..addRect(Rect.fromLTWH(left, 0, paneWidth, size.height));
+  }
+
+  @override
+  bool shouldReclip(_PaneHole old) =>
+      old.paneWidth != paneWidth || old.shift != shift;
+}
+
+/// Pannello del dettaglio su PC: fermo tra «Da sostenere» e «Sostenuti»,
+/// trascinato a sinistra insieme a «Sostenuti» quando si va su «Medie»,
+/// nascosto su «Medie» (fuori scena, senza fuoco, tocchi né animazioni, ma
+/// con lo stato tenuto). Solo una traslazione per fotogramma: il contenuto
+/// non si ricostruisce né si rimisura.
+class _DetailPane extends StatelessWidget {
+  const _DetailPane({
+    required this.shift,
+    required this.pageWidth,
+    required this.child,
+  });
+
+  final _PaneShift shift;
+  final double pageWidth;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    // il figlio è lo stesso a ogni fotogramma: si ricostruisce solo ciò che
+    // gli sta intorno
+    final content = RepaintBoundary(child: child);
+    return ListenableBuilder(
+      listenable: shift,
+      child: content,
+      builder: (context, child) {
+        final s = shift.value;
+        final gone = s >= 1;
+        return Offstage(
+          offstage: gone,
+          child: TickerMode(
+            enabled: !gone,
+            child: ExcludeFocus(
+              excluding: s > 0,
+              child: IgnorePointer(
+                ignoring: s > 0,
+                child: Transform.translate(
+                  offset: Offset(-s * pageWidth, 0),
+                  child: child,
+                ),
+              ),
+            ),
+          ),
+        );
+      },
     );
   }
 }

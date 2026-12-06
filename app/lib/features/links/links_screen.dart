@@ -78,9 +78,21 @@ class _LinksScreenState extends State<LinksScreen>
         alignment: Alignment.topCenter,
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 1100),
-          child: ListView(
+          // Non un ListView: costruisce le card solo quando entrano nello
+          // schermo e le butta quando escono, e queste card (OneDrive, Google
+          // Drive, Whisper) a ogni nuova costruzione rileggono il loro stato
+          // in modo asincrono, mostrano la rotellina e poi cambiano altezza:
+          // scorrendo su e giù la pagina scattava e saltava. Sono poche:
+          // costruite una volta sola e tenute. Ogni card ha il suo
+          // RepaintBoundary (come nel ListView): scorrendo si spostano le
+          // immagini già disegnate, e una rotellina o una barra in una card
+          // ridisegna solo quella.
+          child: SingleChildScrollView(
             padding: const EdgeInsets.only(bottom: 32),
-            children: cards,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [for (final c in cards) RepaintBoundary(child: c)],
+            ),
           ),
         ),
       ),

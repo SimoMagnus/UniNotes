@@ -120,18 +120,31 @@ class SyncReport {
   @override
   String toString() {
     final parts = [
-      if (uploaded > 0) tr('$uploaded caricati', '$uploaded uploaded'),
-      if (downloaded > 0) tr('$downloaded scaricati', '$downloaded downloaded'),
+      // singolare con 1 («1 caricato», non «1 caricati»)
+      if (uploaded > 0)
+        tr(
+          uploaded == 1 ? '1 caricato' : '$uploaded caricati',
+          '$uploaded uploaded',
+        ),
+      if (downloaded > 0)
+        tr(
+          downloaded == 1 ? '1 scaricato' : '$downloaded scaricati',
+          '$downloaded downloaded',
+        ),
       if (deletedRemote + deletedLocal > 0)
         tr(
-          '${deletedRemote + deletedLocal} eliminati',
+          deletedRemote + deletedLocal == 1
+              ? '1 eliminato'
+              : '${deletedRemote + deletedLocal} eliminati',
           '${deletedRemote + deletedLocal} deleted',
         ),
       if (conflicts > 0)
         tr(
-          '$conflicts conflitti (tenute entrambe le versioni)',
+          conflicts == 1
+              ? '1 conflitto (tenute entrambe le versioni)'
+              : '$conflicts conflitti (tenute entrambe le versioni)',
           '$conflicts ${conflicts == 1 ? 'conflict' : 'conflicts'} (both '
-              'versions kept)',
+          'versions kept)',
         ),
       if (dataChanges > 0)
         dataChanges == 1

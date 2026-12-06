@@ -183,6 +183,13 @@ def _tipo_intestazione(h: str) -> str | None:
     return None
 
 
+# Alcune guide usano «' » come punto elenco (un «•» perso nella conversione del testo). È un segno
+# isolato, non una virgoletta: senza la virgoletta che chiude (l'apostrofo tra due lettere è
+# un'elisione, «per l'ingegneria»). Stessa regola di pulizia.segno_iniziale.
+_APOSTROFO_ELENCO = re.compile(r"^['‘’`´]\s+(?=\S)")
+_CHIUDE_APOSTROFO = re.compile(r"(?<![^\W\d_])['‘’`´]|['‘’`´](?![^\W\d_])")
+
+
 def _completo(riga: str) -> bool:
     return bool(_EDIT.search(riga) or _ANNO.search(riga) or re.search(r"[“\"«][^”\"»]{3,}[”\"»]", riga))
 
@@ -197,6 +204,9 @@ def riferimenti(testo: str) -> list[dict]:
         corpo, ha_intestazione = [], False
         for riga in para:
             riga = re.sub(r"^[\W_]+(?=\w)", "", riga) if re.match(r"^[•\-–·*\u2022\u00b7]\s*", riga) else riga
+            m = _APOSTROFO_ELENCO.match(riga)
+            if m and not _CHIUDE_APOSTROFO.search(riga, m.end()):
+                riga = riga[m.end():]  # «' P. Atkins, L. Jones, Principi di Chimica»: l'apostrofo è il punto elenco
             m = re.match(r"^(.{3,70}?):\s*(.*)$", riga)
             testa, resto = (m.group(1), m.group(2)) if m else (riga, "")
             if _CUE.search(testa) and len(testa) < 75 and not re.search(r"[“\"«]", testa) and (m or not _completo(riga)):

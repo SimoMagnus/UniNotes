@@ -789,6 +789,56 @@ class ExternalLauncher {
     }
   }
 
+  /// Icone dei programmi di [listHandlers] (id → PNG di circa [size] pixel):
+  /// Windows dal programma o dal pacchetto dello Store, macOS da NSWorkspace,
+  /// Android da ResolveInfo. Mappa vuota dove non ci sono o a ogni errore: la
+  /// scheda usa l'icona generica. Solo lettura.
+  static Future<Map<String, Uint8List>> handlerIcons(
+    String path, {
+    int size = 64,
+  }) async {
+    if (unsafePathReason(path, explicitChoice: true) != null) return const {};
+    try {
+      // un programma su un percorso di rete non raggiungibile può fermare
+      // la lettura a lungo: dopo 10 s icone generiche (si riprova alla
+      // prossima apertura)
+      final r = await openWithChannel
+          .invokeMethod<Object?>('handlerIcons', {
+            'path': _pathForOtherApps(path),
+            'size': size,
+          })
+          .timeout(const Duration(seconds: 10));
+      if (r is! Map) return const {};
+      return {
+        for (final e in r.entries)
+          if (e.key is String &&
+              e.value is Uint8List &&
+              isSafeIconPng(e.value as Uint8List))
+            e.key as String: e.value as Uint8List,
+      };
+    } catch (_) {
+      return const {}; // build senza il metodo, percorso non valido…
+    }
+  }
+
+  /// Un'icona da mostrare: PNG di al massimo 512 KB e 1024×1024 pixel
+  /// dichiarati nell'intestazione. Il logo di un'app dello Store arriva così
+  /// com'è nel pacchetto: uno con misure enormi esaurirebbe la memoria alla
+  /// decodifica (revisione di sicurezza del 05/12/2026).
+  @visibleForTesting
+  static bool isSafeIconPng(Uint8List b) {
+    if (b.length < 24 || b.length > 512 * 1024) return false;
+    const sig = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A];
+    for (var i = 0; i < sig.length; i++) {
+      if (b[i] != sig[i]) return false;
+    }
+    // primo blocco IHDR: larghezza e altezza (32 bit, big endian)
+    final d = ByteData.sublistView(b);
+    final w = d.getUint32(16);
+    final h = d.getUint32(20);
+    return w > 0 && h > 0 && w <= 1024 && h <= 1024;
+  }
+
   /// Risposta del canale: le voci senza identificativo o nome si scartano.
   @visibleForTesting
   static List<AppHandler> parseHandlers(List<Object?> raw) => [

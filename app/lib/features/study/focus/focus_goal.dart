@@ -72,14 +72,11 @@ int parseDailyGoal(String? v) {
   return n == null || n < 10 || n > 600 ? kDefaultDailyGoal : n;
 }
 
-/// "Ancora 25 min", "Obiettivo raggiunto".
-String goalCaption(int minutes, int goal) {
-  if (minutes >= goal) return tr('Obiettivo raggiunto', 'Goal reached');
-  return tr(
-    'Ancora ${formatMinutes(goal - minutes)}',
-    '${formatMinutes(goal - minutes)} to go',
-  );
-}
+/// "Obiettivo raggiunto", oppure null finché non lo è: il tempo che manca
+/// («Ancora 1 h») non si mostra più nelle card (richiesta del 05/12/2026),
+/// bastano l'anello e i minuti di oggi.
+String? goalCaption(int minutes, int goal) =>
+    minutes >= goal ? tr('Obiettivo raggiunto', 'Goal reached') : null;
 
 /// "1 giorno", "5 giorni".
 String streakLabel(int days) =>
@@ -132,7 +129,7 @@ class FocusStats {
 
   /// Avanzamento verso l'obiettivo di oggi (0–1).
   double get progress => goalProgress(today, goal);
-  String get caption => goalCaption(today, goal);
+  String? get caption => goalCaption(today, goal);
   String get streakText => streakLabel(streak);
   String get bestText => streakLabel(best);
 }

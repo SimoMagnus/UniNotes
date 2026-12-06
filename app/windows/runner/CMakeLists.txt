@@ -53,6 +53,9 @@ target_link_libraries(${BINARY_NAME} PRIVATE "mfplat.lib" "mfreadwrite.lib"
 # Windows.Media.SpeechRecognition (runner/live_speech.cpp).
 # E per togliere i toast dell'AUMID vecchio (runner/notification_identity.cpp).
 target_link_libraries(${BINARY_NAME} PRIVATE "runtimeobject.lib")
+# Icone dei programmi nella scheda «Apri con» (runner/assoc_handlers.cpp):
+# WIC per il PNG, SHLoadIndirectString per i loghi delle app dello Store.
+target_link_libraries(${BINARY_NAME} PRIVATE "windowscodecs.lib" "shlwapi.lib")
 target_include_directories(${BINARY_NAME} PRIVATE "${CMAKE_SOURCE_DIR}")
 
 # Run the Flutter tool portions of the build. This must not be removed.

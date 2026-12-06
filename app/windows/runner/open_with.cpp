@@ -3,8 +3,11 @@
 #include <flutter/standard_method_codec.h>
 #include <shlobj.h>
 
+#include <atomic>
 #include <string>
+#include <thread>
 #include <variant>
+#include <vector>
 
 #include "assoc_handlers.h"
 
@@ -42,6 +45,18 @@ std::string ToUtf8(const std::wstring& text) {
   return out;
 }
 
+// Lavoro di "handlerIcons" fra il thread che legge le icone e quello della
+// finestra.
+// Una sola lettura di icone alla volta: un programma su un percorso di rete
+// non raggiungibile può fermare PrivateExtractIconsW a lungo, e ogni
+// apertura della scheda ne avrebbe avviata un'altra.
+std::atomic<bool> g_icons_busy{false};
+
+struct IconsJob {
+  std::unique_ptr<flutter::MethodResult<flutter::EncodableValue>> result;
+  std::vector<AssocHandlerIcon> icons;
+};
+
 }  // namespace
 
 OpenWithChannel::OpenWithChannel(flutter::BinaryMessenger* messenger,
@@ -63,7 +78,7 @@ void OpenWithChannel::HandleMethodCall(
     std::unique_ptr<flutter::MethodResult<flutter::EncodableValue>> result) {
   const std::string& method = call.method_name();
   if (method != "openWith" && method != "listHandlers" &&
-      method != "openWithHandler") {
+      method != "openWithHandler" && method != "handlerIcons") {
     result->NotImplemented();
     return;
   }
@@ -85,6 +100,43 @@ void OpenWithChannel::HandleMethodCall(
       }));
     }
     result->Success(flutter::EncodableValue(std::move(list)));
+    return;
+  }
+  if (method == "handlerIcons") {
+    // icone dei programmi di listHandlers (id → PNG), chieste dalla scheda
+    // dopo che si è aperta
+    int size = 32;
+    if (const auto* args = std::get_if<flutter::EncodableMap>(call.arguments())) {
+      const auto it = args->find(flutter::EncodableValue("size"));
+      if (it != args->end()) {
+        // un int di Dart arriva come int32 o int64 secondo il valore
+        if (const auto* v = std::get_if<int32_t>(&it->second)) {
+          size = *v;
+        } else if (const auto* w = std::get_if<int64_t>(&it->second)) {
+          size = static_cast<int>(*w);
+        }
+      }
+    }
+    if (g_icons_busy.exchange(true)) {
+      // lettura già in corso: nessuna icona ora (la scheda tiene quelle
+      // generiche e le richiede alla prossima apertura)
+      result->Success(flutter::EncodableValue(flutter::EncodableMap{}));
+      return;
+    }
+    IconsJob* job = new IconsJob();
+    job->result = std::move(result);
+    const HWND window = window_;
+    std::thread([job, window, path, size]() {
+      const HRESULT com = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
+      job->icons = ListAssocHandlerIcons(path, size);
+      if (SUCCEEDED(com)) CoUninitialize();
+      g_icons_busy = false;
+      // finestra già chiusa (l'app si sta chiudendo): nessuna risposta
+      if (!PostMessage(window, kOpenWithIconsMessage, 0,
+                       reinterpret_cast<LPARAM>(job))) {
+        delete job;
+      }
+    }).detach();
     return;
   }
   if (method == "openWithHandler") {
@@ -116,4 +168,18 @@ void OpenWithChannel::HandleMethodCall(
   } else {
     result->Success(flutter::EncodableValue("errore"));
   }
+}
+
+bool OpenWithChannel::HandleMessage(UINT message, WPARAM, LPARAM lparam) {
+  if (message != kOpenWithIconsMessage) return false;
+  IconsJob* job = reinterpret_cast<IconsJob*>(lparam);
+  if (!job) return true;
+  flutter::EncodableMap icons;
+  for (AssocHandlerIcon& icon : job->icons) {
+    icons[flutter::EncodableValue(ToUtf8(icon.id))] =
+        flutter::EncodableValue(std::move(icon.png));
+  }
+  job->result->Success(flutter::EncodableValue(std::move(icons)));
+  delete job;
+  return true;
 }

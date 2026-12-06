@@ -156,9 +156,9 @@ class _TodayTile extends StatelessWidget {
             button: true,
             label: tr(
               'Studio di oggi: ${formatMinutes(stats.today)}. '
-                  'Obiettivo $goal. ${stats.caption}',
+                  'Obiettivo $goal.${reached ? ' ${stats.caption}' : ''}',
               'Study today: ${formatMinutes(stats.today)}. '
-                  'Goal $goal. ${stats.caption}',
+                  'Goal $goal.${reached ? ' ${stats.caption}' : ''}',
             ),
             hint: tr(
               "Tocca per cambiare l'obiettivo giornaliero",
@@ -207,10 +207,7 @@ class _TodayTile extends StatelessWidget {
                           Text(
                             reached
                                 ? '${stats.caption} ($goal)'
-                                : tr(
-                                    '${stats.caption} · obiettivo $goal',
-                                    '${stats.caption} · goal $goal',
-                                  ),
+                                : tr('Obiettivo $goal', 'Goal $goal'),
                             style: theme.textTheme.bodySmall?.copyWith(
                               color: reached ? t.cyanSoft : t.textMuted,
                             ),

@@ -5,12 +5,16 @@
 #include <objbase.h>
 #include <shlguid.h>
 #include <shlobj.h>
+#include <shlwapi.h>
 #include <shobjidl.h>
+#include <wincodec.h>
 #include <wrl/client.h>
 
 #include <algorithm>
 #include <cstdint>
 #include <cstdio>
+#include <fstream>
+#include <iterator>
 #include <set>
 
 using Microsoft::WRL::ComPtr;
@@ -109,7 +113,164 @@ void ForEachHandler(const std::wstring& extension, Visit visit) {
   }
 }
 
+// Limite per il file di un logo delle app dello Store (un PNG piccolo).
+constexpr std::streamoff kMaxLogoBytes = 2 * 1024 * 1024;
+
+// Byte di un file PNG (logo delle app dello Store); vuoto se non lo è.
+std::vector<unsigned char> ReadPng(const std::wstring& file) {
+  std::ifstream in(file, std::ios::binary);
+  if (!in) return {};
+  in.seekg(0, std::ios::end);
+  const std::streamoff size = in.tellg();
+  if (size <= 8 || size > kMaxLogoBytes) return {};
+  in.seekg(0, std::ios::beg);
+  std::vector<unsigned char> bytes(static_cast<size_t>(size));
+  in.read(reinterpret_cast<char*>(bytes.data()), size);
+  if (!in) return {};
+  static const unsigned char kSignature[8] = {0x89, 'P', 'N', 'G',
+                                              0x0D, 0x0A, 0x1A, 0x0A};
+  if (!std::equal(std::begin(kSignature), std::end(kSignature), bytes.begin()))
+    return {};
+  return bytes;
+}
+
+// HICON → PNG con WIC (trasparenza compresa); vuoto se non riesce.
+std::vector<unsigned char> IconToPng(IWICImagingFactory* factory, HICON icon) {
+  if (!factory) return {};
+  ComPtr<IWICBitmap> bitmap;
+  ComPtr<IStream> stream;
+  ComPtr<IWICBitmapEncoder> encoder;
+  ComPtr<IWICBitmapFrameEncode> frame;
+  UINT width = 0;
+  UINT height = 0;
+  WICPixelFormatGUID format = GUID_WICPixelFormat32bppBGRA;
+  if (FAILED(factory->CreateBitmapFromHICON(icon, &bitmap)) ||
+      FAILED(bitmap->GetSize(&width, &height)) || width == 0 ||
+      height == 0 ||
+      FAILED(CreateStreamOnHGlobal(nullptr, TRUE, &stream)) ||
+      FAILED(factory->CreateEncoder(GUID_ContainerFormatPng, nullptr,
+                                    &encoder)) ||
+      FAILED(encoder->Initialize(stream.Get(), WICBitmapEncoderNoCache)) ||
+      FAILED(encoder->CreateNewFrame(&frame, nullptr)) ||
+      FAILED(frame->Initialize(nullptr)) ||
+      FAILED(frame->SetSize(width, height)) ||
+      FAILED(frame->SetPixelFormat(&format)) ||
+      FAILED(frame->WriteSource(bitmap.Get(), nullptr)) ||
+      FAILED(frame->Commit()) || FAILED(encoder->Commit())) {
+    return {};
+  }
+  STATSTG stat = {};
+  HGLOBAL memory = nullptr;
+  if (FAILED(stream->Stat(&stat, STATFLAG_NONAME)) ||
+      FAILED(GetHGlobalFromStream(stream.Get(), &memory)) || !memory) {
+    return {};
+  }
+  const size_t size = static_cast<size_t>(stat.cbSize.QuadPart);
+  std::vector<unsigned char> out;
+  const void* data = GlobalLock(memory);
+  if (data && size > 0 && size <= GlobalSize(memory)) {
+    const auto* begin = static_cast<const unsigned char*>(data);
+    out.assign(begin, begin + size);
+  }
+  GlobalUnlock(memory);
+  return out;
+}
+
+// Icona di `file` (exe, dll o ico; `index` come nel registro: negativo =
+// identificativo della risorsa) di `size` pixel, in PNG.
+std::vector<unsigned char> FileIconPng(IWICImagingFactory* factory,
+                                       const std::wstring& file, int index,
+                                       int size) {
+  if (file.empty()) return {};
+  std::wstring expanded(MAX_PATH * 4, L'\0');
+  const DWORD n = ExpandEnvironmentStringsW(
+      file.c_str(), expanded.data(), static_cast<DWORD>(expanded.size()));
+  if (n == 0 || n > expanded.size()) return {};
+  expanded.resize(n - 1);
+  // virgolette intorno al percorso (capita nel registro)
+  if (expanded.size() >= 2 && expanded.front() == L'"' &&
+      expanded.back() == L'"') {
+    expanded = expanded.substr(1, expanded.size() - 2);
+  }
+  HICON icon = nullptr;
+  const UINT got = PrivateExtractIconsW(expanded.c_str(), index, size, size,
+                                        &icon, nullptr, 1, LR_DEFAULTCOLOR);
+  if (got == 0 || got == 0xFFFFFFFF || !icon) return {};
+  std::vector<unsigned char> png = IconToPng(factory, icon);
+  DestroyIcon(icon);
+  return png;
+}
+
+// Icona di un programma: quella che indica Windows (GetIconLocation: un exe,
+// una dll o, per le app dello Store, «@{pacchetto?ms-resource://…}» che si
+// risolve in un PNG del pacchetto), altrimenti la prima del programma stesso.
+std::vector<unsigned char> HandlerIconPng(IWICImagingFactory* factory,
+                                          IAssocHandler* handler, int size) {
+  LPWSTR raw_location = nullptr;
+  int index = 0;
+  if (SUCCEEDED(handler->GetIconLocation(&raw_location, &index))) {
+    const std::wstring location = TakeCoString(raw_location);
+    if (!location.empty() && location.front() == L'@') {
+      wchar_t resolved[MAX_PATH * 2] = {};
+      if (SUCCEEDED(SHLoadIndirectString(location.c_str(), resolved,
+                                         static_cast<UINT>(std::size(resolved)),
+                                         nullptr))) {
+        std::vector<unsigned char> png = ReadPng(resolved);
+        if (!png.empty()) return png;
+        // a volte è un exe o una dll con l'indice dopo la virgola
+        std::wstring text(resolved);
+        int at = 0;
+        const size_t comma = text.rfind(L',');
+        if (comma != std::wstring::npos) {
+          at = _wtoi(text.c_str() + comma + 1);
+          text.resize(comma);
+        }
+        png = FileIconPng(factory, text, at, size);
+        if (!png.empty()) return png;
+      }
+    } else {
+      std::vector<unsigned char> png =
+          FileIconPng(factory, location, index, size);
+      if (!png.empty()) return png;
+    }
+  }
+  LPWSTR raw_program = nullptr;
+  if (SUCCEEDED(handler->GetName(&raw_program))) {
+    return FileIconPng(factory, TakeCoString(raw_program), 0, size);
+  }
+  return {};
+}
+
 }  // namespace
+
+std::vector<AssocHandlerIcon> ListAssocHandlerIcons(const std::wstring& path,
+                                                    int size) {
+  std::vector<AssocHandlerIcon> out;
+  const std::wstring extension = ExtensionOf(path);
+  if (extension.empty()) return out;
+  size = std::clamp(size, 16, 256);
+  // una sola fabbrica WIC per tutte le icone
+  ComPtr<IWICImagingFactory> factory;
+  CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER,
+                   IID_PPV_ARGS(&factory));
+  std::set<std::wstring> seen;
+  // limite complessivo della risposta (i loghi delle app dello Store
+  // arrivano com'erano nel pacchetto, fino a 2 MB ciascuno)
+  constexpr size_t kMaxTotalBytes = 8 * 1024 * 1024;
+  size_t total = 0;
+  ForEachHandler(extension,
+                 [&](IAssocHandler* handler, const AssocHandlerInfo& info) {
+                   if (!seen.insert(info.id).second) return true;
+                   std::vector<unsigned char> png =
+                       HandlerIconPng(factory.Get(), handler, size);
+                   if (png.empty()) return true;
+                   if (total + png.size() > kMaxTotalBytes) return false;
+                   total += png.size();
+                   out.push_back({info.id, std::move(png)});
+                   return true;
+                 });
+  return out;
+}
 
 std::vector<AssocHandlerInfo> ListAssocHandlers(const std::wstring& path) {
   std::vector<AssocHandlerInfo> out;

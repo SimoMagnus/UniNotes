@@ -5,9 +5,12 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.net.Uri
 import android.os.Build
 import android.webkit.MimeTypeMap
+import java.io.ByteArrayOutputStream
 import java.io.File
 
 /**
@@ -92,6 +95,38 @@ object OpenWith {
                     "recommended" to true,
                 )
             }
+    }
+
+    /**
+     * Icone delle app di [handlers] (`handlerIcons`): id → PNG di [size] pixel.
+     * Le app senza icona disegnabile non ci sono (la scheda usa quella
+     * generica). Lenta (decodifica e disegno): da chiamare fuori dal thread
+     * principale.
+     */
+    fun icons(activity: Activity, path: String, size: Int): Map<String, ByteArray> {
+        val file = File(path)
+        if (!file.isFile) return emptyMap()
+        val pm = activity.packageManager
+        val px = size.coerceIn(16, 256)
+        val out = LinkedHashMap<String, ByteArray>()
+        for (info in resolve(activity, viewIntent(activity, file))) {
+            val id = idOf(info)
+            if (out.containsKey(id)) continue
+            try {
+                val drawable = info.loadIcon(pm) ?: continue
+                val bitmap = Bitmap.createBitmap(px, px, Bitmap.Config.ARGB_8888)
+                drawable.setBounds(0, 0, px, px)
+                drawable.draw(Canvas(bitmap))
+                val bytes = ByteArrayOutputStream()
+                bitmap.compress(Bitmap.CompressFormat.PNG, 100, bytes)
+                bitmap.recycle()
+                out[id] = bytes.toByteArray()
+            } catch (e: Throwable) {
+                // icona generica per questa app (anche memoria esaurita su
+                // un'icona sola: le altre restano)
+            }
+        }
+        return out
     }
 
     /**

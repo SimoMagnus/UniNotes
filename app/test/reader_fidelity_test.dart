@@ -590,7 +590,13 @@ void main() {
       store = ReaderStore(SettingsRepository(db));
       final path = await write(t, 'slide vecchie.ppt', buildPpt());
       await open(t, path);
-      await t.tap(find.text('Apri con un\'altra app'));
+      // lettura vera del file: con tutta la suite in corso la domanda può
+      // arrivare dopo l'attesa fissa di open (05/12/2026)
+      final other = find.text('Apri con un\'altra app');
+      for (var i = 0; i < 40 && other.evaluate().isEmpty; i++) {
+        await settle(t, 1);
+      }
+      await t.tap(other);
       await settle(t, 16);
       expect(calls.single.method, 'openWith');
       expect(

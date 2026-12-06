@@ -880,10 +880,11 @@ class DailyGoalCard extends StatelessWidget {
                           semanticsLabel: tr('Studio di oggi', 'Study today'),
                           style: Theme.of(context).textTheme.titleMedium,
                         ),
-                        Text(
-                          stats.caption,
-                          style: Theme.of(context).textTheme.bodySmall,
-                        ),
+                        if (stats.caption case final caption?)
+                          Text(
+                            caption,
+                            style: Theme.of(context).textTheme.bodySmall,
+                          ),
                         const SizedBox(height: 8),
                         Row(
                           children: [
