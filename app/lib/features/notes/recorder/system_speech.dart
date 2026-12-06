@@ -112,6 +112,19 @@ class SystemSpeech {
     }
   }
 
+  /// iPhone: sessione audio pronta per registrare (16 kHz, mono) prima
+  /// dell'avvio del microfono. null se è pronta; altrimenti il motivo (anche
+  /// «canale assente» dove il lato nativo non c'è).
+  Future<String?> prepareRecording() async {
+    try {
+      return await _channel
+          .invokeMethod<String>('prepareRecording')
+          .timeout(const Duration(seconds: 5));
+    } catch (e) {
+      return '$e';
+    }
+  }
+
   /// Cosa offre il sistema per [locale] (es. «it-IT»). Con [prepare] (Mac)
   /// il modello della lingua di SpeechAnalyzer, se manca, si scarica in
   /// background per la registrazione dopo.

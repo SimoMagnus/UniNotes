@@ -429,6 +429,7 @@ class LectureRecorder extends ChangeNotifier {
       onDone: _onStreamDone,
     );
     _watchFirstAudio();
+    _watchStall();
     // col microfono grezzo pausa e ripresa le decide solo il registratore
     if (_raw == null) {
       _state = audio.onStateChanged().listen(_onState, onError: (_) {});
@@ -516,7 +517,19 @@ class LectureRecorder extends ChangeNotifier {
   /// riproduzione vede il microfono senza formato (0 Hz, nessun canale) e il
   /// convertitore non si crea («Format conversion is not possible»). Stesse
   /// opzioni di [_micConfig]; un errore qui non ferma l'avvio.
+  ///
+  /// Prima il lato nativo (canale speech, «prepareRecording»): anche 16 kHz e
+  /// mono, cioè quello che il plugin chiede subito dopo, così l'hardware
+  /// cambia configurazione prima che il motore parta e non un secondo dopo
+  /// (06/12/2026: a volte la registrazione si fermava dopo circa un secondo).
+  /// Poi un attimo perché il cambio si assesti.
   Future<void> _prepareIosSession(AudioRecorder audio) async {
+    final native = await (_speech ?? SystemSpeech()).prepareRecording();
+    if (native == null) {
+      await Future<void>.delayed(const Duration(milliseconds: 300));
+      return;
+    }
+    debugPrint('Sessione audio (nativa): $native');
     try {
       final ios = audio.ios;
       if (ios == null) return;
@@ -540,6 +553,7 @@ class LectureRecorder extends ChangeNotifier {
   void _watchFirstAudio() {
     if (!(Platform.isIOS || Platform.isMacOS) || _raw != null) return;
     _firstAudioWatch?.cancel();
+    _stallWatch?.cancel();
     _firstAudioWatch = Timer(const Duration(seconds: 4), () async {
       final w = _writer;
       if (w == null || !active || w.duration > Duration.zero) return;
@@ -566,6 +580,65 @@ class LectureRecorder extends ChangeNotifier {
   }
 
   Timer? _firstAudioWatch;
+
+  /// Ultimo audio arrivato dal microfono (iPhone e Mac, controllo dei blocchi).
+  DateTime? _lastPcmAt;
+
+  /// Riavvii automatici del microfono in questa registrazione.
+  int _autoRestarts = 0;
+  Timer? _stallWatch;
+
+  /// iPhone e Mac: se durante la registrazione l'audio smette di arrivare per
+  /// più di 2,5 s (il motore audio di iOS si ferma a un cambio di
+  /// configurazione e il plugin non lo riavvia: 06/12/2026, iPhone 6s, a
+  /// volte dopo circa un secondo), il microfono si riapre da solo nello
+  /// stesso file, come «Riprendi» dopo un microfono perso; il buco resta di
+  /// qualche secondo. Dopo 5 riavvii la registrazione va in pausa con il
+  /// motivo. Ogni riavvio finisce nel registro con lo stato dell'audio.
+  void _watchStall() {
+    _stallWatch?.cancel();
+    _autoRestarts = 0;
+    _lastPcmAt = null;
+    if (!(Platform.isIOS || Platform.isMacOS) || _raw != null) return;
+    _stallWatch = Timer.periodic(const Duration(seconds: 1), (_) async {
+      final last = _lastPcmAt;
+      if (last == null ||
+          _stopping ||
+          phase != RecorderPhase.recording ||
+          _reopening != null ||
+          writeError != null ||
+          DateTime.now().difference(last) <
+              const Duration(milliseconds: 2500)) {
+        return;
+      }
+      _lastPcmAt = null;
+      _autoRestarts++;
+      final info = await (_speech ?? SystemSpeech()).audioInfo();
+      unawaited(
+        ErrorLog.record(
+          'Microfono fermo durante la registrazione',
+          null,
+          context: 'Riavvio $_autoRestarts (${info ?? '-'})',
+        ),
+      );
+      if (_stopping || phase != RecorderPhase.recording) return;
+      if (_autoRestarts > 5) {
+        writeError ??= tr(
+          'Il microfono continua a fermarsi: registrazione in pausa. '
+              'Dettagli: ${info ?? '-'}',
+          'The microphone keeps stopping: recording paused. '
+              'Details: ${info ?? '-'}',
+        );
+        phase = RecorderPhase.paused;
+        level = 0;
+        live?.pause();
+        unawaited(_afterPauseChange());
+        notifyListeners();
+        return;
+      }
+      unawaited(_reopenMic());
+    });
+  }
 
   /// Microfono grezzo e il suo flusso, se parte; null = si usa `record`.
   /// Qualunque cosa vada storta qui, la registrazione parte lo stesso.
@@ -605,6 +678,7 @@ class LectureRecorder extends ChangeNotifier {
   void _onPcm(Uint8List data) {
     final w = _writer;
     if (w == null || (phase != RecorderPhase.recording && !_resuming)) return;
+    if (data.isNotEmpty) _lastPcmAt = DateTime.now();
     w.add(data);
     live?.onPcm(data);
     if (w.error != null && writeError == null) {
@@ -737,6 +811,7 @@ class LectureRecorder extends ChangeNotifier {
 
   void _continueRecording() {
     phase = RecorderPhase.recording;
+    if (_lastPcmAt != null) _lastPcmAt = DateTime.now();
     live?.resume();
     notifyListeners();
     unawaited(
@@ -839,6 +914,7 @@ class LectureRecorder extends ChangeNotifier {
       }
       stream = fromRecord;
       _raw = null;
+      unawaited(_state?.cancel());
       _state = _audio.onStateChanged().listen(_onState, onError: (_) {});
     }
     _pcm = stream.listen(
@@ -848,6 +924,8 @@ class LectureRecorder extends ChangeNotifier {
       },
       onDone: _onStreamDone,
     );
+    // riavvio automatico (iPhone e Mac): si riparte a contare da adesso
+    _lastPcmAt = DateTime.now();
     if (phase != RecorderPhase.paused) return;
     _micLost = false;
     writeError = null;
@@ -867,6 +945,9 @@ class LectureRecorder extends ChangeNotifier {
       }
     }
 
+    // iPhone: sessione pronta anche per la ripresa (vedi [_prepareIosSession])
+    if (Platform.isIOS) await _prepareIosSession(_audio);
+    if (take != _takeId) return null;
     final Future<Stream<Uint8List>> pending;
     try {
       pending = _audio.startStream(_micConfig);
@@ -1035,6 +1116,7 @@ class LectureRecorder extends ChangeNotifier {
     _state = null;
     _ticker?.cancel();
     _firstAudioWatch?.cancel();
+    _stallWatch?.cancel();
     _ticker = null;
     _sessionSave?.cancel();
     await w.close();
@@ -1097,6 +1179,7 @@ class LectureRecorder extends ChangeNotifier {
     _takeId++;
     _ticker?.cancel();
     _firstAudioWatch?.cancel();
+    _stallWatch?.cancel();
     _sessionSave?.cancel();
     _pcm?.cancel();
     _state?.cancel();

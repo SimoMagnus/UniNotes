@@ -48,6 +48,7 @@ final class LiveSpeech: NSObject {
     channel.setMethodCallHandler { [weak self] call, result in
       self?.handle(call, result: result)
     }
+    watchRoute()
   }
 
   private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
@@ -75,6 +76,8 @@ final class LiveSpeech: NSObject {
       result(nil)
     case "audioInfo":
       result(audioInfo())
+    case "prepareRecording":
+      result(prepareRecording())
     case "stop":
       if let e = engine {
         e.finish()
@@ -85,6 +88,55 @@ final class LiveSpeech: NSObject {
     default:
       result(FlutterMethodNotImplemented)
     }
+  }
+
+  /// iPhone: sessione audio pronta per registrare prima che il plugin record
+  /// crei il suo AVAudioEngine ("prepareRecording"), con la frequenza e i
+  /// canali che il plugin chiederà subito dopo (16 kHz, mono). Così il
+  /// cambio di configurazione dell'hardware avviene prima dell'avvio del
+  /// motore e non subito dopo (06/12/2026, iPhone 6s con iOS 15: a volte la
+  /// registrazione si fermava dopo circa un secondo). Risponde nil se è
+  /// andato tutto bene, altrimenti il motivo. Sul Mac non fa nulla.
+  private func prepareRecording() -> String? {
+    #if os(iOS)
+      let s = AVAudioSession.sharedInstance()
+      do {
+        try s.setCategory(
+          .playAndRecord, mode: .default,
+          options: [.defaultToSpeaker, .allowBluetooth, .allowBluetoothA2DP])
+        try s.setPreferredSampleRate(16000)
+        try s.setActive(true, options: .notifyOthersOnDeactivation)
+        if s.maximumInputNumberOfChannels > 0 {
+          try s.setPreferredInputNumberOfChannels(1)
+        }
+        return nil
+      } catch {
+        return error.localizedDescription
+      }
+    #else
+      return nil
+    #endif
+  }
+
+  /// Ultimi cambi di percorso dell'audio (cuffie, Bluetooth, configurazione),
+  /// con l'ora: per la diagnosi di un microfono che si ferma.
+  private var routeChanges: [String] = []
+  private var routeObserver: NSObjectProtocol?
+
+  private func watchRoute() {
+    #if os(iOS)
+      routeObserver = NotificationCenter.default.addObserver(
+        forName: AVAudioSession.routeChangeNotification, object: nil, queue: .main
+      ) { [weak self] note in
+        let reason = (note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt) ?? 0
+        let f = DateFormatter()
+        f.dateFormat = "HH:mm:ss.SSS"
+        self?.routeChanges.append("\(f.string(from: Date())) motivo \(reason)")
+        if let n = self?.routeChanges.count, n > 6 {
+          self?.routeChanges.removeFirst(n - 6)
+        }
+      }
+    #endif
   }
 
   /// Stato dell'audio per capire perché la registrazione non parte
@@ -123,6 +175,9 @@ final class LiveSpeech: NSObject {
     let tipo = f.isInterleaved ? "interleaved" : "non interleaved"
     parts.append(
       "microfono \(Int(f.sampleRate)) Hz, \(f.channelCount) canali, formato \(f.commonFormat.rawValue) \(tipo)")
+    if !routeChanges.isEmpty {
+      parts.append("cambi di percorso \(routeChanges.joined(separator: ", "))")
+    }
     return parts.joined(separator: "; ")
   }
 

@@ -523,6 +523,7 @@ const _contracts = <_Contract>[
       'resume': [_android, _ios, _macos, _windows],
       'stop': [_android, _ios, _macos, _windows],
       'audioInfo': [_ios, _macos],
+      'prepareRecording': [_ios, _macos],
     },
     toDart: {
       'partial': [_android, _ios, _macos, _windows],

@@ -21,6 +21,7 @@ void main() {
     'sostieni.html',
     'database.html',
     'amministratori.html',
+    'faq.html',
   };
   const nonContano = {
     'privacy.html',
