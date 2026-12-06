@@ -920,7 +920,7 @@
       {
        "titolo": "Biologia molecolare del gene",
        "autori": "Watson,J.D., Baker T.A., Bell S.P. Gann A., Levine M., Losick R",
-       "editore": null,
+       "editore": "VIII edizione (2022) Zanichelli",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -932,7 +932,7 @@
       {
        "titolo": "Biologia molecolare",
        "autori": "Capranico G., Martegani E., Musci G., Raugei G., Russo T., Zambrano N., Zappavigna V",
-       "editore": null,
+       "editore": "II edizione (2022) EdiSES",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -944,7 +944,7 @@
       {
        "titolo": "Biologia molecolare",
        "autori": "Amaldi F., Benedetti P. Pesole G., Plevani P",
-       "editore": null,
+       "editore": "terza ed. (2018) ed. Casa editrice Ambrosiana",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -956,7 +956,7 @@
       {
        "titolo": "Fondamenti di Biologia molecolare",
        "autori": "Lizabeth A. Allison",
-       "editore": null,
+       "editore": "II ed (2023) Zanichelli",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -1467,7 +1467,7 @@
       {
        "titolo": "PROTEOMICA",
        "autori": "T. Alberio, M. Fasano, P. Roncada",
-       "editore": "P. Roncada \"PROTEOMICA\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1966,7 +1966,7 @@
        "citazione": "ABB (2012), Smart Cities in Italia: un’opportunità nello spiritodel Rinascimento per una nuova qualità della vita, The European House-Ambrosetti, Bernareggio (MB)."
       },
       {
-       "titolo": "Annals of Tourism Research,",
+       "titolo": "Annals of Tourism Research",
        "autori": "Baloglu S. e McCleary K. (1999), A model of destination image formation, in",
        "editore": null,
        "anno": 1999,
@@ -2842,7 +2842,7 @@
       {
        "titolo": "Oxford Advanced Learner’s Dictionary",
        "autori": null,
-       "editore": "“Oxford Advanced Learner’s Dictionary”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3787,7 +3787,7 @@
        "citazione": "ABB (2012), Smart Cities in Italia: un’opportunità nello spiritodel Rinascimento per una nuova qualità della vita, The European House-Ambrosetti, Bernareggio (MB)."
       },
       {
-       "titolo": "Annals of Tourism Research,",
+       "titolo": "Annals of Tourism Research",
        "autori": "Baloglu S. e McCleary K. (1999), A model of destination image formation, in",
        "editore": null,
        "anno": 1999,
@@ -5098,7 +5098,7 @@
       {
        "titolo": "La comunicazione d'impresa",
        "autori": "Pecchenino M",
-       "editore": "Pecchenino M. \"La comunicazione d'impresa\" Laterza",
+       "editore": "Laterza",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -5122,7 +5122,7 @@
       {
        "titolo": "Che cos'è la pubblicità",
        "autori": "Codeluppo V",
-       "editore": "Codeluppo V. \"Che cos'è la pubblicità\" Carocci Editore",
+       "editore": "Carocci Editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -5134,7 +5134,7 @@
       {
        "titolo": "Come parlano i brand",
        "autori": "Paoli L",
-       "editore": "Paoli L. \"Come parlano i brand\" Editrice Bibliografica",
+       "editore": "Editrice Bibliografica",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -5158,7 +5158,7 @@
       {
        "titolo": "Creatività in pubblicità. dalla logica alle emozioni",
        "autori": "Lombardi M",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -5170,7 +5170,7 @@
       {
        "titolo": "Studiare la pubblicità",
        "autori": "De Iulio S",
-       "editore": "De Iulio S. \"Studiare la pubblicità\" Franco Angeli",
+       "editore": "Franco Angeli",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -5399,7 +5399,7 @@
        "citazione": "ABB (2012), Smart Cities in Italia: un’opportunità nello spiritodel Rinascimento per una nuova qualità della vita, The European House-Ambrosetti, Bernareggio (MB)."
       },
       {
-       "titolo": "Annals of Tourism Research,",
+       "titolo": "Annals of Tourism Research",
        "autori": "Baloglu S. e McCleary K. (1999), A model of destination image formation, in",
        "editore": null,
        "anno": 1999,
@@ -6101,7 +6101,7 @@
       {
        "titolo": "Psicologia della pubblicità. Oltre la tentazione",
        "autori": "2- Mancini G. A., Russo V., Bellotto M",
-       "editore": null,
+       "editore": "Giunti O.S",
        "anno": 2010,
        "edizione": null,
        "isbn": "9788809749016",
@@ -6173,7 +6173,7 @@
       {
        "titolo": "Dallo Spot al Post. La pubblicità dopo i social media",
        "autori": "6- Mayer G",
-       "editore": null,
+       "editore": "Edizioni LSWR",
        "anno": null,
        "edizione": null,
        "isbn": "9788868951849",
@@ -6197,7 +6197,7 @@
       {
        "titolo": "La persuasione pubblicitaria",
        "autori": "8- Chirumbolo A. Di Lorenzi C",
-       "editore": null,
+       "editore": "Carocci",
        "anno": 2018,
        "edizione": null,
        "isbn": "9788843065233",
@@ -6221,7 +6221,7 @@
       {
        "titolo": "La comunicazione d'impresa",
        "autori": "Pecchenino M",
-       "editore": "Pecchenino M. \"La comunicazione d'impresa\" Laterza",
+       "editore": "Laterza",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -6245,7 +6245,7 @@
       {
        "titolo": "Che cos'è la pubblicità",
        "autori": "Codeluppo V",
-       "editore": "Codeluppo V. \"Che cos'è la pubblicità\" Carocci Editore",
+       "editore": "Carocci Editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -6257,7 +6257,7 @@
       {
        "titolo": "Come parlano i brand",
        "autori": "Paoli L",
-       "editore": "Paoli L. \"Come parlano i brand\" Editrice Bibliografica",
+       "editore": "Editrice Bibliografica",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -6281,7 +6281,7 @@
       {
        "titolo": "Creatività in pubblicità. dalla logica alle emozioni",
        "autori": "Lombardi M",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -6293,7 +6293,7 @@
       {
        "titolo": "Studiare la pubblicità",
        "autori": "De Iulio S",
-       "editore": "De Iulio S. \"Studiare la pubblicità\" Franco Angeli",
+       "editore": "Franco Angeli",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -15139,7 +15139,7 @@
       {
        "titolo": "Fisica Volume II",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "C. Voci: \"Fisica Volume II\" ed. Edises",
+       "editore": "ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15151,7 +15151,7 @@
       {
        "titolo": "Fisica per Science ed Ingegneria 2",
        "autori": "R.A. Serway, J.W. Jewett, et al",
-       "editore": "et al. \"Fisica per Science ed Ingegneria 2\" ed. Edises",
+       "editore": "ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15383,7 +15383,7 @@
       {
        "titolo": "Lezioni del corso di fluidodinamica",
        "autori": "Dispense del corso tratte da",
-       "editore": null,
+       "editore": "Dispense del corso tratte da",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -16604,7 +16604,7 @@
       {
        "titolo": "Fondamenti di meccanica applicata alle macchine",
        "autori": "N. P. Belfiore, A. Di Benedetto, E. Pennestrì",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana (CEA",
        "anno": 2024,
        "edizione": null,
        "isbn": "9788808220158",
@@ -16628,7 +16628,7 @@
       {
        "titolo": "Meccanica Applicata alle Macchine. Applicazioni di dinamica dei sistemi meccanici",
        "autori": "G. Figliolini, C. Lanni",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": 2023,
        "edizione": null,
        "isbn": "9788893854092",
@@ -18384,7 +18384,7 @@
       {
        "titolo": "Fluency. Conoscere e usare l'informatica. Ediz. MyLab. Con Contenuto digitale per accesso online - 7a edizione",
        "autori": "Per (1): Lawrence Snyder, Laura Henry Ray, Alessandro Amoroso",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788891916235",
@@ -18396,7 +18396,7 @@
       {
        "titolo": "Numeri Intelligenti",
        "autori": "Nick Polson, James Scott",
-       "editore": "“Numeri Intelligenti”. UTET",
+       "editore": "UTET",
        "anno": 2019,
        "edizione": null,
        "isbn": "9788851167820",
@@ -18408,7 +18408,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno. Ediz. MyLab. Vol. 2",
        "autori": "Stuart J. Russell, Peter Norvig",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": "9788891927484",
@@ -18420,7 +18420,7 @@
       {
        "titolo": "Numeri Intelligenti",
        "autori": "Nick Polson, James Scott",
-       "editore": "“Numeri Intelligenti”. UTET",
+       "editore": "UTET",
        "anno": 2019,
        "edizione": null,
        "isbn": "9788851167820",
@@ -19905,7 +19905,7 @@
       {
        "titolo": "Oscar moderni",
        "autori": "L. Pirandello, Il fu Mattia Pascal, a cura di A. Sichera e A. Di Silvestro, Milano, Mondadori (",
-       "editore": "Mondadori («Oscar moderni»)",
+       "editore": "Mondadori",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -21842,7 +21842,7 @@
        "citazione": "ABB (2012), Smart Cities in Italia: un’opportunità nello spiritodel Rinascimento per una nuova qualità della vita, The European House-Ambrosetti, Bernareggio (MB)."
       },
       {
-       "titolo": "Annals of Tourism Research,",
+       "titolo": "Annals of Tourism Research",
        "autori": "Baloglu S. e McCleary K. (1999), A model of destination image formation, in",
        "editore": null,
        "anno": 1999,
@@ -28556,7 +28556,7 @@
        "citazione": "ABB (2012), Smart Cities in Italia: un’opportunità nello spiritodel Rinascimento per una nuova qualità della vita, The European House-Ambrosetti, Bernareggio (MB)."
       },
       {
-       "titolo": "Annals of Tourism Research,",
+       "titolo": "Annals of Tourism Research",
        "autori": "Baloglu S. e McCleary K. (1999), A model of destination image formation, in",
        "editore": null,
        "anno": 1999,
@@ -40512,7 +40512,7 @@
       {
        "titolo": "Fondamenti di chimica del suolo",
        "autori": "Sequi P., Ciavatta C., Miano T",
-       "editore": "Miano T. \"Fondamenti di chimica del suolo\" Pàtron",
+       "editore": "Pàtron",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43142,7 +43142,7 @@
       {
        "titolo": "Biologia della conservazione",
        "autori": "R.B. Primack, L. Boitani",
-       "editore": "L. Boitani “Biologia della conservazione” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43154,7 +43154,7 @@
       {
        "titolo": "Biologia della Conservazione",
        "autori": "L. Santini, R. Cazzola Gatti, A. Chiarucci, M. Di Marco, C. Rondinini",
-       "editore": "C. Rondinini \"Biologia della Conservazione\" Ed. Hoepli",
+       "editore": "Ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43189,7 +43189,7 @@
       {
        "titolo": "Ecologia",
        "autori": "M. L. Cain, W. D. Bowman, S. D. Hacker",
-       "editore": "“Ecologia”. Piccin Editore",
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43635,7 +43635,7 @@
       {
        "titolo": "Biologia della Conservazione",
        "autori": "L. Santini, R. Cazzola Gatti, A. Chiarucci, M. Di Marco, C. Rondinini",
-       "editore": "C. Rondinini \"Biologia della Conservazione\" Ed. Hoepli",
+       "editore": "Ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43670,7 +43670,7 @@
       {
        "titolo": "Ecologia",
        "autori": "M. L. Cain, W. D. Bowman, S. D. Hacker",
-       "editore": "“Ecologia”. Piccin Editore",
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43682,7 +43682,7 @@
       {
        "titolo": "Ecologia Generale",
        "autori": "L. Bullini, S. Pignatti, A Virzo De Santo",
-       "editore": "\"Ecologia Generale\". UTET",
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44376,7 +44376,7 @@
       {
        "titolo": "Introduzione all'analisi degli errori. Lo studio delle incertezze nelle misure fisiche",
        "autori": "Taylor",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44529,7 +44529,7 @@
       {
        "titolo": "Chimica ambientale",
        "autori": "Colin Baird, Michael Cann",
-       "editore": "Michael Cann - \"Chimica ambientale\" - Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2013,
        "edizione": null,
        "isbn": "9788808173782",
@@ -44541,7 +44541,7 @@
       {
        "titolo": "Identificazione spettrometrica di composti organici",
        "autori": "Robert M. Silverstein, Francis X. Webster, David J. Kiemle",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana (Distribuzione esclusiva Zanichelli",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788808183507",
@@ -44553,7 +44553,7 @@
       {
        "titolo": "La chimica organica in laboratorio",
        "autori": "Marco D'Ischia",
-       "editore": null,
+       "editore": "PICCIN Nuova Libraria",
        "anno": 2003,
        "edizione": null,
        "isbn": "8829916218",
@@ -47919,7 +47919,7 @@
        "citazione": "ABB (2012), Smart Cities in Italia: un’opportunità nello spiritodel Rinascimento per una nuova qualità della vita, The European House-Ambrosetti, Bernareggio (MB)."
       },
       {
-       "titolo": "Annals of Tourism Research,",
+       "titolo": "Annals of Tourism Research",
        "autori": "Baloglu S. e McCleary K. (1999), A model of destination image formation, in",
        "editore": null,
        "anno": 1999,
@@ -53692,7 +53692,7 @@
       {
        "titolo": "Storia moderna",
        "autori": "Renata Ago e Vittorio Vidotto",
-       "editore": "\"Storia moderna\" (Laterza",
+       "editore": "Laterza",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -56120,7 +56120,7 @@
       {
        "titolo": "Oxford Advanced Learner's Dictionary",
        "autori": null,
-       "editore": "\"Oxford Advanced Learner's Dictionary\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57159,7 +57159,7 @@
       {
        "titolo": "Oxford Advanced Learner's Dictionary",
        "autori": null,
-       "editore": "\"Oxford Advanced Learner's Dictionary\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58485,7 +58485,7 @@
       {
        "titolo": "Ecologia Generale",
        "autori": "L. Bullini, S. Pignatti, A Virzo De Santo",
-       "editore": "\"Ecologia Generale\". UTET",
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58497,7 +58497,7 @@
       {
        "titolo": "Ecologia",
        "autori": "M. L. Cain, W. D. Bowman, S. D. Hacker",
-       "editore": "“Ecologia”. Piccin Editore",
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58603,7 +58603,7 @@
       {
        "titolo": "Botanica",
        "autori": "J.D. Mauseth",
-       "editore": null,
+       "editore": "IV Edizione Italiana – Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58980,7 +58980,7 @@
       {
        "titolo": "Biologia della conservazione",
        "autori": "R.B. Primack, L. Boitani",
-       "editore": "L. Boitani “Biologia della conservazione” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59929,7 +59929,7 @@
       {
        "titolo": "Economia",
        "autori": "Per la parte di microeconomia: Begg, Vernasca, Fisher, Dornbusch, Bagnasco, Besana",
-       "editore": "Besana \"Economia\" McGraw-Hill Education",
+       "editore": "McGraw-Hill Education",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -59941,7 +59941,7 @@
       {
        "titolo": "Macroeconomia",
        "autori": "Per la parte di macroeconomia: Mankiw",
-       "editore": "«Macroeconomia» Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -59951,7 +59951,7 @@
        "citazione": "Per la parte di macroeconomia: Mankiw, «Macroeconomia» Zanichelli, settima edizione italiana (2024)"
       },
       {
-       "titolo": "Micro-Macro Economia. I concetti di base,",
+       "titolo": "Micro-Macro Economia. I concetti di base",
        "autori": "G. Garofalo",
        "editore": "Giappichelli Editore - Torino",
        "anno": 2015,
@@ -59989,7 +59989,7 @@
       {
        "titolo": "Economia",
        "autori": "Per la parte di microeconomia: Begg, Vernasca, Fisher, Dornbusch, Bagnasco, Besana",
-       "editore": "Besana \"Economia\" McGraw-Hill Education",
+       "editore": "McGraw-Hill Education",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -60001,7 +60001,7 @@
       {
        "titolo": "Macroeconomia",
        "autori": "Per la parte di macroeconomia: Mankiw",
-       "editore": "«Macroeconomia» Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -60572,7 +60572,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno. Ediz. MyLab. Vol. 2",
        "autori": "Stuart J. Russell, Peter Norvig",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": "9788891927484",
@@ -64676,7 +64676,7 @@
       {
        "titolo": "Fisica applicata alle scienze mediche",
        "autori": "Contessa, Marzo",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64688,7 +64688,7 @@
       {
        "titolo": "Fisica Biomedica",
        "autori": "Scannicchio",
-       "editore": "Scannicchio - “Fisica Biomedica” – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64700,7 +64700,7 @@
       {
        "titolo": "Fondamenti di biomeccanica",
        "autori": "Ozkaya, Nordin, Goldsheyder, Leger",
-       "editore": "“Fondamenti di biomeccanica” - Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -65845,7 +65845,7 @@
       {
        "titolo": "Ecologia",
        "autori": "M. L. Cain, W. D. Bowman, S. D. Hacker",
-       "editore": "“Ecologia”. Piccin Editore",
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -65869,7 +65869,7 @@
       {
        "titolo": "Ecologia Generale",
        "autori": "L. Bullini, S. Pignatti, A Virzo De Santo",
-       "editore": "\"Ecologia Generale\". UTET",
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68847,7 +68847,7 @@
        "citazione": "McMahon, A. 2020. Early Urbanism in Northern Mesopotamia, Journal of Archaeological Research 28: 289-337"
       },
       {
-       "titolo": "The Chalcolithic Period of the Southern Levant: A Synthetic Review,",
+       "titolo": "The Chalcolithic Period of the Southern Levant: A Synthetic Review",
        "autori": "Rowan, Y.M. and Golden, J. (2009)",
        "editore": null,
        "anno": 2009,
@@ -68883,7 +68883,7 @@
        "citazione": "Matthiae, P. 2005. Prima lezione di archeologia orientale (Laterza)"
       },
       {
-       "titolo": "Ritual, art and society in the Levantine Chalcolithic: the ‘Processional’ wall painting from Teleilat Ghassul,",
+       "titolo": "Ritual, art and society in the Levantine Chalcolithic: the ‘Processional’ wall painting from Teleilat Ghassul",
        "autori": "Drabsch, B. and Bourke, S. (2014)",
        "editore": null,
        "anno": 2014,
@@ -72576,7 +72576,7 @@
       {
        "titolo": "PROTEOMICA",
        "autori": null,
-       "editore": "P. Roncada \"PROTEOMICA\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72727,7 +72727,7 @@
       {
        "titolo": "Introduction to Biophotonics",
        "autori": "P. N. Prasad",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72739,7 +72739,7 @@
       {
        "titolo": "Methods in Molecular Biophysics",
        "autori": "I. N. Serdyuk, N. R. Zaccai, J. Zaccai",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73136,7 +73136,7 @@
       {
        "titolo": "Enzyme Biocatalysis. Principles and Application",
        "autori": "Andrés Illanes",
-       "editore": null,
+       "editore": "Springer (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -73148,7 +73148,7 @@
       {
        "titolo": "Industrial Biotransformations",
        "autori": "A. Liese, K. Seelbach, C. Wandrey",
-       "editore": "C. Wandrey \"Industrial Biotransformations\" Wiley (2006)",
+       "editore": "Wiley (2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -78107,7 +78107,7 @@
       {
        "titolo": "BUR Classici moderni",
        "autori": "G. Pascoli, Myricae (1891) o Canti di Castelvecchio (1903), a cura di G. Lavezzi, Milano, Rizzoli (",
-       "editore": "Rizzoli («BUR Classici moderni»)",
+       "editore": "Rizzoli",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -78119,7 +78119,7 @@
       {
        "titolo": "Oscar classici",
        "autori": null,
-       "editore": "Mondadori («Oscar classici»)",
+       "editore": "Mondadori",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -78155,7 +78155,7 @@
       {
        "titolo": "I grandi libri",
        "autori": null,
-       "editore": "Garzanti («I grandi libri»)",
+       "editore": "Garzanti",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -78179,7 +78179,7 @@
       {
        "titolo": "Lo Specchio",
        "autori": "E. Montale, Ossi di seppia (Torino, Gobetti, 1925), a cura di P. Cataldi e F. d’Amely, Milano, Mondadori (",
-       "editore": "Mondadori («Lo Specchio»)",
+       "editore": "Mondadori",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -78191,7 +78191,7 @@
       {
        "titolo": "I Meridiani",
        "autori": null,
-       "editore": "Mondadori («I Meridiani»)",
+       "editore": "Mondadori",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -78227,7 +78227,7 @@
       {
        "titolo": "ET Classici",
        "autori": "I. Svevo, La coscienza di Zeno (Bologna, Cappelli, 1923), a cura di M. Lavagetto, Torino, Einaudi (",
-       "editore": "Einaudi («ET Classici»)",
+       "editore": "Einaudi",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -78239,7 +78239,7 @@
       {
        "titolo": "ET Classici",
        "autori": "L. Pirandello, Uno, nessuno e centomila (Firenze, Bemporad, 1926), a cura di G. Mazzacurati, Torino, Einaudi (",
-       "editore": "Einaudi («ET Classici»)",
+       "editore": "Einaudi",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -78479,7 +78479,7 @@
       {
        "titolo": "Lo Specchio",
        "autori": "M. De Angelis, Somiglianze (Milano, Guanda, 1976), in Id., Tutte le poesie (1969-2015), Milano, Mondadori (",
-       "editore": "Mondadori («Lo Specchio»)",
+       "editore": "Mondadori",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -78575,7 +78575,7 @@
       {
        "titolo": "Pantheon",
        "autori": "G. Bufalino, Diceria dell’untore (Palermo, Sellerio, 1981), con scritti di F. Caputo e L. Sciascia, Milano, Bompiani (",
-       "editore": "Bompiani («Pantheon»)",
+       "editore": "Bompiani",
        "anno": 2026,
        "edizione": null,
        "isbn": null,
@@ -78635,7 +78635,7 @@
       {
        "titolo": "ET Classici",
        "autori": "G. Verga, I Malavoglia (Milano, Treves, 1881), testo critico e commento di F. Cecco, Torino, Einaudi (",
-       "editore": "Einaudi («ET Classici»)",
+       "editore": "Einaudi",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -78647,7 +78647,7 @@
       {
        "titolo": "Il pensiero occidentale",
        "autori": "H.-G. Gadamer, Verità e metodo, a cura di G. Vattimo, Milano, Bompiani (",
-       "editore": "Bompiani («Il pensiero occidentale»)",
+       "editore": "Bompiani",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -80750,7 +80750,7 @@
       {
        "titolo": "Numeri Intelligenti",
        "autori": "Nick Polson, James Scott",
-       "editore": "“Numeri Intelligenti”. UTET",
+       "editore": "UTET",
        "anno": 2019,
        "edizione": null,
        "isbn": "9788851167820",
@@ -80774,7 +80774,7 @@
       {
        "titolo": "Semantic Web",
        "autori": "Tommaso Di Noia et al",
-       "editore": null,
+       "editore": "Apogeo 2013. EAN",
        "anno": 2013,
        "edizione": null,
        "isbn": "9788838787027",
@@ -80798,7 +80798,7 @@
       {
        "titolo": "Intelligenza artificiale - Come funziona e dove ci porta la tecnologia che sta trasformando il mondo",
        "autori": "Rossi, Francesca",
-       "editore": null,
+       "editore": "Editori Laterza",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -80810,7 +80810,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno",
        "autori": "Stuart J. Russell, Peter Norvig",
-       "editore": "“Intelligenza artificiale. Un approccio moderno\". Pearson",
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -80822,7 +80822,7 @@
       {
        "titolo": "Intelligenze aliene. Linguaggio e vita degli automi",
        "autori": "Guido Vetere",
-       "editore": null,
+       "editore": "Luca Sossella Editore",
        "anno": 2026,
        "edizione": null,
        "isbn": "9791259980878",
@@ -83147,7 +83147,7 @@
       {
        "titolo": "Numeri Intelligenti",
        "autori": "Nick Polson, James Scott",
-       "editore": "“Numeri Intelligenti”. UTET",
+       "editore": "UTET",
        "anno": 2019,
        "edizione": null,
        "isbn": "9788851167820",
@@ -83171,7 +83171,7 @@
       {
        "titolo": "Semantic Web",
        "autori": "Tommaso Di Noia et al",
-       "editore": null,
+       "editore": "Apogeo 2013. EAN",
        "anno": 2013,
        "edizione": null,
        "isbn": "9788838787027",
@@ -83195,7 +83195,7 @@
       {
        "titolo": "Intelligenza artificiale - Come funziona e dove ci porta la tecnologia che sta trasformando il mondo",
        "autori": "Rossi, Francesca",
-       "editore": null,
+       "editore": "Editori Laterza",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -83207,7 +83207,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno",
        "autori": "Stuart J. Russell, Peter Norvig",
-       "editore": "“Intelligenza artificiale. Un approccio moderno\". Pearson",
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -83219,7 +83219,7 @@
       {
        "titolo": "Intelligenze aliene. Linguaggio e vita degli automi",
        "autori": "Guido Vetere",
-       "editore": null,
+       "editore": "Luca Sossella Editore",
        "anno": 2026,
        "edizione": null,
        "isbn": "9791259980878",
@@ -83265,7 +83265,7 @@
       {
        "titolo": "Numeri Intelligenti",
        "autori": "Nick Polson, James Scott",
-       "editore": "“Numeri Intelligenti”. UTET",
+       "editore": "UTET",
        "anno": 2019,
        "edizione": null,
        "isbn": "9788851167820",
@@ -83289,7 +83289,7 @@
       {
        "titolo": "Semantic Web",
        "autori": "Tommaso Di Noia et al",
-       "editore": null,
+       "editore": "Apogeo 2013. EAN",
        "anno": 2013,
        "edizione": null,
        "isbn": "9788838787027",
@@ -83313,7 +83313,7 @@
       {
        "titolo": "Intelligenza artificiale - Come funziona e dove ci porta la tecnologia che sta trasformando il mondo",
        "autori": "Rossi, Francesca",
-       "editore": null,
+       "editore": "Editori Laterza",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -83325,7 +83325,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno",
        "autori": "Stuart J. Russell, Peter Norvig",
-       "editore": "“Intelligenza artificiale. Un approccio moderno\". Pearson",
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -83337,7 +83337,7 @@
       {
        "titolo": "Intelligenze aliene. Linguaggio e vita degli automi",
        "autori": "Guido Vetere",
-       "editore": null,
+       "editore": "Luca Sossella Editore",
        "anno": 2026,
        "edizione": null,
        "isbn": "9791259980878",
@@ -86608,7 +86608,7 @@
       {
        "titolo": "Il nuovo marketing politico",
        "autori": "Cacciotto M",
-       "editore": "\"Il nuovo marketing politico\". Il Mulino",
+       "editore": "Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -86620,7 +86620,7 @@
       {
        "titolo": "La politica pop online. I meme e le nuove sfide della comunicazione politica",
        "autori": "Mazzoleni G. e Bracciale R",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -99883,7 +99883,7 @@
       {
        "titolo": "Metodologia statistica per la sperimentazione agronomica. Aspetti generali",
        "autori": "Monti A., 2005",
-       "editore": null,
+       "editore": "Aracne Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -99895,7 +99895,7 @@
       {
        "titolo": "Statistica per ornitologi e naturalisti",
        "autori": "Fowler J.; Cohen Louis, 2002",
-       "editore": null,
+       "editore": "Franco Muzzio Editore",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -101492,7 +101492,7 @@
       {
        "titolo": "Metodologia statistica per la sperimentazione agronomica. Aspetti generali",
        "autori": "Monti A., 2005",
-       "editore": null,
+       "editore": "Aracne Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -101504,7 +101504,7 @@
       {
        "titolo": "Statistica per ornitologi e naturalisti",
        "autori": "Fowler J.; Cohen Louis, 2002",
-       "editore": null,
+       "editore": "Franco Muzzio Editore",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -101571,7 +101571,7 @@
       {
        "titolo": "Il Sistema Agroalimentare dell'Unione Europea",
        "autori": "Mariani A. e Viganò E",
-       "editore": null,
+       "editore": "Carocci Editore. Roma",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -105714,7 +105714,7 @@
       {
        "titolo": "PROTEOMICA",
        "autori": "T. Alberio, M. Fasano, P. Roncada",
-       "editore": "P. Roncada \"PROTEOMICA\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105726,7 +105726,7 @@
       {
        "titolo": "Quantitative Applications of Mass Spectrometry (English Edition)",
        "autori": "I. Lavagnini, F. Magno, R. Seraglia e P. Traldi",
-       "editore": null,
+       "editore": "WILEY",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105738,7 +105738,7 @@
       {
        "titolo": "Fondamenti di chimica analitica",
        "autori": "D.A. Skoog, D.M. West, F.J. Holler, S.R. Crouch",
-       "editore": null,
+       "editore": "Terza edizione EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105750,7 +105750,7 @@
       {
        "titolo": "Analisi dei prodotti alimentari",
        "autori": "P.Cabras, C.I.G. Tuberoso",
-       "editore": "C.I.G. Tuberoso “Analisi dei prodotti alimentari” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105762,7 +105762,7 @@
       {
        "titolo": "Chimica Analitica Strumentale",
        "autori": "K.A. Rubinson, J.F. Rubinson",
-       "editore": "J.F. Rubinson \"Chimica Analitica Strumentale\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -106229,7 +106229,7 @@
       {
        "titolo": "Oxford Advanced Learner’s Dictionary",
        "autori": null,
-       "editore": "“Oxford Advanced Learner’s Dictionary”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,

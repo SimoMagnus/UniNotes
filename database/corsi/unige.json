@@ -6162,7 +6162,7 @@
       {
        "titolo": "Chimica ambientale",
        "autori": "C. Baird, M. Cann",
-       "editore": "M. Cann “Chimica ambientale” Zanichelli 2006",
+       "editore": "Zanichelli 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -6855,7 +6855,7 @@
       {
        "titolo": "Linear algebra and geometry",
        "autori": null,
-       "editore": null,
+       "editore": "by F. Bottacin (ed. Esculapio – ISBN 978-88-9385-384-2",
        "anno": null,
        "edizione": null,
        "isbn": "9788893853842",
@@ -6867,7 +6867,7 @@
       {
        "titolo": "Exercices in linear algebra and geometry",
        "autori": null,
-       "editore": null,
+       "editore": "by F. Bottacin (ed. Esculapio – ISBN 978-88-9385-411-5",
        "anno": null,
        "edizione": null,
        "isbn": "9788893854115",
@@ -24605,7 +24605,7 @@
       {
        "titolo": "Appunti di Basic Design. La Storia - I presupposti",
        "autori": null,
-       "editore": null,
+       "editore": "A cura di Francesco Fumelli. Gangemi Editore spa",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -28799,7 +28799,7 @@
       {
        "titolo": "Richiami di fisica generale",
        "autori": null,
-       "editore": null,
+       "editore": "tra cui le dispense per la parte introduttiva di",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -28929,7 +28929,7 @@
       {
        "titolo": "Scienza della visione",
        "autori": "M. Hachen",
-       "editore": "\"Scienza della visione\". Apogeo (2007)",
+       "editore": "Apogeo (2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -31112,7 +31112,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31304,7 +31304,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31787,7 +31787,7 @@
       {
        "titolo": "Chimica e biochimica",
        "autori": "Bertoldi M. et al",
-       "editore": "Bertoldi M. et al. \"Chimica e biochimica\" edizioni EdiSES",
+       "editore": "edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31799,7 +31799,7 @@
       {
        "titolo": "Chimica e Biochimica",
        "autori": "Stefani M. et al",
-       "editore": "Stefani M. et al. \"Chimica e Biochimica\" edizioni Zanichelli",
+       "editore": "edizioni Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -36344,7 +36344,7 @@
       {
        "titolo": "Economia degli intermediari finanziari",
        "autori": "Loris Nadotti, Claudio Porzio e Daniele Previati, (2022)",
-       "editore": "“Economia degli intermediari finanziari” MCGraw-Hill",
+       "editore": "MCGraw-Hill",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -40611,7 +40611,7 @@
       {
        "titolo": "Economia degli intermediari finanziari",
        "autori": "Loris Nadotti, Claudio Porzio e Daniele Previati, (2017)",
-       "editore": "“Economia degli intermediari finanziari” MCGraw-Hill",
+       "editore": "MCGraw-Hill",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -48099,7 +48099,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -48281,7 +48281,7 @@
       {
        "titolo": "Le basi della farmacologia",
        "autori": "Si consiglia anche il seguente testo",
-       "editore": null,
+       "editore": "casa editrice Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -48794,7 +48794,7 @@
       {
        "titolo": "Estrema solitudine",
        "autori": "Tahar Ben Jelloun - INTRODUZIONE tratto da",
-       "editore": null,
+       "editore": "pp.19-32) - i grandi passaggi Bompiani",
        "anno": 1977,
        "edizione": null,
        "isbn": null,
@@ -49112,7 +49112,7 @@
       {
        "titolo": "Il colloquio nella pratica educativa.",
        "autori": "S.Maida, A. Nuzzo, A. Reati",
-       "editore": "“Il colloquio nella pratica educativa.” Carocci Faber",
+       "editore": "Carocci Faber",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -50180,7 +50180,7 @@
       {
        "titolo": "Psicologia della disabilità e della riabilitazione",
        "autori": "Carlo Lepri, I percorsi dopo la scuola dell’obbligo in Zanobini, Usai",
-       "editore": null,
+       "editore": "Franco Angeli editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -64221,7 +64221,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -64838,7 +64838,7 @@
       {
        "titolo": "Introduzione all'analisi degli errori. Lo studio delle incertezze nelle misure fisiche",
        "autori": "Taylor John R",
-       "editore": null,
+       "editore": "Editore Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -65136,7 +65136,7 @@
       {
        "titolo": "Metodi Matematici della Meccanica Classica",
        "autori": "V. I. Arnold",
-       "editore": null,
+       "editore": "Editori Riuniti University Press",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -65291,7 +65291,7 @@
       {
        "titolo": "Introduction to classical mechanics with problems and solutions",
        "autori": "Per gli esercizi esistono molti testi validi, un esempio è D. Morin",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -65922,7 +65922,7 @@
       {
        "titolo": "A short Introduction to Quantum Information and Quantum Computation",
        "autori": "M. Le Bellac",
-       "editore": null,
+       "editore": "Cambridge University Press (2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -66076,7 +66076,7 @@
       {
        "titolo": "Nonlinear Dynamics and Chaos",
        "autori": "S. Strogatz",
-       "editore": "\"Nonlinear Dynamics and Chaos\" (CRC Press)",
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66088,7 +66088,7 @@
       {
        "titolo": "The theory of Open Quantum Systems",
        "autori": "H. -P. Breuer and F. Petruccione",
-       "editore": "\"The theory of Open Quantum Systems\" (Oxford)",
+       "editore": "Oxford",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66351,7 +66351,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66547,7 +66547,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66767,7 +66767,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66779,7 +66779,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66953,7 +66953,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66965,7 +66965,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67711,7 +67711,7 @@
       {
        "titolo": "La riabilitazione postchirurgica del paziente ortopedico - Sezione I Principi Generali",
        "autori": "Ferrari S, Pillastrini P, Testa M, Vanti C",
-       "editore": null,
+       "editore": "Elsevier 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -67758,7 +67758,7 @@
       {
        "titolo": "Riabilitazione delle patologie reumatiche: approccio integrato",
        "autori": null,
-       "editore": null,
+       "editore": "Tiziana Nava - Ed. Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67770,7 +67770,7 @@
       {
        "titolo": "La riabilitazione nelle malattie reumatiche",
        "autori": null,
-       "editore": null,
+       "editore": "Bernardo Gialanella - Editore Marrapese – Roma",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68069,7 +68069,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -68161,7 +68161,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -68289,7 +68289,7 @@
       {
        "titolo": "Esercizio terapeutico: fondamenti e tecniche",
        "autori": "C. Kisner, L. Colby, J. Borstad",
-       "editore": null,
+       "editore": "ed Piccin luglio 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -68757,7 +68757,7 @@
       {
        "titolo": "Terapia occupazionale",
        "autori": "Consigliato: Caracciolo, Redaelli e Valsecchi",
-       "editore": null,
+       "editore": "Raffaello Cortina editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68899,7 +68899,7 @@
       {
        "titolo": "La Riabilitazione in Oncologia",
        "autori": "M. Pia Schieroni",
-       "editore": null,
+       "editore": "CG Edizioni Medico Scientifiche",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69577,7 +69577,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69773,7 +69773,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69993,7 +69993,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70005,7 +70005,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70179,7 +70179,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70191,7 +70191,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70937,7 +70937,7 @@
       {
        "titolo": "La riabilitazione postchirurgica del paziente ortopedico - Sezione I Principi Generali",
        "autori": "Ferrari S, Pillastrini P, Testa M, Vanti C",
-       "editore": null,
+       "editore": "Elsevier 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -70984,7 +70984,7 @@
       {
        "titolo": "Riabilitazione delle patologie reumatiche: approccio integrato",
        "autori": null,
-       "editore": null,
+       "editore": "Tiziana Nava - Ed. Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70996,7 +70996,7 @@
       {
        "titolo": "La riabilitazione nelle malattie reumatiche",
        "autori": null,
-       "editore": null,
+       "editore": "Bernardo Gialanella - Editore Marrapese – Roma",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71295,7 +71295,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -71387,7 +71387,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -71515,7 +71515,7 @@
       {
        "titolo": "Esercizio terapeutico: fondamenti e tecniche",
        "autori": "C. Kisner, L. Colby, J. Borstad",
-       "editore": null,
+       "editore": "ed Piccin luglio 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -71983,7 +71983,7 @@
       {
        "titolo": "Terapia occupazionale",
        "autori": "Consigliato: Caracciolo, Redaelli e Valsecchi",
-       "editore": null,
+       "editore": "Raffaello Cortina editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72125,7 +72125,7 @@
       {
        "titolo": "La Riabilitazione in Oncologia",
        "autori": "M. Pia Schieroni",
-       "editore": null,
+       "editore": "CG Edizioni Medico Scientifiche",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72791,7 +72791,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72965,7 +72965,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73079,7 +73079,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73091,7 +73091,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73461,7 +73461,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73473,7 +73473,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73992,7 +73992,7 @@
       {
        "titolo": "Odontoiatria-Diagnostica per immagini",
        "autori": "A.Rotondo",
-       "editore": "“ Odontoiatria-Diagnostica per immagini”. Idelson-Gnocchi",
+       "editore": "Idelson-Gnocchi",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -74456,7 +74456,7 @@
       {
        "titolo": "MANUALE ILLUSTRATO DI CHIRURGIA ORALE",
        "autori": null,
-       "editore": null,
+       "editore": "M. Chiapasco MASSON EDRA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -75415,7 +75415,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -76241,7 +76241,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -76253,7 +76253,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -76265,7 +76265,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -76277,7 +76277,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -76289,7 +76289,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -77584,7 +77584,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -77596,7 +77596,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -77608,7 +77608,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -77620,7 +77620,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -77632,7 +77632,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -78587,7 +78587,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -78599,7 +78599,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -78611,7 +78611,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -78623,7 +78623,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -78635,7 +78635,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -79044,7 +79044,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -79870,7 +79870,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -79882,7 +79882,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -79894,7 +79894,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -79906,7 +79906,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -79918,7 +79918,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -81213,7 +81213,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -81225,7 +81225,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -81237,7 +81237,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -81249,7 +81249,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -81261,7 +81261,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -82216,7 +82216,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -82228,7 +82228,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -82240,7 +82240,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -82252,7 +82252,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -82264,7 +82264,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -82673,7 +82673,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -83499,7 +83499,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -83511,7 +83511,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -83523,7 +83523,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -83535,7 +83535,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -83547,7 +83547,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -84842,7 +84842,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -84854,7 +84854,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -84866,7 +84866,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -84878,7 +84878,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -84890,7 +84890,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -85845,7 +85845,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -85857,7 +85857,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -85869,7 +85869,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -85881,7 +85881,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -85893,7 +85893,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -86302,7 +86302,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -87128,7 +87128,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -87140,7 +87140,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -87152,7 +87152,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -87164,7 +87164,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -87176,7 +87176,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -88471,7 +88471,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -88483,7 +88483,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -88495,7 +88495,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -88507,7 +88507,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -88519,7 +88519,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -89474,7 +89474,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -89486,7 +89486,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -89498,7 +89498,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -89510,7 +89510,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -89522,7 +89522,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -89931,7 +89931,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -90757,7 +90757,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -90769,7 +90769,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -90781,7 +90781,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -90793,7 +90793,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -90805,7 +90805,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -92100,7 +92100,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -92112,7 +92112,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -92124,7 +92124,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -92136,7 +92136,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -92148,7 +92148,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -93103,7 +93103,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -93115,7 +93115,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -93127,7 +93127,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -93139,7 +93139,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -93151,7 +93151,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -93560,7 +93560,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -94386,7 +94386,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -94398,7 +94398,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -94410,7 +94410,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -94422,7 +94422,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -94434,7 +94434,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -95729,7 +95729,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -95741,7 +95741,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -95753,7 +95753,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -95765,7 +95765,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -95777,7 +95777,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -96732,7 +96732,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -96744,7 +96744,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -96756,7 +96756,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -96768,7 +96768,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -96780,7 +96780,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -97189,7 +97189,7 @@
       {
        "titolo": "L'eccellenza nella pratica clinica dell’infermiere",
        "autori": "Patricia Benner",
-       "editore": null,
+       "editore": "McGraw-Hill Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -98015,7 +98015,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -98027,7 +98027,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -98039,7 +98039,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -98051,7 +98051,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -98063,7 +98063,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -99358,7 +99358,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -99370,7 +99370,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -99382,7 +99382,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -99394,7 +99394,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -99406,7 +99406,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -100361,7 +100361,7 @@
       {
        "titolo": "Manuale tascabile delle diagnosi infermieristiche",
        "autori": "Lynda J. Carpenito-Moyet",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -100373,7 +100373,7 @@
       {
        "titolo": "Diagnosi Infermieristiche: applicazione alla pratica clinica",
        "autori": "Lynda J. Carpenito",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -100385,7 +100385,7 @@
       {
        "titolo": "un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": "P. Lynn “un approccio al processo del nursing” Piccin 2015",
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -100397,7 +100397,7 @@
       {
        "titolo": "Manuale di tecniche e procedure infermieristiche di Taylor. Un approccio al processo del nursing",
        "autori": "P. Lynn",
-       "editore": null,
+       "editore": "Piccin 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -100409,7 +100409,7 @@
       {
        "titolo": "Infermieristica medico chirurgica vol.1 e 2",
        "autori": "Brunner Suddarth",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -101836,7 +101836,7 @@
       {
        "titolo": "Introduzione all’Informatica quantistica",
        "autori": "P. Solinas – Dispense",
-       "editore": null,
+       "editore": "P. Solinas – Dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -106218,7 +106218,7 @@
       {
        "titolo": "ASP .NET 4.5 e ASP .NET MVC 4.0 in C# e VB",
        "autori": "D. Bocchicchio et al",
-       "editore": null,
+       "editore": "Hoepli 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -112771,7 +112771,7 @@
       {
        "titolo": "Analytical Mechanics",
        "autori": "Fasano, Marmi, Pelloni",
-       "editore": "Pelloni “Analytical Mechanics” Oxford Uiversity Press (2006)",
+       "editore": "Oxford Uiversity Press (2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -114958,7 +114958,7 @@
       {
        "titolo": "Fondazioni",
        "autori": "R. Lancellotta, J. Calavera (1999)",
-       "editore": "“Fondazioni”. McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -116456,7 +116456,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -116468,7 +116468,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -116815,7 +116815,7 @@
       {
        "titolo": "Dispense del corso",
        "autori": "R. Razzoli",
-       "editore": "R. Razzoli “Dispense del corso”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117088,7 +117088,7 @@
       {
        "titolo": "Fisica",
        "autori": null,
-       "editore": null,
+       "editore": "Vol. 1 e 2 - Gettys a cura di G.Vannini - McGraw Hill Ed.5/6",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117856,7 +117856,7 @@
       {
        "titolo": "Macchine",
        "autori": "R. Della Volpe",
-       "editore": "R. Della Volpe - “Macchine” - Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -117868,7 +117868,7 @@
       {
        "titolo": "Macchine a fluido",
        "autori": "V. Dossena, G. Ferrari, P. Gaetani, G. Montenegro, A. Onorati, G. Persico",
-       "editore": "G. Persico - “Macchine a fluido” - CittàStudi Edizioni",
+       "editore": "CittàStudi Edizioni",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -117892,7 +117892,7 @@
       {
        "titolo": "Motori a combustione interna",
        "autori": "G. Ferrari",
-       "editore": "G. Ferrari - \"Motori a combustione interna\" - Esculapio",
+       "editore": "Esculapio",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -118847,7 +118847,7 @@
       {
        "titolo": "Trasporti meccanici - tecnica ed economia",
        "autori": "V. Zignoli",
-       "editore": null,
+       "editore": "ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118881,7 +118881,7 @@
       {
        "titolo": "Macchine",
        "autori": "Della Volpe",
-       "editore": "“Macchine” Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -120851,7 +120851,7 @@
       {
        "titolo": "Dispense del corso",
        "autori": "M. Nervi, E. Torello",
-       "editore": "E. Torello: “Dispense del corso”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -121105,7 +121105,7 @@
       {
        "titolo": "Dispense del corso",
        "autori": "M. Brignone, M. Nervi",
-       "editore": "M. Nervi: “Dispense del corso”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -121849,7 +121849,7 @@
       {
        "titolo": "Teoria elementare dei controlli automatici",
        "autori": "Dispense F. Saccomanno",
-       "editore": null,
+       "editore": "Dispense F. Saccomanno",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -125067,7 +125067,7 @@
        "citazione": "G. Franceschetti, \"Campi elettromagnetici\", Boringhieri, 1983."
       },
       {
-       "titolo": "Fondamenti di onde elettromagnetiche,",
+       "titolo": "Fondamenti di onde elettromagnetiche",
        "autori": "G. Conciauro, L. Perregrini",
        "editore": "McGraw-Hill 2003",
        "anno": 2003,
@@ -126445,7 +126445,7 @@
        "citazione": "Dispense fornite dal docente (testo di riferimento, gli altri testi vanno usati per consultazione)"
       },
       {
-       "titolo": "RF circuits design,",
+       "titolo": "RF circuits design",
        "autori": "C. Bowik",
        "editore": null,
        "anno": 1997,
@@ -126457,7 +126457,7 @@
        "citazione": "C. Bowik, \"RF circuits design,\" Newnes, 1997."
       },
       {
-       "titolo": "Digital signal processing: principles, algorithms, and applications,",
+       "titolo": "Digital signal processing: principles, algorithms, and applications",
        "autori": "J.G. Proakis, D.G. Manolakis",
        "editore": "Prentice Hall",
        "anno": 1996,
@@ -126469,7 +126469,7 @@
        "citazione": "J.G. Proakis, D.G. Manolakis, \"Digital signal processing: principles, algorithms, and applications,\" Prentice Hall, 1996."
       },
       {
-       "titolo": "Analog Filter Design,",
+       "titolo": "Analog Filter Design",
        "autori": "M.E. Van Valkenburg",
        "editore": "Oxford University Press",
        "anno": 1995,
@@ -126481,7 +126481,7 @@
        "citazione": "M.E. Van Valkenburg, \"Analog Filter Design,\" Oxford University Press, 1995."
       },
       {
-       "titolo": "La progettazione dei filtri elettronici,",
+       "titolo": "La progettazione dei filtri elettronici",
        "autori": "A. Liberatore, S. Manetti",
        "editore": null,
        "anno": 1985,
@@ -126493,7 +126493,7 @@
        "citazione": "A. Liberatore, S. Manetti, \"La progettazione dei filtri elettronici,\" Edizione Medicea, 1985."
       },
       {
-       "titolo": "Digital filters and signal processing,",
+       "titolo": "Digital filters and signal processing",
        "autori": "L.B. Jackson",
        "editore": null,
        "anno": 1996,
@@ -136462,7 +136462,7 @@
       {
        "titolo": "Analytical Mechanics",
        "autori": "Fasano, Marmi, Pelloni",
-       "editore": "Pelloni “Analytical Mechanics” Oxford Uiversity Press (2006)",
+       "editore": "Oxford Uiversity Press (2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -137556,7 +137556,7 @@
       {
        "titolo": "Macchine",
        "autori": "R. Della Volpe",
-       "editore": "R. Della Volpe - “Macchine” - Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -137568,7 +137568,7 @@
       {
        "titolo": "Macchine a fluido",
        "autori": "V. Dossena, G. Ferrari, P. Gaetani, G. Montenegro, A. Onorati, G. Persico",
-       "editore": "G. Persico - “Macchine a fluido” - Città Studi Edizioni",
+       "editore": "Città Studi Edizioni",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -137592,7 +137592,7 @@
       {
        "titolo": "Motori a combustione interna",
        "autori": "G. Ferrari",
-       "editore": "G. Ferrari - \"Motori a combustione interna\" - Esculapio",
+       "editore": "Esculapio",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -137951,7 +137951,7 @@
       {
        "titolo": "Trasporti meccanici - tecnica ed economia",
        "autori": "V. Zignoli",
-       "editore": null,
+       "editore": "ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -140645,7 +140645,7 @@
       {
        "titolo": "Matematica II",
        "autori": "Dispense di teoria",
-       "editore": null,
+       "editore": "Dispense di teoria",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -146693,7 +146693,7 @@
       {
        "titolo": "Fondamenti di meccanica applicata alle macchine",
        "autori": "N.P. Belfiore, A. Di Benedetto, E. Pennestrì",
-       "editore": null,
+       "editore": "Ed. Casa Editrice Ambrosiana",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -147371,7 +147371,7 @@
       {
        "titolo": "Macchine",
        "autori": "R. Della Volpe",
-       "editore": "R. Della Volpe - “Macchine” - Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -147383,7 +147383,7 @@
       {
        "titolo": "Macchine a fluido",
        "autori": "V. Dossena, G. Ferrari, P. Gaetani, G. Montenegro, A. Onorati, G. Persico",
-       "editore": "G. Persico - “Macchine a fluido” - CittàStudi Edizioni",
+       "editore": "CittàStudi Edizioni",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -147407,7 +147407,7 @@
       {
        "titolo": "Motori a combustione interna",
        "autori": "G. Ferrari",
-       "editore": "G. Ferrari - \"Motori a combustione interna\" - Esculapio",
+       "editore": "Esculapio",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -153480,7 +153480,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -161110,7 +161110,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -161180,7 +161180,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -166850,7 +166850,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -166920,7 +166920,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -171596,7 +171596,7 @@
       {
        "titolo": "Il periodo antico",
        "autori": "Francovich Onesti, N., Digilio, M. R., Breve storia della lingua inglese, Roma, Carocci 2004 (Capitolo 1",
-       "editore": null,
+       "editore": "Carocci 2004 (Capitolo 1",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -172567,7 +172567,7 @@
        "citazione": "Petrov, Aleksandr e Ivan Šmelëv. “Il mio amore” (Моя любовь, 2006) - cortometraggio"
       },
       {
-       "titolo": "Storia della civiltà letteraria russa,",
+       "titolo": "Storia della civiltà letteraria russa",
        "autori": null,
        "editore": "v. II (UTET",
        "anno": 1975,
@@ -180449,7 +180449,7 @@
       {
        "titolo": "Quality paperbacks",
        "autori": "R. Mellace, Il racconto della musica europea. Da Bach a Debussy, Carocci (",
-       "editore": "Carocci («Quality paperbacks» 560)",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -180714,7 +180714,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -180886,7 +180886,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181049,7 +181049,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181061,7 +181061,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181129,7 +181129,7 @@
       {
        "titolo": "Compendio di Fisiologia Umana",
        "autori": null,
-       "editore": "“Compendio di Fisiologia Umana” – M. Midrio – PICCIN",
+       "editore": "M. Midrio – PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181141,7 +181141,7 @@
       {
        "titolo": "Elementi di Fisiologia Umana",
        "autori": null,
-       "editore": "“Elementi di Fisiologia Umana” – Alessandro Rubini – PICCIN",
+       "editore": "Alessandro Rubini – PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181153,7 +181153,7 @@
       {
        "titolo": "Fisiologia umana per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "Battaglia-Amici – McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181454,7 +181454,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181466,7 +181466,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -182094,7 +182094,7 @@
       {
        "titolo": "La sordità infantile: nuove prospettive d’intervento",
        "autori": "Rinaldi P., Tomasuolo E., Resca A. (2018)",
-       "editore": null,
+       "editore": "Erickson",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -182106,7 +182106,7 @@
       {
        "titolo": "Manuale di logopedia per bambini sordi",
        "autori": "Massoni P., Maragna S. (2009)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -182118,7 +182118,7 @@
       {
        "titolo": "Sordità infantile prelinguale: educazione olistica ed iter logopedico",
        "autori": "Gisoldi L. (2008)",
-       "editore": null,
+       "editore": "Minerva Medica",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -185660,7 +185660,7 @@
       {
        "titolo": "Foudamentals of Electric Circuits",
        "autori": "C. K. Alexander, M.N.O. Sadiku",
-       "editore": null,
+       "editore": "Circuiti elettrici” V ed. McGraw Hill",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -189212,7 +189212,7 @@
       {
        "titolo": "Programming Principles and Practice using C++",
        "autori": null,
-       "editore": null,
+       "editore": "B.Stroustrup. Addison-Wesley 2008",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -189248,7 +189248,7 @@
       {
        "titolo": "Programmazione in Python",
        "autori": null,
-       "editore": null,
+       "editore": "K.A.Lambert. Maggioli editore 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -189417,7 +189417,7 @@
       {
        "titolo": "Statistica",
        "autori": "P. Newbold, W. Carlson, B. Thorne (2021)",
-       "editore": "B. Thorne (2021). \"Statistica\". Pearson",
+       "editore": "Pearson",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -190172,7 +190172,7 @@
       {
        "titolo": "Metodi Numerici per l'Algera Lineare",
        "autori": "Libro: Bini, Capovani, Menchi",
-       "editore": null,
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -190351,7 +190351,7 @@
       {
        "titolo": "Metodi Matematici della Meccanica Classica",
        "autori": "V. I. Arnold",
-       "editore": null,
+       "editore": "Editori Riuniti University Press",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -199444,7 +199444,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199638,7 +199638,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199728,7 +199728,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199740,7 +199740,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199992,7 +199992,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -200004,7 +200004,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -201414,7 +201414,7 @@
       {
        "titolo": "Neuropsicopatologia dello sviluppo",
        "autori": "Maurizio De Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -201653,7 +201653,7 @@
       {
        "titolo": "Manuale di riabilitazione visiva per ciechi e ipovedenti",
        "autori": "Martinoli C., Delpino E",
-       "editore": null,
+       "editore": "Ed.Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -201911,7 +201911,7 @@
       {
        "titolo": "Manuale di riabilitazione visiva per ciechi e ipovedenti",
        "autori": "C. Martinoli, E. Delpino",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -202379,7 +202379,7 @@
       {
        "titolo": "Manuale di riabilitazione visiva per ciechi e ipovedenti",
        "autori": "C. Martinoli, E. Delpino",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -202819,7 +202819,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -203017,7 +203017,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -203029,7 +203029,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -203307,7 +203307,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -203319,7 +203319,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -207000,7 +207000,7 @@
       {
        "titolo": "Urgenze ed emergenze in sala parto",
        "autori": "Ragusa A., Crescini C",
-       "editore": null,
+       "editore": "Piccin Nuova Libraria",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -207782,7 +207782,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -207954,7 +207954,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208093,7 +208093,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208105,7 +208105,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208326,7 +208326,7 @@
       {
        "titolo": "Patologia generale e Fisiopatologia generale. Per i corsi di laurea in professioni sanitarie",
        "autori": "GM. PONTIERI",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208361,7 +208361,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208373,7 +208373,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -218356,7 +218356,7 @@
       {
        "titolo": "Meccanica quantistica",
        "autori": "La fisica di Feynman, Volume 3",
-       "editore": "Volume 3. “Meccanica quantistica” (Zanichelli 2007)",
+       "editore": "Zanichelli 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -220350,7 +220350,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "James S. Walker",
-       "editore": null,
+       "editore": "Pearson) ->NB",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -220362,7 +220362,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "D. Halliday, R. Resnick e J. Walker",
-       "editore": "“Fondamenti di Fisica” (Casa Editrice Ambrosiana)",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -220374,7 +220374,7 @@
       {
        "titolo": "Fisica",
        "autori": "D. Giancoli",
-       "editore": "“Fisica” (Casa Editrice Ambrosiana)",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -225767,7 +225767,7 @@
       {
        "titolo": "Biologia dei microrganismi",
        "autori": null,
-       "editore": null,
+       "editore": "G. Deho ed E. Galli (2014) Casa Editrice Ambrosiana",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -226151,7 +226151,7 @@
       {
        "titolo": "Fisiologia Umana",
        "autori": "Dee U. Silverthorn",
-       "editore": "Dee U. Silverthorn “Fisiologia Umana” - Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226163,7 +226163,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "C.L. Stanfield",
-       "editore": "C.L. Stanfield “Fisiologia” - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226175,7 +226175,7 @@
       {
        "titolo": "Fondamenti di Fisiologia Umana",
        "autori": "L. Sherwood",
-       "editore": "L. Sherwood “Fondamenti di Fisiologia Umana” - PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226187,7 +226187,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "M. Berne & M.N. Levy",
-       "editore": "M. Berne & M.N. Levy “Fisiologia” - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226199,7 +226199,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "R. Klinke, H.-C. Pape, A. Kurtz, S. Silbernagl",
-       "editore": "S. Silbernagl “ Fisiologia”-EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226295,7 +226295,7 @@
       {
        "titolo": "Fisiologia Umana",
        "autori": "Dee U. Silverthorn",
-       "editore": "Dee U. Silverthorn “Fisiologia Umana” - Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226307,7 +226307,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "C.L. Stanfield",
-       "editore": "C.L. Stanfield “Fisiologia” - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226319,7 +226319,7 @@
       {
        "titolo": "Fondamenti di Fisiologia Umana",
        "autori": "L. Sherwood",
-       "editore": "L. Sherwood “Fondamenti di Fisiologia Umana” - PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226331,7 +226331,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "M. Berne & M.N. Levy",
-       "editore": "M. Berne & M.N. Levy “Fisiologia” - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -227393,7 +227393,7 @@
       {
        "titolo": "Tecniche e Metodi per la Biologia Molecolare",
        "autori": null,
-       "editore": null,
+       "editore": "CEA-casa editrice ambrosiana-ISBN 978-88-08-92034-8",
        "anno": null,
        "edizione": null,
        "isbn": "9788808920348",
@@ -241050,7 +241050,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -241062,7 +241062,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -244505,7 +244505,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -244517,7 +244517,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -268477,7 +268477,7 @@
       {
        "titolo": "Idrologia: il ciclo dell’acqua e i suoi effetti",
        "autori": null,
-       "editore": null,
+       "editore": "di Mauro Greppi (Ed: Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268695,7 +268695,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -268707,7 +268707,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -269424,7 +269424,7 @@
       {
        "titolo": "Microeconomia",
        "autori": "R. H. Frank E. Cartwright",
-       "editore": "R. H. Frank E. Cartwright \"Microeconomia\" 8 ed. McGraw Hill",
+       "editore": "8 ed. McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -276051,7 +276051,7 @@
       {
        "titolo": "L’invenzione della pace. Guerra e Relazioni Internazionali",
        "autori": "Howard, M. (2001)",
-       "editore": null,
+       "editore": "Bologna: Il Mulino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -276927,7 +276927,7 @@
       {
        "titolo": "Elementi di Istologia e Cenni di Embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa Editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -277366,7 +277366,7 @@
       {
        "titolo": "Chimica e biochimica per le Scienze Motorie",
        "autori": null,
-       "editore": null,
+       "editore": "Bertoldi M. et al Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -297913,7 +297913,7 @@
       {
        "titolo": "Programming Principles and Practice using C++",
        "autori": null,
-       "editore": null,
+       "editore": "B.Stroustrup. Addison-Wesley 2008",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -297949,7 +297949,7 @@
       {
        "titolo": "Programmazione in Python",
        "autori": null,
-       "editore": null,
+       "editore": "K.A.Lambert. Maggioli editore 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -298118,7 +298118,7 @@
       {
        "titolo": "Statistica",
        "autori": "P. Newbold, W. Carlson, B. Thorne (2021)",
-       "editore": "B. Thorne (2021). \"Statistica\". Pearson",
+       "editore": "Pearson",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -299582,7 +299582,7 @@
       {
        "titolo": "Metodi Numerici per l'Algera Lineare",
        "autori": "Libro: Bini, Capovani, Menchi",
-       "editore": null,
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -299725,7 +299725,7 @@
       {
        "titolo": "Applied survival analysis using R",
        "autori": null,
-       "editore": null,
+       "editore": "di Moore. Springer (2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -310157,7 +310157,7 @@
        "citazione": "Petrov, Aleksandr e Ivan Šmelëv. “Il mio amore” (Моя любовь, 2006) - cortometraggio"
       },
       {
-       "titolo": "Storia della civiltà letteraria russa,",
+       "titolo": "Storia della civiltà letteraria russa",
        "autori": null,
        "editore": "v. II (UTET",
        "anno": 1975,
@@ -310768,7 +310768,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -310940,7 +310940,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -311091,7 +311091,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -311103,7 +311103,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -311326,7 +311326,7 @@
       {
        "titolo": "Strumenti e tecniche di riabilitazione psichiatrica e psicosociale",
        "autori": "G. Ba (2003)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -311350,7 +311350,7 @@
       {
        "titolo": "Il Core Competence del Tecnico della Riabilitazione Psichiatrica",
        "autori": "Famulari R., Fierro L., Parigi D., Rovito E., Ussorio D. (2019)",
-       "editore": null,
+       "editore": "Alpes Italia Editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -311362,7 +311362,7 @@
       {
        "titolo": "Scritti",
        "autori": "F. Basaglia (1982)",
-       "editore": "F. Basaglia (1982) “Scritti” Einaudi",
+       "editore": "Einaudi",
        "anno": 1982,
        "edizione": null,
        "isbn": null,
@@ -311374,7 +311374,7 @@
       {
        "titolo": "Principi di riabilitazione psichiatrica. per un sistema di servizi orientato alla guarigione",
        "autori": "P. Carozza (2006)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -311386,7 +311386,7 @@
       {
        "titolo": "Intervento psicoeducativo integrato in psichiatria",
        "autori": "I. Falloon et al. (1992)",
-       "editore": null,
+       "editore": "Edizioni Erickson",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -311398,7 +311398,7 @@
       {
        "titolo": "La riabilitazione psichiatrica",
        "autori": "R.P. Liberman (1997)",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -311410,7 +311410,7 @@
       {
        "titolo": "Il recovery dalla disabilità. Manuale di riabilitazione psichiatrica",
        "autori": "R.P. Liberman (2012)",
-       "editore": null,
+       "editore": "Giovanni Fioriti Editore",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -311458,7 +311458,7 @@
       {
        "titolo": "La riabilitazione cognitiva della schizofrenia",
        "autori": "A Vita (2013)",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -311622,7 +311622,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -311634,7 +311634,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -312477,7 +312477,7 @@
       {
        "titolo": "Neuropsicopatologia dello sviluppo",
        "autori": "Maurizio De Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -312881,7 +312881,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -312928,7 +312928,7 @@
       {
        "titolo": "Riabilitazione psicosociale nell’infanzia e nell’adolescenza. Principi ed esperienze.",
        "autori": "G.B. Camerini, E. Sechi",
-       "editore": null,
+       "editore": "Maggioli Editore",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -314542,7 +314542,7 @@
       {
        "titolo": "Centri diurni e approccio ai processi cronici in psichiatria. Il Metodo Spivak e nuovi modelli di terapia",
        "autori": "Carozza P. (2000)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -315605,7 +315605,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -315764,7 +315764,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -315856,7 +315856,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -315868,7 +315868,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -316371,7 +316371,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -316383,7 +316383,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -316739,7 +316739,7 @@
       {
        "titolo": "Igiene degli Alimenti e Nutrizione Umana – La sicurezza alimentare",
        "autori": "Roggi C. e Turconi G",
-       "editore": null,
+       "editore": "Edizioni Mediche Scientifiche Internazionali – Roma",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -317321,7 +317321,7 @@
       {
        "titolo": "Vademecum dell'Ambiente",
        "autori": "Testo di riferimento",
-       "editore": null,
+       "editore": "di Stefano SASSONE edizioni EPC Editore - IV edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318391,7 +318391,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318583,7 +318583,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318732,7 +318732,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318744,7 +318744,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -319051,7 +319051,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -319063,7 +319063,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -321268,7 +321268,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -321462,7 +321462,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -321612,7 +321612,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -323217,7 +323217,7 @@
       {
        "titolo": "Elementi di Genetica Medica",
        "autori": "Maurizio Clementi",
-       "editore": "Maurizio Clementi “Elementi di Genetica Medica” EdiSES",
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -323790,7 +323790,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -323984,7 +323984,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -324325,7 +324325,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -324337,7 +324337,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -324488,7 +324488,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -324500,7 +324500,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -326591,7 +326591,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -326764,7 +326764,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -326821,7 +326821,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -326833,7 +326833,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -326983,7 +326983,7 @@
       {
        "titolo": "Le basi della farmacologia",
        "autori": null,
-       "editore": null,
+       "editore": "Karen Whalen ecc. Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327016,7 +327016,7 @@
       {
        "titolo": "Elementi di Tecnologia Radiologica",
        "autori": null,
-       "editore": null,
+       "editore": "Passariello Simonetti V Ed. IDELSON-GNOCCHI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327249,7 +327249,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327261,7 +327261,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329177,7 +329177,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329369,7 +329369,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329481,7 +329481,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329493,7 +329493,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329701,7 +329701,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329713,7 +329713,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -330469,7 +330469,7 @@
       {
        "titolo": "Neuropsicopatologia dello sviluppo",
        "autori": "TESTO DI RIFERIMENTO: Maurizio De Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -333791,7 +333791,7 @@
       {
        "titolo": "Elementi di Microbiologia e Microbiologia Clinica",
        "autori": "Microbiologia: P. Cipriani, G. Dicuonzo",
-       "editore": null,
+       "editore": "McGraw-Hill Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -333985,7 +333985,7 @@
       {
        "titolo": "Elementi di istologia e cenni di embriologia",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di A. Filippini. Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334425,7 +334425,7 @@
       {
        "titolo": "Educazione Terapeutica – Metodologia e Applicazione",
        "autori": "Ferraresi A, R.Galani",
-       "editore": null,
+       "editore": "casa editrice Carocci Faber",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334587,7 +334587,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334599,7 +334599,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334634,7 +334634,7 @@
       {
        "titolo": "Valutazione chinesiologica – Esame della mobilità articolare e della forza muscolare",
        "autori": "H.M Clarkson – G.B. Gilewich",
-       "editore": null,
+       "editore": "Edi –Ermes editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334646,7 +334646,7 @@
       {
        "titolo": "Cinesiologia",
        "autori": "S. Boccardi - A. Lissoni",
-       "editore": null,
+       "editore": "Società Editrice Universo ( 3 volumi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334658,7 +334658,7 @@
       {
        "titolo": "I muscoli - Funzioni e test con postura e dolore",
        "autori": "Kendall – McCreary",
-       "editore": null,
+       "editore": "Verducci editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334670,7 +334670,7 @@
       {
        "titolo": "Fisiologia articolare",
        "autori": "I.A. Kapandji",
-       "editore": "I.A. Kapandji - \"Fisiologia articolare\" - Editore Marrapese",
+       "editore": "Editore Marrapese",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334799,7 +334799,7 @@
       {
        "titolo": "Neuropsichiatria dell’età evolutiva",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -334832,7 +334832,7 @@
       {
        "titolo": "Appunti di Biochimica per le lauree triennali",
        "autori": "Catani, Savini, Guerrieri, Avigliano",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334844,7 +334844,7 @@
       {
        "titolo": "Chimica biochimica e biologia applicata",
        "autori": "Stefani, Taddei",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -336122,7 +336122,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -336392,7 +336392,7 @@
       {
        "titolo": "Manuale di terapia psicomotoria dell’età evolutiva",
        "autori": null,
-       "editore": null,
+       "editore": "Edizioni Cuzzolin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -336404,7 +336404,7 @@
       {
        "titolo": "Gioco ed interazione sociale nell’autismo",
        "autori": null,
-       "editore": null,
+       "editore": "Edizioni Erickson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -337297,7 +337297,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -337309,7 +337309,7 @@
       {
        "titolo": "Neuropsichiatria dell'Età Evolutiva",
        "autori": "M. De Negri",
-       "editore": null,
+       "editore": "Ed. Piccin- Nuova Libreria 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -337967,7 +337967,7 @@
       {
        "titolo": "Neuropsichiatria dell’età evolutiva",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -339008,7 +339008,7 @@
       {
        "titolo": "Fundamentals of powder diffraction and structural characterization of materials",
        "autori": "V. K. Pecharsky, P. Y. Zavalij",
-       "editore": null,
+       "editore": "Kluwer Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -340650,7 +340650,7 @@
        "citazione": "S. Blundell, Magnetism in condensed matter. Oxford: Oxford Univesity Press, 2001."
       },
       {
-       "titolo": "Approaches to Synthesis and Characterization of Spherical and Anisometric Metal Oxide Magnetic Nanomaterials,",
+       "titolo": "Approaches to Synthesis and Characterization of Spherical and Anisometric Metal Oxide Magnetic Nanomaterials",
        "autori": "L. Suber and D. Peddis",
        "editore": "Wiley",
        "anno": 2010,
@@ -356205,7 +356205,7 @@
       {
        "titolo": "The Architecture of the City.",
        "autori": "**Rossi, Aldo",
-       "editore": "Aldo. \"The Architecture of the City.\"** Cambridge",
+       "editore": "** Cambridge",
        "anno": 1982,
        "edizione": null,
        "isbn": null,
@@ -356217,7 +356217,7 @@
       {
        "titolo": "Architecture as Space: How to Look at Architecture.",
        "autori": "**Zevi, Bruno",
-       "editore": null,
+       "editore": "** New York: Horizon Press",
        "anno": 1957,
        "edizione": null,
        "isbn": null,
@@ -356241,7 +356241,7 @@
       {
        "titolo": "A Scientific Autobiography.",
        "autori": "**Rossi, Aldo",
-       "editore": "Aldo. \"A Scientific Autobiography.\"** Cambridge",
+       "editore": "** Cambridge",
        "anno": 1981,
        "edizione": null,
        "isbn": null,
@@ -356253,7 +356253,7 @@
       {
        "titolo": "Inside Architecture.",
        "autori": "**Gregotti, Vittorio",
-       "editore": "Vittorio. \"Inside Architecture.\"** Cambridge",
+       "editore": "** Cambridge",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -356277,7 +356277,7 @@
       {
        "titolo": "Experiences in Architecture.",
        "autori": "**Rogers, Ernesto Nathan",
-       "editore": "Ernesto Nathan. \"Experiences in Architecture.\"** Cambridge",
+       "editore": "** Cambridge",
        "anno": 1970,
        "edizione": null,
        "isbn": null,
@@ -356313,7 +356313,7 @@
       {
        "titolo": "Saper vedere l’architettura.",
        "autori": "Zevi, B",
-       "editore": "B. “Saper vedere l’architettura.” Torino: Einaudi",
+       "editore": "Torino: Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -356349,7 +356349,7 @@
       {
        "titolo": "Il territorio dell’architettura.",
        "autori": "Gregotti, V",
-       "editore": "V. “Il territorio dell’architettura.” Bari: Laterza",
+       "editore": "Bari: Laterza",
        "anno": 1966,
        "edizione": null,
        "isbn": null,
@@ -356361,7 +356361,7 @@
       {
        "titolo": "L’architettura come mestiere.",
        "autori": "Grassi, G",
-       "editore": "G. “L’architettura come mestiere.” Milano: Franco Angeli",
+       "editore": "Milano: Franco Angeli",
        "anno": 1980,
        "edizione": null,
        "isbn": null,
@@ -356373,7 +356373,7 @@
       {
        "titolo": "Esperienza dell’architettura.",
        "autori": "Rogers, Ernesto Nathan",
-       "editore": null,
+       "editore": "Milano: Einaudi",
        "anno": 1958,
        "edizione": null,
        "isbn": null,
@@ -367107,7 +367107,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -367119,7 +367119,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -368157,7 +368157,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -368169,7 +368169,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -371256,7 +371256,7 @@
       {
        "titolo": "Foundations of sensation and perception",
        "autori": "Recommended textbook: G. Mather",
-       "editore": null,
+       "editore": "2nd edition) Psychology Press 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -371376,7 +371376,7 @@
       {
        "titolo": "Modern Operating System",
        "autori": "Andrew S. Tanenbaum, Herbert Bos",
-       "editore": "Herbert Bos “Modern Operating System” IV Ed. Pearson",
+       "editore": "IV Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -371388,7 +371388,7 @@
       {
        "titolo": "Computer Networks",
        "autori": "Andrew S. Tanenbaum, David J. Wetherall",
-       "editore": "David J. Wetherall “Computer Networks” V Ed. Pearson",
+       "editore": "V Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -374085,7 +374085,7 @@
       {
        "titolo": "Biologia dei microrganismi",
        "autori": null,
-       "editore": null,
+       "editore": "G. Deho ed E. Galli (2014) Casa Editrice Ambrosiana",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -374521,7 +374521,7 @@
       {
        "titolo": "Forensic Epidemiology: Principles and Practice",
        "autori": "M.D. Freeman and M.P. Zeegers",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -374533,7 +374533,7 @@
       {
        "titolo": "Forensic Epidemiology",
        "autori": "S.A. Koehler and P.A. Brown",
-       "editore": null,
+       "editore": "CRC Press Taylor & Francis Group",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -374855,7 +374855,7 @@
       {
        "titolo": "Fisiologia umana. Un approccio integrato",
        "autori": "D. U. Silverthorn",
-       "editore": null,
+       "editore": "PEARSON",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -374867,7 +374867,7 @@
       {
        "titolo": "Fondamenti di Fisiologia Umana",
        "autori": "L. Sherwood",
-       "editore": "L. Sherwood “Fondamenti di Fisiologia Umana” – PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -386018,7 +386018,7 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/94636",
      "libri": [
       {
-       "titolo": "Production and Operation Analysis,",
+       "titolo": "Production and Operation Analysis",
        "autori": "S. Nahmias",
        "editore": "McGraw Hill",
        "anno": null,
@@ -393279,7 +393279,7 @@
       {
        "titolo": "People Are media",
        "autori": "A. Agostinelli, S. Meazza",
-       "editore": "\"People Are media\". Mondadori 2017)",
+       "editore": "Mondadori 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -393291,7 +393291,7 @@
       {
        "titolo": "Scienza della visione",
        "autori": "M. Hachen",
-       "editore": "\"Scienza della visione\". Apogeo (2007)",
+       "editore": "Apogeo (2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -394898,7 +394898,7 @@
       {
        "titolo": "People Are media",
        "autori": "A. Agostinelli, S. Meazza",
-       "editore": "\"People Are media\". Mondadori 2017)",
+       "editore": "Mondadori 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -394910,7 +394910,7 @@
       {
        "titolo": "Scienza della visione",
        "autori": "M. Hachen",
-       "editore": "\"Scienza della visione\". Apogeo (2007)",
+       "editore": "Apogeo (2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -399429,7 +399429,7 @@
       {
        "titolo": "People Are media",
        "autori": "A. Agostinelli, S. Meazza",
-       "editore": "\"People Are media\". Mondadori 2017)",
+       "editore": "Mondadori 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -399441,7 +399441,7 @@
       {
        "titolo": "Scienza della visione",
        "autori": "M. Hachen",
-       "editore": "\"Scienza della visione\". Apogeo (2007)",
+       "editore": "Apogeo (2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -402671,7 +402671,7 @@
       {
        "titolo": "Introduction to Operations Research",
        "autori": "F. S. Hillier, G. L. Lieberman",
-       "editore": null,
+       "editore": "McGraw Hill",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -402814,7 +402814,7 @@
       {
        "titolo": "Statisticca per le analisi di mercato",
        "autori": "Bassi F., Ingrassia S",
-       "editore": null,
+       "editore": "2022) - Perason Editore",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -405866,7 +405866,7 @@
       {
        "titolo": "Thinking python. 2.0",
        "autori": "Downey, A., et al",
-       "editore": null,
+       "editore": "Green Tea Press Supplemental Material",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -411555,7 +411555,7 @@
        "citazione": "F. Liu, C. Masouros, and A. Petropulu, Joint Radar-Communication Systems, Cambridge University Press, 2023."
       },
       {
-       "titolo": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond,",
+       "titolo": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond",
        "autori": "F. Liu, C. Masouros, A. Petropulu, H. V. Poor, and L. Hanzo",
        "editore": null,
        "anno": 2022,
@@ -411567,7 +411567,7 @@
        "citazione": "F. Liu, C. Masouros, A. Petropulu, H. V. Poor, and L. Hanzo, “Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond,” IEEE Journal on Selected Areas in Communications, vol. 40, no. 6, pp. 1728–1767, Jun. 2022."
       },
       {
-       "titolo": "Integrated Sensing and Communications: Survey and Recent Advances,",
+       "titolo": "Integrated Sensing and Communications: Survey and Recent Advances",
        "autori": "H. Wymeersch, F. Liu, T. Chen, E. de Carvalho, C. Masouros, and M. Z. Win",
        "editore": null,
        "anno": 2022,
@@ -411579,7 +411579,7 @@
        "citazione": "H. Wymeersch, F. Liu, T. Chen, E. de Carvalho, C. Masouros, and M. Z. Win, “Integrated Sensing and Communications: Survey and Recent Advances,” IEEE Communications Surveys & Tutorials, vol. 24, no. 3, pp. 1947–1978, 2022."
       },
       {
-       "titolo": "Integrating Sensing and Communications for Cooperative Perception in Autonomous Driving,",
+       "titolo": "Integrating Sensing and Communications for Cooperative Perception in Autonomous Driving",
        "autori": "Y. Cui, F. Liu, X. Jing, and J. Mu",
        "editore": null,
        "anno": 2022,
@@ -411591,7 +411591,7 @@
        "citazione": "Y. Cui, F. Liu, X. Jing, and J. Mu, “Integrating Sensing and Communications for Cooperative Perception in Autonomous Driving,” IEEE Wireless Communications, vol. 29, no. 6, pp. 12–19, Dec. 2022."
       },
       {
-       "titolo": "The Roadmap to 6G: AI-Empowered Wireless Networks,",
+       "titolo": "The Roadmap to 6G: AI-Empowered Wireless Networks",
        "autori": "K. B. Letaief, W. Chen, Y. Shi, J. Zhang, and Y.-J. A. Zhang",
        "editore": null,
        "anno": 2019,
@@ -411603,7 +411603,7 @@
        "citazione": "K. B. Letaief, W. Chen, Y. Shi, J. Zhang, and Y.-J. A. Zhang, “The Roadmap to 6G: AI-Empowered Wireless Networks,” IEEE Communications Magazine, vol. 57, no. 8, pp. 84–90, Aug. 2019."
       },
       {
-       "titolo": "DeepSense 6G: A Large-Scale Multi-Modal Sensing and Communication Dataset,",
+       "titolo": "DeepSense 6G: A Large-Scale Multi-Modal Sensing and Communication Dataset",
        "autori": "DeepSense 6G Team",
        "editore": null,
        "anno": 2024,
@@ -413528,7 +413528,7 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/93616",
      "libri": [
       {
-       "titolo": "RF circuits design,",
+       "titolo": "RF circuits design",
        "autori": "C. Bowik",
        "editore": null,
        "anno": 1997,
@@ -413540,7 +413540,7 @@
        "citazione": "C. Bowik, \"RF circuits design,\" Newnes, 1997."
       },
       {
-       "titolo": "Digital signal processing: principles, algorithms, and applications,",
+       "titolo": "Digital signal processing: principles, algorithms, and applications",
        "autori": "J.G. Proakis, D.G. Manolakis",
        "editore": "Prentice Hall",
        "anno": 1996,
@@ -413552,7 +413552,7 @@
        "citazione": "J.G. Proakis, D.G. Manolakis, \"Digital signal processing: principles, algorithms, and applications,\" Prentice Hall, 1996."
       },
       {
-       "titolo": "Analog Filter Design,",
+       "titolo": "Analog Filter Design",
        "autori": "M.E. Van Valkenburg",
        "editore": "Oxford University Press",
        "anno": 1995,
@@ -413564,7 +413564,7 @@
        "citazione": "M.E. Van Valkenburg, \"Analog Filter Design,\" Oxford University Press, 1995."
       },
       {
-       "titolo": "La progettazione dei filtri elettronici,",
+       "titolo": "La progettazione dei filtri elettronici",
        "autori": "A. Liberatore, S. Manetti",
        "editore": null,
        "anno": 1985,
@@ -413576,7 +413576,7 @@
        "citazione": "A. Liberatore, S. Manetti, \"La progettazione dei filtri elettronici,\" Edizione Medicea, 1985."
       },
       {
-       "titolo": "Digital filters and signal processing,",
+       "titolo": "Digital filters and signal processing",
        "autori": "L.B. Jackson",
        "editore": null,
        "anno": 1996,
@@ -415318,7 +415318,7 @@
       {
        "titolo": "Nuclear Reactor Engineering",
        "autori": "S. Glasstone, A. Sesonske (1994)",
-       "editore": null,
+       "editore": "4th ed.). Springer Press",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -415330,7 +415330,7 @@
       {
        "titolo": "The Nuclear Fuel Cycle",
        "autori": "N. Tsoulfanidis (2013)",
-       "editore": null,
+       "editore": "1st ed.). ANS Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -415342,7 +415342,7 @@
       {
        "titolo": "Nuclear Engineering. A Conceptual Introduction to Nuclear Power",
        "autori": "M. Joyce (2018)",
-       "editore": null,
+       "editore": "1st ed.) Elsevier Press",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -415366,7 +415366,7 @@
       {
        "titolo": "Nuclear Reactor Physics and Operation: Neutronic Analysis for Nuclear Reactor Design",
        "autori": "B. Zohuri, S. K. Mousavi Balgehshiri, G. Lomonaco (2025)",
-       "editore": null,
+       "editore": "1st ed.) CRC Press",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -415961,7 +415961,7 @@
       {
        "titolo": "Principles of Sustainable Energy",
        "autori": "F. Kreith, J. Kreider",
-       "editore": "J. Kreider: “ Principles of Sustainable Energy” CRC Press",
+       "editore": "CRC Press",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -419113,7 +419113,7 @@
       {
        "titolo": "Response Surface Methodology: Process and Product Optimization Using Designed Experiments",
        "autori": "Myers, R. H., and Montgomery, D. C., 2002",
-       "editore": null,
+       "editore": "John Wiley & Sons Inc",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -419923,7 +419923,7 @@
        "citazione": "Selected chapters (1-6, 8-11, 13-14, 16, 21) from: Steve Smith, Amelia Hadfield, and Tim Dunne (eds.) (2016)Foreign Policy: Theories, Actors, Cases (Oxford University Press),"
       },
       {
-       "titolo": "Foreign Policy Analysis: Actor-Specific Theory and the Ground of International Relations,",
+       "titolo": "Foreign Policy Analysis: Actor-Specific Theory and the Ground of International Relations",
        "autori": "Valerie M. Hudson (2005)",
        "editore": null,
        "anno": 2005,
@@ -419935,7 +419935,7 @@
        "citazione": "Valerie M. Hudson (2005), “Foreign Policy Analysis: Actor-Specific Theory and the Ground of International Relations,\" Foreign Policy Analysis, Vol. 1, No. 1 (2005), pp. 1-30."
       },
       {
-       "titolo": "Foreign Policy Analysis- Yesterday, Today and Tomorrow,",
+       "titolo": "Foreign Policy Analysis- Yesterday, Today and Tomorrow",
        "autori": "Hudson, V. M. and Vore. C. (1995)",
        "editore": null,
        "anno": 1995,
@@ -420079,7 +420079,7 @@
        "citazione": "Carati, A., and Locatelli, A. (2017), 'Cui prodest? Italy’s Questionable Involvement in Multilateral Military Operations Amid Ethical Concerns and National interest', International Peacekeeping, 24(1): 1–22."
       },
       {
-       "titolo": "Personality and Foreign Policy: Tony Blair’s Iraq Decision,",
+       "titolo": "Personality and Foreign Policy: Tony Blair’s Iraq Decision",
        "autori": "Dyson,S. 2006",
        "editore": null,
        "anno": 2006,
@@ -420271,7 +420271,7 @@
        "citazione": "Destradi, S. Plagemann (2019), J, Populism and Foreign Policy: The Case of India, Foreign Policy Analysis, 15/2, 283–301."
       },
       {
-       "titolo": "National Role Conceptions in the Study of Foreign Policy,",
+       "titolo": "National Role Conceptions in the Study of Foreign Policy",
        "autori": "K. J. Holsti. 1970",
        "editore": null,
        "anno": 1970,
@@ -420295,7 +420295,7 @@
        "citazione": "Khong, Y. F. (2022), How not to learn from history. International Affairs, 98(5), 1737-1762"
       },
       {
-       "titolo": "Misperceptions, the Media, and the Iraq War,",
+       "titolo": "Misperceptions, the Media, and the Iraq War",
        "autori": "Steven Kull, Clay Ramsay and Evan Lewis. Winter 2003/2004",
        "editore": null,
        "anno": 2004,
@@ -420307,7 +420307,7 @@
        "citazione": "Steven Kull, Clay Ramsay and Evan Lewis. Winter 2003/2004. “Misperceptions, the Media, and the Iraq War,” Political Science Quarterly, Vol. 118, No. 4, pp. 569-598."
       },
       {
-       "titolo": "Threat Inflation and the Failure of the Marketplace of Ideas: The Selling of the Iraq War,",
+       "titolo": "Threat Inflation and the Failure of the Marketplace of Ideas: The Selling of the Iraq War",
        "autori": "Chaim Kaufman. 2004",
        "editore": null,
        "anno": 2004,
@@ -421000,7 +421000,7 @@
        "citazione": "Delfino, F., et al., Microgrid Design and Operation: Toward Smart Energy in Cities, Artech House power engineering series, 2018"
       },
       {
-       "titolo": "An Energy Management System for the Savona Campus Smart Polygeneration Microgrid,",
+       "titolo": "An Energy Management System for the Savona Campus Smart Polygeneration Microgrid",
        "autori": "Bracco, S., et al",
        "editore": null,
        "anno": 2015,
@@ -421012,7 +421012,7 @@
        "citazione": "Bracco, S., et al., “An Energy Management System for the Savona Campus Smart Polygeneration Microgrid,” IEEE Systems Journal, Vol. 99, 2015."
       },
       {
-       "titolo": "An Optimization Algorithm for the Operation Planning of the University of Genoa Smart Polygeneration Microgrid,",
+       "titolo": "An Optimization Algorithm for the Operation Planning of the University of Genoa Smart Polygeneration Microgrid",
        "autori": "Bonfiglio, A., et al",
        "editore": null,
        "anno": 2013,
@@ -421024,7 +421024,7 @@
        "citazione": "Bonfiglio, A., et al., “An Optimization Algorithm for the Operation Planning of the University of Genoa Smart Polygeneration Microgrid,” Proceedings of IREP 2013 Symposium-Bulk Power System Dynamics and Control–IX, Rethymnon, Greece, August 25−30, 2013"
       },
       {
-       "titolo": "Definition and Experimental Validation of a Simplified Model for a Microgrid Thermal Network and Its Integration into Energy Management Systems,",
+       "titolo": "Definition and Experimental Validation of a Simplified Model for a Microgrid Thermal Network and Its Integration into Energy Management Systems",
        "autori": "Bonfiglio, A., et al",
        "editore": null,
        "anno": 2016,
@@ -421036,7 +421036,7 @@
        "citazione": "Bonfiglio, A., et al., “Definition and Experimental Validation of a Simplified Model for a Microgrid Thermal Network and Its Integration into Energy Management Systems,” Energies, Vol. 9, 2016, p. 914."
       },
       {
-       "titolo": "A Real-Time Energy Management System for the Integration of Economical Aspects and System Operator Requirements: Definition and Validation,",
+       "titolo": "A Real-Time Energy Management System for the Integration of Economical Aspects and System Operator Requirements: Definition and Validation",
        "autori": "Bendato, I., et al",
        "editore": null,
        "anno": 2017,
@@ -421793,7 +421793,7 @@
       {
        "titolo": "Thinking python. 2.0",
        "autori": "Downey, A., et al",
-       "editore": null,
+       "editore": "Green Tea Press Supplemental Material",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -422979,7 +422979,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -422991,7 +422991,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -426389,7 +426389,7 @@
       {
        "titolo": "Evaluation of the effects and consequences of major accidents in industrial plants",
        "autori": "J. Casal",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -432685,7 +432685,7 @@
       {
        "titolo": "Introduzione all’Informatica quantistica",
        "autori": "P. Solinas – Dispense",
-       "editore": null,
+       "editore": "P. Solinas – Dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -434100,7 +434100,7 @@
       {
        "titolo": "Many-body Quantum Theory in Condensed Matter Physics",
        "autori": "H. Bruus, K. Flensberg",
-       "editore": null,
+       "editore": "Oxford University Press (2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -434112,7 +434112,7 @@
       {
        "titolo": "Quantum theory of the electron liquid",
        "autori": "G.F. Giuliani, G. Vignale",
-       "editore": null,
+       "editore": "Cambridge Univ. Press (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -434124,7 +434124,7 @@
       {
        "titolo": "Quantum Transport. Introduction to Nanoscience",
        "autori": "Y.V. Nazarov, Y.M. Blanter",
-       "editore": null,
+       "editore": "Cambridge Univ. Press (2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -434136,7 +434136,7 @@
       {
        "titolo": "Semiconductor Nanostructures",
        "autori": "T. Ihn",
-       "editore": null,
+       "editore": "Oxford University Press (2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -435200,7 +435200,7 @@
       {
        "titolo": "Introduzione all’Informatica quantistica",
        "autori": "P. Solinas – Dispense",
-       "editore": null,
+       "editore": "P. Solinas – Dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -436544,7 +436544,7 @@
       {
        "titolo": "Many-body Quantum Theory in Condensed Matter Physics",
        "autori": "H. Bruus, K. Flensberg",
-       "editore": null,
+       "editore": "Oxford University Press (2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -436556,7 +436556,7 @@
       {
        "titolo": "Quantum theory of the electron liquid",
        "autori": "G.F. Giuliani, G. Vignale",
-       "editore": null,
+       "editore": "Cambridge Univ. Press (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -436568,7 +436568,7 @@
       {
        "titolo": "Quantum Transport. Introduction to Nanoscience",
        "autori": "Y.V. Nazarov, Y.M. Blanter",
-       "editore": null,
+       "editore": "Cambridge Univ. Press (2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -436580,7 +436580,7 @@
       {
        "titolo": "Semiconductor Nanostructures",
        "autori": "T. Ihn",
-       "editore": null,
+       "editore": "Oxford University Press (2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -439236,7 +439236,7 @@
       {
        "titolo": "Unit Operations",
        "autori": "G.G. Brown",
-       "editore": "G.G. Brown. “Unit Operations” Hoepli ed",
+       "editore": "Hoepli ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -441432,7 +441432,7 @@
       {
        "titolo": "Evaluation of the effects and consequences of major accidents in industrial plants",
        "autori": "J. Casal",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -441800,7 +441800,7 @@
       {
        "titolo": "Nuclear Reactor Physics and Operation: Neutronic Analysis for Nuclear Reactor Design",
        "autori": "B. Zohuri, S. K. Mousavi Balgehshiri, G. Lomonaco (2025)",
-       "editore": null,
+       "editore": "1st edition. CRC Press",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -441812,7 +441812,7 @@
       {
        "titolo": "Lezioni di Termoidraulica",
        "autori": "M. Ciofalo (2022)",
-       "editore": null,
+       "editore": "Prima edizione. Esculapio editrice",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -443514,7 +443514,7 @@
       {
        "titolo": "Seismic design of reinforced concrete and masonry buildings",
        "autori": "Park, T., Priestley M.J.N",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -443669,7 +443669,7 @@
       {
        "titolo": "Seismic design of reinforced concrete and masonry buildings",
        "autori": "Park, T., Priestley M.J.N",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -444953,7 +444953,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -444965,7 +444965,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",
@@ -449340,7 +449340,7 @@
       {
        "titolo": "Managing Innovation",
        "autori": "Joe Tidd; John R. Bessant",
-       "editore": "John R. Bessant “Managing Innovation” Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -451176,7 +451176,7 @@
       {
        "titolo": "Supercharging of Internal Combustion Engines",
        "autori": "K. Zinner",
-       "editore": null,
+       "editore": "Springer Verlag",
        "anno": 1977,
        "edizione": null,
        "isbn": null,
@@ -451188,7 +451188,7 @@
       {
        "titolo": "Turbocharging the Internal Combustion Engine",
        "autori": "N. Watson, M.S. Janota",
-       "editore": null,
+       "editore": "MacMillan Press Ltd",
        "anno": 1982,
        "edizione": null,
        "isbn": null,
@@ -459226,7 +459226,7 @@
       {
        "titolo": "Fluid Mechanics - fifth edition",
        "autori": "Pijush K. Kundu, Ira M. Cohen and David R. Dowling",
-       "editore": null,
+       "editore": "Elsevier 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -459346,7 +459346,7 @@
       {
        "titolo": "Meccanica Classica",
        "autori": "Goldstein H., Pool C., Safko J",
-       "editore": "Safko J. \"Meccanica Classica\". Zanichelli (2005)",
+       "editore": "Zanichelli (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -460173,7 +460173,7 @@
       {
        "titolo": "Applied Probability & stochastic processes",
        "autori": "M.K. Ochi",
-       "editore": null,
+       "editore": "John Wiley & sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -460185,7 +460185,7 @@
       {
        "titolo": "Probabilistic methods in the theory of structures",
        "autori": "I. Elishakoff",
-       "editore": null,
+       "editore": "John Wiley & sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -463474,7 +463474,7 @@
        "citazione": "P. R. Lewis, M. Platzner, B. Rinner, J. Torresen, and X. Yao, Eds., Selfaware Computing Systems: An Engineering Approach. Springer, 2016."
       },
       {
-       "titolo": "Cognitive dynamics: From attractors to active inference,",
+       "titolo": "Cognitive dynamics: From attractors to active inference",
        "autori": "K. J. Friston, B. Sengupta, and G. Auletta",
        "editore": null,
        "anno": 2014,
@@ -463486,7 +463486,7 @@
        "citazione": "K. J. Friston, B. Sengupta, and G. Auletta, “Cognitive dynamics: From attractors to active inference,” Proceedings of the IEEE, vol. 102, no. 4, pp. 427–445, 2014. [Online]. Available:"
       },
       {
-       "titolo": "On cognitive dynamic systems: Cognitive neuroscience and engineering learning from each other,",
+       "titolo": "On cognitive dynamic systems: Cognitive neuroscience and engineering learning from each other",
        "autori": "S. Haykin and J. M. Fuster",
        "editore": null,
        "anno": 2014,
@@ -464144,7 +464144,7 @@
        "citazione": "F. Liu, C. Masouros, and A. Petropulu, Joint Radar-Communication Systems, Cambridge University Press, 2023."
       },
       {
-       "titolo": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond,",
+       "titolo": "Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond",
        "autori": "F. Liu, C. Masouros, A. Petropulu, H. V. Poor, and L. Hanzo",
        "editore": null,
        "anno": 2022,
@@ -464156,7 +464156,7 @@
        "citazione": "F. Liu, C. Masouros, A. Petropulu, H. V. Poor, and L. Hanzo, “Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond,” IEEE Journal on Selected Areas in Communications, vol. 40, no. 6, pp. 1728–1767, Jun. 2022."
       },
       {
-       "titolo": "Integrated Sensing and Communications: Survey and Recent Advances,",
+       "titolo": "Integrated Sensing and Communications: Survey and Recent Advances",
        "autori": "H. Wymeersch, F. Liu, T. Chen, E. de Carvalho, C. Masouros, and M. Z. Win",
        "editore": null,
        "anno": 2022,
@@ -464168,7 +464168,7 @@
        "citazione": "H. Wymeersch, F. Liu, T. Chen, E. de Carvalho, C. Masouros, and M. Z. Win, “Integrated Sensing and Communications: Survey and Recent Advances,” IEEE Communications Surveys & Tutorials, vol. 24, no. 3, pp. 1947–1978, 2022."
       },
       {
-       "titolo": "Integrating Sensing and Communications for Cooperative Perception in Autonomous Driving,",
+       "titolo": "Integrating Sensing and Communications for Cooperative Perception in Autonomous Driving",
        "autori": "Y. Cui, F. Liu, X. Jing, and J. Mu",
        "editore": null,
        "anno": 2022,
@@ -464180,7 +464180,7 @@
        "citazione": "Y. Cui, F. Liu, X. Jing, and J. Mu, “Integrating Sensing and Communications for Cooperative Perception in Autonomous Driving,” IEEE Wireless Communications, vol. 29, no. 6, pp. 12–19, Dec. 2022."
       },
       {
-       "titolo": "The Roadmap to 6G: AI-Empowered Wireless Networks,",
+       "titolo": "The Roadmap to 6G: AI-Empowered Wireless Networks",
        "autori": "K. B. Letaief, W. Chen, Y. Shi, J. Zhang, and Y.-J. A. Zhang",
        "editore": null,
        "anno": 2019,
@@ -464192,7 +464192,7 @@
        "citazione": "K. B. Letaief, W. Chen, Y. Shi, J. Zhang, and Y.-J. A. Zhang, “The Roadmap to 6G: AI-Empowered Wireless Networks,” IEEE Communications Magazine, vol. 57, no. 8, pp. 84–90, Aug. 2019."
       },
       {
-       "titolo": "DeepSense 6G: A Large-Scale Multi-Modal Sensing and Communication Dataset,",
+       "titolo": "DeepSense 6G: A Large-Scale Multi-Modal Sensing and Communication Dataset",
        "autori": "DeepSense 6G Team",
        "editore": null,
        "anno": 2024,
@@ -464324,7 +464324,7 @@
        "citazione": "J. F. Kurose, K. W. Ross, Computer Networking: A Top-Down Approach, 9th Edition, Pearson, 2025."
       },
       {
-       "titolo": "Handbook of Position Location: Theory, Practice, and Advances,",
+       "titolo": "Handbook of Position Location: Theory, Practice, and Advances",
        "autori": "S. A. Zekavat, R. M. Buehrer",
        "editore": "Wiley – IEEE Press",
        "anno": 2019,
@@ -470738,7 +470738,7 @@
        "citazione": "Petrov, Aleksandr e Ivan Šmelëv. “Il mio amore” (Моя любовь, 2006) - cortometraggio"
       },
       {
-       "titolo": "Storia della civiltà letteraria russa,",
+       "titolo": "Storia della civiltà letteraria russa",
        "autori": null,
        "editore": "v. II (UTET",
        "anno": 1975,
@@ -488019,7 +488019,7 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/96378",
      "libri": [
       {
-       "titolo": "Disciplined Entrepreneurship: 24 Steps to a Successful Startup,",
+       "titolo": "Disciplined Entrepreneurship: 24 Steps to a Successful Startup",
        "autori": "The book",
        "editore": null,
        "anno": null,
@@ -489443,7 +489443,7 @@
       {
        "titolo": "Ricerca Operativa. Fondamenti",
        "autori": "Libri di testo di riferimento:F. S. Hillier, G. L. Lieberman",
-       "editore": null,
+       "editore": "McGraw Hill",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -494174,7 +494174,7 @@
       {
        "titolo": "Thinking python. 2.0",
        "autori": "Downey, A., et al",
-       "editore": null,
+       "editore": "Green Tea Press Supplemental Material",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -533071,7 +533071,7 @@
       {
        "titolo": "The Evolution of International Security Studies",
        "autori": "Selected chapters from: B.Buzan and L. Hansen",
-       "editore": "“The Evolution of International Security Studies” (Cambridge",
+       "editore": "Cambridge",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -533369,7 +533369,7 @@
        "citazione": "Lanoska, A. (2016) Russian hybrid warfare and extended deterrence in eastern Europe, International Affairs, 92/1, 175–195"
       },
       {
-       "titolo": "The New Era of Counterforce: Technological Change and the Future of Nuclear Deterrence,",
+       "titolo": "The New Era of Counterforce: Technological Change and the Future of Nuclear Deterrence",
        "autori": "Lieber, K. A. and Press, D. G. (2017)",
        "editore": "K. A. and Press",
        "anno": 2017,
@@ -533693,7 +533693,7 @@
        "citazione": "Krause, K. (1998) Critical Theory and Security Studies, Cooperation and Conflict, 33(3), 298-333"
       },
       {
-       "titolo": "Violence, Peace, and Peace Research,",
+       "titolo": "Violence, Peace, and Peace Research",
        "autori": "Johan Galtung",
        "editore": null,
        "anno": 1969,
@@ -537892,7 +537892,7 @@
        "citazione": "Selected chapters (1-6, 8-11, 13-14, 16, 21) from: Steve Smith, Amelia Hadfield, and Tim Dunne (eds.) (2016)Foreign Policy: Theories, Actors, Cases (Oxford University Press),"
       },
       {
-       "titolo": "Foreign Policy Analysis: Actor-Specific Theory and the Ground of International Relations,",
+       "titolo": "Foreign Policy Analysis: Actor-Specific Theory and the Ground of International Relations",
        "autori": "Valerie M. Hudson (2005)",
        "editore": null,
        "anno": 2005,
@@ -537904,7 +537904,7 @@
        "citazione": "Valerie M. Hudson (2005), “Foreign Policy Analysis: Actor-Specific Theory and the Ground of International Relations,\" Foreign Policy Analysis, Vol. 1, No. 1 (2005), pp. 1-30."
       },
       {
-       "titolo": "Foreign Policy Analysis- Yesterday, Today and Tomorrow,",
+       "titolo": "Foreign Policy Analysis- Yesterday, Today and Tomorrow",
        "autori": "Hudson, V. M. and Vore. C. (1995)",
        "editore": null,
        "anno": 1995,
@@ -538048,7 +538048,7 @@
        "citazione": "Carati, A., and Locatelli, A. (2017), 'Cui prodest? Italy’s Questionable Involvement in Multilateral Military Operations Amid Ethical Concerns and National interest', International Peacekeeping, 24(1): 1–22."
       },
       {
-       "titolo": "Personality and Foreign Policy: Tony Blair’s Iraq Decision,",
+       "titolo": "Personality and Foreign Policy: Tony Blair’s Iraq Decision",
        "autori": "Dyson,S. 2006",
        "editore": null,
        "anno": 2006,
@@ -538240,7 +538240,7 @@
        "citazione": "Destradi, S. Plagemann (2019), J, Populism and Foreign Policy: The Case of India, Foreign Policy Analysis, 15/2, 283–301."
       },
       {
-       "titolo": "National Role Conceptions in the Study of Foreign Policy,",
+       "titolo": "National Role Conceptions in the Study of Foreign Policy",
        "autori": "K. J. Holsti. 1970",
        "editore": null,
        "anno": 1970,
@@ -538264,7 +538264,7 @@
        "citazione": "Khong, Y. F. (2022), How not to learn from history. International Affairs, 98(5), 1737-1762"
       },
       {
-       "titolo": "Misperceptions, the Media, and the Iraq War,",
+       "titolo": "Misperceptions, the Media, and the Iraq War",
        "autori": "Steven Kull, Clay Ramsay and Evan Lewis. Winter 2003/2004",
        "editore": null,
        "anno": 2004,
@@ -538276,7 +538276,7 @@
        "citazione": "Steven Kull, Clay Ramsay and Evan Lewis. Winter 2003/2004. “Misperceptions, the Media, and the Iraq War,” Political Science Quarterly, Vol. 118, No. 4, pp. 569-598."
       },
       {
-       "titolo": "Threat Inflation and the Failure of the Marketplace of Ideas: The Selling of the Iraq War,",
+       "titolo": "Threat Inflation and the Failure of the Marketplace of Ideas: The Selling of the Iraq War",
        "autori": "Chaim Kaufman. 2004",
        "editore": null,
        "anno": 2004,
@@ -543455,7 +543455,7 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/93616",
      "libri": [
       {
-       "titolo": "RF circuits design,",
+       "titolo": "RF circuits design",
        "autori": "C. Bowik",
        "editore": null,
        "anno": 1997,
@@ -543467,7 +543467,7 @@
        "citazione": "C. Bowik, \"RF circuits design,\" Newnes, 1997."
       },
       {
-       "titolo": "Digital signal processing: principles, algorithms, and applications,",
+       "titolo": "Digital signal processing: principles, algorithms, and applications",
        "autori": "J.G. Proakis, D.G. Manolakis",
        "editore": "Prentice Hall",
        "anno": 1996,
@@ -543479,7 +543479,7 @@
        "citazione": "J.G. Proakis, D.G. Manolakis, \"Digital signal processing: principles, algorithms, and applications,\" Prentice Hall, 1996."
       },
       {
-       "titolo": "Analog Filter Design,",
+       "titolo": "Analog Filter Design",
        "autori": "M.E. Van Valkenburg",
        "editore": "Oxford University Press",
        "anno": 1995,
@@ -543491,7 +543491,7 @@
        "citazione": "M.E. Van Valkenburg, \"Analog Filter Design,\" Oxford University Press, 1995."
       },
       {
-       "titolo": "La progettazione dei filtri elettronici,",
+       "titolo": "La progettazione dei filtri elettronici",
        "autori": "A. Liberatore, S. Manetti",
        "editore": null,
        "anno": 1985,
@@ -543503,7 +543503,7 @@
        "citazione": "A. Liberatore, S. Manetti, \"La progettazione dei filtri elettronici,\" Edizione Medicea, 1985."
       },
       {
-       "titolo": "Digital filters and signal processing,",
+       "titolo": "Digital filters and signal processing",
        "autori": "L.B. Jackson",
        "editore": null,
        "anno": 1996,
@@ -549608,7 +549608,7 @@
       {
        "titolo": "Chimica ambientale",
        "autori": "C. Baird, M. Cann",
-       "editore": "M. Cann “Chimica ambientale” Zanichelli 2006",
+       "editore": "Zanichelli 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -552351,7 +552351,7 @@
       {
        "titolo": "Chimica ambientale",
        "autori": "C. Baird, M. Cann",
-       "editore": "M. Cann “Chimica ambientale” Zanichelli 2006",
+       "editore": "Zanichelli 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -562029,7 +562029,7 @@
       {
        "titolo": "Il tutor per le Professioni Sanitarie",
        "autori": "Loredana Gamberoni ,Antonella Lotti , Loredana Sasso",
-       "editore": null,
+       "editore": "Carocci Faber 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -568136,7 +568136,7 @@
       {
        "titolo": "Il Tutor per le Professioni Sanitarie",
        "autori": "Sasso L, Lotti A, Gamberoni L. (2003)",
-       "editore": null,
+       "editore": "Carocci Editore Roma (decima edizione 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -568195,7 +568195,7 @@
       {
        "titolo": "Manuale per l’esperto di processi Formativi",
        "autori": "Alessandrini G. 1998",
-       "editore": null,
+       "editore": "Carocci Editore Roma",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -569052,7 +569052,7 @@
       {
        "titolo": "Practical evidence based Physiotherapy",
        "autori": "Herbert R, Jamtved G, Mead J, Birger Hagen K",
-       "editore": null,
+       "editore": "Elsevier 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -569064,7 +569064,7 @@
       {
        "titolo": "Evidence-Based Clinical Practice La pratica clinico-assistenziale basata su prove di efficacia",
        "autori": "Chiari P, Mosci D, Naldi E",
-       "editore": null,
+       "editore": "McGraw-Hill 2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -569368,7 +569368,7 @@
       {
        "titolo": "L’accesso ai servizi sanitari",
        "autori": "Bruni, Fasol, Gherardi",
-       "editore": "Gherardi – “L’accesso ai servizi sanitari” – Carocci - 2007",
+       "editore": "Carocci - 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -569805,7 +569805,7 @@
       {
        "titolo": "Neuropsichiatria dello sviluppo",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -598856,7 +598856,7 @@
       {
        "titolo": "Microbiologia Medica",
        "autori": "Jawetz – Melnich- Adelberg’s",
-       "editore": "Jawetz – Melnich- Adelberg’s “Microbiologia Medica” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -600127,7 +600127,7 @@
       {
        "titolo": "METODI SPETTROSCOPICI IN CHIMICA ORGANICA",
        "autori": "M. HESSE, H. MEIER, R. ZEEH",
-       "editore": "R. ZEEH \"METODI SPETTROSCOPICI IN CHIMICA ORGANICA\" (EdiSES)",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -600139,7 +600139,7 @@
       {
        "titolo": "TECNICHE SPETTROSCOPICHE E IDENTIFICAZIONE DI COMPOSTI ORGANICI",
        "autori": "C. CHIAPPE, F. D' ANDREA",
-       "editore": null,
+       "editore": "Edizioni ETS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -600427,7 +600427,7 @@
       {
        "titolo": "Tecnologia Farmaceutica",
        "autori": "Paolo Caliceti",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -600439,7 +600439,7 @@
       {
        "titolo": "Tecnologie Farmaceutiche",
        "autori": "M. Aulton, Kevin M.G. Taylor",
-       "editore": null,
+       "editore": "Casa Editrice EDRA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -602379,7 +602379,7 @@
       {
        "titolo": "Microbiologia Medica",
        "autori": "Jawetz – Melnich- Adelberg’s",
-       "editore": "Jawetz – Melnich- Adelberg’s “Microbiologia Medica” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -602664,7 +602664,7 @@
       {
        "titolo": "CHIMICA ORGANICA",
        "autori": "R. T. Morrison, R. N. Boyd",
-       "editore": "R. N. Boyd \"CHIMICA ORGANICA\" (Casa Editrice Ambrosiana)",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -670471,7 +670471,7 @@
       {
        "titolo": "Fisica per le scienze della vita",
        "autori": "A. Alessandrini",
-       "editore": null,
+       "editore": "cea casa editrice ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -670483,7 +670483,7 @@
       {
        "titolo": "Fisica con fisica moderna",
        "autori": "D.C. Giancoli",
-       "editore": "\"Fisica con fisica moderna\" - cea casa editrice ambrosiana",
+       "editore": "cea casa editrice ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -670495,7 +670495,7 @@
       {
        "titolo": "Manuale di Fisica Generale per il semestre filtro - basato su Principi di Fisica di Ezio Ragozzino",
        "autori": null,
-       "editore": null,
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -672689,7 +672689,7 @@
       {
        "titolo": "La visita medica centrata sul paziente",
        "autori": "Moja E., Vegni E. (2000)",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -672701,7 +672701,7 @@
       {
        "titolo": "Psicologia della salute. Modelli teorici e contesti applicativi",
        "autori": "Ricci Bitti P.E., Gremigni P. (2013)",
-       "editore": null,
+       "editore": "Carocci Editore",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -675010,7 +675010,7 @@
       {
        "titolo": "Neuropsichiatria dell’età evolutiva",
        "autori": "Maurizio de Negri",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -676564,7 +676564,7 @@
       {
        "titolo": "Fisica per le scienze della vita",
        "autori": "A. Alessandrini",
-       "editore": null,
+       "editore": "cea casa editrice ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -676576,7 +676576,7 @@
       {
        "titolo": "Fisica con fisica moderna",
        "autori": "D.C. Giancoli",
-       "editore": "\"Fisica con fisica moderna\" - cea casa editrice ambrosiana",
+       "editore": "cea casa editrice ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -676588,7 +676588,7 @@
       {
        "titolo": "Manuale di Fisica Generale per il semestre filtro - basato su Principi di Fisica di Ezio Ragozzino",
        "autori": null,
-       "editore": null,
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -690895,7 +690895,7 @@
       {
        "titolo": "Cartografia numerica",
        "autori": "C. Cambursano, 1997",
-       "editore": "1997. \"Cartografia numerica\". Ed. Progetto Leonardo",
+       "editore": "Ed. Progetto Leonardo",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -690907,7 +690907,7 @@
       {
        "titolo": "Sistemi informativi territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion, 2016",
-       "editore": null,
+       "editore": "UTET Università. ISBN 978-88-6008-475-0",
        "anno": 2016,
        "edizione": null,
        "isbn": "9788860084750",

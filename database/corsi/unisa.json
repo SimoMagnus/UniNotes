@@ -92,7 +92,7 @@
       {
        "titolo": "LABORATORIO DI CHIMICA",
        "autori": "SLOWINSKI, WOLSEY, MASTERTON",
-       "editore": "MASTERTON “LABORATORIO DI CHIMICA” PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1362,7 +1362,7 @@
       {
        "titolo": "CHIMICA INORGANICA",
        "autori": "J.E. HUHEEY",
-       "editore": "J.E. HUHEEY “CHIMICA INORGANICA” ED. PICCIN – PADOVA",
+       "editore": "ED. PICCIN – PADOVA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1374,7 +1374,7 @@
       {
        "titolo": "CHIMICA INORGANICA",
        "autori": "P. W. ATKINS, T. OVERTON, J. ROURKE, M. WELLER, F. ARMSTRONG",
-       "editore": "F. ARMSTRONG “CHIMICA INORGANICA” ED. ZANICHELLI",
+       "editore": "ED. ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -5501,7 +5501,7 @@
       {
        "titolo": "IL GIARDINO DEI CILIEGI",
        "autori": "ANTON CECHOV",
-       "editore": "“IL GIARDINO DEI CILIEGI” (EDIZIONE EINAUDI)",
+       "editore": "EDIZIONE EINAUDI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -6774,7 +6774,7 @@
       {
        "titolo": "Roll Over Beethoven? Luoghi e incursioni nella mappa storico-culturale",
        "autori": "Richard Middleton (2001), Studiare la popular music, Milano, Feltrinelli (capitolo 1",
-       "editore": null,
+       "editore": "Feltrinelli (capitolo 1",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -11738,7 +11738,7 @@
       {
        "titolo": "INTERNATIONAL BUSINESS. ECONOMIA E STRATEGIA INTERNAZIONALE: L’IMPRESA DEI MERCATI GLOBALI",
        "autori": "HILL, CHARLES W.L",
-       "editore": null,
+       "editore": "HOEPLI (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -12203,7 +12203,7 @@
       {
        "titolo": "MATEMATICA PER L'ECONOMIA E L'AZIENDA",
        "autori": "PECCATI LORENZO, SALSA SANDRO, SQUELLATI ANNAMARIA",
-       "editore": null,
+       "editore": "EGEA",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -18398,7 +18398,7 @@
       {
        "titolo": "PYTHON 3 OBJECT-ORIENTED PROGRAMMING",
        "autori": "DUSTY PHILLIPS",
-       "editore": null,
+       "editore": "THIRD EDITION - PACKT",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19930,7 +19930,7 @@
      "url": "https://unisa.coursecatalogue.cineca.it/insegnamenti/2026/522719/2026/9999?coorte=2026",
      "libri": [
       {
-       "titolo": ", 2 VOLL., IV ED., DELFINO ED., MILANO. KONIG, LIEBICH:",
+       "titolo": ", 2 VOLL., IV ED., DELFINO ED., MILANO. KONIG, LIEBICH",
        "autori": "DYCE K.M: TTESTO DI ANATOMIA VETERINARIA",
        "editore": "PICCIN ED",
        "anno": null,
@@ -31598,7 +31598,7 @@
       {
        "titolo": "FISICA - VOLUME I",
        "autori": "P. MAZZOLDI, M. NIGRO E C. VOCI",
-       "editore": "\"FISICA - VOLUME I\" EDITORE EDISES",
+       "editore": "EDITORE EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33163,7 +33163,7 @@
       {
        "titolo": "INTRODUCTION TO SOLID STATE PHYSICS",
        "autori": "CHARLES KITTEL",
-       "editore": null,
+       "editore": "JOHN WILEY & SONS",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -33175,7 +33175,7 @@
       {
        "titolo": "SOLID-STATE PHYSICS",
        "autori": "H. IBACH, H. LUTH",
-       "editore": "H. LUTH “SOLID-STATE PHYSICS” (SPRINGER",
+       "editore": "SPRINGER",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -33187,7 +33187,7 @@
       {
        "titolo": "CONDENSED MATTER PHYSICS",
        "autori": "M. P. MARDER",
-       "editore": "M. P. MARDER \"CONDENSED MATTER PHYSICS\" (JOHN WILEY & SONS",
+       "editore": "JOHN WILEY & SONS",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -33199,7 +33199,7 @@
       {
        "titolo": "STATISTICAL MECHANICS",
        "autori": "R. H. PATHRIA",
-       "editore": "R. H. PATHRIA \"STATISTICAL MECHANICS\" (PERGAMON PRESS",
+       "editore": "PERGAMON PRESS",
        "anno": 1985,
        "edizione": null,
        "isbn": null,
@@ -33211,7 +33211,7 @@
       {
        "titolo": "PRINCIPLES OF EQUILIBRIUM STATISTICAL MECHANICS",
        "autori": "D. CHOWDHURY AND D. STAUFFER",
-       "editore": null,
+       "editore": "JOHN WILEY & SONS",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -33223,7 +33223,7 @@
       {
        "titolo": "ELECTRODYNAMICS OF SOLIDS. OPTICAL PROPERTIES OF ELECTRONS IN MATTER",
        "autori": "M. DRESSEL AND G. GRUNER",
-       "editore": null,
+       "editore": "CAMBRIDGE UNIVERSITY PRESS",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -36233,7 +36233,7 @@
       {
        "titolo": "INFORMATICA DI BASE",
        "autori": null,
-       "editore": "“INFORMATICA DI BASE”. MAURO MEZZINI. APOGEO EDUCATION",
+       "editore": "MAURO MEZZINI. APOGEO EDUCATION",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -37315,7 +37315,7 @@
       {
        "titolo": "MANUALE DELL’AGRONOMO",
        "autori": "AA.VV",
-       "editore": "AA.VV. “MANUALE DELL’AGRONOMO”. ED. HOEPLI. 2002",
+       "editore": "ED. HOEPLI. 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -42662,7 +42662,7 @@
       {
        "titolo": "MEDICINA DI LABORATORIO – LOGICA E PATOLOGIA CLINICA",
        "autori": null,
-       "editore": null,
+       "editore": "ANTONAZZI E. GULLETTA. PICCIN –II EDIZIONE DICEMBRE 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -45449,7 +45449,7 @@
       {
        "titolo": "MEDICINA DI LABORATORIO – LOGICA E PATOLOGIA CLINICA",
        "autori": null,
-       "editore": null,
+       "editore": "ANTONAZZI E. GULLETTA. PICCIN –II EDIZIONE DICEMBRE 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -51784,7 +51784,7 @@
       {
        "titolo": "GUIDA ALLO STUDIO DEI PROCESSI DI RAFFINAZIONE E PETROLCHIMICI",
        "autori": "C. GIAVARINI",
-       "editore": null,
+       "editore": "SIDEREA EDIZIONI SCIENTIFICHE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55259,7 +55259,7 @@
       {
        "titolo": "GEOMETRIA STRADALE",
        "autori": "T. ESPOSITO, R. MAURO",
-       "editore": "R. MAURO \"GEOMETRIA STRADALE\". HEVELIUS EDIZIONI",
+       "editore": "HEVELIUS EDIZIONI",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -55333,7 +55333,7 @@
       {
        "titolo": "IMPIANTI ELETTRICI NEI GRANDI EDIFICI E BUILDING AUTOMATION",
        "autori": "V. CATALIOTTI, A. CATALIOTTI",
-       "editore": null,
+       "editore": "DARIO FLACCOVIO EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55345,7 +55345,7 @@
       {
        "titolo": "FONDAMENTI DI SICUREZZA ELETTRICA",
        "autori": "V. CARRESCIA",
-       "editore": null,
+       "editore": "EDIZIONI TNE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58083,7 +58083,7 @@
       {
        "titolo": "GEOMETRIA STRADALE",
        "autori": "T. ESPOSITO, R. MAURO",
-       "editore": "R. MAURO \"GEOMETRIA STRADALE\". HEVELIUS EDIZIONI",
+       "editore": "HEVELIUS EDIZIONI",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -60203,7 +60203,7 @@
       {
        "titolo": "THINKING IN JAVA",
        "autori": "BRUCE ECKEL",
-       "editore": "\"THINKING IN JAVA\" (4TH ED.) PRENTICE HALL",
+       "editore": "4TH ED.) PRENTICE HALL",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60741,7 +60741,7 @@
       {
        "titolo": "L'ARTE DEL PROLOG",
        "autori": "L. STERLING, E. SHAPIRO",
-       "editore": "E. SHAPIRO. “L'ARTE DEL PROLOG” HOEPLI 1990",
+       "editore": "HOEPLI 1990",
        "anno": 1990,
        "edizione": null,
        "isbn": null,
@@ -63807,7 +63807,7 @@
       {
        "titolo": "FONDAMENTI DI CHIMICA PER LE TECNOLOGIE",
        "autori": "R. BERTANI, M. DETTIN, M. MOZZON, P. SGARBOSSA",
-       "editore": null,
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64356,7 +64356,7 @@
       {
        "titolo": "INTRODUZIONE AI SISTEMI INFORMATICI",
        "autori": "o DONATELLA SCIUTO, GIACOMO BUONANNO, LUCA MARI",
-       "editore": null,
+       "editore": "MCGRAW-HILL (V EDIZIONE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64368,7 +64368,7 @@
       {
        "titolo": "CONCETTI DI INFORMATICA E FONDAMENTI DI PYTHON",
        "autori": "o CAY HORSTMANN, RANCE D. NECAISE",
-       "editore": null,
+       "editore": "APOGEO EDUCATION",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -65717,7 +65717,7 @@
       {
        "titolo": "IMPIANTI DI CLIMATIZZAZIONE PER L’EDILIZIA",
        "autori": "G. ALFANO, M. FILIPPI, E. SACCHI",
-       "editore": null,
+       "editore": "MASSON EDITORE AUTORI VARI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68034,7 +68034,7 @@
       {
        "titolo": "THINKING IN JAVA",
        "autori": "BRUCE ECKEL",
-       "editore": "\"THINKING IN JAVA\" (4TH ED.) PRENTICE HALL",
+       "editore": "4TH ED.) PRENTICE HALL",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68575,7 +68575,7 @@
       {
        "titolo": "L'ARTE DEL PROLOG",
        "autori": "L. STERLING, E. SHAPIRO",
-       "editore": "E. SHAPIRO. “L'ARTE DEL PROLOG” HOEPLI 1990",
+       "editore": "HOEPLI 1990",
        "anno": 1990,
        "edizione": null,
        "isbn": null,
@@ -69848,7 +69848,7 @@
       {
        "titolo": "INTRODUZIONE AI SISTEMI INFORMATICI",
        "autori": "o DONATELLA SCIUTO, GIACOMO BUONANNO, LUCA MARI",
-       "editore": null,
+       "editore": "MCGRAW-HILL (V EDIZIONE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69860,7 +69860,7 @@
       {
        "titolo": "CONCETTI DI INFORMATICA E FONDAMENTI DI PYTHON",
        "autori": "o CAY HORSTMANN, RANCE D. NECAISE",
-       "editore": null,
+       "editore": "APOGEO EDUCATION",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71883,7 +71883,7 @@
       {
        "titolo": "IMPIANTI DI CLIMATIZZAZIONE PER L’EDILIZIA",
        "autori": "G. ALFANO, M. FILIPPI, E. SACCHI",
-       "editore": null,
+       "editore": "MASSON EDITORE AUTORI VARI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79103,7 +79103,7 @@
       {
        "titolo": "MOVIMENTI E CULTI SINCRETISTICI",
        "autori": "A. CIATTINI, ANTROPOLOGIA RELIGIOSA, ROMA, CAROCCI 1997: PP. 301-309 (",
-       "editore": null,
+       "editore": "CAROCCI 1997",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -79139,7 +79139,7 @@
       {
        "titolo": "MOVIMENTI E CULTI SINCRETISTICI",
        "autori": "A. CIATTINI, ANTROPOLOGIA RELIGIOSA, ROMA, CAROCCI 1997: PARTE 2 CAP. 5 E PP. 301-309 (",
-       "editore": null,
+       "editore": "CAROCCI 1997",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -98261,7 +98261,7 @@
       {
        "titolo": "MODERN PHYSICS",
        "autori": "K. KRANE",
-       "editore": "K. KRANE: \"MODERN PHYSICS\" - WILEY",
+       "editore": "WILEY",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -99337,7 +99337,7 @@
       {
        "titolo": "CHIMICA AMBIENTALE",
        "autori": "COLIN BAIRD - MICHAEL CANN",
-       "editore": null,
+       "editore": "ED. ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -101564,7 +101564,7 @@
       {
        "titolo": "INFORMATICA - UNA PANORAMICA GENERALE",
        "autori": "J. GLENN BROOKSHEAR, DENNIS BRYLOW",
-       "editore": null,
+       "editore": "13/ED.) PEARSON ITALIA",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -102014,7 +102014,7 @@
       {
        "titolo": "BIOCHIMICA APPLICATA",
        "autori": "STOPPINI, BELLOTTI",
-       "editore": "BELLOTTI: \"BIOCHIMICA APPLICATA\". EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -102026,7 +102026,7 @@
       {
        "titolo": "METODOLOGIE BIOCHIMICHE",
        "autori": "BONACCORSI DI PATTI, CONTESTABILE, DI SALVO",
-       "editore": null,
+       "editore": "CASA EDITRICE AMBROSIANA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -111389,7 +111389,7 @@
       {
        "titolo": "W. RICCIARDI - S. BOCCIA....",
        "autori": "IGIENE MEDICINA PREVENTIVA SANITÀ PUBBLICA",
-       "editore": null,
+       "editore": "IDELSON 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -116583,7 +116583,7 @@
       {
        "titolo": "ANTROPOLOGIA CULTURALE",
        "autori": "FABIO DEI",
-       "editore": "«ANTROPOLOGIA CULTURALE» - SECONDA EDIZIONE. IL MULINO 2016",
+       "editore": "SECONDA EDIZIONE. IL MULINO 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -123958,7 +123958,7 @@
       {
        "titolo": "LINGUAGGIO E INTELLIGENZA ARTIFICIALE",
        "autori": "GRAFFI, G. & SCALISE S. 2024. LE LINGUE E IL LINGUAGGIO, IL MULINO (APPENDICE 2",
-       "editore": null,
+       "editore": "IL MULINO (APPENDICE 2",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -127578,7 +127578,7 @@
       {
        "titolo": "NONLINEAR PEDAGOGY IN SKILL ACQUISITION. AN INTRODUCTION.",
        "autori": "CHOW, J.Y., DAVIDS, K., BUTTON, C. & RENSHAW, I. (2022)",
-       "editore": null,
+       "editore": "SECONDA EDIZIONE. ROUTLEDGE",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -129321,7 +129321,7 @@
       {
        "titolo": "A SHORT INTRODUCTION TO QUANTUM INFORMATION AND QUANTUM COMPUTATION",
        "autori": "M. LE BELLAC",
-       "editore": null,
+       "editore": "CAMBRIDGE UNIVERSITY PRESS (2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -129407,7 +129407,7 @@
       {
        "titolo": "APPLIED GEOPHYSICS",
        "autori": "TELFORD, W. M., GELDART, L. P., SHERIFF, R. E",
-       "editore": "R. E. \"APPLIED GEOPHYSICS\". CAMBRIDGE UNIVERSITY PRESS",
+       "editore": "CAMBRIDGE UNIVERSITY PRESS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -138423,7 +138423,7 @@
       {
        "titolo": "INTERNATIONAL BUSINESS. ECONOMIA E STRATEGIA INTERNAZIONALE: L’IMPRESA DEI MERCATI GLOBALI",
        "autori": "HILL, CHARLES W.L",
-       "editore": null,
+       "editore": "HOEPLI (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -138654,7 +138654,7 @@
       {
        "titolo": "PYTHON 3 OBJECT-ORIENTED PROGRAMMING",
        "autori": "DUSTY PHILLIPS",
-       "editore": null,
+       "editore": "THIRD EDITION - PACKT",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -143240,7 +143240,7 @@
       {
        "titolo": "MEDICINA DI LABORATORIO – LOGICA E PATOLOGIA CLINICA",
        "autori": null,
-       "editore": null,
+       "editore": "ANTONAZZI E. GULLETTA. PICCIN –II EDIZIONE DICEMBRE 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -155346,7 +155346,7 @@
       {
        "titolo": "BIOINORGANIC CHEMISTRY: INORGANIC ELEMENTS IN THE CHEMISTRY OF LIFE",
        "autori": "W. KAIM, B. SCHWEDERSKI",
-       "editore": null,
+       "editore": "WILEY",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -155872,7 +155872,7 @@
       {
        "titolo": "BIOCHIMICA APPLICATA",
        "autori": "STOPPINI, BELLOTTI",
-       "editore": "BELLOTTI: \"BIOCHIMICA APPLICATA\". EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -155884,7 +155884,7 @@
       {
        "titolo": "METODOLOGIE BIOCHIMICHE",
        "autori": "BONACCORSI DI PATTI, CONTESTABILE, DI SALVO",
-       "editore": null,
+       "editore": "CASA EDITRICE AMBROSIANA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -156044,7 +156044,7 @@
       {
        "titolo": "GREEN CHEMISTRY AND CATALYSIS",
        "autori": "R.A SHELDON, I. ARENDS, U. HANEFELD",
-       "editore": "U. HANEFELD “GREEN CHEMISTRY AND CATALYSIS” WILEY-VCH ED",
+       "editore": "WILEY-VCH ED",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -156056,7 +156056,7 @@
       {
        "titolo": "GREEN CATALYSIS",
        "autori": "P.T. ANASTS",
-       "editore": "P.T. ANASTS “GREEN CATALYSIS” - WILEY-VCH ED",
+       "editore": "WILEY-VCH ED",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -159981,7 +159981,7 @@
       {
        "titolo": "I TRIBUTI NELL'ECONOMIA ITALIANA",
        "autori": null,
-       "editore": null,
+       "editore": "DI PAOLO BOSI E MARIA CECILIA GUERRA. ED. IL MULINO",
        "anno": 2026,
        "edizione": null,
        "isbn": null,
@@ -163668,7 +163668,7 @@
        "citazione": "DOLBEC, P-Y. (2021), DIGITAL MARKETING STRATEGY, CONCORDIA UNIVERSITY (DOWNLOAD GRATUITO AL SEGUENTE INDIRIZZO: HTTPS://OPENTEXTBOOKS.CONCORDIA.CA/DIGITALMARKETING/)"
       },
       {
-       "titolo": "A LIFETIME IN MARKETING: LESSONS LEARNED AND THE WAY AHEAD,",
+       "titolo": "A LIFETIME IN MARKETING: LESSONS LEARNED AND THE WAY AHEAD",
        "autori": "KOTLER, PHILIP,(2023)",
        "editore": null,
        "anno": 2024,
@@ -163729,7 +163729,7 @@
        "citazione": "DOLBEC, P-Y. (2021), DIGITAL MARKETING STRATEGY, CONCORDIA UNIVERSITY (DOWNLOAD GRATUITO AL SEGUENTE INDIRIZZO: HTTPS://OPENTEXTBOOKS.CONCORDIA.CA/DIGITALMARKETING/)"
       },
       {
-       "titolo": "A LIFETIME IN MARKETING: LESSONS LEARNED AND THE WAY AHEAD,",
+       "titolo": "A LIFETIME IN MARKETING: LESSONS LEARNED AND THE WAY AHEAD",
        "autori": "KOTLER, PHILIP,(2023)",
        "editore": null,
        "anno": 2024,
@@ -170010,7 +170010,7 @@
        "citazione": "THAIS NUNEZ ROCHA, INMACULADA MARTÍNEZ-ZARZOSO AND CHAHIR ZAKI, WHAT TYPE OF TRADE IS PROMOTED BY ENVIRONMENTAL PROVISIONS IN TRADE AGREEMENTS? ANNALS OF ECONOMICS AND STATISTICS, DECEMBER 2024, NO. 156 (DECEMBER 2024), PP.207-236."
       },
       {
-       "titolo": "GLOBAL VALUE CHAINS AND FIRMS’ ENVIRONMENTAL PERFORMANCE,",
+       "titolo": "GLOBAL VALUE CHAINS AND FIRMS’ ENVIRONMENTAL PERFORMANCE",
        "autori": "SIEWERS, SAMUEL & MARTÍNEZ-ZARZOSO, INMACULADA & BAGHDADI, LEILA, 2024",
        "editore": "ELSEVIER",
        "anno": 2024,
@@ -170022,7 +170022,7 @@
        "citazione": "SIEWERS, SAMUEL & MARTÍNEZ-ZARZOSO, INMACULADA & BAGHDADI, LEILA, 2024. \"GLOBAL VALUE CHAINS AND FIRMS’ ENVIRONMENTAL PERFORMANCE,\" WORLD DEVELOPMENT, ELSEVIER, VOL. 173(C)."
       },
       {
-       "titolo": "GREENFIELD FOREIGN DIRECT INVESTMENTS AND REGIONAL ENVIRONMENTAL TECHNOLOGIES,",
+       "titolo": "GREENFIELD FOREIGN DIRECT INVESTMENTS AND REGIONAL ENVIRONMENTAL TECHNOLOGIES",
        "autori": "CASTELLANI, D., G. MARIN, S. MONTRESOR, A. ZANFEI (2022)",
        "editore": null,
        "anno": 2022,
@@ -174909,7 +174909,7 @@
       {
        "titolo": "PHOTOVOLTAIC SOURCES MODELING",
        "autori": "G. PETRONE; C. A. RAMOS-PAJA; G. SPAGNUOLO",
-       "editore": "“PHOTOVOLTAIC SOURCES MODELING” WILEY-IEEE PRESS",
+       "editore": "WILEY-IEEE PRESS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -175207,7 +175207,7 @@
      "url": "https://unisa.coursecatalogue.cineca.it/insegnamenti/2026/521991/2025/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "POWER SYSTEM STABILITY AND CONTROL,",
+       "titolo": "POWER SYSTEM STABILITY AND CONTROL",
        "autori": "P. KUNDUR",
        "editore": "MCGRAW- HILL",
        "anno": null,
@@ -193547,7 +193547,7 @@
       {
        "titolo": "FONDAMENTI DI ASTRONOMIA",
        "autori": "E) KARTTUNEN, KROEGER, OJA, POUTANEN, DONNER",
-       "editore": "\"FONDAMENTI DI ASTRONOMIA\" (2023) UTET",
+       "editore": "2023) UTET",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -195838,7 +195838,7 @@
       {
        "titolo": "AN INTRODUCTORY COURSE OF PARTICLE PHYSICS",
        "autori": "P.B.PAL",
-       "editore": "\"AN INTRODUCTORY COURSE OF PARTICLE PHYSICS\" APPLE AC. PRESS",
+       "editore": "APPLE AC. PRESS",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -212836,7 +212836,7 @@
       {
        "titolo": "L’ATENEO",
        "autori": "A.A. V.V. (1983) - APPUNTI DI GEOTECNICA, VOL. I E II. CASA EDITRICE",
-       "editore": "VOL. I E II. CASA EDITRICE “L’ATENEO”",
+       "editore": "VOL. I E II. CASA EDITRICE",
        "anno": 1983,
        "edizione": null,
        "isbn": null,
@@ -214955,7 +214955,7 @@
       {
        "titolo": "EARTH PRESSURE AND EARTH-RETAINING STRUCTURES",
        "autori": "C.R.I.CLAYTON , J. MILITITSKY, R.I. WOODS",
-       "editore": null,
+       "editore": "HEVELIUS EDIZIONI",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -215041,7 +215041,7 @@
       {
        "titolo": "EARTH PRESSURE AND EARTH-RETAINING STRUCTURES",
        "autori": "C.R.I.CLAYTON , J. MILITITSKY, R.I. WOODS",
-       "editore": null,
+       "editore": "HEVELIUS EDIZIONI",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -215704,7 +215704,7 @@
       {
        "titolo": "FONDAZIONI",
        "autori": "VIGGIANI C. (1999)",
-       "editore": "VIGGIANI C. (1999) – “FONDAZIONI”. HEVELIUS EDIZIONI",
+       "editore": "HEVELIUS EDIZIONI",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -217013,7 +217013,7 @@
       {
        "titolo": "MICROELECTRONICS CIRCUITS",
        "autori": "TESTO DI RIFERIMENTO: ADEL SEDRA AND KENNETH C. SMITH",
-       "editore": null,
+       "editore": "OXFORD UNIVERSITY PRESS",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -217100,7 +217100,7 @@
       {
        "titolo": "MICROELECTRONICS CIRCUITS",
        "autori": "TESTO DI RIFERIMENTO: ADEL SEDRA AND KENNETH C. SMITH",
-       "editore": null,
+       "editore": "OXFORD UNIVERSITY PRESS",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -218353,7 +218353,7 @@
       {
        "titolo": "ALGORITMI ADATTATIVI PER L'ELABORAZIONE DEI SEGNALI",
        "autori": "AURELIO UNCINI",
-       "editore": null,
+       "editore": "SOCIETÀ EDISTRICE ESCULAPIO 978-88-7488-840-5",
        "anno": null,
        "edizione": null,
        "isbn": "9788874888405",
@@ -218499,7 +218499,7 @@
        "citazione": "T. B. A. SENIOR, J. L. VOLAKIS, APPROXIMATE BOUNDARY CONDITIONS IN ELECTROMAGNETICS, IEE ELECTROMAGNETIC WAVES SERIES, THE INSTITUTION OF ELECTRICAL ENGINEERS, LONDON, 1995."
       },
       {
-       "titolo": "RFID HANDBOOK: FUNDAMENTALS AND APPLICATIONS IN CONTACTLESS SMART CARDS, RADIO FREQUENCY IDENTIFICATION AND NEAR-FIELD COMMUNICATION,",
+       "titolo": "RFID HANDBOOK: FUNDAMENTALS AND APPLICATIONS IN CONTACTLESS SMART CARDS, RADIO FREQUENCY IDENTIFICATION AND NEAR-FIELD COMMUNICATION",
        "autori": "K. FINKENZELLER",
        "editore": "JOHN WILEY & SONS",
        "anno": null,
@@ -223850,7 +223850,7 @@
       {
        "titolo": "CYBER DEFENSE AND SITUATIONAL AWARENESS",
        "autori": "A. KOTT, C. WANG, R. F. ERBACHER",
-       "editore": "“CYBER DEFENSE AND SITUATIONAL AWARENESS” SPRINGER",
+       "editore": "SPRINGER",
        "anno": 2014,
        "edizione": null,
        "isbn": "9783319113906",
@@ -224526,7 +224526,7 @@
      "url": "https://unisa.coursecatalogue.cineca.it/insegnamenti/2026/521496/2026/10001?coorte=2026",
      "libri": [
       {
-       "titolo": "DEBABRATA NAG,",
+       "titolo": "DEBABRATA NAG",
        "autori": null,
        "editore": "\"\"MECHANICAL VIBRATIONS\"\" WILEY INDIA PRIVATE LIMITED",
        "anno": null,
@@ -226312,7 +226312,7 @@
       {
        "titolo": "POWER ELECTRONICS",
        "autori": "MOHAN NED, UNDELAND TORE M., ROBBINS WILLIAM P",
-       "editore": "ROBBINS WILLIAM P. – “POWER ELECTRONICS” – HOEPLI (TESTO DI",
+       "editore": "HOEPLI (TESTO DI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226324,7 +226324,7 @@
       {
        "titolo": "ELECTRIC MACHINERY",
        "autori": "A. E. FITZGERALD, C. JR. KINSLEY, A. KUSKO",
-       "editore": "A. KUSKO – “ELECTRIC MACHINERY” – FRANCOANGELI (TESTO DI",
+       "editore": "FRANCOANGELI (TESTO DI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -238562,7 +238562,7 @@
       {
        "titolo": "LE THÉÂTRE EXISTENTIALISTE.",
        "autori": "BEAUVOIR, SIMONE DE",
-       "editore": null,
+       "editore": "SIMONE DE BEAUVOIR STUDIES 33",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -241327,7 +241327,7 @@
       {
        "titolo": "INTRODUCING TRANSLATION",
        "autori": "KIRSTEN MALMKJÆR",
-       "editore": null,
+       "editore": "CAMBRIDGE",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -246284,7 +246284,7 @@
       {
        "titolo": "QUANTUM COMPUTATION AND QUANTUM INFORMATION",
        "autori": "M.A. NIELSEN, I.L. CHUANG",
-       "editore": null,
+       "editore": "CAMBRIDGE UNIVERSITY PRESS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -248573,7 +248573,7 @@
       {
        "titolo": "QUANTUM COMPUTATION AND QUANTUM INFORMATION",
        "autori": "M.A. NIELSEN, I.L. CHUANG",
-       "editore": null,
+       "editore": "CAMBRIDGE UNIVERSITY PRESS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -251108,7 +251108,7 @@
       {
        "titolo": "AN INTRODUCTORY COURSE OF PARTICLE PHYSICS",
        "autori": "P.B.PAL",
-       "editore": "\"AN INTRODUCTORY COURSE OF PARTICLE PHYSICS\" APPLE AC. PRESS",
+       "editore": "APPLE AC. PRESS",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -251288,7 +251288,7 @@
       {
        "titolo": "FONDAMENTI DI ASTRONOMIA",
        "autori": "E) KARTTUNEN, KROEGER, OJA, POUTANEN, DONNER",
-       "editore": "\"FONDAMENTI DI ASTRONOMIA\" (2023) UTET",
+       "editore": "2023) UTET",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -258061,7 +258061,7 @@
       {
        "titolo": "CHIMICA AMBIENTALE",
        "autori": "C. BAIRD, M. CANN",
-       "editore": "M. CANN \" CHIMICA AMBIENTALE\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273773,7 +273773,7 @@
       {
        "titolo": "POWER ELECTRONICS",
        "autori": "MOHAN NED, UNDELAND TORE M., ROBBINS WILLIAM P",
-       "editore": "ROBBINS WILLIAM P. – “POWER ELECTRONICS” – HOEPLI (TESTO DI",
+       "editore": "HOEPLI (TESTO DI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273785,7 +273785,7 @@
       {
        "titolo": "ELECTRIC MACHINERY",
        "autori": "A. E. FITZGERALD, C. JR. KINSLEY, A. KUSKO",
-       "editore": "A. KUSKO – “ELECTRIC MACHINERY” – FRANCOANGELI (TESTO DI",
+       "editore": "FRANCOANGELI (TESTO DI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -274004,7 +274004,7 @@
      "url": "https://unisa.coursecatalogue.cineca.it/insegnamenti/2026/521724/2025/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "POWER SYSTEM STABILITY AND CONTROL,",
+       "titolo": "POWER SYSTEM STABILITY AND CONTROL",
        "autori": "P. KUNDUR",
        "editore": "MCGRAW- HILL",
        "anno": null,
@@ -276403,7 +276403,7 @@
        "citazione": "E. JEFFREYS, J.F. HALDON, R. CORMACK, BYZANTINE STUDIES AS AN ACADEMIC DISCIPLINE, IN THE OXFORD HANDBOOK OF BYZANTINE STUDIES, EDS. R. CORMACK, J. F. HALDON, AND E. JEFFREYS, 2008 (PDF)."
       },
       {
-       "titolo": "THE HELLENISTIC HERITAGE IN BYZANTINE ART,",
+       "titolo": "THE HELLENISTIC HERITAGE IN BYZANTINE ART",
        "autori": "E. KITZINGER",
        "editore": null,
        "anno": 1963,
@@ -276415,7 +276415,7 @@
        "citazione": "E. KITZINGER, “THE HELLENISTIC HERITAGE IN BYZANTINE ART,” DUMBARTON OAKS PAPERS 17 (1963): 95–115. (JSTOR)"
       },
       {
-       "titolo": "FASHIONING A DIVINE BODY: COPTIC CHRISTOLOGY AND RITUALIZED DRESS,",
+       "titolo": "FASHIONING A DIVINE BODY: COPTIC CHRISTOLOGY AND RITUALIZED DRESS",
        "autori": "S. J. DAVIS",
        "editore": null,
        "anno": 2005,
@@ -276427,7 +276427,7 @@
        "citazione": "S. J. DAVIS, “FASHIONING A DIVINE BODY: COPTIC CHRISTOLOGY AND RITUALIZED DRESS,” THE HARVARD THEOLOGICAL REVIEW 98.3 (JUL. 2005): 335–362. (JSTOR)"
       },
       {
-       "titolo": "THE PURPLE THREAD OF THE FLESH. THE THEOLOGICAL CONNOTATIONS OF A NARRATIVE ICONOGRAPHIC ELEMENT IN BYZANTINE IMAGES OF THE ANNUNCIATION,",
+       "titolo": "THE PURPLE THREAD OF THE FLESH. THE THEOLOGICAL CONNOTATIONS OF A NARRATIVE ICONOGRAPHIC ELEMENT IN BYZANTINE IMAGES OF THE ANNUNCIATION",
        "autori": "M. EVANGELATOU",
        "editore": null,
        "anno": 2003,
@@ -276439,7 +276439,7 @@
        "citazione": "M. EVANGELATOU, “THE PURPLE THREAD OF THE FLESH. THE THEOLOGICAL CONNOTATIONS OF A NARRATIVE ICONOGRAPHIC ELEMENT IN BYZANTINE IMAGES OF THE ANNUNCIATION,” IN ICON AND WORD. STUDIES PRESENTED TO ROBIN CORMACK, ED. A. EASTMOND AND L. JAMES (ALDERSHOT, ASHGATE, 2003), 261–79 (PDF)."
       },
       {
-       "titolo": "THE GROTTO OF THE VIRGIN IN SAN MARCO: ARTISTIC REUSE AND CULTURAL IDENTITY IN MEDIEVAL VENICE,",
+       "titolo": "THE GROTTO OF THE VIRGIN IN SAN MARCO: ARTISTIC REUSE AND CULTURAL IDENTITY IN MEDIEVAL VENICE",
        "autori": "S. GEREVINI",
        "editore": null,
        "anno": 2014,
@@ -276451,7 +276451,7 @@
        "citazione": "S. GEREVINI, “THE GROTTO OF THE VIRGIN IN SAN MARCO: ARTISTIC REUSE AND CULTURAL IDENTITY IN MEDIEVAL VENICE,” GESTA 53.2 (2014): 197–220. (JSTOR)"
       },
       {
-       "titolo": "THE IVORY SCEPTER OF LEO VI: A STATEMENT OF POST-ICONOCLASTIC IMPERIAL IDEOLOGY,",
+       "titolo": "THE IVORY SCEPTER OF LEO VI: A STATEMENT OF POST-ICONOCLASTIC IMPERIAL IDEOLOGY",
        "autori": "K. CORRIGAN",
        "editore": null,
        "anno": 1978,
@@ -276463,7 +276463,7 @@
        "citazione": "K. CORRIGAN, “THE IVORY SCEPTER OF LEO VI: A STATEMENT OF POST-ICONOCLASTIC IMPERIAL IDEOLOGY,” THE ART BULLETIN 60.3 (1978): 407–16. (JSTOR)"
       },
       {
-       "titolo": "GARMENTS PLEASING TO GOD: THE SIGNIFICANCE OF DOMESTIC TEXTILE DESIGNS IN THE EARLY BYZANTINE PERIOD,",
+       "titolo": "GARMENTS PLEASING TO GOD: THE SIGNIFICANCE OF DOMESTIC TEXTILE DESIGNS IN THE EARLY BYZANTINE PERIOD",
        "autori": "H. MAGUIRE",
        "editore": null,
        "anno": 1990,
@@ -276475,7 +276475,7 @@
        "citazione": "H. MAGUIRE, “GARMENTS PLEASING TO GOD: THE SIGNIFICANCE OF DOMESTIC TEXTILE DESIGNS IN THE EARLY BYZANTINE PERIOD,” DUMBARTON OAKS PAPERS 44 (1990): 215–24. (JSTOR)"
       },
       {
-       "titolo": "AN ICON OF THE VIRGIN: A SIXTH-CENTURY TAPESTRY PANEL FROM EGYPT,",
+       "titolo": "AN ICON OF THE VIRGIN: A SIXTH-CENTURY TAPESTRY PANEL FROM EGYPT",
        "autori": "D. G. SHEPHERD",
        "editore": null,
        "anno": 1969,
@@ -276633,7 +276633,7 @@
        "citazione": "P. BROWN, ‘THE SAINT AS EXEMPLAR IN LATE ANTIQUITY’, REPRESENTATIONS 1 (1983): 1–23. (JSTOR)"
       },
       {
-       "titolo": "IMPERIAL ICONS IN LATE ANTIQUITY AND BYZANTIUM. THE ICONIC IMAGE OF THE EMPEROR BETWEEN REPRESENTATION AND PRESENCE,",
+       "titolo": "IMPERIAL ICONS IN LATE ANTIQUITY AND BYZANTIUM. THE ICONIC IMAGE OF THE EMPEROR BETWEEN REPRESENTATION AND PRESENCE",
        "autori": "M. C. CARILE",
        "editore": null,
        "anno": 2016,
@@ -276693,7 +276693,7 @@
        "citazione": "A. DERBES, AND M. SANDONA.,“‘AVE CHARITATE PLENA’: VARIATIONS ON THE THEME OF CHARITY IN THE ARENA CHAPEL”, SPECULUM 76.3 (2001): 599–637. (JSTOR)"
       },
       {
-       "titolo": "GIOVANNI DI BALDUCCIO AT ORSANMICHELE: THE TABERNACLE OF THE VIRGIN BEFORE ANDREA ORCAGNA,",
+       "titolo": "GIOVANNI DI BALDUCCIO AT ORSANMICHELE: THE TABERNACLE OF THE VIRGIN BEFORE ANDREA ORCAGNA",
        "autori": "F. CAGLIOTI",
        "editore": null,
        "anno": 2012,
@@ -278180,7 +278180,7 @@
        "citazione": "E. JEFFREYS, J.F. HALDON, R. CORMACK, BYZANTINE STUDIES AS AN ACADEMIC DISCIPLINE, IN THE OXFORD HANDBOOK OF BYZANTINE STUDIES, EDS. R. CORMACK, J. F. HALDON, AND E. JEFFREYS, 2008 (PDF)."
       },
       {
-       "titolo": "THE HELLENISTIC HERITAGE IN BYZANTINE ART,",
+       "titolo": "THE HELLENISTIC HERITAGE IN BYZANTINE ART",
        "autori": "E. KITZINGER",
        "editore": null,
        "anno": 1963,
@@ -278192,7 +278192,7 @@
        "citazione": "E. KITZINGER, “THE HELLENISTIC HERITAGE IN BYZANTINE ART,” DUMBARTON OAKS PAPERS 17 (1963): 95–115. (JSTOR)"
       },
       {
-       "titolo": "FASHIONING A DIVINE BODY: COPTIC CHRISTOLOGY AND RITUALIZED DRESS,",
+       "titolo": "FASHIONING A DIVINE BODY: COPTIC CHRISTOLOGY AND RITUALIZED DRESS",
        "autori": "S. J. DAVIS",
        "editore": null,
        "anno": 2005,
@@ -278204,7 +278204,7 @@
        "citazione": "S. J. DAVIS, “FASHIONING A DIVINE BODY: COPTIC CHRISTOLOGY AND RITUALIZED DRESS,” THE HARVARD THEOLOGICAL REVIEW 98.3 (JUL. 2005): 335–362. (JSTOR)"
       },
       {
-       "titolo": "THE PURPLE THREAD OF THE FLESH. THE THEOLOGICAL CONNOTATIONS OF A NARRATIVE ICONOGRAPHIC ELEMENT IN BYZANTINE IMAGES OF THE ANNUNCIATION,",
+       "titolo": "THE PURPLE THREAD OF THE FLESH. THE THEOLOGICAL CONNOTATIONS OF A NARRATIVE ICONOGRAPHIC ELEMENT IN BYZANTINE IMAGES OF THE ANNUNCIATION",
        "autori": "M. EVANGELATOU",
        "editore": null,
        "anno": 2003,
@@ -278216,7 +278216,7 @@
        "citazione": "M. EVANGELATOU, “THE PURPLE THREAD OF THE FLESH. THE THEOLOGICAL CONNOTATIONS OF A NARRATIVE ICONOGRAPHIC ELEMENT IN BYZANTINE IMAGES OF THE ANNUNCIATION,” IN ICON AND WORD. STUDIES PRESENTED TO ROBIN CORMACK, ED. A. EASTMOND AND L. JAMES (ALDERSHOT, ASHGATE, 2003), 261–79 (PDF)."
       },
       {
-       "titolo": "THE GROTTO OF THE VIRGIN IN SAN MARCO: ARTISTIC REUSE AND CULTURAL IDENTITY IN MEDIEVAL VENICE,",
+       "titolo": "THE GROTTO OF THE VIRGIN IN SAN MARCO: ARTISTIC REUSE AND CULTURAL IDENTITY IN MEDIEVAL VENICE",
        "autori": "S. GEREVINI",
        "editore": null,
        "anno": 2014,
@@ -278228,7 +278228,7 @@
        "citazione": "S. GEREVINI, “THE GROTTO OF THE VIRGIN IN SAN MARCO: ARTISTIC REUSE AND CULTURAL IDENTITY IN MEDIEVAL VENICE,” GESTA 53.2 (2014): 197–220. (JSTOR)"
       },
       {
-       "titolo": "THE IVORY SCEPTER OF LEO VI: A STATEMENT OF POST-ICONOCLASTIC IMPERIAL IDEOLOGY,",
+       "titolo": "THE IVORY SCEPTER OF LEO VI: A STATEMENT OF POST-ICONOCLASTIC IMPERIAL IDEOLOGY",
        "autori": "K. CORRIGAN",
        "editore": null,
        "anno": 1978,
@@ -278240,7 +278240,7 @@
        "citazione": "K. CORRIGAN, “THE IVORY SCEPTER OF LEO VI: A STATEMENT OF POST-ICONOCLASTIC IMPERIAL IDEOLOGY,” THE ART BULLETIN 60.3 (1978): 407–16. (JSTOR)"
       },
       {
-       "titolo": "GARMENTS PLEASING TO GOD: THE SIGNIFICANCE OF DOMESTIC TEXTILE DESIGNS IN THE EARLY BYZANTINE PERIOD,",
+       "titolo": "GARMENTS PLEASING TO GOD: THE SIGNIFICANCE OF DOMESTIC TEXTILE DESIGNS IN THE EARLY BYZANTINE PERIOD",
        "autori": "H. MAGUIRE",
        "editore": null,
        "anno": 1990,
@@ -278252,7 +278252,7 @@
        "citazione": "H. MAGUIRE, “GARMENTS PLEASING TO GOD: THE SIGNIFICANCE OF DOMESTIC TEXTILE DESIGNS IN THE EARLY BYZANTINE PERIOD,” DUMBARTON OAKS PAPERS 44 (1990): 215–24. (JSTOR)"
       },
       {
-       "titolo": "AN ICON OF THE VIRGIN: A SIXTH-CENTURY TAPESTRY PANEL FROM EGYPT,",
+       "titolo": "AN ICON OF THE VIRGIN: A SIXTH-CENTURY TAPESTRY PANEL FROM EGYPT",
        "autori": "D. G. SHEPHERD",
        "editore": null,
        "anno": 1969,
@@ -286248,7 +286248,7 @@
       {
        "titolo": "Introduzione alla chemiometria",
        "autori": "Roberto Todeschini",
-       "editore": "Roberto Todeschini: “Introduzione alla chemiometria” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -288179,7 +288179,7 @@
       {
        "titolo": "Introduzione alla chemiometria",
        "autori": "Roberto Todeschini",
-       "editore": "Roberto Todeschini: “Introduzione alla chemiometria” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -289254,7 +289254,7 @@
       {
        "titolo": "Introduzione alla chemiometria",
        "autori": "Roberto Todeschini",
-       "editore": "Roberto Todeschini: “Introduzione alla chemiometria” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -291348,7 +291348,7 @@
       {
        "titolo": "REAZIONI AVVERSE A FARMACI – SOSPETTO E DIAGNOSI",
        "autori": "CAPUTI, DE PONTI, PAGLIARO",
-       "editore": null,
+       "editore": "RAFFAELLO CORTINA EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -293057,7 +293057,7 @@
       {
        "titolo": "REAZIONI AVVERSE A FARMACI – SOSPETTO E DIAGNOSI",
        "autori": "CAPUTI, DE PONTI, PAGLIARO",
-       "editore": null,
+       "editore": "RAFFAELLO CORTINA EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -322315,7 +322315,7 @@
       {
        "titolo": "FONDAMENTI DI GEOTECNICA",
        "autori": "BERARDI R. (2021)",
-       "editore": null,
+       "editore": "QUARTA EDIZIONE. CITTÀ STUDI EDIZIONI",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -322327,7 +322327,7 @@
       {
        "titolo": "GEOTECNICA",
        "autori": "LANCELLOTTA R. (2012)",
-       "editore": null,
+       "editore": "QUARTA EDIZIONE. ZANICHELLI EDITORE",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -328041,7 +328041,7 @@
       {
        "titolo": "L’ANATOMIA FUNZIONALE DEL DENTE E L’OCCLUSIONE",
        "autori": "WHEELER R.C",
-       "editore": null,
+       "editore": "EDIZIONI ERMES MANGANI F",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -328165,7 +328165,7 @@
       {
        "titolo": "INFORMATICA DI BASE",
        "autori": null,
-       "editore": null,
+       "editore": "MAURO MEZZINI – II EDIZIONE (OTTOBRE 2020). APOGEO EDUCATION",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -328229,7 +328229,7 @@
       {
        "titolo": "CHIMICA AMBIENTALE",
        "autori": "COLIN BAIRD - MICHAEL CANN",
-       "editore": null,
+       "editore": "ED. ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -328241,7 +328241,7 @@
       {
        "titolo": "CHIMICA TOSSICOLOGICA",
        "autori": "CRISTINA MARZANO - CLAUDIO MEDANA",
-       "editore": null,
+       "editore": "ED. PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -330256,7 +330256,7 @@
       {
        "titolo": "PATOLOGIA TESTA COLLO . ORGANI DI SENSO",
        "autori": "BONAVOLONTÀ, CALIFANO, CENNAMO, IENGO,MARCIANO",
-       "editore": null,
+       "editore": "ED IDELSON GNOCCHI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -337688,7 +337688,7 @@
       {
        "titolo": "GEOMETRIA STRADALE",
        "autori": "T. ESPOSITO, R. MAURO",
-       "editore": "R. MAURO. \"GEOMETRIA STRADALE\". HEVELIUS EDIZIONI",
+       "editore": "HEVELIUS EDIZIONI",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -337827,7 +337827,7 @@
       {
        "titolo": "IMPIANTI DI CLIMATIZZAZIONE PER L’EDILIZIA",
        "autori": "G. ALFANO, M. FILIPPI, E. SACCHI",
-       "editore": "“IMPIANTI DI CLIMATIZZAZIONE PER L’EDILIZIA” MASSON EDITORE",
+       "editore": "MASSON EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,

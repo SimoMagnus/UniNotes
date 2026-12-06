@@ -829,7 +829,7 @@
       {
        "titolo": "Fondamenti di fisica",
        "autori": null,
-       "editore": "“Fondamenti di fisica” di James S. Walker - Editore: Pearson",
+       "editore": "di James S. Walker - Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1914,7 +1914,7 @@
       {
        "titolo": "Biochimica",
        "autori": "M. K. Campbell, S. O. Farrell, O. M. McDougal",
-       "editore": "O. M. McDougal “Biochimica” 5e Edises",
+       "editore": "5e Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1926,7 +1926,7 @@
       {
        "titolo": "Elementi di enzimologia – guida allo studio",
        "autori": "S. Passarella",
-       "editore": null,
+       "editore": "Aracne editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12027,7 +12027,7 @@
       {
        "titolo": "Manuale di economia e gestione aziendale",
        "autori": "Balestri G. (2005)",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -12403,7 +12403,7 @@
       {
        "titolo": "Chimica degli alimenti",
        "autori": "Cappelli, Vannucchi",
-       "editore": "Vannucchi “Chimica degli alimenti” Zanichelli Bologna 2005",
+       "editore": "Zanichelli Bologna 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -17571,7 +17571,7 @@
       {
        "titolo": "Introduzione alla Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": "“Introduzione alla Biochimica di Lehninger” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -17583,7 +17583,7 @@
       {
        "titolo": "Le basi della Biochimica",
        "autori": "P. Champe, R. Harvey, D. Ferrier",
-       "editore": "D. Ferrier “Le basi della Biochimica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33782,7 +33782,7 @@
       {
        "titolo": "Sistemi lineari e matrici",
        "autori": "M. Barnabei, F. Bonetti",
-       "editore": null,
+       "editore": "Pitagora Editrice Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33794,7 +33794,7 @@
       {
        "titolo": "Spazi vettoriali e applicazioni lineari",
        "autori": "M. Barnabei, F. Bonetti",
-       "editore": null,
+       "editore": "Pitagora Editrice Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57136,7 +57136,7 @@
       {
        "titolo": "Elementi di Fisica",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": null,
+       "editore": "Vol. I EdiSES – Napoli (III edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57148,7 +57148,7 @@
       {
        "titolo": "Elementi di Fisica",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": null,
+       "editore": "Vol. II EdiSES – Napoli (qualsiasi edizione dal 2020 va bene",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -61586,7 +61586,7 @@
       {
        "titolo": "Elementi di Fisica",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": null,
+       "editore": "Vol. I EdiSES – Napoli (qualsiasi edizione dal 2020 va bene",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -61598,7 +61598,7 @@
       {
        "titolo": "Elettromagnetismo onde",
        "autori": "TESTO DI RIFERIMENTO: P. Mazzoldi, M. Nigro, C. Voci- Elementi di Fisica. Volume",
-       "editore": null,
+       "editore": "Edizione III. (EdiSES). EVENTUALE SOSTITUZIONE: D. Halliday",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -92117,7 +92117,7 @@
       {
        "titolo": "Compendio di Farmacologia generale e speciale",
        "autori": "M. Amico-Roxas, A. Caputi, M. Del Tacca",
-       "editore": null,
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109469,7 +109469,7 @@
       {
        "titolo": "La terra del rimorso. Contributo a una storia del Sud",
        "autori": "De Martino, E. 2023",
-       "editore": null,
+       "editore": "Einaudi",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -109964,7 +109964,7 @@
       {
        "titolo": "Lineamenti di diritto pubblico",
        "autori": "S Baroncelli ed altri",
-       "editore": null,
+       "editore": "Giappichelli editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122544,7 +122544,7 @@
       {
        "titolo": "Biochimica per le scienze motorie",
        "autori": "A. Di Giulio",
-       "editore": "\"Biochimica per le scienze motorie\" Casa editrice Ambrosiana",
+       "editore": "Casa editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122556,7 +122556,7 @@
       {
        "titolo": "Introduzione alla Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "casa Editrice Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -132519,7 +132519,7 @@
       {
        "titolo": "Fondamenti di fisica",
        "autori": null,
-       "editore": "“Fondamenti di fisica” di James S. Walker - Editore: Pearson",
+       "editore": "di James S. Walker - Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -156020,7 +156020,7 @@
       {
        "titolo": "Stato e mercato. Storia del pensiero",
        "autori": "Russo, A. (2017)",
-       "editore": null,
+       "editore": "UTET Università",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -198464,7 +198464,7 @@
       {
        "titolo": "Doping Antidoping",
        "autori": "Ferrara",
-       "editore": "Ferrara. \"Doping Antidoping\" - Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -198476,7 +198476,7 @@
       {
        "titolo": "Le basi della farmacologia",
        "autori": "Howland & Mycek",
-       "editore": "Howland & Mycek. \"Le basi della farmacologia\" - Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,

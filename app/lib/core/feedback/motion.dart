@@ -281,16 +281,29 @@ class IosPageTransitionsBuilder extends PageTransitionsBuilder {
     // costruito a ogni fotogramma della transizione: solo widget leggeri; la
     // pagina (child) ha già il suo RepaintBoundary nella route e non si
     // ridisegna, si sposta soltanto
-    return _UnderPageDim(
-      animation: secondary,
-      child: CupertinoRouteTransitionMixin.buildPageTransitions<T>(
-        route,
-        context,
-        primary,
-        secondary,
-        _BackGestures(
-          route: route,
-          child: PageBackdrop(animation: animation, child: child),
+    //
+    // Un'Overlay per pagina: i figli degli OverlayPortal della pagina
+    // (indicatore del valore degli Slider, sempre aperto; suggerimenti,
+    // menu) restano dentro la pagina. Nell'Overlay del Navigator, al primo
+    // fotogramma di ogni pagina aperta (costruita «offstage» per gli Hero)
+    // quello dello Slider arrivava al lettore di schermo senza genitore e su
+    // Windows il ponte di accessibilità rifiutava l'aggiornamento e restava
+    // rotto fino alla chiusura (difetto di Flutter, vedi
+    // docs/avvio_ed_errori.md e test/semantica_overlay_test.dart). Sempre
+    // in cima, con la stessa forma: lo stato della pagina non si perde.
+    return Overlay.wrap(
+      clipBehavior: Clip.none,
+      child: _UnderPageDim(
+        animation: secondary,
+        child: CupertinoRouteTransitionMixin.buildPageTransitions<T>(
+          route,
+          context,
+          primary,
+          secondary,
+          _BackGestures(
+            route: route,
+            child: PageBackdrop(animation: animation, child: child),
+          ),
         ),
       ),
     );

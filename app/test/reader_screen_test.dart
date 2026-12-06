@@ -187,6 +187,11 @@ void main() {
     store = ReaderStore(SettingsRepository(db));
     final path = await write(t, 'slide.pptx', buildPptx());
     await open(t, path, size: const Size(1000, 300));
+    // apertura del pptx asincrona: con tutta la suite in corso può tardare
+    await _until(
+      t,
+      () => find.text('Diapositiva 1 di 2').evaluate().isNotEmpty,
+    );
     expect(find.text('Diapositiva 1 di 2'), findsOneWidget);
 
     await _key(t, LogicalKeyboardKey.keyG, control: true);

@@ -17217,7 +17217,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "W. H. Brown, C. S. Foote, B. L. Iverson, E. V. Anslyn",
-       "editore": "E. V. Anslyn \"Chimica Organica\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -17871,7 +17871,7 @@
       {
        "titolo": "Lezioni di analisi matematica due",
        "autori": "N. Fusco, P. Marcellini, C. Sbordone",
-       "editore": "\"Lezioni di analisi matematica due\" (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18971,7 +18971,7 @@
       {
        "titolo": "Inorganic Chemistry",
        "autori": "Shriver & Atkins",
-       "editore": "\"Inorganic Chemistry\" OXFORD UNIVERSITY PRESS",
+       "editore": "OXFORD UNIVERSITY PRESS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34798,7 +34798,7 @@
       {
        "titolo": "Calcolo finanziario",
        "autori": "M.D'Amico, E.Luciano, L.Peccati",
-       "editore": "L.Peccati \"Calcolo finanziario\" editore EGEA (2011)",
+       "editore": "editore EGEA (2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -34810,7 +34810,7 @@
       {
        "titolo": "Matematica finanziaria e attuariale",
        "autori": "E.Allevi et al",
-       "editore": null,
+       "editore": "Editore PEARSON (2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -34822,7 +34822,7 @@
       {
        "titolo": "Matematica Finanziaria",
        "autori": "Daniele Ritelli",
-       "editore": null,
+       "editore": "Società Ediotrixce Esculapio (2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -50563,7 +50563,7 @@
       {
        "titolo": "Lezioni di analisi matematica due",
        "autori": "N. Fusco, P. Marcellini, C. Sbordone",
-       "editore": "\"Lezioni di analisi matematica due\" (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53947,7 +53947,7 @@
       {
        "titolo": "Particelle e interazioni fondamentali",
        "autori": "S. Braibant, G. Giacomelli, M. Spurio",
-       "editore": "\"Particelle e interazioni fondamentali\" (Springer 2012)",
+       "editore": "Springer 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -62826,7 +62826,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -72244,7 +72244,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -87654,7 +87654,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -88466,7 +88466,7 @@
       {
        "titolo": "Fondamenti di Infermieristica in salute mentale",
        "autori": "Vincenzo Raucci, Giovanni Spaccapeli",
-       "editore": null,
+       "editore": "Editore Maggioli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -100442,7 +100442,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -101239,7 +101239,7 @@
       {
        "titolo": "Fondamenti di Infermieristica in salute mentale",
        "autori": "Vincenzo Raucci, Giovanni Spaccapeli",
-       "editore": null,
+       "editore": "Editore Maggioli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -112945,7 +112945,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -113741,7 +113741,7 @@
       {
        "titolo": "Fondamenti di Infermieristica in salute mentale",
        "autori": "Vincenzo Raucci, Giovanni Spaccapeli",
-       "editore": null,
+       "editore": "Editore Maggioli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -115863,7 +115863,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "Serway R.A",
-       "editore": "Serway R.A. “Principi di Fisica” EDISES Napoli",
+       "editore": "EDISES Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -119562,7 +119562,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M.Bertsch, R.Dal Passo, L.Giacomelli",
-       "editore": null,
+       "editore": "McGraw-Hill (ISBN978-88-386-6234-8",
        "anno": null,
        "edizione": null,
        "isbn": "9788838662348",
@@ -119574,7 +119574,7 @@
       {
        "titolo": "Analisi matematica 1",
        "autori": "M.Bramanti, C.D.Pagani,S.Salsa",
-       "editore": null,
+       "editore": "Zanichelli (ISBN 978-88-08-06485-1",
        "anno": null,
        "edizione": null,
        "isbn": "9788808064851",
@@ -119586,7 +119586,7 @@
       {
        "titolo": "Analisi matematica 2",
        "autori": "C.D.Pagani,S.Salsa",
-       "editore": null,
+       "editore": "Zanichelli (ISBN 978-88-08-63708-6",
        "anno": null,
        "edizione": null,
        "isbn": "9788808637086",
@@ -121353,7 +121353,7 @@
       {
        "titolo": "Probabilità e statistica per le scienze e per l’ingegneria",
        "autori": "Pasquale Erto",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -121365,7 +121365,7 @@
       {
        "titolo": "Probabilità e statistica",
        "autori": "Murray R. Spiegel",
-       "editore": "\"Probabilità e statistica\" (McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -121377,7 +121377,7 @@
       {
        "titolo": "Introduzione all’inferenza statistica",
        "autori": "Stefano Campostrini e Francesca Perpinel",
-       "editore": "“Introduzione all’inferenza statistica” (Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -121667,7 +121667,7 @@
       {
        "titolo": "Lezioni di analisi matematica due",
        "autori": "N. Fusco, P. Marcellini, C. Sbordone",
-       "editore": "\"Lezioni di analisi matematica due\" (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122732,7 +122732,7 @@
       {
        "titolo": "Scienza e tecnologia del calcestruzzo",
        "autori": "M. Collepardi",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122744,7 +122744,7 @@
       {
        "titolo": "La corrosione nel calcestruzzo e negli ambienti naturali",
        "autori": "P. Pedeferri, L. Bertolini",
-       "editore": null,
+       "editore": "Mcgraw-Hill. Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -125141,7 +125141,7 @@
       {
        "titolo": "Scienza e tecnologia del calcestruzzo",
        "autori": "M. Collepardi",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -125153,7 +125153,7 @@
       {
        "titolo": "La corrosione nel calcestruzzo e negli ambienti naturali",
        "autori": "P. Pedeferri, L. Bertolini",
-       "editore": null,
+       "editore": "Mcgraw-Hill. Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -127634,7 +127634,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M.Bertsch, R.Dal Passo, L.Giacomelli",
-       "editore": null,
+       "editore": "McGraw-Hill (ISBN978-88-386-6234-8",
        "anno": null,
        "edizione": null,
        "isbn": "9788838662348",
@@ -127646,7 +127646,7 @@
       {
        "titolo": "Analisi matematica 1",
        "autori": "M.Bramanti, C.D.Pagani,S.Salsa",
-       "editore": null,
+       "editore": "Zanichelli (ISBN 978-88-08-06485-1",
        "anno": null,
        "edizione": null,
        "isbn": "9788808064851",
@@ -127658,7 +127658,7 @@
       {
        "titolo": "Analisi matematica 2",
        "autori": "C.D.Pagani,S.Salsa",
-       "editore": null,
+       "editore": "Zanichelli (ISBN 978-88-08-63708-6",
        "anno": null,
        "edizione": null,
        "isbn": "9788808637086",
@@ -128506,7 +128506,7 @@
       {
        "titolo": "Lezioni di analisi matematica due",
        "autori": "N. Fusco, P. Marcellini, C. Sbordone",
-       "editore": "\"Lezioni di analisi matematica due\" (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -129878,7 +129878,7 @@
       {
        "titolo": "I Moderni Sistemi Operativi",
        "autori": "A. Tanenbaum, H. Bos",
-       "editore": "\"I Moderni Sistemi Operativi\". Pearson",
+       "editore": "Pearson",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -153295,7 +153295,7 @@
       {
        "titolo": "età di Goethe",
        "autori": "M. Freschi, La letteratura tedesca, Il Mulino (dalla origini alla",
-       "editore": "Il Mulino (dalla origini alla \"età di Goethe\")",
+       "editore": "Il Mulino (dalla origini alla",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -161884,7 +161884,7 @@
       {
        "titolo": "età di Goethe",
        "autori": "M. Freschi, La letteratura tedesca, Il Mulino (dalla origini alla",
-       "editore": "Il Mulino (dalla origini alla \"età di Goethe\")",
+       "editore": "Il Mulino (dalla origini alla",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -172507,7 +172507,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -179574,7 +179574,7 @@
       {
        "titolo": "Lezioni di analisi matematica due",
        "autori": "N. Fusco, P. Marcellini, C. Sbordone",
-       "editore": "\"Lezioni di analisi matematica due\" (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -191484,7 +191484,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -222654,7 +222654,7 @@
       {
        "titolo": "costruire memoria",
        "autori": null,
-       "editore": "raccontare e «costruire memoria». Trento: Erickson",
+       "editore": "Trento: Erickson",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -233552,7 +233552,7 @@
       {
        "titolo": "Roll Over Beethoven? Luoghi e incursioni nella mappa storico-culturale",
        "autori": "Richard Middleton (2001), Studiare la popular music, Milano, Feltrinelli (capitolo 1",
-       "editore": null,
+       "editore": "Feltrinelli (capitolo 1",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -252617,7 +252617,7 @@
       {
        "titolo": "Manuale di riferimento per la standardizzazione antropometrica",
        "autori": "Lohman, Roche, Martorell",
-       "editore": null,
+       "editore": "EDRA ed",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -255367,7 +255367,7 @@
       {
        "titolo": "Il tendine ed il muscolo",
        "autori": null,
-       "editore": null,
+       "editore": "CIC Edizioni Internazionali S.r.l",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -256354,7 +256354,7 @@
       {
        "titolo": "Application of Infrared Thermography in Sports Science",
        "autori": "J. I. Prigo Quesada",
-       "editore": null,
+       "editore": "Springer Nature",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -266660,7 +266660,7 @@
       {
        "titolo": "Diagnosi Infermieristiche. Applicazione alla pratica clinica",
        "autori": "L.J.Carpenito- Moyet",
-       "editore": null,
+       "editore": "7a. Ed. Ambrosiana Milano 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -275228,7 +275228,7 @@
       {
        "titolo": "Manuali",
        "autori": null,
-       "editore": null,
+       "editore": "Il Mulino (2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -278133,7 +278133,7 @@
       {
        "titolo": "Anatomia radiologica. Tecnica e metodologia propedeutiche alla diagnostica mediante immagini",
        "autori": "F. Mazzuccato",
-       "editore": null,
+       "editore": "Editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -278145,7 +278145,7 @@
       {
        "titolo": "Elementi di Tecnologia Radiologica",
        "autori": "R. Passariello,G. Simonetti",
-       "editore": null,
+       "editore": "Editrice Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -278157,7 +278157,7 @@
       {
        "titolo": "Compendio di Radiologia",
        "autori": "R. Passariello,G. Simonetti",
-       "editore": "“Compendio di Radiologia” Editrice Idelson Gnocchi",
+       "editore": "Editrice Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -278181,7 +278181,7 @@
       {
        "titolo": "Tomografia computerizzata",
        "autori": "M. Prokop, M. Galanski",
-       "editore": "M. Galanski “Tomografia computerizzata” Editrice Masson",
+       "editore": "Editrice Masson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -278757,7 +278757,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "Serway R.A",
-       "editore": "Serway R.A. “Principi di Fisica” EDISES Napoli",
+       "editore": "EDISES Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -295597,7 +295597,7 @@
       {
        "titolo": "La biologia del cancro",
        "autori": null,
-       "editore": null,
+       "editore": "di Robert A. Weinberg. I edizione Zanichelli",
        "anno": 2021,
        "edizione": null,
        "isbn": "9788808257321",
@@ -295743,7 +295743,7 @@
       {
        "titolo": "Industrial Biotransformations",
        "autori": "A. Liese",
-       "editore": "A. Liese “Industrial Biotransformations” Wiley-VCH",
+       "editore": "Wiley-VCH",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -295854,7 +295854,7 @@
       {
        "titolo": "Bioconjugation: methods and protocol",
        "autori": "Springer Protocols",
-       "editore": null,
+       "editore": "Springer Protocols",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -298906,7 +298906,7 @@
       {
        "titolo": "Medical Geochemistry",
        "autori": "Paolo Censi, Thomas Darrah, Yigal Erel",
-       "editore": "Yigal Erel \"Medical Geochemistry\" Springer",
+       "editore": "Springer",
        "anno": 2015,
        "edizione": null,
        "isbn": "9789400796362",
@@ -312182,7 +312182,7 @@
       {
        "titolo": "Dalla biblioteca Ambrosiana una nuova alba per l’italiano",
        "autori": "Claudio Giunta",
-       "editore": "\"Dalla biblioteca Ambrosiana una nuova alba per l’italiano\"",
+       "editore": null,
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -329859,7 +329859,7 @@
        "citazione": "Bruce Jacob, Spencer Ng, and David Wang. 2007. Memory Systems: Cache, DRAM, Disk. Morgan Kaufmann Publishers Inc., San Francisco, CA, USA."
       },
       {
-       "titolo": "CMOS VLSI Design,",
+       "titolo": "CMOS VLSI Design",
        "autori": "Weste, Harris",
        "editore": "Addison Wesley",
        "anno": null,
@@ -331462,7 +331462,7 @@
       {
        "titolo": "Discrete-Time Signal Processing",
        "autori": "A. Oppenheim, R. Schafer",
-       "editore": "\"Discrete-Time Signal Processing\" Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -331474,7 +331474,7 @@
       {
        "titolo": "Digital Signal Processing Laboratory Using MATLAB",
        "autori": "Sanjit K. Mitra",
-       "editore": null,
+       "editore": "WCB/McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -333784,7 +333784,7 @@
        "citazione": "Bruce Jacob, Spencer Ng, and David Wang. 2007. Memory Systems: Cache, DRAM, Disk. Morgan Kaufmann Publishers Inc., San Francisco, CA, USA."
       },
       {
-       "titolo": "CMOS VLSI Design,",
+       "titolo": "CMOS VLSI Design",
        "autori": "Weste, Harris",
        "editore": "Addison Wesley",
        "anno": null,
@@ -334856,7 +334856,7 @@
       {
        "titolo": "Discrete-Time Signal Processing",
        "autori": "A. Oppenheim, R. Schafer",
-       "editore": "\"Discrete-Time Signal Processing\" Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334868,7 +334868,7 @@
       {
        "titolo": "Digital Signal Processing Laboratory Using MATLAB",
        "autori": "Sanjit K. Mitra",
-       "editore": null,
+       "editore": "WCB/McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -337726,7 +337726,7 @@
       {
        "titolo": "Discrete-Time Signal Processing",
        "autori": "A. Oppenheim, R. Schafer",
-       "editore": "\"Discrete-Time Signal Processing\" Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -337738,7 +337738,7 @@
       {
        "titolo": "Digital Signal Processing Laboratory Using MATLAB",
        "autori": "Sanjit K. Mitra",
-       "editore": null,
+       "editore": "WCB/McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -340949,7 +340949,7 @@
       {
        "titolo": "Discrete-Time Signal Processing",
        "autori": "A. Oppenheim, R. Schafer",
-       "editore": "\"Discrete-Time Signal Processing\" Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -340961,7 +340961,7 @@
       {
        "titolo": "Digital Signal Processing Laboratory Using MATLAB",
        "autori": "Sanjit K. Mitra",
-       "editore": null,
+       "editore": "WCB/McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -341260,7 +341260,7 @@
       {
        "titolo": "Probabilità e statistica per le scienze e per l’ingegneria",
        "autori": "Pasquale Erto",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -345432,7 +345432,7 @@
        "citazione": "(II) V. Parenti-Castelli, Dispensa disponibile presso il centro fotocopie (i capitoli di questa dispensa che riguardano gli argomenti del corso sono contenuti nei files indicati al punto (III))."
       },
       {
-       "titolo": "Fundamental of robotic mechanical systems,",
+       "titolo": "Fundamental of robotic mechanical systems",
        "autori": "J. Angeles",
        "editore": "Ed. Springer-Verlag",
        "anno": 2003,
@@ -345456,7 +345456,7 @@
        "citazione": "B. Siciliano, L. Sciavicco, L. Villani, G. Orioli, “Robotica: modellistica, pianificazione e controllo”, Ed. McGraw-Hill, Milano, 2008, ISBN: 88-386-6322-2."
       },
       {
-       "titolo": "Robot analysis: the mechanics of serial and parallel manipulators,",
+       "titolo": "Robot analysis: the mechanics of serial and parallel manipulators",
        "autori": "L.-W. Tsai",
        "editore": "Ed. John Wiley & Sons",
        "anno": 1999,
@@ -354608,7 +354608,7 @@
       {
        "titolo": "Dalla biblioteca Ambrosiana una nuova alba per l’italiano",
        "autori": "Claudio Giunta",
-       "editore": "\"Dalla biblioteca Ambrosiana una nuova alba per l’italiano\"",
+       "editore": null,
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -356029,7 +356029,7 @@
        "citazione": "Overview: Introduction to course themes, syllabus structure, primary literary corpus, assessment methodologies, and historical scope (1600–2008)."
       },
       {
-       "titolo": "Introduction,",
+       "titolo": "Introduction",
        "autori": "Edward Said, Orientalism (New York: Pantheon Books, 1978)",
        "editore": null,
        "anno": 1978,
@@ -356041,7 +356041,7 @@
        "citazione": "Edward Said, Orientalism (New York: Pantheon Books, 1978) – “Introduction,” pp. 1–28."
       },
       {
-       "titolo": "The Other Question. Stereotype, discrimination and the discourse of colonialism,",
+       "titolo": "The Other Question. Stereotype, discrimination and the discourse of colonialism",
        "autori": "Homi K. Bhabha, The Location of Culture (London: Routledge, 2004, first published 1994) – Chapter 3",
        "editore": "The Location of Culture (London: Routledge",
        "anno": 1994,
@@ -356065,7 +356065,7 @@
        "citazione": "Gayatri Chakravorty Spivak, “Can the Subaltern Speak?” in Marxism and the Interpretation of Culture, ed. Cary Nelson and Lawrence Grossberg (University of Illinois Press, 1988) – Sections I and II, pp. 271–291."
       },
       {
-       "titolo": "Compare and Contrast: Seventeenth-Century European Writing about India,",
+       "titolo": "Compare and Contrast: Seventeenth-Century European Writing about India",
        "autori": null,
        "editore": null,
        "anno": 1995,
@@ -356101,7 +356101,7 @@
        "citazione": "Alternative Critical Text: Courting India: Seventeenth-Century England, Mughal India, and the Origins of Empire (Pegasus Books, 2023) – Chapter 8: “The Prince”, pp. 129-143."
       },
       {
-       "titolo": "The system of rule,",
+       "titolo": "The system of rule",
        "autori": null,
        "editore": "c. 1572–1730 (Cambridge",
        "anno": 2004,
@@ -356113,7 +356113,7 @@
        "citazione": "Critical Text: Farhat Hasan, State and Locality in Mughal India: Power Relations in Western India, c. 1572–1730 (Cambridge: Cambridge University Press, 2004) – Chapter 3: “The system of rule,” pp. 30–51."
       },
       {
-       "titolo": "Appropriating India: Dryden’s Great Mogul,",
+       "titolo": "Appropriating India: Dryden’s Great Mogul",
        "autori": null,
        "editore": null,
        "anno": 1999,
@@ -356149,7 +356149,7 @@
        "citazione": "Alternative Critical Text 1: Sara Suleri, The Rhetoric of English India (University of Chicago Press, 1992) – Chapter 2: “Edmund Burke and the Indian Sublime” (pp. 24–48; 25 pp.) and Chapter 3: “Reading the Trial of Warren Hastings” (pp. 49–74)."
       },
       {
-       "titolo": "Justice, War, and the Imperium: India and Britain in Edmund Burke’s Prosecutorial Speeches in the Impeachment Trial of Warren Hastings,",
+       "titolo": "Justice, War, and the Imperium: India and Britain in Edmund Burke’s Prosecutorial Speeches in the Impeachment Trial of Warren Hastings",
        "autori": "Alternative Critical Text 2: Mithi Mukherjee",
        "editore": null,
        "anno": 2005,
@@ -356161,7 +356161,7 @@
        "citazione": "Alternative Critical Text 2: Mithi Mukherjee, “Justice, War, and the Imperium: India and Britain in Edmund Burke’s Prosecutorial Speeches in the Impeachment Trial of Warren Hastings,” Law and History Review 23, no. 3 (2005): 589–630."
       },
       {
-       "titolo": "Of Mimicry and Man: The Ambivalence of Colonial Discourse,",
+       "titolo": "Of Mimicry and Man: The Ambivalence of Colonial Discourse",
        "autori": "Critical Text: Homi K. Bhabha, The Location of Culture (Routledge, 2004, first published 1994) – Chapter 4",
        "editore": "The Location of Culture (Routledge",
        "anno": 1994,
@@ -356173,7 +356173,7 @@
        "citazione": "Critical Text: Homi K. Bhabha, The Location of Culture (Routledge, 2004, first published 1994) – Chapter 4: “Of Mimicry and Man: The Ambivalence of Colonial Discourse,” pp. 121–131."
       },
       {
-       "titolo": "The Pleasures of Imperialism,",
+       "titolo": "The Pleasures of Imperialism",
        "autori": "Critical Text: Edward Said, Culture and Imperialism (Alfred A. Knopf / Vintage, 1994) – Chapter 2, Section V",
        "editore": null,
        "anno": 1994,
@@ -356185,7 +356185,7 @@
        "citazione": "Critical Text: Edward Said, Culture and Imperialism (Alfred A. Knopf / Vintage, 1994) – Chapter 2, Section V: “The Pleasures of Imperialism,” pp. 132–162."
       },
       {
-       "titolo": "Archive and Empire,",
+       "titolo": "Archive and Empire",
        "autori": null,
        "editore": null,
        "anno": 1993,
@@ -356209,7 +356209,7 @@
        "citazione": "Critical Text: Gayatri Chakravorty Spivak, “Can the Subaltern Speak?” in Marxism and the Interpretation of Culture, ed. Cary Nelson and Lawrence Grossberg (University of Illinois Press, 1988) – Sections III and IV, pp. 291–308."
       },
       {
-       "titolo": "The Nation and Its Outcastes,",
+       "titolo": "The Nation and Its Outcastes",
        "autori": null,
        "editore": null,
        "anno": 1993,
@@ -356233,7 +356233,7 @@
        "citazione": "Primary Texts: Saadat Hasan Manto, “Thanda Gosht” (“Cold Meat”, 1950, English translation from Urdu) and “Toba Tek Singh” (1955, English translations from Urdu)."
       },
       {
-       "titolo": "Beginnings,",
+       "titolo": "Beginnings",
        "autori": null,
        "editore": null,
        "anno": 1998,
@@ -356257,7 +356257,7 @@
        "citazione": "Primary Text: Salman Rushdie, Midnight’s Children (1981) – Book 1, Chapter 1: “The Perforated Sheet” and Book 2, Chapter 14: “Midnight’s Children.”"
       },
       {
-       "titolo": "The Allegory of History,",
+       "titolo": "The Allegory of History",
        "autori": null,
        "editore": null,
        "anno": 2004,
@@ -356269,7 +356269,7 @@
        "citazione": "Critical Text: Neil ten Kortenaar, Self, Nation, Text in Salman Rushdie’s Midnight’s Children (McGill-Queen’s University Press, 2004) – Chapter 2: “The Allegory of History,” pp. 31–47."
       },
       {
-       "titolo": "Introduction,",
+       "titolo": "Introduction",
        "autori": null,
        "editore": null,
        "anno": 2004,
@@ -356281,7 +356281,7 @@
        "citazione": "Option A (Theoretical / Postcolonial Overview): Neil ten Kortenaar, Self, Nation, Text in Salman Rushdie’s Midnight’s Children (McGill-Queen’s University Press, 2004) – “Introduction,” pp. 3–16."
       },
       {
-       "titolo": "Hybridity,",
+       "titolo": "Hybridity",
        "autori": null,
        "editore": null,
        "anno": 2004,
@@ -356293,7 +356293,7 @@
        "citazione": "Option B (Linguistic & Modernist Form Focus): Neil ten Kortenaar, Self, Nation, Text in Salman Rushdie’s Midnight’s Children (McGill-Queen’s University Press, 2004) – Chapter 1: “Hybridity,” pp. 17–30."
       },
       {
-       "titolo": "Magic Realism,",
+       "titolo": "Magic Realism",
        "autori": null,
        "editore": null,
        "anno": 2004,
@@ -356317,7 +356317,7 @@
        "citazione": "Primary Text: Amitav Ghosh, Sea of Poppies (2008) – Part I: Land (Chapter 1 and Chapter 4) and Part III: Sea (Chapter 21)"
       },
       {
-       "titolo": "Introduction: The Idea of Provincializing Europe,",
+       "titolo": "Introduction: The Idea of Provincializing Europe",
        "autori": null,
        "editore": null,
        "anno": 2000,
@@ -356341,7 +356341,7 @@
        "citazione": "Primary Texts: Jhumpa Lahiri, Interpreter of Maladies (1999) – “When Mr. Pirzada Came to Dine” and “The Third and Final Continent.”"
       },
       {
-       "titolo": "Diaspora, border and transnational identities,",
+       "titolo": "Diaspora, border and transnational identities",
        "autori": "Critical Text: Avtar Brah, Cartographies of Diaspora: Contesting Identities (Routledge, 1996) – Chapter 8",
        "editore": "Cartographies of Diaspora: Contesting Identities (Routledge",
        "anno": 1996,
@@ -361008,7 +361008,7 @@
       {
        "titolo": "Quaternionic Analysis",
        "autori": "A. Sudbery",
-       "editore": null,
+       "editore": "Math. Proc. Cambridge Philos. Soc. 85 (1979) 199-225",
        "anno": 1979,
        "edizione": null,
        "isbn": null,
@@ -361020,7 +361020,7 @@
       {
        "titolo": "Regular functions of a quaternionic variable",
        "autori": "G. Gentili, C. Stoppato, D. C. Struppa",
-       "editore": null,
+       "editore": "Springer Monographs in Mathematics",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -363334,7 +363334,7 @@
       {
        "titolo": "Quaternionic Analysis",
        "autori": "A. Sudbery",
-       "editore": null,
+       "editore": "Math. Proc. Cambridge Philos. Soc. 85 (1979) 199-225",
        "anno": 1979,
        "edizione": null,
        "isbn": null,
@@ -363346,7 +363346,7 @@
       {
        "titolo": "Regular functions of a quaternionic variable",
        "autori": "G. Gentili, C. Stoppato, D. C. Struppa",
-       "editore": null,
+       "editore": "Springer Monographs in Mathematics",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -364856,7 +364856,7 @@
       {
        "titolo": "Modern Particle Physics",
        "autori": "M. Thomson",
-       "editore": "\"Modern Particle Physics\". Cambridge University Press",
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -364880,7 +364880,7 @@
       {
        "titolo": "Particles and fundamental interactions",
        "autori": "S. Braibant, G. Giacomelli, M. Spurio",
-       "editore": null,
+       "editore": "Springer. Edizione 2012. ISBN 978-94-007-2463-1",
        "anno": 2012,
        "edizione": null,
        "isbn": "9789400724631",
@@ -364892,7 +364892,7 @@
       {
        "titolo": "Quark & leptons",
        "autori": "F. Halzen, A.D. Martin",
-       "editore": "A.D. Martin. \"Quark & leptons\". Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -366066,7 +366066,7 @@
       {
        "titolo": "Probabilità e statistica per le scienze e per l’ingegneria",
        "autori": "Pasquale Erto",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -369099,7 +369099,7 @@
       {
        "titolo": "Modern Particle Physics",
        "autori": "M. Thomson",
-       "editore": "\"Modern Particle Physics\". Cambridge University Press",
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -369123,7 +369123,7 @@
       {
        "titolo": "Particles and fundamental interactions",
        "autori": "S. Braibant, G. Giacomelli, M. Spurio",
-       "editore": null,
+       "editore": "Springer. Edizione 2012. ISBN 978-94-007-2463-1",
        "anno": 2012,
        "edizione": null,
        "isbn": "9789400724631",
@@ -369135,7 +369135,7 @@
       {
        "titolo": "Quark & leptons",
        "autori": "F. Halzen, A.D. Martin",
-       "editore": "A.D. Martin. \"Quark & leptons\". Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -370309,7 +370309,7 @@
       {
        "titolo": "Probabilità e statistica per le scienze e per l’ingegneria",
        "autori": "Pasquale Erto",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -372908,7 +372908,7 @@
       {
        "titolo": "Archeologia dei resti umani. Dallo scavo al laboratorio",
        "autori": "Canci A. e S.Minozzi",
-       "editore": null,
+       "editore": "Carocci ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -374999,7 +374999,7 @@
       {
        "titolo": "Metodo e strategie dello scavo archeologico",
        "autori": "C. Tronchetti, 2003",
-       "editore": "2003. \"Metodo e strategie dello scavo archeologico\" Carocci",
+       "editore": "Carocci",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -375047,7 +375047,7 @@
       {
        "titolo": "Archeologia dei paesaggi antichi: fonti e diagnostica",
        "autori": "F. Cambi, 2023",
-       "editore": null,
+       "editore": "Carocci editore",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -375059,7 +375059,7 @@
       {
        "titolo": "Archeologia senza scavo. Geofisica e indagini non invasive",
        "autori": "F. Boschi, 2020",
-       "editore": null,
+       "editore": "Bononia University Press",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -390130,7 +390130,7 @@
       {
        "titolo": "Il tendine ed il muscolo",
        "autori": null,
-       "editore": null,
+       "editore": "CIC Edizioni Internazionali S.r.l",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -391524,7 +391524,7 @@
       {
        "titolo": "Application of Infrared Thermography in Sports Science",
        "autori": "J. I. Prigo Quesada",
-       "editore": null,
+       "editore": "Springer Nature",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -391861,7 +391861,7 @@
       {
        "titolo": "Laboratory Handbook of Petrographic Techniques",
        "autori": null,
-       "editore": null,
+       "editore": "Charles S. Hutchison. John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -394360,7 +394360,7 @@
       {
        "titolo": "Laboratory Handbook of Petrographic Techniques",
        "autori": null,
-       "editore": null,
+       "editore": "Charles S. Hutchison. John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -408162,7 +408162,7 @@
       {
        "titolo": "Il Vuoto",
        "autori": "Fernando Espuelas",
-       "editore": null,
+       "editore": "Marinotti Edizioni – Milano - 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -414845,7 +414845,7 @@
       {
        "titolo": "Applied Hydrology",
        "autori": "V.T. Chow et al",
-       "editore": "\"Applied Hydrology\" (McGraw Hill eds",
+       "editore": "McGraw Hill eds",
        "anno": 1987,
        "edizione": null,
        "isbn": null,
@@ -414857,7 +414857,7 @@
       {
        "titolo": "Fondamenti di costruzioni idrauliche",
        "autori": "G. Becciu and A. Paoletti",
-       "editore": "\"Fondamenti di costruzioni idrauliche\" (UTET eds",
+       "editore": "UTET eds",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -420196,7 +420196,7 @@
       {
        "titolo": "Peptidi e Peptidomimetici",
        "autori": "V. Santagada, G. Caliendo",
-       "editore": "G. Caliendo. \"Peptidi e Peptidomimetici\". PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -422836,7 +422836,7 @@
       {
        "titolo": "Peptidi e Peptidomimetici",
        "autori": "V. Santagada, G. Caliendo",
-       "editore": "G. Caliendo. \"Peptidi e Peptidomimetici\". PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -423434,7 +423434,7 @@
       {
        "titolo": "Legislazione Farmaceutica",
        "autori": "P. Minghetti, M. Marchetti",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -423446,7 +423446,7 @@
       {
        "titolo": "Legislazione Farmaceutica nella pratica professionale",
        "autori": "G. Barberini, L. Casettari",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -428862,7 +428862,7 @@
       {
        "titolo": "Peptidi e Peptidomimetici",
        "autori": "V. Santagada, G. Caliendo",
-       "editore": "G. Caliendo. \"Peptidi e Peptidomimetici\". PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -431920,7 +431920,7 @@
       {
        "titolo": "Peptidi e Peptidomimetici",
        "autori": "V. Santagada, G. Caliendo",
-       "editore": "G. Caliendo. \"Peptidi e Peptidomimetici\". PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -435062,7 +435062,7 @@
       {
        "titolo": "Reazioni avverse a farmaci – Sospetto e diagnosi",
        "autori": "Caputi, De Ponti, Pagliaro",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -441389,7 +441389,7 @@
       {
        "titolo": "Il Diritto Aeronautico",
        "autori": "Gli studenti non frequentanti potranno utilizzare il testo di A. Masutti",
-       "editore": null,
+       "editore": "ed. G. Giappichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -449240,7 +449240,7 @@
       {
        "titolo": "Il Diritto Aeronautico",
        "autori": "Gli studenti non frequentanti potranno utilizzare il testo di A. Masutti",
-       "editore": null,
+       "editore": "ed. G. Giappichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -460372,7 +460372,7 @@
       {
        "titolo": "Il Diritto Aeronautico",
        "autori": "Gli studenti non frequentanti potranno utilizzare il testo di A. Masutti",
-       "editore": null,
+       "editore": "ed. G. Giappichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -475164,7 +475164,7 @@
       {
        "titolo": "Il Diritto Aeronautico",
        "autori": "Gli studenti non frequentanti potranno utilizzare il testo di A. Masutti",
-       "editore": null,
+       "editore": "ed. G. Giappichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -483094,7 +483094,7 @@
       {
        "titolo": "Il Diritto Aeronautico",
        "autori": "Gli studenti non frequentanti potranno utilizzare il testo di A. Masutti",
-       "editore": null,
+       "editore": "ed. G. Giappichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -494226,7 +494226,7 @@
       {
        "titolo": "Il Diritto Aeronautico",
        "autori": "Gli studenti non frequentanti potranno utilizzare il testo di A. Masutti",
-       "editore": null,
+       "editore": "ed. G. Giappichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,

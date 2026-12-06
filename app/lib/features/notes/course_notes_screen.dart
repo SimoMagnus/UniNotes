@@ -768,22 +768,33 @@ class _RecordingTile extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        // un tocco sul nome lo rinomina
-                        Tooltip(
-                          message: tr('Rinomina', 'Rename'),
-                          child: InkWell(
-                            borderRadius: BorderRadius.circular(6),
-                            onTap: running == null
-                                ? () => renameNote(context, course, f)
-                                : null,
-                            child: Padding(
-                              padding: const EdgeInsets.symmetric(vertical: 4),
-                              child: Text(
-                                f.title,
-                                style: theme.textTheme.bodyLarge,
-                                semanticsLabel: tr(
-                                  '${f.title}, tocca per rinominare',
-                                  '${f.title}, tap to rename',
+                        // un tocco sul nome lo rinomina. Nodo semantico
+                        // proprio: senza, durante un riassunto (onTap
+                        // nullo) il nome si univa al nodo della riga e con
+                        // il suggerimento aperto Windows riceveva un nodo
+                        // senza genitore e il lettore di schermo si rompeva
+                        // fino alla chiusura (difetto di Flutter,
+                        // test/semantica_overlay_test.dart)
+                        Semantics(
+                          container: true,
+                          child: Tooltip(
+                            message: tr('Rinomina', 'Rename'),
+                            child: InkWell(
+                              borderRadius: BorderRadius.circular(6),
+                              onTap: running == null
+                                  ? () => renameNote(context, course, f)
+                                  : null,
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: 4,
+                                ),
+                                child: Text(
+                                  f.title,
+                                  style: theme.textTheme.bodyLarge,
+                                  semanticsLabel: tr(
+                                    '${f.title}, tocca per rinominare',
+                                    '${f.title}, tap to rename',
+                                  ),
                                 ),
                               ),
                             ),

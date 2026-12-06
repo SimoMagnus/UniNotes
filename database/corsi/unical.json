@@ -38,7 +38,7 @@
       {
        "titolo": "Fisica. Principi e applicazioni",
        "autori": "Douglas C. Giancoli",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -50,7 +50,7 @@
       {
        "titolo": "Fisica per le scienze della vita",
        "autori": "Andrea Alessandrini",
-       "editore": null,
+       "editore": "CEA Zanichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -1707,7 +1707,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "R.M. Berne, M.N. Levy, B.M.Koeppen, B.A. Stanton",
-       "editore": "B.A. Stanton “Fisiologia” - quarta edizione- Ed Ambrosiana",
+       "editore": "quarta edizione- Ed Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2105,7 +2105,7 @@
       {
        "titolo": "Stechiometria e calcoli chimici",
        "autori": "Liberti",
-       "editore": null,
+       "editore": "LIGUORI EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2317,7 +2317,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "Resnick, Halliday, Walker",
-       "editore": "\" Fondamenti di Fisica\" 7/8 ed. Casa Editrice Ambrosiana",
+       "editore": "7/8 ed. Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10862,7 +10862,7 @@
       {
        "titolo": "Principi contabili OIC/IFRS: Differenze e analogie",
        "autori": "Guida Operativa IPSOA",
-       "editore": null,
+       "editore": "Antonella Portalupi. Wolters Kluwer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15768,7 +15768,7 @@
       {
        "titolo": "Biochimica Essenziale",
        "autori": "G. D'Andrea",
-       "editore": "G. D'Andrea \"Biochimica Essenziale\" II Edizione - EdiSES",
+       "editore": "II Edizione - EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -16052,7 +16052,7 @@
       {
        "titolo": "Valutazione Chinesiologica",
        "autori": "H.M.Clarkson",
-       "editore": "H.M.Clarkson \"Valutazione Chinesiologica \"Edizione Piccin",
+       "editore": "Edizione Piccin",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -16076,7 +16076,7 @@
       {
        "titolo": "Chinesiologia del sistema muscoloscheletrico - Fondamenti per la riabilitazione",
        "autori": "Donald A. Neumann",
-       "editore": null,
+       "editore": "Piccin",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -16088,7 +16088,7 @@
       {
        "titolo": "Atlante di Anatomia",
        "autori": "M. Schünke, E. Shulke, U. Schumacher, M. Voll, K. Wesker",
-       "editore": "K. Wesker. “Atlante di Anatomia”. Edises editore",
+       "editore": "Edises editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -16100,7 +16100,7 @@
       {
        "titolo": "Anatomia funzionale - Arto superiore - Arto Inferiore - Testa e rachide",
        "autori": "A.I. Kapandji",
-       "editore": null,
+       "editore": "Monduzzi Editore",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -16934,7 +16934,7 @@
       {
        "titolo": "Elementi di Fisica biomedica",
        "autori": "D. Scannicchio, E. Giroletti",
-       "editore": null,
+       "editore": "Edises Edizioni S.r.l. –Napoli (2023",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -16946,7 +16946,7 @@
       {
        "titolo": "Fisica biomedica",
        "autori": "D. Scannicchio",
-       "editore": "\"Fisica biomedica\". Edises Edizioni S.r.l. –Napoli (2020)",
+       "editore": "Edises Edizioni S.r.l. –Napoli (2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -16970,7 +16970,7 @@
       {
        "titolo": "Biochimica Essenziale",
        "autori": "G. D'Andrea",
-       "editore": "G. D'Andrea \"Biochimica Essenziale\" II Edizione - EdiSES",
+       "editore": "II Edizione - EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -17443,7 +17443,7 @@
       {
        "titolo": "Le basi farmacologiche della terapia",
        "autori": "Goodman & Gilman",
-       "editore": null,
+       "editore": "Il manuale (Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -17646,7 +17646,7 @@
       {
        "titolo": "Manuale ANDID di valutazione dello stato nutrizionale",
        "autori": "G. Bedogni, G. Cecchetto",
-       "editore": null,
+       "editore": "Società Editrice Universo. E.E",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18510,7 +18510,7 @@
       {
        "titolo": "Manuale di Psichiatria e Salute Mentale",
        "autori": "Roberto Tatarelli",
-       "editore": null,
+       "editore": "CE PICCIN",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -18522,7 +18522,7 @@
       {
        "titolo": "Assistenza infermieristica in salute mentale",
        "autori": "Pierluigi Badon Claudia Palumbo Salvatore Saluzzi",
-       "editore": null,
+       "editore": "Case Editrice Ambrosiana 2023",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -19616,7 +19616,7 @@
       {
        "titolo": "C++ Primer (5th Edition)",
        "autori": "Stanley B. Lippman, Josée Lajoie, Barbara E. Moo \"",
-       "editore": "Barbara E. Moo \"\"C++ Primer (5th Edition)\"\" -Addison-Weasley",
+       "editore": "-Addison-Weasley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19640,7 +19640,7 @@
       {
        "titolo": "C++ How to program (10th Edition)",
        "autori": "Paul Deitel, Harvey Deitel, \"",
-       "editore": "\"\"C++ How to program (10th Edition)\"\" - Pearson",
+       "editore": "- Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20161,7 +20161,7 @@
       {
        "titolo": "JAVA 8",
        "autori": "Pellegrino Principe",
-       "editore": "\"JAVA 8\" - Apogeo",
+       "editore": "Apogeo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20173,7 +20173,7 @@
       {
        "titolo": "Manuale di sopravvivenza per UX designer: Guida pratica alla progettazione",
        "autori": "Matteo Di Pascale",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20304,7 +20304,7 @@
       {
        "titolo": "Applying UML and patterns - An Intro to OOA/D and Iterative Development",
        "autori": "C. Larman",
-       "editore": null,
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20316,7 +20316,7 @@
       {
        "titolo": "Software Engineering",
        "autori": "Ian Sommerville",
-       "editore": null,
+       "editore": "10th ed. - Pearson Education",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20328,7 +20328,7 @@
       {
        "titolo": "UML Distilled",
        "autori": "M. Fowler, K. Scott",
-       "editore": "K. Scott - \"UML Distilled\" - Addison-Wesley",
+       "editore": "Addison-Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20340,7 +20340,7 @@
       {
        "titolo": "Design Patterns",
        "autori": "E. Gamma, R. Helm, R. Johnson, J. Vlissides",
-       "editore": "J. Vlissides - \"Design Patterns\" - Addison-Wesley",
+       "editore": "Addison-Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20352,7 +20352,7 @@
       {
        "titolo": "Refactoring: Improving the Design of Existing Code",
        "autori": "M. Fowler, K. Beck, J. Brant, W. Opdyke, D. Roberts",
-       "editore": null,
+       "editore": "Addison-Wesley Professional",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20493,7 +20493,7 @@
       {
        "titolo": "Patterns of Enterprise Application Architecture",
        "autori": "M. Fowler",
-       "editore": null,
+       "editore": "Addison-Wesley Signature Series",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20505,7 +20505,7 @@
       {
        "titolo": "Java Persistence with Hibernate",
        "autori": "C. Bauer, G. King",
-       "editore": null,
+       "editore": "Manning Pubblications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20517,7 +20517,7 @@
       {
        "titolo": "Spring in Action",
        "autori": "C. Walls",
-       "editore": "C. Walls - \"Spring in Action\" - Manning Pubblications",
+       "editore": "Manning Pubblications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20529,7 +20529,7 @@
       {
        "titolo": "Spring Microservices in Action",
        "autori": "J. Carnell",
-       "editore": null,
+       "editore": "Manning Pubblications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20541,7 +20541,7 @@
       {
        "titolo": "Microservices Patterns: With Examples in Java",
        "autori": "C. Richardson",
-       "editore": null,
+       "editore": "Manning Pubblications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -23150,7 +23150,7 @@
       {
        "titolo": "Microelettronica: Elettronica analogica",
        "autori": "a. R.C. Jaeger, T.N. Blalock",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -28695,7 +28695,7 @@
       {
        "titolo": "C: How to program",
        "autori": "Paul Deitel, Harvey Deitel",
-       "editore": "Harvey Deitel: \"C: How to program” Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -29344,7 +29344,7 @@
       {
        "titolo": "Circuiti integrati digitali: L’ottica del progettista",
        "autori": "a. J.M. Rabaey, A. Chandrakasan, B. Nikolic",
-       "editore": null,
+       "editore": "ed. Prentice Hall ISBN 88-7192-231-X",
        "anno": null,
        "edizione": null,
        "isbn": "887192231X",
@@ -29785,7 +29785,7 @@
       {
        "titolo": "Digital Integrated Circuits",
        "autori": "Rabaey, Chandrakasan, Nikolic",
-       "editore": "Nikolic “Digital Integrated Circuits” Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -29873,7 +29873,7 @@
       {
        "titolo": "Microwave Engineering",
        "autori": "Pozar",
-       "editore": "Pozar \"Microwave Engineering\" – Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33194,7 +33194,7 @@
       {
        "titolo": "Algebra Lineare e Geometria",
        "autori": null,
-       "editore": null,
+       "editore": "Enrico Schlesinger - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34377,7 +34377,7 @@
       {
        "titolo": "Principi di elettronica dei sistemi digitali",
        "autori": "A. Geraci",
-       "editore": null,
+       "editore": "McGraw-Hill 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -34389,7 +34389,7 @@
       {
        "titolo": "Microelettronica",
        "autori": "R. Jaeger",
-       "editore": "R. Jaeger “Microelettronica” McGraw-Hill 2004",
+       "editore": "McGraw-Hill 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -39094,7 +39094,7 @@
       {
        "titolo": "Idraulica",
        "autori": "D. Citrini, G. Noseda",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana. ISBN:978-88-08-08104-9",
        "anno": null,
        "edizione": null,
        "isbn": "9788808081049",
@@ -39118,7 +39118,7 @@
       {
        "titolo": "Flood Proofing in urban areas",
        "autori": "D. Bignami, R. Rosso, U. Sanfilippo",
-       "editore": null,
+       "editore": "Springer. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9783030059330",
@@ -39130,7 +39130,7 @@
       {
        "titolo": "Open Channel Hydraulics",
        "autori": "A. Osman Akan",
-       "editore": null,
+       "editore": "Elsevier. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780750668576",
@@ -39142,7 +39142,7 @@
       {
        "titolo": "Open-Channel Flows",
        "autori": "M. Hanif-Chaudhry",
-       "editore": null,
+       "editore": "Springer. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780387301747",
@@ -39154,7 +39154,7 @@
       {
        "titolo": "Shallow Water Hydraulics",
        "autori": "O. Castro-Orgaz & Willi H. Hager",
-       "editore": null,
+       "editore": "Springer. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9783030130725",
@@ -43276,7 +43276,7 @@
       {
        "titolo": "Delitto e castigo",
        "autori": "F. Dostoevskij",
-       "editore": "\"Delitto e castigo\" (si consiglia ed. Garzanti)",
+       "editore": "si consiglia ed. Garzanti",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43288,7 +43288,7 @@
       {
        "titolo": "L'educazione sentimentale",
        "autori": "G. Flaubert",
-       "editore": "\"L'educazione sentimentale\" (si consiglia ed. Mondadori)",
+       "editore": "si consiglia ed. Mondadori",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -54864,7 +54864,7 @@
       {
        "titolo": "Chimica Analitica Una introduzione",
        "autori": "Skoog, West, Holler",
-       "editore": "Holler “Chimica Analitica Una introduzione” Edises • Skoog",
+       "editore": "Edises • Skoog",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55367,7 +55367,7 @@
       {
        "titolo": "La chimica e gli alimenti",
        "autori": "Mannina – Ritieni – Daglia",
-       "editore": null,
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55504,7 +55504,7 @@
       {
        "titolo": "Chimica degli alimenti. Conservazione e trasformazione",
        "autori": "P. Cappelli e V. Vannucchi",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -62555,7 +62555,7 @@
       {
        "titolo": "Fisica. Principi e applicazioni",
        "autori": "Douglas C. Giancoli",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -62567,7 +62567,7 @@
       {
        "titolo": "Fisica per le scienze della vita",
        "autori": "Andrea Alessandrini",
-       "editore": null,
+       "editore": "CEA Zanichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -62921,7 +62921,7 @@
       {
        "titolo": "Python introduzione alla programmazione",
        "autori": "C. Horstmann, R. D. Necaise",
-       "editore": "“Python introduzione alla programmazione\" Apogeo Education",
+       "editore": "Apogeo Education",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63286,7 +63286,7 @@
       {
        "titolo": "Fondamenti di Chimica Organica",
        "autori": null,
-       "editore": "“Fondamenti di Chimica Organica” – D. Klein (Ed. Pearson)",
+       "editore": "D. Klein (Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63298,7 +63298,7 @@
       {
        "titolo": "Introduzione alla Chimica Organica",
        "autori": null,
-       "editore": null,
+       "editore": "W. H Brown & T. Poon (Casa Editrice Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63310,7 +63310,7 @@
       {
        "titolo": "Fondamenti di Chimica Organica",
        "autori": null,
-       "editore": null,
+       "editore": "J.G. Smith (Casa Editrice Mc Graw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64118,7 +64118,7 @@
       {
        "titolo": "Tecniche e metodi per la biologia molecolare",
        "autori": "Francesco Amaldi, Piero Benedetti, Graziano Pesole, Paolo Plevani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana. Distribuzione esclusiva Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66951,7 +66951,7 @@
       {
        "titolo": "Geochimica e Ambiente",
        "autori": "Dongarrà e Varrica",
-       "editore": "Dongarrà e Varrica: \"Geochimica e Ambiente\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67163,7 +67163,7 @@
       {
        "titolo": "Geoingegneria",
        "autori": "Luis I., Gonzalez De Vallejo",
-       "editore": "Gonzalez De Vallejo – “Geoingegneria” - Ed. Pearson",
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67175,7 +67175,7 @@
       {
        "titolo": "Prospezioni Idrogeologiche",
        "autori": "Celico P",
-       "editore": null,
+       "editore": "Vol. I e II – Edit.: Liguori",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67187,7 +67187,7 @@
       {
        "titolo": "Idrogeologia Applicata e Ambientale",
        "autori": "Civita M",
-       "editore": null,
+       "editore": "Edit.: Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67649,7 +67649,7 @@
       {
        "titolo": "Python introduzione alla programmazione",
        "autori": "C. Horstmann, R. D. Necaise",
-       "editore": "“Python introduzione alla programmazione\" Apogeo Education",
+       "editore": "Apogeo Education",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68157,7 +68157,7 @@
       {
        "titolo": "Anatomia Comparata dei Vertebrati una visione funzionale ed evolutiva",
        "autori": "Liem KF, Bemis WE, Walzer WF, Grande L",
-       "editore": null,
+       "editore": "EdiSES s.r.l. Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68970,7 +68970,7 @@
       {
        "titolo": "Introduzione alla Paleontologia",
        "autori": "□ Raffi Sergio e Serpagli Enrico",
-       "editore": null,
+       "editore": "UTET 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -68982,7 +68982,7 @@
       {
        "titolo": "Invertebrati fossili",
        "autori": "□ Allasinaz Andrea",
-       "editore": "□ Allasinaz Andrea “Invertebrati fossili” UTET 1999",
+       "editore": "UTET 1999",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -68994,7 +68994,7 @@
       {
        "titolo": "Manuale di Paleontologia: Fondamenti – Applicazioni",
        "autori": "□ Società Paleontologica Italiana (Ed.)",
-       "editore": null,
+       "editore": "Ed. Idelson-Gnocchi 1908",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -76684,7 +76684,7 @@
       {
        "titolo": "Introduction to Data Mining",
        "autori": "Pang-Ning Tan, Michael Steinbach, Anuj Karpatne, Vipin Kumar",
-       "editore": null,
+       "editore": "Pearson ed. (Second Edition",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78950,7 +78950,7 @@
       {
        "titolo": "Deep Learning",
        "autori": "Ian Goodfellow, Yoshua Bengio and Aaron Courville, \"",
-       "editore": "\"\"Deep Learning\"\" - MIT Press",
+       "editore": "- MIT Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78962,7 +78962,7 @@
       {
        "titolo": "Deep Learning with Python",
        "autori": "F. Chollet, \"",
-       "editore": "\"\"Deep Learning with Python\"\" - Manning",
+       "editore": "- Manning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78974,7 +78974,7 @@
       {
        "titolo": "Python Machine Learning",
        "autori": "S. Raschka, \"",
-       "editore": "\"\"Python Machine Learning\"\" - PACKT Publishing",
+       "editore": "- PACKT Publishing",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79042,7 +79042,7 @@
       {
        "titolo": "The Craft of Research",
        "autori": "Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams",
-       "editore": null,
+       "editore": "University of Chicago Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -80800,7 +80800,7 @@
       {
        "titolo": "Introduzione alla Paleontologia",
        "autori": "□ Raffi Sergio e Serpagli Enrico",
-       "editore": null,
+       "editore": "UTET 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -80812,7 +80812,7 @@
       {
        "titolo": "Invertebrati fossili",
        "autori": "□ Allasinaz Andrea",
-       "editore": "□ Allasinaz Andrea “Invertebrati fossili” UTET 1999",
+       "editore": "UTET 1999",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -80824,7 +80824,7 @@
       {
        "titolo": "Manuale di Paleontologia: Fondamenti – Applicazioni",
        "autori": "□ Società Paleontologica Italiana (Ed.)",
-       "editore": null,
+       "editore": "Ed. Idelson-Gnocchi 1908",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -81114,7 +81114,7 @@
       {
        "titolo": "Multivariate statistics for wildlife and ecology research",
        "autori": "Chapters 1 and 3 in: McGarigal K., Cushman S., Stafford S",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82294,7 +82294,7 @@
       {
        "titolo": "Genomi 4",
        "autori": "Brown TA",
-       "editore": "“Genomi 4” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82768,7 +82768,7 @@
       {
        "titolo": "Bioanalytical Chemistry",
        "autori": "Susan R. Mikkelsen, Eduardo Cortòn",
-       "editore": "Eduardo Cortòn “Bioanalytical Chemistry” Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82780,7 +82780,7 @@
       {
        "titolo": "Bioanalytical Chemistry",
        "autori": "Andreas Manz",
-       "editore": null,
+       "editore": "IMPERIAL COLLEGE PRESS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -86848,7 +86848,7 @@
       {
        "titolo": "Elementi di campionamento e stima da popolazioni finite",
        "autori": "Tillè, Y., Dickson, M.M., Espa, G. (2020)",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -95894,7 +95894,7 @@
       {
        "titolo": "Scienza e Tecnologia dei Materiali Polimerici",
        "autori": "Bruckner, Allegra Pegoraro, La Mantia, Di Landro, Malinconico, Scaffaro, Paoletti, Donati",
-       "editore": null,
+       "editore": "Ed. EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97320,7 +97320,7 @@
       {
        "titolo": "Geotechnical earthquake engineering",
        "autori": "Kramer, S. L., and Stewart, J. P. (2024)",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -97332,7 +97332,7 @@
       {
        "titolo": "Risposta sismica locale",
        "autori": "Lanzo, G., Silvestri F",
-       "editore": "Silvestri F. “Risposta sismica locale” Hevelius Edizioni",
+       "editore": "Hevelius Edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97344,7 +97344,7 @@
       {
        "titolo": "Progettazione geotecnica - secondo L’Eurocodice 7 e le NTC 2008",
        "autori": "Lancellotta R., Costanzo D. & Foti S",
-       "editore": null,
+       "editore": "Hoepli Ed",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -98540,7 +98540,7 @@
       {
        "titolo": "Drenaggi a gravità per la stabilizzazione dei pendii",
        "autori": "A. Desideri, S. Miliziano, S. Rampello (1997)",
-       "editore": null,
+       "editore": "Hevelius Editore",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -98552,7 +98552,7 @@
       {
        "titolo": "PROGETTAZIONE GEOTECNICA Secondo l’Eurocodice 7 e le Norme Tecniche per le Costruzioni 2018",
        "autori": "Lancellotta R., Ciancimino A., Costanzo D., Foti S., (2020)",
-       "editore": null,
+       "editore": "Hoepli 2a Ed",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -99319,7 +99319,7 @@
       {
        "titolo": "Low Power Design Essentials",
        "autori": "J. Rabaey",
-       "editore": "J. Rabaey “Low Power Design Essentials” Springer 2009",
+       "editore": "Springer 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -99343,7 +99343,7 @@
       {
        "titolo": "Low-Power CMOS VLSI Circuit Design",
        "autori": "K. Roy, S. C. Prasad",
-       "editore": null,
+       "editore": "John Wiley and Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -100869,7 +100869,7 @@
       {
        "titolo": "Elementi di Impianti Industriali",
        "autori": "Monte",
-       "editore": null,
+       "editore": "Libreria Cortina Torino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -100881,7 +100881,7 @@
       {
        "titolo": "Generatori di Vapore di Media e Piccola potenza",
        "autori": "Andreini, Pierini",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -100893,7 +100893,7 @@
       {
        "titolo": "Impianti Industriali Meccanici",
        "autori": "R. Cigolini, F. Turco",
-       "editore": null,
+       "editore": "Edizioni Città Studi - Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -100905,7 +100905,7 @@
       {
        "titolo": "Impianti Meccanici per l’Industria",
        "autori": "Arrigo Pareschi",
-       "editore": null,
+       "editore": "Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -100917,7 +100917,7 @@
       {
        "titolo": "Tecnica del Freddo",
        "autori": "Bonaguri, Miari",
-       "editore": "Miari - “Tecnica del Freddo” – Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -102074,7 +102074,7 @@
       {
        "titolo": "Energy Economics: Energy Market Structure and Competitive Politics",
        "autori": null,
-       "editore": null,
+       "editore": "Subhes C. Bhattacharyya (Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -102725,7 +102725,7 @@
       {
        "titolo": "Introduction to Modern Cryptography",
        "autori": null,
-       "editore": "“Introduction to Modern Cryptography”. CRC Press",
+       "editore": "CRC Press",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -102749,7 +102749,7 @@
       {
        "titolo": "Information Security: Principles and Practice",
        "autori": null,
-       "editore": "“Information Security: Principles and Practice”. Wiley",
+       "editore": "Wiley",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -104736,7 +104736,7 @@
       {
        "titolo": "Theory of Plates and Shells",
        "autori": "S. P. Timoshenko, S. Woinowsky-Krieger",
-       "editore": "“Theory of Plates and Shells” McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 1959,
        "edizione": null,
        "isbn": null,
@@ -107634,7 +107634,7 @@
       {
        "titolo": "Flood Proofing in Urban Areas",
        "autori": "D.F. Bignami, R. Rosso, U. Sanfilippo (2019)",
-       "editore": null,
+       "editore": "Springer. ISBN",
        "anno": 2019,
        "edizione": null,
        "isbn": "9783030059330",
@@ -107646,7 +107646,7 @@
       {
        "titolo": "Shallow Water Hydraulics",
        "autori": "O. Castro-Orgaz, W.H. Hager (2019)",
-       "editore": null,
+       "editore": "Springer. ISBN",
        "anno": 2019,
        "edizione": null,
        "isbn": "9783030130725",
@@ -107670,7 +107670,7 @@
       {
        "titolo": "Urban Flood Management",
        "autori": "C. Zevenbergen, A. Cashman , N. Evelpidou, E. Pasche, S. Garvin, R, Ashley (2010)",
-       "editore": null,
+       "editore": "CRC Press - Taylor & Francis Group",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -108039,7 +108039,7 @@
       {
        "titolo": "Separation Process Principles",
        "autori": "E.J Henley, J.D. Seader, D.K. Roper",
-       "editore": "D.K. Roper “Separation Process Principles” Wiley",
+       "editore": "Wiley",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -109735,7 +109735,7 @@
       {
        "titolo": "The Oxford Guide to the Romance Languages",
        "autori": "A. Ledgeway and M. Maiden",
-       "editore": "“The Oxford Guide to the Romance Languages”",
+       "editore": null,
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -114430,7 +114430,7 @@
       {
        "titolo": "¡Trato hecho! El español en el mundo de los negocios",
        "autori": "PIEROZZOL., CAMPOS CABRERO S., SALVAGGIO M.(2025)",
-       "editore": null,
+       "editore": "Bologna.Zanichelli",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -117193,7 +117193,7 @@
       {
        "titolo": "Deep Learning with Python",
        "autori": "F. Chollet",
-       "editore": "\"Deep Learning with Python\" - Manning",
+       "editore": "Manning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117205,7 +117205,7 @@
       {
        "titolo": "Deep Learning",
        "autori": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
-       "editore": "\"Deep Learning\" - MIT Press",
+       "editore": "MIT Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122263,7 +122263,7 @@
       {
        "titolo": "Metodi fisici in chimica organica. Principi e applicazioni di tecniche spettroscopiche",
        "autori": null,
-       "editore": null,
+       "editore": "Piccin",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -122513,7 +122513,7 @@
       {
        "titolo": "Nutrition Guide for Physicians and Related Healthcare Professions",
        "autori": "Ted Wilson, Norman J. Temple, George A. Bray",
-       "editore": null,
+       "editore": "Humana Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -130859,7 +130859,7 @@
       {
        "titolo": "Geoingegneria",
        "autori": "Gonzales de Vallejo L.I",
-       "editore": "“Geoingegneria” (Pearson - Prantice Hall Ed",
+       "editore": "Pearson - Prantice Hall Ed",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -138543,7 +138543,7 @@
       {
        "titolo": "Metodi fisici in chimica organica. Principi e applicazioni di tecniche spettroscopiche",
        "autori": null,
-       "editore": null,
+       "editore": "Piccin",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -139984,7 +139984,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "Bruice",
-       "editore": "Bruice \"Chimica Organica\" Casa Editrice Edises) 2) Clayden",
+       "editore": "Casa Editrice Edises) 2) Clayden",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -140675,7 +140675,7 @@
       {
        "titolo": "The Encyclopedia of Archaeological Sciences",
        "autori": "Domenico Miriello. Ancient Mortars and Plasters. In",
-       "editore": null,
+       "editore": "a cura di Sandra L. López Varela). Wiley",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -150641,7 +150641,7 @@
       {
        "titolo": "Ingegneria solare – Principi ed applicazioni",
        "autori": "M. Cucumo, V. Marinelli, G. Oliveti",
-       "editore": null,
+       "editore": "Pitagora Editrice Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -150760,7 +150760,7 @@
       {
        "titolo": "Tecnologie solari negli edifici esistenti",
        "autori": "Oliveti, Arcuri, Marletta, Evola, Bruno, De Simone",
-       "editore": null,
+       "editore": "De Simone",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151182,7 +151182,7 @@
       {
        "titolo": "Genetica umana e medica",
        "autori": "Neri G, Genuardi M",
-       "editore": null,
+       "editore": "Elsevier Masson (terza edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151194,7 +151194,7 @@
       {
        "titolo": "Genetica Umana Molecolare",
        "autori": "Strachan T, Read AP",
-       "editore": "Read AP “Genetica Umana Molecolare” II edizione UTET",
+       "editore": "II edizione UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151306,7 +151306,7 @@
       {
        "titolo": "Fisiologia Medica",
        "autori": "Guyton, Hall",
-       "editore": "Hall “Fisiologia Medica” ed. Edra",
+       "editore": "ed. Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151330,7 +151330,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "Pape, Kurtz, Silbernagl",
-       "editore": "Silbernagl “Fisiologia” ed. EdiSES",
+       "editore": "ed. EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151342,7 +151342,7 @@
       {
        "titolo": "Berne & Levy Fisiologia",
        "autori": "Koeppen, Stanton",
-       "editore": "Stanton “Berne & Levy Fisiologia” Casa Ed. Ambrosiana",
+       "editore": "Casa Ed. Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151354,7 +151354,7 @@
       {
        "titolo": "Fisiologia Medica",
        "autori": "Boron, Boulpaep",
-       "editore": "Boulpaep “Fisiologia Medica” ed. Edra",
+       "editore": "ed. Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151541,7 +151541,7 @@
       {
        "titolo": "Manuale ANDID di valutazione dello stato nutrizionale",
        "autori": "G. Bedogni, G. Cecchetto",
-       "editore": null,
+       "editore": "Società Editrice Universo. E.E",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -151684,7 +151684,7 @@
       {
        "titolo": "Organizzazione Aziendale",
        "autori": "Daft, R",
-       "editore": "R. \"Organizzazione Aziendale\". Maggioli Editore",
+       "editore": "Maggioli Editore",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -154290,7 +154290,7 @@
       {
        "titolo": "Insegnare e apprendere fisica. Nella scuola dell’infanzia e primaria",
        "autori": "Matteo Leone (2020)",
-       "editore": null,
+       "editore": "Mondadori Università",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -154302,7 +154302,7 @@
       {
        "titolo": "Astronomia. Per gli studenti di scienze della formazione primaria",
        "autori": "Samuele Straulino, Barbara Olmi (2020)",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,

@@ -996,3 +996,87 @@ acceso, senza errori e senza overflow:
 In tutto 280.000 azioni; nei giri di ricerca prima delle correzioni ne sono state
 fatte circa altrettante. Le asserzioni di Flutter elencate sopra sono contate a
 parte e non fermano la prova. Suite completa: 1634 superati, 4 saltati, 0 falliti.
+
+## Albero di accessibilità di Windows rotto fino alla chiusura (06/12/2026)
+
+**Sintomo.** Nella misura delle animazioni (`test/bench/animazioni_bench.dart`,
+build profile per Windows) il motore scriveva su stderr circa 3.400 righe
+`[ERROR:flutter/shell/platform/common/accessibility_bridge.cc(114)] Failed to
+update ui::AXTree, error: 367 will not be in the tree and is not the new root`
+e poi `Nodes left pending by the update: 367`, circa 200 per scena, sempre
+sullo stesso nodo. Uguale con `app/lib` di 121b071d3. La semantica era accesa
+dal sistema (un programma che legge l'interfaccia di Windows: lettore di
+schermo, strumenti di accessibilità): chi usa l'Assistente vocale o NVDA
+aveva un albero rotto dalla prima uscita da Impostazioni fino alla chiusura.
+
+**Come funziona il ponte.** Il ponte di accessibilità dei PC
+(`accessibility_bridge.cc`, Windows, macOS e Linux) tiene un `ui::AXTree` di
+Chromium costruito solo da `childrenInTraversalOrder` e lo aggiorna con i soli
+nodi cambiati. Se un nodo nuovo arriva senza che nessun genitore lo elenchi,
+rifiuta **tutto** l'aggiornamento. Flutter però considera il nodo mandato: da
+lì gli aggiornamenti successivi citano un nodo che il ponte non ha mai creato
+e falliscono a catena. Solo il primo errore conta, il resto è conseguenza
+(anche gli errori in «schede_studio» e «finestra» dei vecchi giri).
+
+**Come si è trovato.** `test/support/controllo_semantica.dart` sta fra Flutter
+e il motore (binding con `createSemanticsUpdateBuilder`), registra ogni
+aggiornamento, lo inoltra senza cambiarlo e rifà i passaggi del ponte su una
+copia dell'albero; al primo errore scrive il nodo, chi lo elenca, la catena
+dei genitori in Dart e il widget che l'ha creato. Nella misura si accende con
+`--dart-define=UNINOTES_BENCH_SEMANTICA=true` (accende anche la semantica): ha
+segnalato lo stesso nodo e lo stesso aggiornamento del motore. In debug dice
+anche il widget proprietario (`debugCreator`).
+
+**Causa: tre difetti di Flutter 3.47.5** nell'«innesto» dei figli degli
+`OverlayPortal` (dalla PR flutter/flutter#173005, rimessa con #178095: il figlio sta nell'Overlay e
+nell'ordine di lettura si sposta sotto il nodo dell'OverlayPortal; fuori dal
+web soltanto). Tutti riprodotti senza codice dell'app in
+`test/semantica_overlay_test.dart`:
+
+1. il nodo dell'OverlayPortal non c'è (`ExcludeSemantics`, `Offstage`): il
+   figlio nell'Overlay si manda lo stesso, senza genitore. Lo `Slider` di
+   Material tiene l'OverlayPortal **sempre** aperto (indicatore del valore):
+   quello di Impostazioni › Aspetto, con la sezione nascosta da `SectionStack`,
+   era il nodo 367. Lo stesso a ogni pagina aperta con uno Slider: il
+   Navigator costruisce la pagina nuova «offstage» per un fotogramma (Hero);
+2. più Tooltip senza un nodo loro dentro lo stesso nodo: il nodo tiene un solo
+   identificatore di «genitore di lettura», i figli degli altri restano senza
+   genitore (barre della settimana nella scheda della Home, al passaggio del
+   mouse);
+3. il nodo che contiene un Tooltip aperto cambia (un `InkWell` che perde
+   `onTap` e si unisce al nodo della riga): il ponte cancella il figlio con il
+   nodo vecchio e Flutter non lo rimanda («Nodes left pending»; nome di una
+   registrazione durante un riassunto).
+
+**Correzioni nell'app.**
+
+- `SectionStack`: un'`Overlay` per sezione (`Overlay.wrap`, senza ritaglio,
+  dentro il `RepaintBoundary`). I figli degli OverlayPortal della sezione
+  (Slider, suggerimenti, menu) si nascondono con lei, anche alla semantica.
+- `IosPageTransitionsBuilder` (tutte le pagine): un'`Overlay` per pagina, in
+  cima, con la stessa forma in ogni fotogramma.
+- `weekly_study_card.dart` e `_RecordingTile`: il Tooltip ha un suo nodo
+  (`Semantics(container: true)`).
+
+Giro completo della misura (debug, controllo acceso, semantica chiesta dal
+sistema) dopo le correzioni: 0 righe del ponte, 0 errori del controllo (prima,
+stessa build e stesse condizioni: 3.216 righe). Questa è la prova. Build
+profile con la ricetta della misura, due giri: 0 righe del ponte (prima circa
+3.400); coerente, ma quei giri non scrivono se il sistema aveva acceso la
+semantica (senza, il ponte non scrive comunque nulla).
+Fotogrammi come prima (giri delle 04:08 e 04:16): oltre 50 ms solo in
+`sezioni_prima_apertura` (5 e 6, come prima) e qualcuno sparso che cambia da
+un giro all'altro anche nelle scene di controllo senza l'app; p99 delle
+sezioni 7,6 ms, delle schede di Esami 15,0 e 10,9 ms.
+
+**Cosa resta.** Il difetto è di Flutter: un Tooltip nuovo con la struttura del
+caso 2 o 3, o uno Slider in un dialogo o in un foglio coperto, può rifarlo.
+Le prove con il nome «Flutter:» falliscono quando Flutter lo corregge: allora
+i ripieghi si possono togliere. Un ripiego generale (correggere ogni
+aggiornamento nel binding dell'app prima del motore) è possibile ma mette una
+copia dell'albero del motore nel percorso del lettore di schermo: non fatto.
+Segnalazione per Flutter (bozza in inglese, con l'app minima che riproduce i
+quattro casi sul motore di Windows): docs/segnalazione_flutter_overlayportal.md.
+L'asserzione di debug `identical(childRenderObject, parentRenderObject)` al
+cambio di finestra (elenco della «scimmia», `monkey_harness.dart`) non è
+dimostrata legata a questo: resta nell'elenco.

@@ -14,6 +14,7 @@ import 'package:university_notes/features/exams/exam_detail.dart';
 import 'package:university_notes/features/exams/exam_form.dart';
 import 'package:university_notes/features/exams/exam_ui.dart';
 import 'package:university_notes/features/exams/exams_screen.dart';
+import 'package:university_notes/features/exams/pending_exams_tab.dart';
 import 'package:university_notes/features/exams/taken_exams_tab.dart';
 import 'package:university_notes/models/book.dart';
 import 'package:university_notes/models/course.dart';
@@ -565,6 +566,27 @@ void main() {
     expect(identical(tester.state(find.byType(PageView)), pending), isTrue);
     // pannello nascosto (fuori scena) e quindi non toccabile
     expect(find.textContaining('Seleziona un esame'), findsNothing);
+    // salto all'indietro «Medie» → «Da sostenere»: il TabBarView mette
+    // «Medie» al secondo posto; il pannello resta attaccato alla pagina di
+    // «Da sostenere» che entra (06/12/2026: restava fermo, striscia vuota)
+    await tester.tap(find.widgetWithText(Tab, 'Da sostenere'));
+    await tester.pump();
+    var checked = 0;
+    for (var i = 0; i < 8; i++) {
+      await tester.pump(const Duration(milliseconds: 30));
+      final page = find.byType(PendingExamsTab);
+      if (page.evaluate().isEmpty || hint.evaluate().isEmpty) continue;
+      expect(
+        tester.getTopLeft(hint).dx - start,
+        moreOrLessEquals(tester.getTopLeft(page).dx, epsilon: 2),
+        reason: 'all\'indietro, fotogramma $i',
+      );
+      checked++;
+    }
+    expect(checked, greaterThan(3));
+    await tester.pumpAndSettle();
+    expect(tester.getTopLeft(hint).dx, start);
+    await goTo('Medie');
     await goTo('Sostenuti');
     expect(find.textContaining('Seleziona un esame'), findsOneWidget);
     await goTo('Da sostenere');

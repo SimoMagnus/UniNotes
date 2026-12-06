@@ -687,7 +687,7 @@
       {
        "titolo": "Deep Learning for Historical Document Analysis and Recognition—A Survey.",
        "autori": "Lombardi, Francesco, and Simone Marinai",
-       "editore": null,
+       "editore": "and Simone Marinai",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -7463,7 +7463,7 @@
       {
        "titolo": "Farmacologia Generale e Molecolare",
        "autori": "Clementi-Fumagalli",
-       "editore": "“Farmacologia Generale e Molecolare”. Ed. UTET Rang-Dale",
+       "editore": "Ed. UTET Rang-Dale",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8494,7 +8494,7 @@
       {
        "titolo": "Principi di Chimica",
        "autori": "Atkins, Jones",
-       "editore": "Jones “Principi di Chimica” Zanichelli III° edizione",
+       "editore": "Zanichelli III° edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8506,7 +8506,7 @@
       {
        "titolo": "Chimica",
        "autori": "Whitten, Davies, Peck e Stanley",
-       "editore": "Peck e Stanley “Chimica” Piccin IX° edizione",
+       "editore": "Piccin IX° edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8518,7 +8518,7 @@
       {
        "titolo": "Fondamenti di Chimica",
        "autori": "Schiavello, Palmisano",
-       "editore": "Palmisano “Fondamenti di Chimica” EdiSES III° edizione",
+       "editore": "EdiSES III° edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8530,7 +8530,7 @@
       {
        "titolo": "Chimica Generale",
        "autori": "Petrucci, Harwood e Herring",
-       "editore": "Harwood e Herring “Chimica Generale” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9015,7 +9015,7 @@
       {
        "titolo": "Fondamenti di Stechiometria",
        "autori": "M. Giomini",
-       "editore": "M. Giomini \"Fondamenti di Stechiometria\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9027,7 +9027,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "Caselli-Rizzato-Tessore",
-       "editore": "Caselli-Rizzato-Tessore “Stechiometria” - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9540,7 +9540,7 @@
       {
        "titolo": "Chimica Fisica",
        "autori": "P. W. Atkins, J. De Paula",
-       "editore": "J. De Paula \"Chimica Fisica\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9687,7 +9687,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "W. H. Brown, C. S. Foote, B. L. Iverson, E. V. Anslyn",
-       "editore": "E. V. Anslyn: “Chimica Organica” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9699,7 +9699,7 @@
       {
        "titolo": "Chimica Organica Sperimentale",
        "autori": "R. M. Roberts, J. C. Gilbert, S. F. Martin",
-       "editore": "S. F. Martin: “Chimica Organica Sperimentale” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9711,7 +9711,7 @@
       {
        "titolo": "Identificazione Spettrometrica di Composti Organici",
        "autori": "R. M. Silverstein, F. X. Webster, D. J. Kiemle",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10080,7 +10080,7 @@
       {
        "titolo": "Chimica Fisica",
        "autori": "P. W. Atkins, J. De Paula",
-       "editore": "J. De Paula \"Chimica Fisica\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10385,7 +10385,7 @@
       {
        "titolo": "Chimica Inorganica",
        "autori": "J. D. Lee",
-       "editore": "J. D. Lee \" Chimica Inorganica\" Piccin 1996",
+       "editore": "Piccin 1996",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -11326,7 +11326,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "T. W. G. Solomons, C. B. Fryhle",
-       "editore": "C. B. Fryhle: “Chimica Organica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -11338,7 +11338,7 @@
       {
        "titolo": "Chimica organica 800 esercizi con soluzione",
        "autori": "G. Broggini, C. Loro, G. Palmisano",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -35872,7 +35872,7 @@
       {
        "titolo": "Principles of Physical Optics",
        "autori": null,
-       "editore": null,
+       "editore": "2nd ed. Wiley (2022) - Dapor",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -35908,7 +35908,7 @@
       {
        "titolo": "Principles of Physical Optics",
        "autori": "C. A. Bennett",
-       "editore": null,
+       "editore": "2nd ed. Wiley (2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -37226,7 +37226,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "Dale Purves",
-       "editore": "“Neuroscienze” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -39826,7 +39826,7 @@
       {
        "titolo": "Geotecnica",
        "autori": null,
-       "editore": "“Geotecnica” – R. Lancellotta– Zanichelli",
+       "editore": "R. Lancellotta– Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -39838,7 +39838,7 @@
       {
        "titolo": "Principles of Geotechnical Engineering",
        "autori": null,
-       "editore": null,
+       "editore": "B. Das – Cengage learning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -42293,7 +42293,7 @@
       {
        "titolo": "Igiene",
        "autori": "C. Meloni, G. Pelissero",
-       "editore": "G. Pelissero – “Igiene” – Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44445,7 +44445,7 @@
       {
        "titolo": "Igiene",
        "autori": "C. Meloni, G. Pelissero",
-       "editore": "G. Pelissero – “Igiene” – Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44970,7 +44970,7 @@
       {
        "titolo": "C didattica e programmazione",
        "autori": "A. Kelley, I. Pohl",
-       "editore": "“C didattica e programmazione” Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -47901,7 +47901,7 @@
       {
        "titolo": "Artificial intelligence. A modern approach",
        "autori": "Russel, Norvig",
-       "editore": null,
+       "editore": "Pearson. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780136042594",
@@ -52976,7 +52976,7 @@
       {
        "titolo": "Geotecnica",
        "autori": null,
-       "editore": "“Geotecnica” – R. Lancellotta– Zanichelli",
+       "editore": "R. Lancellotta– Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -52988,7 +52988,7 @@
       {
        "titolo": "Principles of Geotechnical Engineering",
        "autori": null,
-       "editore": null,
+       "editore": "B. Das – Cengage learning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53088,7 +53088,7 @@
       {
        "titolo": "Geotecnica",
        "autori": null,
-       "editore": "“Geotecnica” – R. Lancellotta– Zanichelli",
+       "editore": "R. Lancellotta– Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53100,7 +53100,7 @@
       {
        "titolo": "Principles of Geotechnical Engineering",
        "autori": null,
-       "editore": null,
+       "editore": "B. Das – Cengage learning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53437,7 +53437,7 @@
       {
        "titolo": "Geotecnica",
        "autori": null,
-       "editore": "“Geotecnica” – R. Lancellotta –Zanichelli",
+       "editore": "R. Lancellotta –Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53461,7 +53461,7 @@
       {
        "titolo": "Principles of Geotechnical Engineering",
        "autori": null,
-       "editore": null,
+       "editore": "B.M. Das – CENGAGE Learning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53523,7 +53523,7 @@
       {
        "titolo": "Geotecnica",
        "autori": null,
-       "editore": "“Geotecnica” – R. Lancellotta –Zanichelli",
+       "editore": "R. Lancellotta –Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53547,7 +53547,7 @@
       {
        "titolo": "Principles of Geotechnical Engineering",
        "autori": null,
-       "editore": null,
+       "editore": "B.M. Das – CENGAGE Learning",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55527,7 +55527,7 @@
       {
        "titolo": "Metodi Matematici per lingegneria",
        "autori": "G. Di Fazio, M.Frasca",
-       "editore": null,
+       "editore": "Monduzzi Editore M. Codegone",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -56522,7 +56522,7 @@
       {
        "titolo": "Elettronica di potenza. Convertitori e applicazioni",
        "autori": "Ned Mohan, Tore M. Undeland, William P. Robbins",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59713,7 +59713,7 @@
       {
        "titolo": "Le Turbomacchine",
        "autori": "C.CAPUTO",
-       "editore": null,
+       "editore": "Vol. II – CASA EDITRICE AMBROSIANA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59725,7 +59725,7 @@
       {
        "titolo": "Macchine",
        "autori": "R. DELLA VOLPE",
-       "editore": "R. DELLA VOLPE: “Macchine” – LIGUORI EDITORE",
+       "editore": "LIGUORI EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60068,7 +60068,7 @@
       {
        "titolo": "Elettronica di potenza. Convertitori e applicazioni",
        "autori": "Ned Mohan, Tore M. Undeland, William P. Robbins",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60353,7 +60353,7 @@
       {
        "titolo": "ELECTRIC DRIVES AND THEIR CONTROLS",
        "autori": "R. M. Crowder",
-       "editore": null,
+       "editore": "Ed. Oxford Science Publications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60365,7 +60365,7 @@
       {
        "titolo": "CONTROL OF ELECTRICAL DRIVES",
        "autori": "W. Leonhard",
-       "editore": null,
+       "editore": "Ed. Springer-Verlag",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60815,7 +60815,7 @@
       {
        "titolo": "Grid Converters for Photovoltaic and wind power systems",
        "autori": "Teodorescu R., Liserre M., Rodriguez P",
-       "editore": null,
+       "editore": "Editor: Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69343,7 +69343,7 @@
       {
        "titolo": "Folio plus. Classiques",
        "autori": "A. CAMUS, L’étranger, (1942), Gallimard",
-       "editore": "« Folio plus. Classiques »",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70717,7 +70717,7 @@
       {
        "titolo": "Folio plus. Classiques",
        "autori": "A. CAMUS, L’étranger, (1942), Gallimard",
-       "editore": "« Folio plus. Classiques »",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83293,7 +83293,7 @@
       {
        "titolo": "Chimica Ambientale",
        "autori": "Baird, Cann",
-       "editore": "Cann “Chimica Ambientale” Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -83305,7 +83305,7 @@
       {
        "titolo": "The essential guide to Environmental Chemistry",
        "autori": "G. Schwedt",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -90390,7 +90390,7 @@
       {
        "titolo": "Fondamenti di chimi-ca generale",
        "autori": "Atkins, Jones, Laverman, Patterson, Young",
-       "editore": null,
+       "editore": "III edizione. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -90402,7 +90402,7 @@
       {
        "titolo": "Chimica",
        "autori": "Whitten, Davies, Peck e Stanley",
-       "editore": "Peck e Stanley “Chimica” IX edizione. Piccin",
+       "editore": "IX edizione. Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91358,7 +91358,7 @@
       {
        "titolo": "Manuale di Anatomia Comparata",
        "autori": "AA. VV",
-       "editore": null,
+       "editore": "II Edizione - EdiSES 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -92104,7 +92104,7 @@
       {
        "titolo": "Tossicologia",
        "autori": "C.L. Galli, E. Corsini, M. Marinovich",
-       "editore": "M. Marinovich \"Tossicologia\" Ed. Piccin",
+       "editore": "Ed. Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -93226,7 +93226,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "G. Marcì, L. Palmisano, F. Ruffo",
-       "editore": "F. Ruffo \"Stechiometria\" Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -94556,7 +94556,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "T. W. G. Solomons, C. B. Fryhle",
-       "editore": "C. B. Fryhle: “Chimica Organica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95335,7 +95335,7 @@
       {
        "titolo": "Manuale di Anatomia Comparata",
        "autori": "AA. VV",
-       "editore": null,
+       "editore": "II Edizione - EdiSES 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -95447,7 +95447,7 @@
       {
        "titolo": "Manuale di Anatomia Comparata",
        "autori": null,
-       "editore": null,
+       "editore": "II Edizione - EdiSES 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -122923,7 +122923,7 @@
       {
        "titolo": "Folio plus. Classiques",
        "autori": "A. CAMUS, L’étranger, (1942), Gallimard",
-       "editore": "« Folio plus. Classiques »",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -125760,7 +125760,7 @@
       {
        "titolo": "Il cervello fonologico",
        "autori": "M. Grimaldi",
-       "editore": "M. Grimaldi “Il cervello fonologico” Carocci",
+       "editore": "Carocci",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -137083,7 +137083,7 @@
       {
        "titolo": "Geotecnica",
        "autori": "Lancellotta",
-       "editore": "Lancellotta - “Geotecnica” - Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137095,7 +137095,7 @@
       {
        "titolo": "Interventi di stabilizzazione dei pendii",
        "autori": "AA.VV",
-       "editore": null,
+       "editore": "Edizioni CISM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137915,7 +137915,7 @@
       {
        "titolo": "Geotecnica",
        "autori": "Lancellotta",
-       "editore": "Lancellotta - “Geotecnica” - Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137927,7 +137927,7 @@
       {
        "titolo": "Interventi di stabilizzazione dei pendii",
        "autori": "AA.VV",
-       "editore": null,
+       "editore": "Edizioni CISM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -139792,7 +139792,7 @@
       {
        "titolo": "Ecologia e protezione dell'ambiente marino costiero",
        "autori": "DANOVARO, DELLA CROCE, CATTANEO VIETTI",
-       "editore": null,
+       "editore": "UTET Università",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -139943,7 +139943,7 @@
       {
        "titolo": "Sistemi di trasporto: Tecnica ed Economia",
        "autori": "Cantarella G. E. (a cura di)",
-       "editore": null,
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -141627,7 +141627,7 @@
       {
        "titolo": "Anatomia degli animali domestici",
        "autori": "Horst Erich König, Hans-Georg Liebich",
-       "editore": "Hans-Georg Liebich “Anatomia degli animali domestici” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -144262,7 +144262,7 @@
       {
        "titolo": "Anatomia degli animali domestici",
        "autori": "Horst Erich König, Hans-Georg Liebich",
-       "editore": "Hans-Georg Liebich “Anatomia degli animali domestici” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -146037,7 +146037,7 @@
       {
        "titolo": "Elementi di Ginnastica Artistica",
        "autori": null,
-       "editore": null,
+       "editore": "di Antonella Picciotti. Calzetti Mariucci Editore. 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -146150,7 +146150,7 @@
       {
        "titolo": "Biologia e Genetica per le Scienze Motorie",
        "autori": "CANAIDER",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148326,7 +148326,7 @@
       {
        "titolo": "Fondamenti di chimi-ca generale",
        "autori": "Atkins, Jones, Laverman, Patterson, Young",
-       "editore": null,
+       "editore": "III edizione. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148338,7 +148338,7 @@
       {
        "titolo": "Chimica",
        "autori": "Whitten, Davies, Peck e Stanley",
-       "editore": "Peck e Stanley “Chimica” IX edizione. Piccin",
+       "editore": "IX edizione. Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148822,7 +148822,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "T. W. G. Solomons, C. B. Fryhle",
-       "editore": "C. B. Fryhle: “Chimica Organica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -149397,7 +149397,7 @@
       {
        "titolo": "Biotecnologie Alimentari",
        "autori": "Gigliotti Carmen, Verga Roberto",
-       "editore": "Verga Roberto. “Biotecnologie Alimentari”. PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -149797,7 +149797,7 @@
       {
        "titolo": "Chimica Fisica",
        "autori": "Peter W. Atkins, Julio De Paula",
-       "editore": "Julio De Paula \"Chimica Fisica\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160965,7 +160965,7 @@
       {
        "titolo": "Elementi di Fisica con applicazione alle Scienze Biomediche",
        "autori": "Erriu – Nitti – Vermiglio",
-       "editore": null,
+       "editore": "Monduzzi Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -161126,7 +161126,7 @@
       {
        "titolo": "Fondamenti di Chimica",
        "autori": "Atkins, Jones",
-       "editore": "Jones “Fondamenti di Chimica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -161138,7 +161138,7 @@
       {
        "titolo": "Stechiometria per la Chimica Generale",
        "autori": "Michelin Lausarot, Vaglio",
-       "editore": "Vaglio “Stechiometria per la Chimica Generale” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -161200,7 +161200,7 @@
       {
        "titolo": "Genetica e genomica- VOL III",
        "autori": "Limitatamente agli argomenti trattati nel programma si consigliano i seguenti testi: • Barcaccia, Falcinelli",
-       "editore": "Falcinelli “Genetica e genomica- VOL III” Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163005,7 +163005,7 @@
       {
        "titolo": "Manuale di Psichiatria",
        "autori": "M. Balestrieri, C. Bellantuono, D. Berardi, M. Di Giannantonio, M. Rigatelli, A. Siracusano, R.A. Zoccali",
-       "editore": null,
+       "editore": "Ed. Alberto Siracusano). Il Pensiero Scientifico Editore",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -163495,7 +163495,7 @@
       {
        "titolo": "Manuale di Psichiatria",
        "autori": "M. Balestrieri, C. Bellantuono, D. Berardi, M. Di Giannantonio, M. Rigatelli, A. Siracusano, R.A. Zoccali",
-       "editore": null,
+       "editore": "Ed. Alberto Siracusano). Il Pensiero Scientifico Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163507,7 +163507,7 @@
       {
        "titolo": "Manuale di clinica e riabilitazione psichiatrica – Dalle conoscenze teoriche alla pratica dei servizi di salute mentale",
        "autori": "A. Vita, L. Dell’Osso, A. Mucci",
-       "editore": null,
+       "editore": "Vol. 2. Giovanni Fioriti Editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -163519,7 +163519,7 @@
       {
        "titolo": "Manuale clinico di psichiatria geriatrica",
        "autori": "M. E. Thakur, D. G. Blazer, D. C. Steffens",
-       "editore": null,
+       "editore": "Giovanni Fioriti Editore",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -163636,7 +163636,7 @@
       {
        "titolo": "Manuale di Psichiatria",
        "autori": "M. Balestrieri, C. Bellantuono, D. Berardi, M. Di Giannantonio, M. Rigatelli, A. Siracusano, R.A. Zoccali",
-       "editore": null,
+       "editore": "Ed. Alberto Siracusano). Il Pensiero Scientifico Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163686,7 +163686,7 @@
       {
        "titolo": "Manuale di clinica e riabilitazione psichiatrica – Dalle conoscenze teoriche alla pratica dei servizi di salute mentale",
        "autori": "A. Vita, L. Dell’Osso, A. Mucci",
-       "editore": null,
+       "editore": "Vol. 2. Giovanni Fioriti Editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -163698,7 +163698,7 @@
       {
        "titolo": "Manuale clinico di psichiatria geriatrica",
        "autori": "M. E. Thakur, D. G. Blazer, D. C. Steffens",
-       "editore": null,
+       "editore": "Giovanni Fioriti Editore",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -163937,7 +163937,7 @@
       {
        "titolo": "Il training riabilitativo nel disagio psichico",
        "autori": "De Pasquale, Conti",
-       "editore": null,
+       "editore": "Euno edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -164420,7 +164420,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "Approfondimenti: 2) Dale Purves",
-       "editore": "“Neuroscienze” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167814,7 +167814,7 @@
       {
        "titolo": "Informatica in Agenda",
        "autori": "Tibone",
-       "editore": "\"Informatica in Agenda\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -167989,7 +167989,7 @@
       {
        "titolo": "Vander FISIOLOGIA",
        "autori": "Widmaier-Raff",
-       "editore": "Widmaier-Raff \"Vander FISIOLOGIA\" Casa Editrice",
+       "editore": "Casa Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -168001,7 +168001,7 @@
       {
        "titolo": "Fisiologia Un approccio integrato",
        "autori": "D.U. Silverthorn",
-       "editore": null,
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -170202,7 +170202,7 @@
       {
        "titolo": "FISIOLOGIA",
        "autori": "Cindy L. Stanfield",
-       "editore": "Cindy L. Stanfield: \"FISIOLOGIA\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -170214,7 +170214,7 @@
       {
        "titolo": "FONDAMENTI DI FISIOLOGIA GENERALE ED INTEGRATA",
        "autori": "V. Taglietti",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -175189,7 +175189,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "AAVV-Fisiologia umana – Elementi, EDIERMES Approfondimenti: Dale Purves",
-       "editore": "“Neuroscienze” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -175229,7 +175229,7 @@
       {
        "titolo": "Informatica in Agenda",
        "autori": "Tibone",
-       "editore": "\"Informatica in Agenda\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -181860,7 +181860,7 @@
       {
        "titolo": "Mondo della cellula",
        "autori": "Becker M, Kleinsmith Lewis J., Hardin Jeff",
-       "editore": "Hardin Jeff “Mondo della cellula”- Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -185947,7 +185947,7 @@
       {
        "titolo": "Genetica e genomica- VOL III",
        "autori": "Barcaccia, Falcinelli",
-       "editore": "Falcinelli “Genetica e genomica- VOL III” Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -187108,7 +187108,7 @@
       {
        "titolo": "Istologia e anatomia microscopica dei mammiferi domestici e degli uccelli",
        "autori": "William K. Ovalle, Patrick C. Nahirney. PICCIN Hans-Georg Liebich",
-       "editore": null,
+       "editore": "Patrick C. Nahirney. PICCIN Hans-Georg Liebich",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -187260,7 +187260,7 @@
       {
        "titolo": "Biologia dello sviluppo",
        "autori": null,
-       "editore": null,
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -189117,7 +189117,7 @@
       {
        "titolo": "Energia per l'astronave Terra",
        "autori": null,
-       "editore": null,
+       "editore": "di Nicola Armaroli e Vincenzo Balzani - Editore Zanichelli",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -190740,7 +190740,7 @@
       {
        "titolo": "I Meridiani",
        "autori": null,
-       "editore": "Milano: Mondadori (“I Meridiani”)",
+       "editore": "Milano: Mondadori",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -194941,7 +194941,7 @@
       {
        "titolo": "Artificial intelligence. A modern approach",
        "autori": "Russel, Norvig",
-       "editore": null,
+       "editore": "Pearson. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780136042594",
@@ -197514,7 +197514,7 @@
       {
        "titolo": "Statistica per le Scienze Sociali",
        "autori": "Domenica Fioredistella Iezzi",
-       "editore": null,
+       "editore": "Carocci Editore (capitoli da 1 a 9",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -198613,7 +198613,7 @@
       {
        "titolo": "Towards Life Cycle Sustainability Management",
        "autori": "Finkbeiner Matthias",
-       "editore": null,
+       "editore": "Springer 2011 ISBN 978-94-007-1898-2",
        "anno": 2011,
        "edizione": null,
        "isbn": "9789400718982",
@@ -198637,7 +198637,7 @@
       {
        "titolo": "Eco-innovation and Sustainability Management",
        "autori": "Bossink Bart",
-       "editore": null,
+       "editore": "Routledge 2012 ISBN 978-0-415-81872-8",
        "anno": 2012,
        "edizione": null,
        "isbn": "9780415818728",
@@ -198723,7 +198723,7 @@
       {
        "titolo": "Towards Life Cycle Sustainability Management",
        "autori": "Finkbeiner Matthias",
-       "editore": null,
+       "editore": "Springer 2011 ISBN 978-94-007-1898-2",
        "anno": 2011,
        "edizione": null,
        "isbn": "9789400718982",
@@ -198747,7 +198747,7 @@
       {
        "titolo": "Eco-innovation and Sustainability Management",
        "autori": "Bossink Bart",
-       "editore": null,
+       "editore": "Routledge 2012 ISBN 978-0-415-81872-8",
        "anno": 2012,
        "edizione": null,
        "isbn": "9780415818728",
@@ -200510,7 +200510,7 @@
       {
        "titolo": "Artificial intelligence. A modern approach",
        "autori": "Russel, Norvig",
-       "editore": null,
+       "editore": "Pearson. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780136042594",
@@ -200608,7 +200608,7 @@
       {
        "titolo": "AI at the Edge",
        "autori": "Daniel Situnayake, Jenny Plunkett",
-       "editore": "Jenny Plunkett. \"AI at the Edge\". O'Reilly Media",
+       "editore": "O'Reilly Media",
        "anno": 2023,
        "edizione": null,
        "isbn": "9781098120207",
@@ -201352,7 +201352,7 @@
       {
        "titolo": "Data Rules: Reinventing the Market Economy",
        "autori": "Cristina Alaimo and Jannis Kallinikos",
-       "editore": null,
+       "editore": "MIT Press",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -201426,7 +201426,7 @@
       {
        "titolo": "Parallel Programming. Techniques and applications using networked workstations and parallel computers",
        "autori": "Wilkinson Allen",
-       "editore": null,
+       "editore": "Second edition - Pearson ISBN:0-131-40563-2",
        "anno": null,
        "edizione": null,
        "isbn": "0131405632",
@@ -201438,7 +201438,7 @@
       {
        "titolo": "Principles of Parallel Programming",
        "autori": "Lin- Snyder",
-       "editore": null,
+       "editore": "Pearson ISBN:0-321- 48790-7",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -201574,7 +201574,7 @@
       {
        "titolo": "AI at the Edge",
        "autori": "Daniel Situnayake, Jenny Plunkett",
-       "editore": "Jenny Plunkett. \"AI at the Edge\". O'Reilly Media",
+       "editore": "O'Reilly Media",
        "anno": 2023,
        "edizione": null,
        "isbn": "9781098120207",
@@ -202050,7 +202050,7 @@
       {
        "titolo": "AI at the Edge",
        "autori": "Daniel Situnayake, Jenny Plunkett",
-       "editore": "Jenny Plunkett. \"AI at the Edge\". O'Reilly Media",
+       "editore": "O'Reilly Media",
        "anno": 2023,
        "edizione": null,
        "isbn": "9781098120207",
@@ -202437,7 +202437,7 @@
       {
        "titolo": "Che cos’è l’economia Circolare",
        "autori": "Emanuele Bompan, Nicoletta Brambrilla",
-       "editore": null,
+       "editore": "Edizioni ambiente 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -204506,7 +204506,7 @@
       {
        "titolo": "Artificial intelligence. A modern approach",
        "autori": "Russel, Norvig",
-       "editore": null,
+       "editore": "Pearson. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780136042594",
@@ -208920,7 +208920,7 @@
       {
        "titolo": "Dinamica dei terreni per le applicazioni sismiche",
        "autori": "Crespellani, Facciorusso",
-       "editore": null,
+       "editore": "Dario Flaccovio editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208932,7 +208932,7 @@
       {
        "titolo": "Geotechnical earthquake engineering",
        "autori": "Kramer",
-       "editore": null,
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208944,7 +208944,7 @@
       {
        "titolo": "Soil behaviour in earthquake geotechnics",
        "autori": "Ishihara",
-       "editore": null,
+       "editore": "Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -210537,7 +210537,7 @@
       {
        "titolo": "Dinamica dei terreni per le applicazioni sismiche",
        "autori": "Crespellani, Facciorusso",
-       "editore": null,
+       "editore": "Dario Flaccovio editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -210549,7 +210549,7 @@
       {
        "titolo": "Geotechnical earthquake engineering",
        "autori": "Kramer",
-       "editore": null,
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -210561,7 +210561,7 @@
       {
        "titolo": "Soil behaviour in earthquake geotechnics",
        "autori": "Ishihara",
-       "editore": null,
+       "editore": "Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -211760,7 +211760,7 @@
       {
        "titolo": "Foundation Design – Principles and Practices",
        "autori": null,
-       "editore": null,
+       "editore": "D.P. Coduto – Prentice Hall",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -212244,7 +212244,7 @@
       {
        "titolo": "Soil strength and slope stability",
        "autori": "Duncan, Wright",
-       "editore": "Wright - “Soil strength and slope stability” – Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -212256,7 +212256,7 @@
       {
        "titolo": "Slope stability and stabilization",
        "autori": "Abramsom, Lee, Sharma, Boyce",
-       "editore": "Boyce - “Slope stability and stabilization” – Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -212293,7 +212293,7 @@
       {
        "titolo": "Pavement Analysis and Design",
        "autori": "Dispense prodotte dal docente. Yang H. Huang",
-       "editore": null,
+       "editore": "Prentice Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -213886,7 +213886,7 @@
        "citazione": "W. L. Melvin, J. Scheer, \"Principles of Modern Radar: Vol. III - Radar Applications\", SciTech Pub, 2014."
       },
       {
-       "titolo": "Portable Microwave and mmWave Radars for Contactless Healthcare,",
+       "titolo": "Portable Microwave and mmWave Radars for Contactless Healthcare",
        "autori": "E. Cardillo, C. Li",
        "editore": null,
        "anno": 2025,
@@ -217099,7 +217099,7 @@
       {
        "titolo": "Vehicles Propulsion Systems - Introduction to Modeling and Optimization",
        "autori": "L. Guzzella, A. Sciarretta",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -217111,7 +217111,7 @@
       {
        "titolo": "Hybrid Electric Vehicles: Energy Management Strategies",
        "autori": "S. Onori, L. Serrao, G. Rizzoni",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -217147,7 +217147,7 @@
       {
        "titolo": "Impianti di cogenerazione. Manuale per la valutazione economica ed energetica",
        "autori": "M. Vio",
-       "editore": null,
+       "editore": "Editore il Delfino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -217159,7 +217159,7 @@
       {
        "titolo": "Biomass as a sustainable energy source for the future - Fundamentals of Conversion Processes",
        "autori": "W. De Jong J. RUUD VAN OMMEN",
-       "editore": null,
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -223269,7 +223269,7 @@
       {
        "titolo": "Theory of Simple Liquids - With Applications to Soft Matter",
        "autori": "[1, acronimo TSL] J.-P. Hansen & I. R. McDonald",
-       "editore": null,
+       "editore": "IV Edition (Elsevier",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -224216,7 +224216,7 @@
       {
        "titolo": "Methods in Molecular Biophysics",
        "autori": "N. R. Zaccai, I. N. Serdyuk & J. Zaccai",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -224277,7 +224277,7 @@
       {
        "titolo": "The Physics of Semiconductors",
        "autori": "M. Grundmann",
-       "editore": "“The Physics of Semiconductors” 3rd ed. (Springer 2016)",
+       "editore": "3rd ed. (Springer 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -238814,7 +238814,7 @@
       {
        "titolo": "Dispense di Astronomia",
        "autori": "A. Rifatto",
-       "editore": "“Dispense di Astronomia”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -239494,7 +239494,7 @@
       {
        "titolo": "Navi militari e sommergibili",
        "autori": "Dispense del Corso di",
-       "editore": null,
+       "editore": "Dispense del Corso di",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -252181,7 +252181,7 @@
       {
        "titolo": "Lezioni di Economia Aziendale",
        "autori": "Manca Francesco",
-       "editore": null,
+       "editore": "eBook) - Cedam (Wolters Kluwer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -255344,7 +255344,7 @@
       {
        "titolo": "Einaudi storia",
        "autori": "M. Al Kalak, Mangiare Dio. Una storia dell'eucarestia, Torino, Einaudi (",
-       "editore": "Einaudi (« Einaudi storia »)",
+       "editore": "Einaudi",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -265813,7 +265813,7 @@
       {
        "titolo": "I Meridiani",
        "autori": null,
-       "editore": "Milano: Mondadori (“I Meridiani”)",
+       "editore": "Milano: Mondadori",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -275776,7 +275776,7 @@
       {
        "titolo": "Microbiologia Farmaceutica",
        "autori": "Carlone N., Pompei R. Tullio V",
-       "editore": "Pompei R. Tullio V. “Microbiologia Farmaceutica”. Ed. Edises",
+       "editore": "Ed. Edises",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -275800,7 +275800,7 @@
       {
        "titolo": "Principi di Microbiologia Medica",
        "autori": "La Placa M",
-       "editore": "La Placa M. “Principi di Microbiologia Medica” Ed. Edises",
+       "editore": "Ed. Edises",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -277069,7 +277069,7 @@
       {
        "titolo": "FISIOLOGIA",
        "autori": "Cindy L. Stanfield",
-       "editore": "Cindy L. Stanfield: \"FISIOLOGIA\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -277081,7 +277081,7 @@
       {
        "titolo": "FONDAMENTI DI FISIOLOGIA GENERALE ED INTEGRATA",
        "autori": "V. Taglietti",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -280061,7 +280061,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "T. W. G. Solomons, C. B. Fryhle",
-       "editore": "C. B. Fryhle: “Chimica Organica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -316630,7 +316630,7 @@
       {
        "titolo": "Pharmacology",
        "autori": "Rang, Dale, Ritter, Flower",
-       "editore": "Flower “Pharmacology” Elsevier Masson Editors",
+       "editore": "Elsevier Masson Editors",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318415,7 +318415,7 @@
       {
        "titolo": "Genetica",
        "autori": "G. Binelli, D. Ghisotti",
-       "editore": "D. Ghisotti: “Genetica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318643,7 +318643,7 @@
       {
        "titolo": "Fisiologia Umana",
        "autori": "L.Sherwood",
-       "editore": "“Fisiologia Umana” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,

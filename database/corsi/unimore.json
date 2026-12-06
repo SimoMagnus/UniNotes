@@ -1879,7 +1879,7 @@
       {
        "titolo": "introduzione alla Biochimica di Lehninger",
        "autori": "D.L. Nelson e M. M. Cox",
-       "editore": null,
+       "editore": "ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1891,7 +1891,7 @@
       {
        "titolo": "Le basi della Biochimica",
        "autori": "P.C. Champe, R.A. Harvey e D.R. Ferrier",
-       "editore": null,
+       "editore": "Ed. Zanichelli BIOLOGIA D. Sadava",
        "anno": 2026,
        "edizione": null,
        "isbn": null,
@@ -9375,7 +9375,7 @@
       {
        "titolo": "Chimica dell'ambiente",
        "autori": "Stanley E. Manahan",
-       "editore": "\"Chimica dell'ambiente\" Piccin Nuova Libreria",
+       "editore": "Piccin Nuova Libreria",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -27464,7 +27464,7 @@
       {
        "titolo": "Concepts in Thermal Physics",
        "autori": "Stephen J. Blundell and Katherine M. Blundell",
-       "editore": null,
+       "editore": "second edition) Oxford University Press (2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -28794,7 +28794,7 @@
       {
        "titolo": "L'esercizio Terapeutico",
        "autori": "Kisner &Colby,2002",
-       "editore": "\"L'esercizio Terapeutico\" ed PICCIN A.Ferrari",
+       "editore": "ed PICCIN A.Ferrari",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -30584,7 +30584,7 @@
       {
        "titolo": "Principi di microbiologia medica",
        "autori": "G. Antonelli, G. Pozzi, M. Clementi, G.M. Rossolini",
-       "editore": null,
+       "editore": "Ed. CEA (Casa Editrice Ambrosiana) M.P. Conte",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32158,7 +32158,7 @@
       {
        "titolo": "L'essenziale patologia generale",
        "autori": "Rubin, Reisner",
-       "editore": "Reisner “L'essenziale patologia generale” Ed. Piccin",
+       "editore": "Ed. Piccin",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -32627,7 +32627,7 @@
       {
        "titolo": "Assistenza infermieristica: filosofia e scienza del Caring",
        "autori": "J. Watson",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -33039,7 +33039,7 @@
       {
        "titolo": "Le basi della farmacologia",
        "autori": "Whalen K",
-       "editore": null,
+       "editore": "2024 Edizioni Zanichelli - Hitner H. e Nagle B",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -33780,7 +33780,7 @@
       {
        "titolo": "Manuale di Nursing Chirurgico",
        "autori": "Marco di Muzio",
-       "editore": null,
+       "editore": "Edises edizioni 2025 - A. Brugnolli",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -40454,7 +40454,7 @@
       {
        "titolo": "Schemi delle lezioni di Comunicazioni Elettriche",
        "autori": "L.Calandrino, G.Immovilli",
-       "editore": null,
+       "editore": "Pitagora Editrice. Dispense fornite dal docente",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -50818,7 +50818,7 @@
       {
        "titolo": "Chimica",
        "autori": "TEORIA Martin S. Silberberg",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill STECHIOMETRIA I. Alessandri",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -52552,7 +52552,7 @@
       {
        "titolo": "Tecnologia Meccanica e Studi di Fabbricazione",
        "autori": "M. Santochi, F. Giusti",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -52564,7 +52564,7 @@
       {
        "titolo": "Tecnologia Meccanica",
        "autori": "S. Kalpakjian, S. R. Schmidt",
-       "editore": "S. R. Schmidt: “Tecnologia Meccanica”. Pearson Italia",
+       "editore": "Pearson Italia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -52576,7 +52576,7 @@
       {
        "titolo": "Manufacturing Engineering & Technology",
        "autori": "S. Kalpakjian, S.R. Schmid",
-       "editore": null,
+       "editore": "Ed. Pearson (English version",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -54568,7 +54568,7 @@
       {
        "titolo": "Impatto ambientale dei sistemi energetici",
        "autori": "Michele Bianchi, Agostino Gambarotta, Antonio Peretto",
-       "editore": null,
+       "editore": "Casa Editrice Pitagora (Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55064,7 +55064,7 @@
      "url": "https://unimore.coursecatalogue.cineca.it/insegnamenti/2026/25013/2018/9999?coorte=2024",
      "libri": [
       {
-       "titolo": "Interconnecting Smart Objects with IP,",
+       "titolo": "Interconnecting Smart Objects with IP",
        "autori": "J. P. Vasseur and A. Dunkels",
        "editore": null,
        "anno": 2018,
@@ -56062,7 +56062,7 @@
       {
        "titolo": "Probabilita' e statistica per l'ingegneria e le scienze",
        "autori": "Dispense (cdm.unimo.it/home/matematica/maioli.marco) S. ROSS",
-       "editore": null,
+       "editore": "Dispense (cdm.unimo.it/home/matematica/maioli.marco) S. ROSS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -56358,7 +56358,7 @@
        "citazione": "Ottica\", Casa Editrice Ambrosiana Il corso utilizzerà anche i seguenti libri di testo: P. Mazzoldi, M. Nigro, C. Voci \"Elementi di Fisica"
       },
       {
-       "titolo": ", Edizioni EdiSES Università P. Mazzoldi, M. Nigro, C. Voci,",
+       "titolo": ", Edizioni EdiSES Università P. Mazzoldi, M. Nigro, C. Voci",
        "autori": "Meccanica e Termodinamica",
        "editore": "Edizioni EdiSES Università P. Mazzoldi",
        "anno": null,
@@ -57559,7 +57559,7 @@
       {
        "titolo": "Schemi delle lezioni di Comunicazioni Elettriche",
        "autori": "L.Calandrino, G.Immovilli",
-       "editore": null,
+       "editore": "Pitagora Editrice. Dispense fornite dal docente",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63503,7 +63503,7 @@
       {
        "titolo": "Chimica",
        "autori": "TEORIA Martin S. Silberberg",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill STECHIOMETRIA I. Alessandri",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64922,7 +64922,7 @@
       {
        "titolo": "Tecnologia Meccanica e Studi di Fabbricazione",
        "autori": "Santochi, Giusti",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70727,7 +70727,7 @@
       {
        "titolo": "DEGLUTOLOGIA",
        "autori": "O. Schindler, G Ruoppolo, A. Schindler",
-       "editore": null,
+       "editore": "omega ed. 2001 • Oskar Schindler “ LA VOCE” ed. piccin 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -70827,7 +70827,7 @@
       {
        "titolo": "L'intervento precoce nel ritardo di linguaggio: il modello INTERACT per il bambino parlatore tardivo.",
        "autori": "Bonifacio Serena, and Loredana Hvastja Stefani",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -71379,7 +71379,7 @@
       {
        "titolo": "Speech sound disorders: evidenze scientifiche e buone prassi riabilitative.",
        "autori": "Salvadorini, Pizzorni, Todaro, & Schindler",
-       "editore": null,
+       "editore": "Erickson. University & Research. (2025",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -76975,7 +76975,7 @@
       {
        "titolo": "Sociologia della salute",
        "autori": "F. Neresini",
-       "editore": "F. Neresini “Sociologia della salute” Ed. Carocci C. Baraldi",
+       "editore": "Ed. Carocci C. Baraldi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79650,7 +79650,7 @@
       {
        "titolo": "Farmacologia generale e molecolare",
        "autori": "Clementi e Fumagalli",
-       "editore": null,
+       "editore": "ed. UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79662,7 +79662,7 @@
       {
        "titolo": "Le basi della farmacologia.",
        "autori": "Clark A., M., Finkel R., Rey A., M., Whalen K",
-       "editore": "Whalen K. \"Le basi della farmacologia.\" ed Zanichelli",
+       "editore": "ed Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -108580,7 +108580,7 @@
       {
        "titolo": "Principi di Microbiologia Medica",
        "autori": "La Placa",
-       "editore": null,
+       "editore": "Società editrice Esculapio Antonelli et a",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -112509,7 +112509,7 @@
       {
        "titolo": "Occupational Therapy for Children and Adolescents. Seventh Edition.",
        "autori": "Case-Smith, J. & Clifford O’Brien, J. (2015)",
-       "editore": null,
+       "editore": "Missouri: Elsevier Mosby",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -112521,7 +112521,7 @@
       {
        "titolo": "I Disordini dello sviluppo motorio. Fisiopatologia-valutazione diagnostica-quadri clinici- riabilitazione",
        "autori": "Ermellina Fedrizzi II Edizione. (2010)",
-       "editore": null,
+       "editore": "Piccin",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -112545,7 +112545,7 @@
       {
        "titolo": "Le Forme Spastiche Della Paralisi Cerebrale Infantile: Guida All'esplorazione Delle Funzioni Adattive",
        "autori": "Adriano Ferrari (Autore), Giovanni Cioni",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -113284,7 +113284,7 @@
      "url": "https://unimore.coursecatalogue.cineca.it/insegnamenti/2026/29234/2026/5?coorte=2026",
      "libri": [
       {
-       "titolo": "Applied Mechatronics,",
+       "titolo": "Applied Mechatronics",
        "autori": "A. Smaili and F. Mrad",
        "editore": "Oxford University Press",
        "anno": 2008,
@@ -113296,7 +113296,7 @@
        "citazione": "A. Smaili and F. Mrad, “Applied Mechatronics,” Oxford University Press, 2008"
       },
       {
-       "titolo": "Introductory Circuits,",
+       "titolo": "Introductory Circuits",
        "autori": "R. Spence",
        "editore": "Wiley",
        "anno": 2008,
@@ -113308,7 +113308,7 @@
        "citazione": "R. Spence, “Introductory Circuits,” Wiley, 2008"
       },
       {
-       "titolo": "Electronics: A Systems Approach,",
+       "titolo": "Electronics: A Systems Approach",
        "autori": "N. Storey",
        "editore": "Pearson",
        "anno": 2017,
@@ -113320,7 +113320,7 @@
        "citazione": "N. Storey, “Electronics: A Systems Approach,” Pearson, 6th ed., 2017"
       },
       {
-       "titolo": "Understanding Automotive Electronics: An Engineering Perspective,",
+       "titolo": "Understanding Automotive Electronics: An Engineering Perspective",
        "autori": "W. Ribbens",
        "editore": "Elsevier",
        "anno": 2017,
@@ -113332,7 +113332,7 @@
        "citazione": "W. Ribbens, “Understanding Automotive Electronics: An Engineering Perspective,” Elsevier, 8th ed., 2017"
       },
       {
-       "titolo": "Automotive Control Systems: For Engine, Driveline, and Vehicle,",
+       "titolo": "Automotive Control Systems: For Engine, Driveline, and Vehicle",
        "autori": "U. Kiencke and L. Nielsen",
        "editore": "Springer",
        "anno": 2010,
@@ -114104,7 +114104,7 @@
       {
        "titolo": "Automotive control systems",
        "autori": "Ulsoy, A. Galip, Huei Peng, and Melih Çakmakci",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -123421,7 +123421,7 @@
       {
        "titolo": "Hard Real-Time Computing Systems - Predictable Scheduling Algorithms and Applications",
        "autori": "Giorgio C. Buttazzo",
-       "editore": null,
+       "editore": "Third Edition. 2011. Springer",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -126496,7 +126496,7 @@
       {
        "titolo": "Epigenetica",
        "autori": null,
-       "editore": "\"Epigenetica\" di M. Romani (Zanichelli editore)",
+       "editore": "di M. Romani (Zanichelli editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -130424,7 +130424,7 @@
       {
        "titolo": "Elementi di Tossicologia",
        "autori": null,
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana C.L. Galli E. Corsini",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -133050,7 +133050,7 @@
       {
        "titolo": "Biochimica degli alimenti e della nutrizione",
        "autori": "Un testo a scelta tra: 1. COZZANI I. & DAINESE E",
-       "editore": null,
+       "editore": "Piccin-Nuova Libraria",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -133419,7 +133419,7 @@
       {
        "titolo": "Patologia postraccolta dei prodotti vegetali",
        "autori": "De Cicco V., Bertolini P., Salerno MG",
-       "editore": null,
+       "editore": "PICCIN Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -134160,7 +134160,7 @@
       {
        "titolo": "Statistics and Chemometrics for Analytical Chemistry",
        "autori": "J.C.Miller and J.N. Miller",
-       "editore": null,
+       "editore": "Ellis Horwood PTR Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -134591,7 +134591,7 @@
       {
        "titolo": "Patologia postraccolta dei prodotti vegetali",
        "autori": "De Cicco V., Bertolini P., Salerno MG",
-       "editore": null,
+       "editore": "PICCIN Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137461,7 +137461,7 @@
      "url": "https://unimore.coursecatalogue.cineca.it/insegnamenti/2026/27115/2025/10000?coorte=2025",
      "libri": [
       {
-       "titolo": "Interconnecting Smart Objects with IP,",
+       "titolo": "Interconnecting Smart Objects with IP",
        "autori": "J. P. Vasseur and A. Dunkels",
        "editore": null,
        "anno": 2010,
@@ -143201,7 +143201,7 @@
       {
        "titolo": "Sensor and Signal Conditioning",
        "autori": "R. Pallas-Areny and J. G. Webster",
-       "editore": null,
+       "editore": "J. Wiley&Sons",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -151333,7 +151333,7 @@
       {
        "titolo": "Elementi di Geotecnica",
        "autori": "Colombo-Colleselli",
-       "editore": "\"Elementi di Geotecnica\" - Zanichelli 2004",
+       "editore": "Zanichelli 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -151345,7 +151345,7 @@
       {
        "titolo": "Geotecnica",
        "autori": "Lancellotta",
-       "editore": "\"Geotecnica\" - Zanichelli 2012",
+       "editore": "Zanichelli 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -151357,7 +151357,7 @@
       {
        "titolo": "Fondamenti di geotecnica",
        "autori": "Berardi",
-       "editore": "\"Fondamenti di geotecnica\" - Città Studi Edizioni",
+       "editore": "Città Studi Edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -152725,7 +152725,7 @@
      "url": "https://unimore.coursecatalogue.cineca.it/insegnamenti/2026/29143/2026/1?coorte=2026",
      "libri": [
       {
-       "titolo": "Metal Forming: Mechanics and Metallurgy, Third Edition,",
+       "titolo": "Metal Forming: Mechanics and Metallurgy, Third Edition",
        "autori": "R.M. Caddell",
        "editore": "Prentice-Hall",
        "anno": 2007,
@@ -161594,7 +161594,7 @@
       {
        "titolo": "Hard Real-Time Computing Systems - Predictable Scheduling Algorithms and Applications",
        "autori": "Giorgio C. Buttazzo",
-       "editore": null,
+       "editore": "Third Edition. 2011. Springer. - Slide del docente",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -161631,7 +161631,7 @@
       {
        "titolo": "Hard Real-Time Computing Systems - Predictable Scheduling Algorithms and Applications",
        "autori": "Giorgio C. Buttazzo",
-       "editore": null,
+       "editore": "Third Edition. 2011. Springer. - Slide del docente",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -164615,7 +164615,7 @@
       {
        "titolo": "Feedback Systems: An Introduction for Scientists and Engineers",
        "autori": "Dispense su Moodle",
-       "editore": null,
+       "editore": "Dispense su Moodle",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -174707,7 +174707,7 @@
       {
        "titolo": "Le Geometrie non Euclidee e i Fondamenti della Geometria",
        "autori": "E. Agazzi, D. Palladino",
-       "editore": null,
+       "editore": "Mondadori",
        "anno": 1978,
        "edizione": null,
        "isbn": null,
@@ -174743,7 +174743,7 @@
       {
        "titolo": "Corso di Logica. Introduzione elementare al calcolo dei predicati",
        "autori": "D. Palladino",
-       "editore": null,
+       "editore": "Carocci Editore",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -174767,7 +174767,7 @@
       {
        "titolo": "Teoria Elementare degli Insiemi",
        "autori": "Traduzione italiana",
-       "editore": null,
+       "editore": "Feltrinelli",
        "anno": 1974,
        "edizione": null,
        "isbn": null,
@@ -186835,7 +186835,7 @@
       {
        "titolo": "PRINCIPI DI MICROBIOLOGIA MEDICA",
        "autori": "Nessun Testo in particolare, anche se i riferimenti possono essere ritrovati su testi come",
-       "editore": null,
+       "editore": "casa editrice Ambrosiana",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -193680,7 +193680,7 @@
        "citazione": "Ashby, Materials selection in mechanical design, fifth edition, Elsevier-BH, 2017"
       },
       {
-       "titolo": "Finite Element Procedures,",
+       "titolo": "Finite Element Procedures",
        "autori": "K. J. Bathe",
        "editore": "Prentice-Hall",
        "anno": 1996,
@@ -197573,7 +197573,7 @@
       {
        "titolo": "Fondamenti di farmacognosia e fitoterapia",
        "autori": "M. Heinrich, J. Barnes, S. Gibbons, E.M. Williamson",
-       "editore": null,
+       "editore": "Seconda edizione EDRA",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -197755,7 +197755,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "Cindy L. Stanfield",
-       "editore": "Cindy L. Stanfield \"Fisiologia\" EdiSES",
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -199368,7 +199368,7 @@
       {
        "titolo": "Elementi di Tossicologia",
        "autori": null,
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana C.L. Galli E. Corsini",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -200367,7 +200367,7 @@
       {
        "titolo": "Manuale di Cosmetologia: dalla dermocosmesi funzionale alla cosmeceutica",
        "autori": "DISPENSE FORNITE DAL DOCENTE Testi consigliati",
-       "editore": null,
+       "editore": "DISPENSE FORNITE DAL DOCENTE Testi consigliati",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -200538,7 +200538,7 @@
       {
        "titolo": "Chimica Farmaceutica",
        "autori": "Costantino G., Sbardella, G",
-       "editore": "G. “Chimica Farmaceutica”. 1st ed. 2024. Edises",
+       "editore": "1st ed. 2024. Edises",
        "anno": 2024,
        "edizione": null,
        "isbn": "9788836231522",
@@ -200550,7 +200550,7 @@
       {
        "titolo": "Molecular modelling: principles and applications",
        "autori": "Andrew R. Leach",
-       "editore": null,
+       "editore": "2nd ed. 2001. Pearson Education Limited",
        "anno": 2001,
        "edizione": null,
        "isbn": "0582382106",
@@ -200562,7 +200562,7 @@
       {
        "titolo": "Basic Principles of Drug Discovery and Development",
        "autori": "Benjamin E. Blass",
-       "editore": null,
+       "editore": "2nd ed. 2021. Academic Press",
        "anno": 2021,
        "edizione": null,
        "isbn": "0128172142",
@@ -202977,7 +202977,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "Cindy L. Stanfield",
-       "editore": "Cindy L. Stanfield \"Fisiologia\" EdiSES",
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -203221,7 +203221,7 @@
       {
        "titolo": "– Monduzzi Editore 2.",
        "autori": "Testi: 1.” Igiene e medicina preventiva” S Barbuti, E. Belelli, GM Fara, G Giammanco",
-       "editore": "G Giammanco “– Monduzzi Editore 2.”Igiene”- Meloni",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -205639,7 +205639,7 @@
       {
        "titolo": "Manuale di Cosmetologia: dalla dermocosmesi funzionale alla cosmeceutica",
        "autori": "DISPENSE FORNITE DAL DOCENTE Testi consigliati",
-       "editore": null,
+       "editore": "DISPENSE FORNITE DAL DOCENTE Testi consigliati",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -206353,7 +206353,7 @@
       {
        "titolo": "Manuale di Cosmetologia: dalla dermocosmesi funzionale alla cosmeceutica",
        "autori": "DISPENSE FORNITE DAL DOCENTE Testi consigliati",
-       "editore": null,
+       "editore": "DISPENSE FORNITE DAL DOCENTE Testi consigliati",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -206984,7 +206984,7 @@
       {
        "titolo": "Manuale multimediale di Filosofia del diritto",
        "autori": "Thomas Casadei, Gianfrancesco Zanetti",
-       "editore": null,
+       "editore": "Giappichelli",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -217180,7 +217180,7 @@
       {
        "titolo": "Biochimica-Molecole e metabolismo",
        "autori": "Appling D.R., Anthony-Cahill S.J",
-       "editore": null,
+       "editore": "Ed. Pearson (2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -219631,7 +219631,7 @@
       {
        "titolo": "Medicina Generale",
        "autori": null,
-       "editore": null,
+       "editore": "Caimi –Tombesi. Utet Scienze Mediche 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -219643,7 +219643,7 @@
       {
        "titolo": "Prevenzione nella pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "Tombesi. Utet Scienze Mediche 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -219655,7 +219655,7 @@
       {
        "titolo": "Professione: Medico Generale",
        "autori": null,
-       "editore": "“Professione: Medico Generale”. Murtagh J. McGraw-Hill 1995",
+       "editore": "Murtagh J. McGraw-Hill 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -221765,7 +221765,7 @@
       {
        "titolo": "Medicina Generale",
        "autori": null,
-       "editore": null,
+       "editore": "Caimi –Tombesi. Utet Scienze Mediche 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -221777,7 +221777,7 @@
       {
        "titolo": "Prevenzione nella pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "Tombesi. Utet Scienze Mediche 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -221789,7 +221789,7 @@
       {
        "titolo": "Professione: Medico Generale",
        "autori": null,
-       "editore": "“Professione: Medico Generale”. Murtagh J. McGraw-Hill 1995",
+       "editore": "Murtagh J. McGraw-Hill 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -223411,7 +223411,7 @@
       {
        "titolo": "Principi di microbiologia medica",
        "autori": "G. Antonelli, G. Pozzi, M. Clementi, G.M. Rossolini",
-       "editore": null,
+       "editore": "Ed. CEA (Casa Editrice Ambrosiana) P.R. Murray",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -229477,7 +229477,7 @@
       {
        "titolo": "Manuale di Estimo",
        "autori": "Stefano Amicabile",
-       "editore": null,
+       "editore": "Hoepli ISBN 978-88-203-8324-4",
        "anno": null,
        "edizione": null,
        "isbn": "9788820383244",
@@ -229539,7 +229539,7 @@
       {
        "titolo": "Manuale di Estimo",
        "autori": "Stefano Amicabile",
-       "editore": null,
+       "editore": "Hoepli ISBN 978-88-203-8324-4",
        "anno": null,
        "edizione": null,
        "isbn": "9788820383244",
@@ -231097,7 +231097,7 @@
       {
        "titolo": "Progettazione e sviluppo di prodotto",
        "autori": "K.T. Ulrich, S.D.Eppinger, Filippini",
-       "editore": "Filippini \"Progettazione e sviluppo di prodotto\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -231109,7 +231109,7 @@
       {
        "titolo": "SHIGLEY. PROGETTO E COSTRUZIONE DI MACCHINE",
        "autori": null,
-       "editore": "\"SHIGLEY. PROGETTO E COSTRUZIONE DI MACCHINE\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -231237,7 +231237,7 @@
        "citazione": "A. McEwen and H. Cassimally, “Designing the Internet of Things”, John Wiley & Sons Inc, 2013"
       },
       {
-       "titolo": "Interconnecting Smart Objects with IP,",
+       "titolo": "Interconnecting Smart Objects with IP",
        "autori": "J. P. Vasseur and A. Dunkels",
        "editore": null,
        "anno": 2010,

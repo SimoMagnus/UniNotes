@@ -8659,7 +8659,7 @@
       {
        "titolo": "Chimica Fisica",
        "autori": "P. W. Atkins",
-       "editore": "P. W. Atkins \"Chimica Fisica\" ed. Zanichelli",
+       "editore": "ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8671,7 +8671,7 @@
       {
        "titolo": "Chimica Fisica",
        "autori": "D. A. McQuarrie",
-       "editore": "D. A. McQuarrie \"Chimica Fisica\" ed. Zanichelli",
+       "editore": "ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9068,7 +9068,7 @@
       {
        "titolo": "Materials Chemistry",
        "autori": "Bradley D. Fahlman",
-       "editore": "Bradley D. Fahlman \"Materials Chemistry\" Springer",
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9519,7 +9519,7 @@
       {
        "titolo": "Materials Characterization: Introduction to Microscopic and Spectroscopic Methods",
        "autori": "Dispense fornite dall’insegnante. Per approfondimenti si consiglia: Yang Leng",
-       "editore": null,
+       "editore": "2nd Edition Ed. J.Wiley VCH 2013 oppure",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -9667,7 +9667,7 @@
       {
        "titolo": "BIOCHIMICA",
        "autori": "Jeremy Berg, John L.Timoczcko, Lubert Stryer",
-       "editore": "\"BIOCHIMICA\" (Zanichelli) Donald Voet",
+       "editore": "Zanichelli) Donald Voet",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15357,7 +15357,7 @@
       {
        "titolo": "Biochimica della nutrizione",
        "autori": "U. Leuzzi, E. Bellocco, D. Barreca",
-       "editore": "D. Barreca “Biochimica della nutrizione” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19791,7 +19791,7 @@
       {
        "titolo": "La formazione come arte dell'esperienza",
        "autori": "Dewey J. (2024). Arte, educazione, creatività (a cura di Francesco Cappa), Milano: Feltrinelli (le seguenti parti",
-       "editore": null,
+       "editore": "Milano: Feltrinelli (le seguenti parti",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -45248,7 +45248,7 @@
       {
        "titolo": "Chimica",
        "autori": "I. Bertini, C. Luchinat, F. Mani",
-       "editore": "“Chimica” Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45260,7 +45260,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "I. Bertini, C. Luchinat, F. Mani, E. Ravera",
-       "editore": "“Stechiometria” Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45284,7 +45284,7 @@
       {
        "titolo": "Stechiometria. Un avvio allo studio della chimica",
        "autori": "I. Bertini, C. Luchinat, F. Mani, E. Ravera",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45499,7 +45499,7 @@
       {
        "titolo": "Geometria e Algebra Lineare",
        "autori": "Il libro che seguiamo di più è E. Rubei",
-       "editore": null,
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45750,7 +45750,7 @@
       {
        "titolo": "Introduzione all'analisi degli errori",
        "autori": null,
-       "editore": null,
+       "editore": "John R. Taylor - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45762,7 +45762,7 @@
       {
        "titolo": "La fisica di Feynman",
        "autori": null,
-       "editore": "“La fisica di Feynman” - R. Feynman - Zanichelli",
+       "editore": "R. Feynman - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -48406,7 +48406,7 @@
       {
        "titolo": "Architettura delle funzioni. Lo sviluppo neuromotorio del bambino tra normalità e patologia",
        "autori": "Bertozzi L., Montanari L., Mora I",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -48478,7 +48478,7 @@
       {
        "titolo": "Il cuore degli esercizi",
        "autori": "Bagnoli P., Fabbri D., Fattirolli F",
-       "editore": null,
+       "editore": "Attila Edizioni Firenze",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -48514,7 +48514,7 @@
       {
        "titolo": "Il cuore degli esercizi",
        "autori": "vita” dott. G Rapisardi. Medico e Bambino 18, 27-33,1999-Bagnoli P., Fabbri D., Fattirolli F",
-       "editore": "Fattirolli F. \" Il cuore degli esercizi\". Attila Edizioni",
+       "editore": "Attila Edizioni",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -50685,7 +50685,7 @@
       {
        "titolo": "Fisioterapia Respiratoria",
        "autori": "J. G. Reychler",
-       "editore": "J. G. Reychler “Fisioterapia Respiratoria” Elsevier 2008",
+       "editore": "Elsevier 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -50709,7 +50709,7 @@
       {
        "titolo": "Le basi fisiologiche dell’educazione fisica e dello sport",
        "autori": "Fox E.L., Bowers R.W., Foss M.L",
-       "editore": null,
+       "editore": "Il Pensiero Scientifico Editore",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -50721,7 +50721,7 @@
       {
        "titolo": "I muscoli. Funzioni e test",
        "autori": "Kendall F.P., McCreary E.K., Provance P.G",
-       "editore": "Provance P.G. “I muscoli. Funzioni e test”. Verduci Editore",
+       "editore": "Verduci Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -54172,7 +54172,7 @@
       {
        "titolo": "Igiene per le professioni sanitarie",
        "autori": "E. Lanciotti",
-       "editore": null,
+       "editore": "Milano McGraw-Hill",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -57917,7 +57917,7 @@
       {
        "titolo": "Infermieristica medico-chirurgica",
        "autori": null,
-       "editore": null,
+       "editore": "Volume 1-2 . Ambrosiana Mongardi M",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -60280,7 +60280,7 @@
        "citazione": "J.F. Kurose, K.W. Ross, “Reti di Calcolatori e Internet”, Pearson, 2017."
       },
       {
-       "titolo": "Reti di Telecomunicazioni: Fondamenti e Tecnologie Internet,",
+       "titolo": "Reti di Telecomunicazioni: Fondamenti e Tecnologie Internet",
        "autori": "R. Fantacci",
        "editore": "Esculapio",
        "anno": 2014,
@@ -60937,7 +60937,7 @@
       {
        "titolo": "Elettrotecnica",
        "autori": "V. Daniele, A. Liberatore, R.D. Graglia, S. Manetti",
-       "editore": null,
+       "editore": "III edizione (2005) - Monduzzi Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -62400,7 +62400,7 @@
       {
        "titolo": "Dispense di Geotecnica",
        "autori": null,
-       "editore": "\"Dispense di Geotecnica\" - Johann Facciorusso",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62475,7 +62475,7 @@
       {
        "titolo": "Dispense di Geotecnica",
        "autori": null,
-       "editore": "\"Dispense di Geotecnica\" - Johann Facciorusso",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63640,7 +63640,7 @@
       {
        "titolo": "Elettrotecnica",
        "autori": "V. Daniele, A. Liberatore, R.D. Graglia, S. Manetti",
-       "editore": null,
+       "editore": "III edizione (2005) - Monduzzi Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -64408,7 +64408,7 @@
       {
        "titolo": "Elettromagnetismo",
        "autori": "Dispense fornite sulla piataforma Moodle S. Selleri",
-       "editore": null,
+       "editore": "Firenze University Press",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -65206,7 +65206,7 @@
      "url": "https://unifi.coursecatalogue.cineca.it/insegnamenti/2026/52973_B388-25-25_82829_772116/2025/52973?coorte=2025",
      "libri": [
       {
-       "titolo": "Meccanica applicata alle macchine,",
+       "titolo": "Meccanica applicata alle macchine",
        "autori": "E. Funaioli ed altri",
        "editore": "Ed. Patron Bologna",
        "anno": null,
@@ -69723,7 +69723,7 @@
       {
        "titolo": "Dispense di Geotecnica",
        "autori": null,
-       "editore": "\"Dispense di Geotecnica\" - Johann Facciorusso",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69810,7 +69810,7 @@
       {
        "titolo": "Idraulica",
        "autori": "D. Citrini G. Noseda",
-       "editore": "“Idraulica” Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71238,7 +71238,7 @@
       {
        "titolo": "Idraulica",
        "autori": "D. Citrini G. Noseda",
-       "editore": "“Idraulica” Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72164,7 +72164,7 @@
      "url": "https://unifi.coursecatalogue.cineca.it/insegnamenti/2026/66628_B307-26-26_21467_837771/2026/66628?coorte=2026",
      "libri": [
       {
-       "titolo": "Fondamenti di Programmazione, linguaggio c, strutture dati e algoritmi elementari, c++,",
+       "titolo": "Fondamenti di Programmazione, linguaggio c, strutture dati e algoritmi elementari, c++",
        "autori": "Stefano Berretti, Laura Carnevali, Enrico Vicario",
        "editore": "Editrice Esculapio",
        "anno": 2018,
@@ -72860,7 +72860,7 @@
       {
        "titolo": "Come il cervello crea la coscienza",
        "autori": "Anil Seth",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -72884,7 +72884,7 @@
       {
        "titolo": "La struttura delle rivoluzioni scientifiche",
        "autori": "Thomas S. Khun",
-       "editore": null,
+       "editore": "Piccola biblioteca Einaudi 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -75711,7 +75711,7 @@
       {
        "titolo": "Foundations of Microwave Engineering",
        "autori": "R.E. Collins",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -77276,7 +77276,7 @@
       {
        "titolo": "Scienza e tecnologie dei materiali",
        "autori": "D. R. Askeland, P.P. Fulay, W.J. Wright",
-       "editore": null,
+       "editore": "CittaStudi editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77288,7 +77288,7 @@
       {
        "titolo": "Materiali per l’Ingegneria Civile ed Industriale",
        "autori": "W. D. Callister, D. G. Rethwisch",
-       "editore": null,
+       "editore": "EdiSES editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78890,7 +78890,7 @@
       {
        "titolo": "Java in a Nutshell: A Desktop Quick Reference",
        "autori": "Ben Evans, and David Flanagan",
-       "editore": null,
+       "editore": "O'Reilly Media",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -78902,7 +78902,7 @@
       {
        "titolo": "UML distilled: a brief guide to the standard object modeling language",
        "autori": "Martin Fowler",
-       "editore": null,
+       "editore": "Addison-Wesley Professional",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -80539,7 +80539,7 @@
       {
        "titolo": "Esercizi di Analisi Matematica 1",
        "autori": "Salsa, Squellati",
-       "editore": "Squellati. \"Esercizi di Analisi Matematica 1\". Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -80699,7 +80699,7 @@
      "url": "https://unifi.coursecatalogue.cineca.it/insegnamenti/2026/67025_B308-26-26_60333_844170/2026/67025?coorte=2026",
      "libri": [
       {
-       "titolo": "Fondamenti di Programmazione, linguaggio c, strutture dati e algoritmi elementari, c++,",
+       "titolo": "Fondamenti di Programmazione, linguaggio c, strutture dati e algoritmi elementari, c++",
        "autori": "Stefano Berretti, Laura Carnevali, Enrico Vicario",
        "editore": "Editrice Esculapio",
        "anno": 2018,
@@ -84290,7 +84290,7 @@
       {
        "titolo": "Scienza e tecnologie dei materiali",
        "autori": "D. R. Askeland, P.P. Fulay, W.J. Wright",
-       "editore": null,
+       "editore": "CittaStudi editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -84302,7 +84302,7 @@
       {
        "titolo": "Materiali per l’Ingegneria Civile ed Industriale",
        "autori": "W. D. Callister, D. G. Rethwisch",
-       "editore": null,
+       "editore": "EdiSES editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -86654,7 +86654,7 @@
       {
        "titolo": "Circuiti elettrici",
        "autori": null,
-       "editore": "\"Circuiti elettrici\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -87616,7 +87616,7 @@
       {
        "titolo": "Electric Machinery",
        "autori": "A.E. Fitzgerald, C. Kingsley, and A. Kusko",
-       "editore": "\" Electric Machinery\" New York: McGraw-Hill Book Company",
+       "editore": "New York: McGraw-Hill Book Company",
        "anno": 1971,
        "edizione": null,
        "isbn": null,
@@ -88830,7 +88830,7 @@
       {
        "titolo": "Dispense del corso di Gestione dei Sistemi Energetici",
        "autori": "Pietro Gabriele, Elena Giacone, Salvatore Mancò",
-       "editore": "\"Dispense del corso di Gestione dei Sistemi Energetici\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -88854,7 +88854,7 @@
       {
        "titolo": "Guide to Energy Management",
        "autori": "Barney L. Capehart, Wayne C. Turner, William J. Kennedy",
-       "editore": null,
+       "editore": "FairMont Press ISBN 0-88173-425-X (ma non sono sicuro",
        "anno": null,
        "edizione": null,
        "isbn": "088173425X",
@@ -88890,7 +88890,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0 471 86633 4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -88914,7 +88914,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -111351,7 +111351,7 @@
       {
        "titolo": "Stili e testi in lingua tedesca. Strumenti per l'analisi",
        "autori": "S. Ballestracci (2013)",
-       "editore": null,
+       "editore": "Roma: Carocci",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -112409,7 +112409,7 @@
        "citazione": "Dumézil, Georges. Gli dèi dei Germani. Saggio sulla formazione della religione scandinava. Traduzione di Bianca Candian. Adelphi, Piccola Biblioteca. 1974"
       },
       {
-       "titolo": "Religion,",
+       "titolo": "Religion",
        "autori": "Green, D. H. Language and History in the Early Germanic World. Cambridge: Cambridge University Press, 1998, chap. 1",
        "editore": null,
        "anno": 1998,
@@ -116256,7 +116256,7 @@
       {
        "titolo": "Fisiologia: dalle molecole ai sistemi integrati",
        "autori": "Carbone, Aicardi, Carabelli, Maggi",
-       "editore": null,
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117458,7 +117458,7 @@
       {
        "titolo": "otorinolaringoiatria",
        "autori": null,
-       "editore": "“otorinolaringoiatria” – De Campora Pagnini Elsevier",
+       "editore": "De Campora Pagnini Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -120948,7 +120948,7 @@
       {
        "titolo": "Fisiologia: dalle molecole ai sistemi integrati",
        "autori": "Carbone, Aicardi, Carabelli, Maggi",
-       "editore": null,
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -123639,7 +123639,7 @@
       {
        "titolo": "Fondamenti di Fisiologia umana",
        "autori": "L. Sherwood",
-       "editore": "L. Sherwood “Fondamenti di Fisiologia umana” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -123651,7 +123651,7 @@
       {
        "titolo": "Principi di Fisiologia",
        "autori": "L. Zocchi",
-       "editore": "L. Zocchi \"Principi di Fisiologia\" Ed. EdiSES",
+       "editore": "Ed. EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -123699,7 +123699,7 @@
       {
        "titolo": "Fisiologia umana",
        "autori": null,
-       "editore": "“Fisiologia umana” Ed. Pearson",
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -123932,7 +123932,7 @@
       {
        "titolo": "Igiene per le professioni sanitarie",
        "autori": "E. Lanciotti",
-       "editore": null,
+       "editore": "Milano McGraw-Hill",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -125806,7 +125806,7 @@
       {
        "titolo": "La ricerca bibliografica. Strumenti e metodi per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "M. Trivellato - Ed. Carocci",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -127251,7 +127251,7 @@
       {
        "titolo": "The eye and visual optical instruments",
        "autori": "George Smith, David A. Atchison",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -135213,7 +135213,7 @@
       {
        "titolo": "Interspecies Design",
        "autori": "Roudavski, S. (2021)",
-       "editore": null,
+       "editore": "Cambridge Companion to Literature and the Anthropocene",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -140462,7 +140462,7 @@
       {
        "titolo": "The Oxford Solid States Basics",
        "autori": null,
-       "editore": "\"The Oxford Solid States Basics\" Steven H. Simon - Oxford",
+       "editore": "Steven H. Simon - Oxford",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -140474,7 +140474,7 @@
       {
        "titolo": "Introduction to Solid State Physics",
        "autori": null,
-       "editore": null,
+       "editore": "Charles Kittel - Wiley and Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -156071,7 +156071,7 @@
       {
        "titolo": "Ruolo sociale",
        "autori": "Horst Reimann, Introduzione alla sociologia, Il Mulino 2002. Solo il capitolo",
-       "editore": null,
+       "editore": "Il Mulino 2002. Solo il capitolo",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -156239,7 +156239,7 @@
       {
        "titolo": "Socializzazione",
        "autori": "Berger and Berger, Sociologia. La dimensione sociale della vita quotidiana, Il Mulino 1995. Solo il capitolo",
-       "editore": "Il Mulino 1995. Solo il capitolo “Socializzazione”",
+       "editore": "Il Mulino 1995. Solo il capitolo",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -156251,7 +156251,7 @@
       {
        "titolo": "Ruolo sociale",
        "autori": "Horst Reimann, Introduzione alla sociologia, Il Mulino 2002. Solo il capitolo",
-       "editore": "Il Mulino 2002. Solo il capitolo “Ruolo sociale”",
+       "editore": "Il Mulino 2002. Solo il capitolo",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -160696,7 +160696,7 @@
       {
        "titolo": "Metodi statistici di base e avanzati per le scienze sociali",
        "autori": "Agresti Alan (quinta edizione)",
-       "editore": null,
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": "9788891905642",
@@ -164713,7 +164713,7 @@
       {
        "titolo": "Fisiologia: dalle molecole ai sistemi integrati",
        "autori": "Emilio Carbone, Giorgio Aicardi, Valentina Carabelli e Roberto Maggi",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -164960,7 +164960,7 @@
       {
        "titolo": "Esculapio",
        "autori": "V. Cavrini, V. Andrisano: Principî di analisi farmaceutica, Società Editrice",
-       "editore": "Società Editrice “Esculapio”",
+       "editore": "Società Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -165477,7 +165477,7 @@
       {
        "titolo": "Metodi spettroscopici nella chimica organica",
        "autori": null,
-       "editore": "“Metodi spettroscopici nella chimica organica” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -166416,7 +166416,7 @@
       {
        "titolo": "Botanica generale e diversità vegetale",
        "autori": "Il testo di riferimento è il seguente: G. Pasqua, G. Abbate, C. Forni",
-       "editore": null,
+       "editore": "2025 Ed. Piccin (V edizione",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -168389,7 +168389,7 @@
       {
        "titolo": "Introduzione alla cartografia",
        "autori": "Campbell J",
-       "editore": "\"Introduzione alla cartografia\". Edizioni Zanichelli",
+       "editore": "Edizioni Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -169356,7 +169356,7 @@
       {
        "titolo": "Botanica generale e diversità vegetale",
        "autori": "G. Pasqua, G. Abbate, C. Forni",
-       "editore": null,
+       "editore": "2025 Ed. Piccin (V edizione",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -174388,7 +174388,7 @@
       {
        "titolo": "Geologia Applicata all'Ambiente",
        "autori": "P. Canuti, U. Crescenti, V. Francani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana. 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -177146,7 +177146,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": null,
-       "editore": "\"Elementi di Biologia e Genetica\" Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -177158,7 +177158,7 @@
       {
        "titolo": "BIOLOGIA E GENETICA PER LE SCIENZE MOTORIE",
        "autori": "D. Caporossi et al",
-       "editore": "\"BIOLOGIA E GENETICA PER LE SCIENZE MOTORIE\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -178366,7 +178366,7 @@
       {
        "titolo": "I muscoli. Funzioni e test con postura e dolore",
        "autori": "F. Kendall",
-       "editore": null,
+       "editore": "Verducci Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -180093,7 +180093,7 @@
       {
        "titolo": "I principi di Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": "M.M. Cox \"I principi di Biochimica di Lehninger\". Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -180105,7 +180105,7 @@
       {
        "titolo": "Biochimica",
        "autori": "J.M. Berg., J.L. Tymoczko, L. Stryer",
-       "editore": "L. Stryer “Biochimica”. Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -180572,7 +180572,7 @@
       {
        "titolo": "Elementi di Geologia generale",
        "autori": "P.Casati - Scienze della Terra, Vol. 1",
-       "editore": "Vol. 1 “Elementi di Geologia generale”- Ed. Città Studi",
+       "editore": "Ed. Città Studi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -184886,7 +184886,7 @@
       {
        "titolo": "Simone Weil",
        "autori": null,
-       "editore": "“Simone Weil”",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -192485,7 +192485,7 @@
       {
        "titolo": "Cambridge English for the Media",
        "autori": "and Elizabeth Lee",
-       "editore": "\"Cambridge English for the Media\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195057,7 +195057,7 @@
       {
        "titolo": "Botanica generale e diversità vegetale",
        "autori": "G. Pasqua, G. Abbate, C. Forni",
-       "editore": null,
+       "editore": "2025 Ed. Piccin (V edizione). Rost T.L",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -225798,7 +225798,7 @@
       {
        "titolo": "Key theories of international conflict management.",
        "autori": "Hallward, Maia Carter, and Charity Butcher",
-       "editore": null,
+       "editore": "Understanding International Conflict Management. Routledge",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -236996,7 +236996,7 @@
       {
        "titolo": "Igiene per le professioni sanitarie",
        "autori": "E. Lanciotti",
-       "editore": null,
+       "editore": "Milano McGraw-Hill",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -237207,7 +237207,7 @@
       {
        "titolo": "Atlante di Tecnica Radiologica Generale e dello Scheletro",
        "autori": "Trenta, Corinaldesi, Sassi, Pecunia",
-       "editore": null,
+       "editore": "Società Editrice Universo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -244099,7 +244099,7 @@
       {
        "titolo": "Biologia dei microrganismi",
        "autori": "G. Dehò, E. Galli",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -244123,7 +244123,7 @@
       {
        "titolo": "Microbiologia generale e agraria",
        "autori": "B. Biavati, C. Sorlini",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -244135,7 +244135,7 @@
       {
        "titolo": "Brock: Biologia dei Microrganismi",
        "autori": "Madigan, Martinko, Bender, Buckley,, Stahl",
-       "editore": "Stahl “Brock: Biologia dei Microrganismi”. Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -247471,7 +247471,7 @@
       {
        "titolo": "Marketing",
        "autori": "Peter J.P., Donnelly J.H., Pratesi C.A",
-       "editore": "Pratesi C.A. “Marketing” McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -254528,7 +254528,7 @@
       {
        "titolo": "Chemical Analysis for Forensic Evidence",
        "autori": "A. Van Asten",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -254540,7 +254540,7 @@
       {
        "titolo": "Clarke’s Analysis of Drugs and Poisons – Fourth Edition",
        "autori": "Anthony C. Moffat, M. David Osselton and Brian Widdop (Eds.)",
-       "editore": null,
+       "editore": "Pharmaceutical Press",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -264120,7 +264120,7 @@
       {
        "titolo": "Statica delle costruzioni storiche in muratura",
        "autori": "M. Como",
-       "editore": null,
+       "editore": "Aracne Editore. Roma 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -264132,7 +264132,7 @@
       {
        "titolo": "Manuale delle murature storiche",
        "autori": null,
-       "editore": null,
+       "editore": "a cura di C. Donà. Edizioni DEI",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -270329,7 +270329,7 @@
       {
        "titolo": "Politica dell'Ambiente. Analisi Azioni Progetti",
        "autori": "Tinacci-Mosello (2008)",
-       "editore": null,
+       "editore": "Il Mulino. Capitoli",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -270341,7 +270341,7 @@
       {
        "titolo": "Il cambiamento climatico in prospettiva Geografica",
        "autori": "Bagliani, Pietta, Bonati (2020)",
-       "editore": null,
+       "editore": "Il Mulino. Capitoli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -270377,7 +270377,7 @@
       {
        "titolo": "Raccontare la fine del mondo. Fantascienza e Antropocene.",
        "autori": "Marco Malvestio",
-       "editore": null,
+       "editore": "Edizioni Nottetempo",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -270401,7 +270401,7 @@
       {
        "titolo": "Il cambiamento climatico in prospettiva Geografica",
        "autori": "Bagliani, Pietta, Bonati (2020)",
-       "editore": null,
+       "editore": "Il Mulino (intero volume",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -272906,7 +272906,7 @@
       {
        "titolo": "Immunologia cellulare e molecolare",
        "autori": "Inoltre, si consigliano i testi A.K. Abbas et al",
-       "editore": null,
+       "editore": "ed. Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273439,7 +273439,7 @@
       {
        "titolo": "Fondamenti di biochimica umana",
        "autori": "M. Maccarrone",
-       "editore": null,
+       "editore": "Ed. Zanichelli Siliprandi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275786,7 +275786,7 @@
       {
        "titolo": "Nutrizione e dietologia",
        "autori": "Liguri G",
-       "editore": "Liguri G. \"Nutrizione e dietologia\" (Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -287805,7 +287805,7 @@
       {
        "titolo": "Vademecum per disegnatori e tecnici",
        "autori": "L. Baldassini, L. Fiorineschi",
-       "editore": null,
+       "editore": "ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -288831,7 +288831,7 @@
       {
        "titolo": "Chimica delle fibre tessili",
        "autori": "C. Quaglierini",
-       "editore": "C. Quaglierini “Chimica delle fibre tessili” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -289310,7 +289310,7 @@
       {
        "titolo": "La professione dell’ergonomo",
        "autori": "Rinaldi, A. (2016). Il design dell’interazione. In Tosi, F. (eds.)",
-       "editore": null,
+       "editore": "Milano: Franco Angeli Editore. Rinaldi",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -289546,7 +289546,7 @@
       {
        "titolo": "Chimica delle fibre tessili",
        "autori": "C. Quaglierini",
-       "editore": "C. Quaglierini “Chimica delle fibre tessili” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -295919,7 +295919,7 @@
       {
        "titolo": "Fare Assieme",
        "autori": null,
-       "editore": "“Fare Assieme” 2023 Egea editore",
+       "editore": "2023 Egea editore",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -297920,7 +297920,7 @@
       {
        "titolo": "Politica dell'Ambiente. Analisi Azioni Progetti",
        "autori": "Tinacci-Mosello (2008)",
-       "editore": null,
+       "editore": "Il Mulino. Capitoli",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -297932,7 +297932,7 @@
       {
        "titolo": "Il cambiamento climatico in prospettiva Geografica",
        "autori": "Bagliani, Pietta, Bonati (2020)",
-       "editore": null,
+       "editore": "Il Mulino. Capitoli",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -297968,7 +297968,7 @@
       {
        "titolo": "Raccontare la fine del mondo. Fantascienza e Antropocene.",
        "autori": "Marco Malvestio",
-       "editore": null,
+       "editore": "Edizioni Nottetempo",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -297992,7 +297992,7 @@
       {
        "titolo": "Il cambiamento climatico in prospettiva Geografica",
        "autori": "Bagliani, Pietta, Bonati (2020)",
-       "editore": null,
+       "editore": "Il Mulino (intero volume",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -311922,7 +311922,7 @@
       {
        "titolo": "The Cambridge Companion to W. B. Yeats",
        "autori": "Marjorie Elizabeth Howes, John S Kelly (eds)",
-       "editore": "\"The Cambridge Companion to W. B. Yeats\"",
+       "editore": null,
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -311934,7 +311934,7 @@
       {
        "titolo": "The Cambridge History of Irish Literature",
        "autori": "Margaret Kelleher, Philip O'Leary (eds)",
-       "editore": "\"The Cambridge History of Irish Literature\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -316281,7 +316281,7 @@
       {
        "titolo": "The Cambridge Companion to W. B. Yeats",
        "autori": "Marjorie Elizabeth Howes, John S Kelly (eds)",
-       "editore": "\"The Cambridge Companion to W. B. Yeats\"",
+       "editore": null,
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -316293,7 +316293,7 @@
       {
        "titolo": "The Cambridge History of Irish Literature",
        "autori": "Margaret Kelleher, Philip O'Leary (eds)",
-       "editore": "\"The Cambridge History of Irish Literature\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -319027,7 +319027,7 @@
       {
        "titolo": "Introduction to Insurance Mathematics",
        "autori": "A. Olivieri, E. Pitacco",
-       "editore": null,
+       "editore": "Springer Ed",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -319126,7 +319126,7 @@
       {
        "titolo": "Introduction to Insurance Mathematics",
        "autori": "A. Olivieri, E. Pitacco",
-       "editore": null,
+       "editore": "Springer Ed",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -322234,7 +322234,7 @@
       {
        "titolo": "Introduction to Applied Geophysics",
        "autori": "Burger, Sheehan and Jones (2023)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -322246,7 +322246,7 @@
       {
        "titolo": "An Introduction to Applied and Environmental Geophysics",
        "autori": "Reynolds (2011)",
-       "editore": null,
+       "editore": "Wiley-Blackwell",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -322258,7 +322258,7 @@
       {
        "titolo": "Essentials of Geophysical Data Processing",
        "autori": "Wilson (2021)",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -322270,7 +322270,7 @@
       {
        "titolo": "Near-Surface Applied Geophysics",
        "autori": "Everett (2013)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -334957,7 +334957,7 @@
       {
        "titolo": "Elettromagnetismo",
        "autori": "S. Selleri",
-       "editore": "S. Selleri \"Elettromagnetismo\" Firenze University Press",
+       "editore": "Firenze University Press",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -336070,7 +336070,7 @@
       {
        "titolo": "LTE for UMTS: Evolution to LTE-Advanced",
        "autori": "Harri Holma and Antti Toskala",
-       "editore": null,
+       "editore": "Wiley (Apr 25",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -336082,7 +336082,7 @@
       {
        "titolo": "LTE for 4G Mobile Broadband: Air Interface Technologies and Performance",
        "autori": "Farooq Khan",
-       "editore": null,
+       "editore": "Cambridge University 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -336216,7 +336216,7 @@
       {
        "titolo": "Elementi di sistemi radar",
        "autori": "G. Galati F. Mazzenga M. Naldi",
-       "editore": null,
+       "editore": "Aracne Editrice",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -336228,7 +336228,7 @@
       {
        "titolo": "Radar signals",
        "autori": "N. Levanon, E. Mozeson",
-       "editore": "E. Mozeson: “Radar signals” Wiley",
+       "editore": "Wiley",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -337804,7 +337804,7 @@
        "citazione": "A. Ferrero , D. Petri, P. Carbone, M. Catelani. \"Modern Measurements: Fundamentals and Applications\", Wiley-IEEE Press, 2015"
       },
       {
-       "titolo": "Reliability of Safety-Critical Systems: Theory and Applications,",
+       "titolo": "Reliability of Safety-Critical Systems: Theory and Applications",
        "autori": "Rausand, M",
        "editore": "Wiley",
        "anno": 2014,
@@ -337816,7 +337816,7 @@
        "citazione": "Rausand, M.: \"Reliability of Safety-Critical Systems: Theory and Applications,\" Wiley, Hoboken, NJ ,2014."
       },
       {
-       "titolo": "Risk Assessment: Theory, Methods, and Applications,",
+       "titolo": "Risk Assessment: Theory, Methods, and Applications",
        "autori": "Rausand, M",
        "editore": "Wiley",
        "anno": 2011,
@@ -338173,7 +338173,7 @@
       {
        "titolo": "LTE for UMTS: Evolution to LTE-Advanced",
        "autori": "Harri Holma and Antti Toskala",
-       "editore": null,
+       "editore": "Wiley (Apr 25",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -338185,7 +338185,7 @@
       {
        "titolo": "LTE for 4G Mobile Broadband: Air Interface Technologies and Performance",
        "autori": "Farooq Khan",
-       "editore": null,
+       "editore": "Cambridge University 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -338319,7 +338319,7 @@
       {
        "titolo": "Elementi di sistemi radar",
        "autori": "G. Galati F. Mazzenga M. Naldi",
-       "editore": null,
+       "editore": "Aracne Editrice",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -338331,7 +338331,7 @@
       {
        "titolo": "Radar signals",
        "autori": "N. Levanon, E. Mozeson",
-       "editore": "E. Mozeson: “Radar signals” Wiley",
+       "editore": "Wiley",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -341421,7 +341421,7 @@
       {
        "titolo": "Electric Machinery",
        "autori": "A.E. Fitzgerald, C. Kingsley, and A. Kusko",
-       "editore": "\" Electric Machinery\" New York: McGraw-Hill Book Company",
+       "editore": "New York: McGraw-Hill Book Company",
        "anno": 1971,
        "edizione": null,
        "isbn": null,
@@ -342783,7 +342783,7 @@
       {
        "titolo": "Dispense del corso di Gestione dei Sistemi Energetici",
        "autori": "Pietro Gabriele, Elena Giacone, Salvatore Mancò",
-       "editore": "\"Dispense del corso di Gestione dei Sistemi Energetici\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -342807,7 +342807,7 @@
       {
        "titolo": "Guide to Energy Management",
        "autori": "Barney L. Capehart, Wayne C. Turner, William J. Kennedy",
-       "editore": null,
+       "editore": "FairMont Press ISBN 0-88173-425-X (ma non sono sicuro",
        "anno": null,
        "edizione": null,
        "isbn": "088173425X",
@@ -342843,7 +342843,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0 471 86633 4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -342867,7 +342867,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -342953,7 +342953,7 @@
       {
        "titolo": "Dispense del corso di Gestione dei Sistemi Energetici",
        "autori": "Pietro Gabriele, Elena Giacone, Salvatore Mancò",
-       "editore": "\"Dispense del corso di Gestione dei Sistemi Energetici\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -342977,7 +342977,7 @@
       {
        "titolo": "Guide to Energy Management",
        "autori": "Barney L. Capehart, Wayne C. Turner, William J. Kennedy",
-       "editore": null,
+       "editore": "FairMont Press ISBN 0-88173-425-X (ma non sono sicuro",
        "anno": null,
        "edizione": null,
        "isbn": "088173425X",
@@ -343013,7 +343013,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0 471 86633 4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -343037,7 +343037,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -344191,7 +344191,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0-471-86633-4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -344215,7 +344215,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -344754,7 +344754,7 @@
        "citazione": "Graham Sellers et al. “OpenGL SUPERBIBLE”, Addison Wesley, Seventh Edition, 2015"
       },
       {
-       "titolo": "WebGL Programming Guide,",
+       "titolo": "WebGL Programming Guide",
        "autori": "K. Matsuda et al",
        "editore": "Addison Wesley",
        "anno": null,
@@ -346831,7 +346831,7 @@
        "citazione": "Graham Sellers et al. “OpenGL SUPERBIBLE”, Addison Wesley, Seventh Edition, 2015"
       },
       {
-       "titolo": "WebGL Programming Guide,",
+       "titolo": "WebGL Programming Guide",
        "autori": "K. Matsuda et al",
        "editore": "Addison Wesley",
        "anno": null,
@@ -348033,7 +348033,7 @@
        "citazione": "A. Ferrero , D. Petri, P. Carbone, M. Catelani. \"Modern Measurements: Fundamentals and Applications\", Wiley-IEEE Press, 2015"
       },
       {
-       "titolo": "Reliability of Safety-Critical Systems: Theory and Applications,",
+       "titolo": "Reliability of Safety-Critical Systems: Theory and Applications",
        "autori": "Rausand, M",
        "editore": "Wiley",
        "anno": 2014,
@@ -348045,7 +348045,7 @@
        "citazione": "Rausand, M.: \"Reliability of Safety-Critical Systems: Theory and Applications,\" Wiley, Hoboken, NJ ,2014."
       },
       {
-       "titolo": "Risk Assessment: Theory, Methods, and Applications,",
+       "titolo": "Risk Assessment: Theory, Methods, and Applications",
        "autori": "Rausand, M",
        "editore": "Wiley",
        "anno": 2011,
@@ -350802,7 +350802,7 @@
       {
        "titolo": "Manufacturing Process for Engineering Materials",
        "autori": "Kalpakjian",
-       "editore": null,
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -352232,7 +352232,7 @@
       {
        "titolo": "Scienza ed Ingegneria dei materiali",
        "autori": "D.R. Askeland, P.P. Fulay, W.J. Wright",
-       "editore": null,
+       "editore": "Cittàstudi editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -352244,7 +352244,7 @@
       {
        "titolo": "Materials Science",
        "autori": "Alexander, R.D. Rawlings and J.M., Leaver, J.C. Anderson K.D",
-       "editore": "J.C. Anderson K.D. \"Materials Science\" Springer",
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -368155,7 +368155,7 @@
        "citazione": "Paolo Marrassini, ‘The ‘Egyptian Saints’ of the Abyssinian Hagiography’, Aethiopica 8, 2005, pp. 112-129."
       },
       {
-       "titolo": "Bibliography of the Ethiopic Hagiographical Traditions,",
+       "titolo": "Bibliography of the Ethiopic Hagiographical Traditions",
        "autori": "Kinefe-Rigb Zelleke",
        "editore": null,
        "anno": 1975,
@@ -371790,7 +371790,7 @@
        "citazione": "Paolo Marrassini, ‘The ‘Egyptian Saints’ of the Abyssinian Hagiography’, Aethiopica 8, 2005, pp. 112-129."
       },
       {
-       "titolo": "Bibliography of the Ethiopic Hagiographical Traditions,",
+       "titolo": "Bibliography of the Ethiopic Hagiographical Traditions",
        "autori": "Kinefe-Rigb Zelleke",
        "editore": null,
        "anno": 1975,
@@ -380527,7 +380527,7 @@
       {
        "titolo": "The Cambridge Companion to W. B. Yeats",
        "autori": "Marjorie Elizabeth Howes, John S Kelly (eds)",
-       "editore": "\"The Cambridge Companion to W. B. Yeats\"",
+       "editore": null,
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -380539,7 +380539,7 @@
       {
        "titolo": "The Cambridge History of Irish Literature",
        "autori": "Margaret Kelleher, Philip O'Leary (eds)",
-       "editore": "\"The Cambridge History of Irish Literature\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -386817,7 +386817,7 @@
       {
        "titolo": "Philosophy of Mathematics: selected readings",
        "autori": "Leggeremo alcuni testi tratti dal libro edito da Paul Benacerraf and Hilary Putnam",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1983,
        "edizione": null,
        "isbn": null,
@@ -387738,7 +387738,7 @@
       {
        "titolo": "Manufacturing Process for Engineering Materials",
        "autori": "Kalpakjian",
-       "editore": null,
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -388570,7 +388570,7 @@
        "citazione": "A. Ferrero , D. Petri, P. Carbone, M. Catelani. \"Modern Measurements: Fundamentals and Applications\", Wiley-IEEE Press, 2015"
       },
       {
-       "titolo": "Reliability of Safety-Critical Systems: Theory and Applications,",
+       "titolo": "Reliability of Safety-Critical Systems: Theory and Applications",
        "autori": "Rausand, M",
        "editore": "Wiley",
        "anno": 2014,
@@ -388582,7 +388582,7 @@
        "citazione": "Rausand, M.: \"Reliability of Safety-Critical Systems: Theory and Applications,\" Wiley, Hoboken, NJ ,2014."
       },
       {
-       "titolo": "Risk Assessment: Theory, Methods, and Applications,",
+       "titolo": "Risk Assessment: Theory, Methods, and Applications",
        "autori": "Rausand, M",
        "editore": "Wiley",
        "anno": 2011,
@@ -390102,7 +390102,7 @@
       {
        "titolo": "Handbook of Practical Logic and Automated Reasoning",
        "autori": "John Harrison",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -391461,7 +391461,7 @@
        "citazione": "L. Jeffrey et al., \"Hamiltonian Group Actions and Equivariant Cohomology\", Springer Briefs in Mathematics, Springer, 2019."
       },
       {
-       "titolo": "Hyperbolic complex spaces,",
+       "titolo": "Hyperbolic complex spaces",
        "autori": "S. Kobayashi",
        "editore": "Springer",
        "anno": 2013,
@@ -392722,7 +392722,7 @@
       {
        "titolo": "Dispense del corso di Gestione dei Sistemi Energetici",
        "autori": "Pietro Gabriele, Elena Giacone, Salvatore Mancò",
-       "editore": "\"Dispense del corso di Gestione dei Sistemi Energetici\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -392746,7 +392746,7 @@
       {
        "titolo": "Guide to Energy Management",
        "autori": "Barney L. Capehart, Wayne C. Turner, William J. Kennedy",
-       "editore": null,
+       "editore": "FairMont Press ISBN 0-88173-425-X (ma non sono sicuro",
        "anno": null,
        "edizione": null,
        "isbn": "088173425X",
@@ -392782,7 +392782,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0 471 86633 4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -392806,7 +392806,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -394879,7 +394879,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0-471-86633-4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -394903,7 +394903,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -395702,7 +395702,7 @@
       {
        "titolo": "Fuel cell fundamentals",
        "autori": "Ryan O'Hayre, Suk-Won Cha, Whitney Colella, Fritz B. Prinz",
-       "editore": "Fritz B. Prinz \"Fuel cell fundamentals\" Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -395714,7 +395714,7 @@
       {
        "titolo": "Fuel cell systems explained",
        "autori": "James Larminie, Andrew Dicks",
-       "editore": "Andrew Dicks \"Fuel cell systems explained\" Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -396118,7 +396118,7 @@
       {
        "titolo": "Introduction to Applied Geophysics",
        "autori": "Burger, Sheehan and Jones (2023)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -396130,7 +396130,7 @@
       {
        "titolo": "An Introduction to Applied and Environmental Geophysics",
        "autori": "Reynolds (2011)",
-       "editore": null,
+       "editore": "Wiley-Blackwell",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -396142,7 +396142,7 @@
       {
        "titolo": "Essentials of Geophysical Data Processing",
        "autori": "Wilson (2021)",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -396154,7 +396154,7 @@
       {
        "titolo": "Near-Surface Applied Geophysics",
        "autori": "Everett (2013)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -398720,7 +398720,7 @@
       {
        "titolo": "La Cellula – un approccio molecolare",
        "autori": "G.M.Cooper and R.E.Hausman",
-       "editore": null,
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -399683,7 +399683,7 @@
       {
        "titolo": "From Microphysics to Macrophysics. Methods and Applications of Statistical Physics",
        "autori": "R. Balian",
-       "editore": null,
+       "editore": "Volume I. Springer Verlag",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -402455,7 +402455,7 @@
       {
        "titolo": "Backscattering Spectrometry",
        "autori": "W.-K. Chu, J.W. Mayer, N.-A. Nicolet",
-       "editore": "N.-A. Nicolet “Backscattering Spectrometry” Academic Press",
+       "editore": "Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -407777,7 +407777,7 @@
       {
        "titolo": "Verso una Architettura",
        "autori": "Le Corbusier",
-       "editore": "“Verso una Architettura” Edizioni Longanesi",
+       "editore": "Edizioni Longanesi",
        "anno": 1973,
        "edizione": null,
        "isbn": null,
@@ -425865,7 +425865,7 @@
        "citazione": "Jeanette Favrot Peterson and Kevin Terraciano (eds), The Florentine Codex. An Encyclopedia of the Nahua World in Sixteenth-Century Mexico. Texas: University of Texas Press, 2019, pp. 1-123."
       },
       {
-       "titolo": "Early Modern Global Translatability: the Missions Connected to the Portuguese Empire and World History Periodization,",
+       "titolo": "Early Modern Global Translatability: the Missions Connected to the Portuguese Empire and World History Periodization",
        "autori": "Cattaneo, Angelo",
        "editore": null,
        "anno": 2025,
@@ -426807,7 +426807,7 @@
        "citazione": "Gunitsky, S. (2017), Aftershocks. Great Powers and Domestic Reforms in the 20th Century. Princeton, Princeton University Press: chapters 1, 2, 4, 6."
       },
       {
-       "titolo": "The Return of Nationalist Geopolitics: Liberal Backsliding and Armed Conflict,",
+       "titolo": "The Return of Nationalist Geopolitics: Liberal Backsliding and Armed Conflict",
        "autori": "Cederman, L-E., Galano Toro, P., Girardin, L., Juon, A., and Wucherpfennig, J. (2026)",
        "editore": null,
        "anno": 2026,
@@ -426831,7 +426831,7 @@
        "citazione": "Beckley, M. (2023), “The Peril of Peaking Powers. Economic Slowdowns and Implications for China’s Next Decade” International Security 48(1): 7-46."
       },
       {
-       "titolo": "A Revanchist Chinese Foreign Policy, with Xi Jinping’s Politics in Command,",
+       "titolo": "A Revanchist Chinese Foreign Policy, with Xi Jinping’s Politics in Command",
        "autori": "Stevens, F. (2026)",
        "editore": null,
        "anno": 2026,
@@ -426843,7 +426843,7 @@
        "citazione": "Stevens, F. (2026) “A Revanchist Chinese Foreign Policy, with Xi Jinping’s Politics in Command,” Journal of Contemporary China 35(160): 1742–1761."
       },
       {
-       "titolo": "Security without Exclusivity: Hybrid Alignment under U.S.-China Competition,",
+       "titolo": "Security without Exclusivity: Hybrid Alignment under U.S.-China Competition",
        "autori": "Greitens, S. C., and Kardon, I. B. (2025)",
        "editore": null,
        "anno": 2025,
@@ -426879,7 +426879,7 @@
        "citazione": "McFaul M., Sestanovich S., and Mearsheimer J. (2014), “Faulty Powers: Who started the Ukraine Crisis?” Foreign Affairs 93(6): 167-178."
       },
       {
-       "titolo": "Russia’s War Against Ukraine: Context, Causes, and Consequences,",
+       "titolo": "Russia’s War Against Ukraine: Context, Causes, and Consequences",
        "autori": "Götz, E., and Ekman, P. (2024)",
        "editore": null,
        "anno": 2024,
@@ -426891,7 +426891,7 @@
        "citazione": "Götz, E., and Ekman, P. (2024), “Russia’s War Against Ukraine: Context, Causes, and Consequences,” Problems of Post-Communism 71(3): 193–205."
       },
       {
-       "titolo": "Averting Acute Escalation in Russia’s War against Ukraine,",
+       "titolo": "Averting Acute Escalation in Russia’s War against Ukraine",
        "autori": "Allison, R. (2025)",
        "editore": null,
        "anno": 2025,
@@ -426915,7 +426915,7 @@
        "citazione": "Ross, M. L. (2015), \"What Have We Learned about the Resource Curse?\", Annual Review of Political Science 18: 239-259."
       },
       {
-       "titolo": "International Energy Politics in an Age of Climate Change,",
+       "titolo": "International Energy Politics in an Age of Climate Change",
        "autori": "Colgan, J., and Hinthorn, M. (2023)",
        "editore": null,
        "anno": 2023,
@@ -427390,7 +427390,7 @@
        "citazione": "Kitschelt, H., Mansfeldova, Z., Markowski, R. and Toka, G. (1999), Post-Communist Party Systems: Competition, Representation, and Inter-Party Cooperation, Cambridge, Cambridge University Press, Chapters 1 and 2."
       },
       {
-       "titolo": "The Great Divide: Literacy, Nationalism, and the Communist Collapse,",
+       "titolo": "The Great Divide: Literacy, Nationalism, and the Communist Collapse",
        "autori": "Darden, K. and Grzymala-Busse, A. (2006)",
        "editore": null,
        "anno": 2006,
@@ -427402,7 +427402,7 @@
        "citazione": "Darden, K. and Grzymala-Busse, A. (2006), “The Great Divide: Literacy, Nationalism, and the Communist Collapse,” World Politics, 59(1), 83–115."
       },
       {
-       "titolo": "Does the Iron Curtain Still Exist? The Convergence in Electoral Volatility between Eastern and Western Europe,",
+       "titolo": "Does the Iron Curtain Still Exist? The Convergence in Electoral Volatility between Eastern and Western Europe",
        "autori": "Emanuele, V., Chiaramonte, A. and Soare, S. (2020)",
        "editore": null,
        "anno": 2020,
@@ -427414,7 +427414,7 @@
        "citazione": "Emanuele, V., Chiaramonte, A. and Soare, S. (2020), “Does the Iron Curtain Still Exist? The Convergence in Electoral Volatility between Eastern and Western Europe,” Government and Opposition, 55(2), 308–326."
       },
       {
-       "titolo": "Euroscepticism and Anti-Establishment Parties in Europe,",
+       "titolo": "Euroscepticism and Anti-Establishment Parties in Europe",
        "autori": "Szczerbiak, A. and Taggart, P. (2024)",
        "editore": null,
        "anno": 2024,
@@ -427438,7 +427438,7 @@
        "citazione": "Naxera, V., Bláha, P., Charvát, J. et al. (2026), “Pirates the Czech Way: Sailing (Unsuccessfully) from the ‘Rebel Bay’ to the Calm Waters of Neoliberal Mainstream?” Comparative European Politics, 24, Article 18."
       },
       {
-       "titolo": "The (Not So) Surprising Longevity of Identity Politics: Contemporary Challenges of the State-Society Compact in Central Eastern Europe,",
+       "titolo": "The (Not So) Surprising Longevity of Identity Politics: Contemporary Challenges of the State-Society Compact in Central Eastern Europe",
        "autori": "Agarin, T. (2020)",
        "editore": null,
        "anno": 2020,
@@ -427450,7 +427450,7 @@
        "citazione": "Agarin, T. (2020), “The (Not So) Surprising Longevity of Identity Politics: Contemporary Challenges of the State-Society Compact in Central Eastern Europe,” East European Politics, 36(2), 147–166."
       },
       {
-       "titolo": "Caught between Nationalism and Transnationalism: How Central and East European States Respond to East–West Emigration,",
+       "titolo": "Caught between Nationalism and Transnationalism: How Central and East European States Respond to East–West Emigration",
        "autori": "Waterbury, M. A. (2018)",
        "editore": null,
        "anno": 2018,
@@ -427462,7 +427462,7 @@
        "citazione": "Waterbury, M. A. (2018), “Caught between Nationalism and Transnationalism: How Central and East European States Respond to East–West Emigration,” International Political Science Review, 39(3), 338–352."
       },
       {
-       "titolo": "National Trauma and the Fear of Foreigners: How Past Geopolitical Threat Heightens Anti-Immigration Sentiment Today,",
+       "titolo": "National Trauma and the Fear of Foreigners: How Past Geopolitical Threat Heightens Anti-Immigration Sentiment Today",
        "autori": "Hiers, W., Soehl, T. and Wimmer, A. (2017)",
        "editore": null,
        "anno": 2017,
@@ -427486,7 +427486,7 @@
        "citazione": "Szulecki, K., Bivand Erdal, M. and Stanley, B. (2023), External Voting: The Patterns and Drivers of Central European Migrants’ Homeland Electoral Participation, Cham, Palgrave Macmillan."
       },
       {
-       "titolo": "The Ideational Foundations of the Illiberal Backlash in Central and Eastern Europe: The Case of Hungary,",
+       "titolo": "The Ideational Foundations of the Illiberal Backlash in Central and Eastern Europe: The Case of Hungary",
        "autori": "Buzogány, A. and Varga, M. (2018)",
        "editore": null,
        "anno": 2018,
@@ -427498,7 +427498,7 @@
        "citazione": "Buzogány, A. and Varga, M. (2018), “The Ideational Foundations of the Illiberal Backlash in Central and Eastern Europe: The Case of Hungary,” Review of International Political Economy, 25(6), 811–828."
       },
       {
-       "titolo": "Illiberal Democracy and the Struggle on the Right,",
+       "titolo": "Illiberal Democracy and the Struggle on the Right",
        "autori": "Plattner, M. F. (2019)",
        "editore": null,
        "anno": 2019,
@@ -427510,7 +427510,7 @@
        "citazione": "Plattner, M. F. (2019), “Illiberal Democracy and the Struggle on the Right,” Journal of Democracy, 30(1), 5–19."
       },
       {
-       "titolo": "Concept and Varieties of Illiberalism,",
+       "titolo": "Concept and Varieties of Illiberalism",
        "autori": "Enyedi, Z. (2024)",
        "editore": null,
        "anno": 2024,
@@ -427522,7 +427522,7 @@
        "citazione": "Enyedi, Z. (2024), “Concept and Varieties of Illiberalism,” Politics and Governance, 12."
       },
       {
-       "titolo": "Democratic Backsliding as a Catalyst for Polity-Based Contestation? Populist Radical Right Cooperation in the European Parliament,",
+       "titolo": "Democratic Backsliding as a Catalyst for Polity-Based Contestation? Populist Radical Right Cooperation in the European Parliament",
        "autori": "Chiru, M. and Wunsch, N. (2023)",
        "editore": null,
        "anno": 2023,
@@ -427534,7 +427534,7 @@
        "citazione": "Chiru, M. and Wunsch, N. (2023), “Democratic Backsliding as a Catalyst for Polity-Based Contestation? Populist Radical Right Cooperation in the European Parliament,” Journal of European Public Policy, 30(1), 64–83."
       },
       {
-       "titolo": "Prime Minister Viktor Orbán’s Speech at the 25th Bálványos Summer Free University and Student Camp,",
+       "titolo": "Prime Minister Viktor Orbán’s Speech at the 25th Bálványos Summer Free University and Student Camp",
        "autori": "Orbán, V. (2014)",
        "editore": null,
        "anno": 2014,
@@ -427558,7 +427558,7 @@
        "citazione": "Rak, J. and Skrzypek, M. (2024), “PROFILE: Why Have Social Mobilizations for Women’s Reproductive Rights in Poland Failed?” Social Movement Studies, 23(5), 657–664."
       },
       {
-       "titolo": "Using Liberal–Legal Tools for Illiberal Gains: The European Court of Human Rights and Legal Mobilisation by Conservative Right-Wing Actors,",
+       "titolo": "Using Liberal–Legal Tools for Illiberal Gains: The European Court of Human Rights and Legal Mobilisation by Conservative Right-Wing Actors",
        "autori": "Blokker, P. (2024)",
        "editore": null,
        "anno": 2024,
@@ -427570,7 +427570,7 @@
        "citazione": "Blokker, P. (2024), “Using Liberal–Legal Tools for Illiberal Gains: The European Court of Human Rights and Legal Mobilisation by Conservative Right-Wing Actors,” International Journal of Law in Context, 20(3), 401–418."
       },
       {
-       "titolo": "‘We Won’t Let Brussels Dictate Us’: Eurosceptic Populism in Hungary and Poland,",
+       "titolo": "‘We Won’t Let Brussels Dictate Us’: Eurosceptic Populism in Hungary and Poland",
        "autori": "Csehi, R. and Zgut, E. (2021)",
        "editore": null,
        "anno": 2021,
@@ -427606,7 +427606,7 @@
        "citazione": "Birch, S. (2011), Electoral Malpractice, Oxford, Oxford University Press."
       },
       {
-       "titolo": "State of the World 2019: Autocratization Surges – Resistance Grows,",
+       "titolo": "State of the World 2019: Autocratization Surges – Resistance Grows",
        "autori": "Maerz, S. F., Lührmann, A., Hellmeier, S., Grahn, S. and Lindberg, S. I. (2020)",
        "editore": null,
        "anno": 2019,
@@ -430438,7 +430438,7 @@
      "url": "https://unifi.coursecatalogue.cineca.it/insegnamenti/2026/67037_B336-26-26_141547_842403/2026/67037?coorte=2026",
      "libri": [
       {
-       "titolo": "- Stefano Berretti, Laura Carnevali, Enrico Vicario,",
+       "titolo": "- Stefano Berretti, Laura Carnevali, Enrico Vicario",
        "autori": null,
        "editore": "Società Editrice Esculapio",
        "anno": 2017,
@@ -430660,7 +430660,7 @@
       {
        "titolo": "Electric Machinery",
        "autori": "A.E. Fitzgerald, C. Kingsley, and A. Kusko",
-       "editore": "\" Electric Machinery\" New York: McGraw-Hill Book Company",
+       "editore": "New York: McGraw-Hill Book Company",
        "anno": 1971,
        "edizione": null,
        "isbn": null,
@@ -431581,7 +431581,7 @@
       {
        "titolo": "Circuiti elettrici",
        "autori": null,
-       "editore": "\"Circuiti elettrici\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -431862,7 +431862,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.1 - Dispositivi e circuiti",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -431874,7 +431874,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.2 - Applicazioni.",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -431886,7 +431886,7 @@
       {
        "titolo": "Power Electronics and Motor Drives",
        "autori": "B.K.BOSE",
-       "editore": null,
+       "editore": "Elsevier 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -432008,7 +432008,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.1 - Dispositivi e circuiti",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -432020,7 +432020,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.2 - Applicazioni.",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -432032,7 +432032,7 @@
       {
        "titolo": "Power Electronics and Motor Drives",
        "autori": "B.K.BOSE",
-       "editore": null,
+       "editore": "Elsevier 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -432300,7 +432300,7 @@
      "url": "https://unifi.coursecatalogue.cineca.it/insegnamenti/2026/67037_B336-26-26_141225_842396/2026/67037?coorte=2026",
      "libri": [
       {
-       "titolo": "Meccanica applicata alle macchine,",
+       "titolo": "Meccanica applicata alle macchine",
        "autori": "E. Funaioli ed altri",
        "editore": "Ed. Patron Bologna",
        "anno": null,
@@ -435961,7 +435961,7 @@
       {
        "titolo": "Dispense del corso di Gestione dei Sistemi Energetici",
        "autori": "Pietro Gabriele, Elena Giacone, Salvatore Mancò",
-       "editore": "\"Dispense del corso di Gestione dei Sistemi Energetici\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -435985,7 +435985,7 @@
       {
        "titolo": "Guide to Energy Management",
        "autori": "Barney L. Capehart, Wayne C. Turner, William J. Kennedy",
-       "editore": null,
+       "editore": "FairMont Press ISBN 0-88173-425-X (ma non sono sicuro",
        "anno": null,
        "edizione": null,
        "isbn": "088173425X",
@@ -436021,7 +436021,7 @@
       {
        "titolo": "Handbook of Energy Systems Engineering",
        "autori": "Leslie C. Wilbur",
-       "editore": null,
+       "editore": "editor Wiley Interscience ISBN 0 471 86633 4",
        "anno": null,
        "edizione": null,
        "isbn": "0471866334",
@@ -436045,7 +436045,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -441550,7 +441550,7 @@
       {
        "titolo": "I Principi di Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -441562,7 +441562,7 @@
       {
        "titolo": "Biochimica",
        "autori": "J.M. Berg., J.L. Tymoczko, L. Stryer",
-       "editore": "L. Stryer “Biochimica” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -442569,7 +442569,7 @@
       {
        "titolo": "Molecular Nanomagnets",
        "autori": "Gatteschi, Sessoli, Villain",
-       "editore": null,
+       "editore": "Oxford University Press 2006 (disponibile in biblioteca",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -442581,7 +442581,7 @@
       {
        "titolo": "Molecular Magnetism",
        "autori": "Olivier Kahn",
-       "editore": null,
+       "editore": "Wiley 1993 (disponibile presso i docenti",
        "anno": 1993,
        "edizione": null,
        "isbn": null,
@@ -443343,7 +443343,7 @@
       {
        "titolo": "Biological Materials Science",
        "autori": "Marc Andrè Meyers, Po-Yu Chen",
-       "editore": "Po-Yu Chen \"Biological Materials Science\" Cambridge",
+       "editore": "Cambridge",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -443617,7 +443617,7 @@
       {
        "titolo": "Formulation Technology",
        "autori": "H. Mollet, A. Grubenmann",
-       "editore": "A. Grubenmann: “Formulation Technology” - Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -444930,7 +444930,7 @@
       {
        "titolo": "An introduction to atmospheric thermodynamics",
        "autori": "A.A. Tsonis",
-       "editore": null,
+       "editore": "Cambridge Univ. Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -444942,7 +444942,7 @@
       {
        "titolo": "Fundamentals of atmospheric modeling",
        "autori": "M.J. Jacobson",
-       "editore": null,
+       "editore": "Cambridge Univ. Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -444954,7 +444954,7 @@
       {
        "titolo": "Introduction to atmospheric chemistry",
        "autori": "D. J. Jacob",
-       "editore": null,
+       "editore": "Princeton University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -444966,7 +444966,7 @@
       {
        "titolo": "Chemical Oceanography and the Marine Carbon Cycle",
        "autori": "S. Emerson, J. Hedges",
-       "editore": null,
+       "editore": "Cambridge Univ. Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -468189,7 +468189,7 @@
       {
        "titolo": "PROSPETTIVE E POTENZIALITÀ DELLA DIGITALIZZAZIONE DEL SETTORE FORESTALE IN ITALIA",
        "autori": "Dispense fornite dal docente e Linee guida",
-       "editore": null,
+       "editore": "Dispense fornite dal docente e Linee guida",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -470042,7 +470042,7 @@
       {
        "titolo": "Pyroclastic rocks",
        "autori": "Fisher R.V. e Schmincke H.U. 1984",
-       "editore": null,
+       "editore": "Berlin: Springer",
        "anno": 1984,
        "edizione": null,
        "isbn": null,
@@ -470986,7 +470986,7 @@
       {
        "titolo": "Introduction to Applied Geophysics",
        "autori": "Burger, Sheehan and Jones (2023)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -470998,7 +470998,7 @@
       {
        "titolo": "An Introduction to Applied and Environmental Geophysics",
        "autori": "Reynolds (2011)",
-       "editore": null,
+       "editore": "Wiley-Blackwell",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -471010,7 +471010,7 @@
       {
        "titolo": "Elementi di Geofisica Applicata",
        "autori": "Norinelli (1982)",
-       "editore": "Norinelli (1982) “Elementi di Geofisica Applicata”. Patron",
+       "editore": "Patron",
        "anno": 1982,
        "edizione": null,
        "isbn": null,
@@ -471022,7 +471022,7 @@
       {
        "titolo": "Near-Surface Applied Geophysics",
        "autori": "Everett (2013)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -473639,7 +473639,7 @@
       {
        "titolo": "Introduction to Applied Geophysics",
        "autori": "Burger, Sheehan and Jones (2023)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -473651,7 +473651,7 @@
       {
        "titolo": "An Introduction to Applied and Environmental Geophysics",
        "autori": "Reynolds (2011)",
-       "editore": null,
+       "editore": "Wiley-Blackwell",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -473663,7 +473663,7 @@
       {
        "titolo": "Essentials of Geophysical Data Processing",
        "autori": "Wilson (2021)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -473675,7 +473675,7 @@
       {
        "titolo": "Near-Surface Applied Geophysics",
        "autori": "Everett (2013)",
-       "editore": null,
+       "editore": "Cambridge University press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -481776,7 +481776,7 @@
       {
        "titolo": "The Cambridge Companion to W. B. Yeats",
        "autori": "Marjorie Elizabeth Howes, John S Kelly (eds)",
-       "editore": "\"The Cambridge Companion to W. B. Yeats\"",
+       "editore": null,
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -481788,7 +481788,7 @@
       {
        "titolo": "The Cambridge History of Irish Literature",
        "autori": "Margaret Kelleher, Philip O'Leary (eds)",
-       "editore": "\"The Cambridge History of Irish Literature\"",
+       "editore": null,
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -491462,7 +491462,7 @@
        "citazione": "Donna Gabaccia e Fraser Ottanelli, “Diaspora or International Proletariat? Italian Labor, Labor Migration and the Making of Multi-ethnic States, 1815-1939”, Diaspora: A Journal of International Studies (Spring 1997): 61-84."
       },
       {
-       "titolo": "The Long-Lasting Legacy of the Great Migration: When Millions of African-Americans fled the South in search of a better life, they remade the nation in ways that are still being felt,",
+       "titolo": "The Long-Lasting Legacy of the Great Migration: When Millions of African-Americans fled the South in search of a better life, they remade the nation in ways that are still being felt",
        "autori": "Isabel Wilkerson",
        "editore": null,
        "anno": 2016,
@@ -491474,7 +491474,7 @@
        "citazione": "Isabel Wilkerson, “The Long-Lasting Legacy of the Great Migration: When Millions of African-Americans fled the South in search of a better life, they remade the nation in ways that are still being felt,” Smithsonian Magazine September 2016, on line"
       },
       {
-       "titolo": "Internationalism and the Shaping of National and Ethnic Identity: Italian American Anti-Fascist Volunteers in the Spanish Civil War,",
+       "titolo": "Internationalism and the Shaping of National and Ethnic Identity: Italian American Anti-Fascist Volunteers in the Spanish Civil War",
        "autori": "Fraser Ottanelli",
        "editore": null,
        "anno": 2007,
@@ -508974,7 +508974,7 @@
        "citazione": "Gunitsky, S. (2017), Aftershocks. Great Powers and Domestic Reforms in the 20th Century. Princeton, Princeton University Press: chapters 1, 2, 4, 6."
       },
       {
-       "titolo": "The Return of Nationalist Geopolitics: Liberal Backsliding and Armed Conflict,",
+       "titolo": "The Return of Nationalist Geopolitics: Liberal Backsliding and Armed Conflict",
        "autori": "Cederman, L-E., Galano Toro, P., Girardin, L., Juon, A., and Wucherpfennig, J. (2026)",
        "editore": null,
        "anno": 2026,
@@ -508998,7 +508998,7 @@
        "citazione": "Beckley, M. (2023), “The Peril of Peaking Powers. Economic Slowdowns and Implications for China’s Next Decade” International Security 48(1): 7-46."
       },
       {
-       "titolo": "A Revanchist Chinese Foreign Policy, with Xi Jinping’s Politics in Command,",
+       "titolo": "A Revanchist Chinese Foreign Policy, with Xi Jinping’s Politics in Command",
        "autori": "Stevens, F. (2026)",
        "editore": null,
        "anno": 2026,
@@ -509010,7 +509010,7 @@
        "citazione": "Stevens, F. (2026) “A Revanchist Chinese Foreign Policy, with Xi Jinping’s Politics in Command,” Journal of Contemporary China 35(160): 1742–1761."
       },
       {
-       "titolo": "Security without Exclusivity: Hybrid Alignment under U.S.-China Competition,",
+       "titolo": "Security without Exclusivity: Hybrid Alignment under U.S.-China Competition",
        "autori": "Greitens, S. C., and Kardon, I. B. (2025)",
        "editore": null,
        "anno": 2025,
@@ -509046,7 +509046,7 @@
        "citazione": "McFaul M., Sestanovich S., and Mearsheimer J. (2014), “Faulty Powers: Who started the Ukraine Crisis?” Foreign Affairs 93(6): 167-178."
       },
       {
-       "titolo": "Russia’s War Against Ukraine: Context, Causes, and Consequences,",
+       "titolo": "Russia’s War Against Ukraine: Context, Causes, and Consequences",
        "autori": "Götz, E., and Ekman, P. (2024)",
        "editore": null,
        "anno": 2024,
@@ -509058,7 +509058,7 @@
        "citazione": "Götz, E., and Ekman, P. (2024), “Russia’s War Against Ukraine: Context, Causes, and Consequences,” Problems of Post-Communism 71(3): 193–205."
       },
       {
-       "titolo": "Averting Acute Escalation in Russia’s War against Ukraine,",
+       "titolo": "Averting Acute Escalation in Russia’s War against Ukraine",
        "autori": "Allison, R. (2025)",
        "editore": null,
        "anno": 2025,
@@ -509082,7 +509082,7 @@
        "citazione": "Ross, M. L. (2015), \"What Have We Learned about the Resource Curse?\", Annual Review of Political Science 18: 239-259."
       },
       {
-       "titolo": "International Energy Politics in an Age of Climate Change,",
+       "titolo": "International Energy Politics in an Age of Climate Change",
        "autori": "Colgan, J., and Hinthorn, M. (2023)",
        "editore": null,
        "anno": 2023,
@@ -513052,7 +513052,7 @@
       {
        "titolo": "Geometria analitica e algebra lineare",
        "autori": "G. Anichini, G. Conti e R. Paoletti",
-       "editore": null,
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -513733,7 +513733,7 @@
       {
        "titolo": "Serie Architettura",
        "autori": "Della Collana",
-       "editore": "Della Collana \"Serie Architettura\" della Zanichelli",
+       "editore": "della Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529273,7 +529273,7 @@
       {
        "titolo": "Esculapio",
        "autori": "V. Cavrini, V. Andrisano: Principî di analisi farmaceutica, Società Editrice",
-       "editore": "Società Editrice “Esculapio”",
+       "editore": "Società Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529371,7 +529371,7 @@
       {
        "titolo": "CHIMICA ORGANICA",
        "autori": "SMITH, J.G",
-       "editore": "J.G.: \"CHIMICA ORGANICA\" McGraw-Hill (MI)",
+       "editore": "McGraw-Hill (MI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529383,7 +529383,7 @@
       {
        "titolo": "CHIMICA ORGANICA",
        "autori": "ALLINGER N. L., CAVA M. P., et al",
-       "editore": "et al. : \"CHIMICA ORGANICA\" Zanichelli (BO)",
+       "editore": "Zanichelli (BO",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529395,7 +529395,7 @@
       {
        "titolo": "CHIMICA ORGANICA",
        "autori": "BROWN, FOOTE",
-       "editore": "FOOTE: \"CHIMICA ORGANICA\" EdiSES (NA)",
+       "editore": "EdiSES (NA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529407,7 +529407,7 @@
       {
        "titolo": "CHIMICA ORGANICA",
        "autori": "STREITWIESER A., HEATHCOCK C. H., KOSOWER E. M",
-       "editore": "KOSOWER E. M.: \"CHIMICA ORGANICA\" EdiSES (NA)",
+       "editore": "EdiSES (NA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529457,7 +529457,7 @@
       {
        "titolo": "Fisiologia: dalle molecole ai sistemi integrati",
        "autori": "Emilio Carbone, Giorgio Aicardi, Valentina Carabelli e Roberto Maggi",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529859,7 +529859,7 @@
       {
        "titolo": "Metodi spettroscopici nella chimica organica",
        "autori": null,
-       "editore": "“Metodi spettroscopici nella chimica organica” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -530496,7 +530496,7 @@
       {
        "titolo": "La fabbricazione industriale dei medicinali",
        "autori": "L. Fabris, A. Rigamonti",
-       "editore": null,
+       "editore": "Soc. Ed. Esculapio (Bo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -554158,7 +554158,7 @@
       {
        "titolo": "Biologia e Genetica",
        "autori": "Alessandro, Bucci, Cobellis",
-       "editore": "Cobellis “Biologia e Genetica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -554182,7 +554182,7 @@
       {
        "titolo": "Biologia cellulare e principi di genetica",
        "autori": "Bonaldo, Brancolini et al",
-       "editore": null,
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -555831,7 +555831,7 @@
       {
        "titolo": "WHEATER ISTOPATOLOGIA ESSENZIALE",
        "autori": null,
-       "editore": "\"WHEATER ISTOPATOLOGIA ESSENZIALE\" Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -556150,7 +556150,7 @@
       {
        "titolo": "Harrison' s principles of internal medicine",
        "autori": "J. Larry Jameson, Anthony S. Fauci, Dennis L. Kasper, Stephen L. Hauser, Dan L. Longo, Joseph Loscalzo",
-       "editore": null,
+       "editore": "XX edizione - McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -556162,7 +556162,7 @@
       {
        "titolo": "Wheater's Histology and Pathology",
        "autori": null,
-       "editore": "\"Wheater's Histology and Pathology\" 6th edition - Elsevier",
+       "editore": "6th edition - Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -556569,7 +556569,7 @@
       {
        "titolo": "Chirurgia",
        "autori": "Dionigi R",
-       "editore": null,
+       "editore": "IV Edizione. Masson Editore - Milano 2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -556581,7 +556581,7 @@
       {
        "titolo": "Trattato di chirurgia",
        "autori": "Colombo C, Paletto AE, Maggi G, Masenti E, Massaioli N",
-       "editore": null,
+       "editore": "III Edizione. Edizioni Minerva Medica - Torino 2001",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -561047,7 +561047,7 @@
       {
        "titolo": "Biologia e Genetica",
        "autori": "Alessandro, Bucci, Cobellis",
-       "editore": "Cobellis “Biologia e Genetica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -561071,7 +561071,7 @@
       {
        "titolo": "Biologia cellulare e principi di genetica",
        "autori": "Bonaldo, Brancolini et al",
-       "editore": null,
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -561691,7 +561691,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "Berne & Levy",
-       "editore": "Berne & Levy “Fisiologia” – Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -569733,7 +569733,7 @@
       {
        "titolo": "Elementi di Chimica Organica",
        "autori": "W.H. Brown, M.K. Campbell, S. O. Farrel",
-       "editore": "S. O. Farrel \"Elementi di Chimica Organica\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -570076,7 +570076,7 @@
       {
        "titolo": "Elementi di Chimica Organica",
        "autori": "W.H. Brown, M.K. Campbell, S. O. Farrel",
-       "editore": "S. O. Farrel \"Elementi di Chimica Organica\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -572295,7 +572295,7 @@
       {
        "titolo": "Metallurgia e materiali non metallici",
        "autori": "S. Barella, A. Gruttadauria",
-       "editore": null,
+       "editore": "Esculapio editore",
        "anno": null,
        "edizione": null,
        "isbn": null,

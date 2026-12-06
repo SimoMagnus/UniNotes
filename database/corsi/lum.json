@@ -4350,7 +4350,7 @@
       {
        "titolo": "L’essenziale di biologia molecolare della cellula",
        "autori": "Alberts, Johnson, Lewis, Morgan, Raff, Roberts, Walter",
-       "editore": null,
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -4374,7 +4374,7 @@
       {
        "titolo": "Fisica biomedica",
        "autori": "D. Scannicchio",
-       "editore": "D. Scannicchio \"Fisica biomedica\" - Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -4398,7 +4398,7 @@
       {
        "titolo": "Fisica biomedica",
        "autori": "Scannicchio",
-       "editore": "Scannicchio \"Fisica biomedica\" - Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -11252,7 +11252,7 @@
       {
        "titolo": "Electronic in Advanced Research Industry: From Industry 4.0 to Industry 5.0 Advances",
        "autori": "Massaro",
-       "editore": null,
+       "editore": "Wiley/IEEE",
        "anno": 2022,
        "edizione": null,
        "isbn": "9781119716877",
@@ -11322,7 +11322,7 @@
       {
        "titolo": "Polymer Processing: Principles and Design",
        "autori": "D.G. Baird, D. I. Collias",
-       "editore": "“Polymer Processing: Principles and Design” Wiley",
+       "editore": "Wiley",
        "anno": 2014,
        "edizione": null,
        "isbn": null,

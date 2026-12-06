@@ -54,7 +54,7 @@
       {
        "titolo": "Chimica",
        "autori": "Kotz, Treichel, Townsend",
-       "editore": "“Chimica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1542,7 +1542,7 @@
       {
        "titolo": "Dai Geni ai Genomi",
        "autori": "Jeremy Dale, et al",
-       "editore": "et al. \"Dai Geni ai Genomi\" - EDISES (terza edizione)",
+       "editore": "EDISES (terza edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1554,7 +1554,7 @@
       {
        "titolo": "DNA Ricombinante",
        "autori": "James D.Watson et al",
-       "editore": null,
+       "editore": "Zanichelli (seconda edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1566,7 +1566,7 @@
       {
        "titolo": "Biotecnologie Molecolari",
        "autori": "Terry A. Brown",
-       "editore": null,
+       "editore": "Zanichelli (seconde edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -4129,7 +4129,7 @@
       {
        "titolo": "Fisica",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "\"Fisica\" Vol. 1 EdiSES R. Resnick",
+       "editore": "Vol. 1 EdiSES R. Resnick",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7526,7 +7526,7 @@
       {
        "titolo": "Chimica Fisica",
        "autori": null,
-       "editore": null,
+       "editore": "di P. Atkins e J. De Paula (Zanichelli editore). Edizione: 6",
        "anno": 2020,
        "edizione": null,
        "isbn": "8808620522",
@@ -10904,7 +10904,7 @@
        "citazione": ". Structure and Performance of Cements, 2nd Edition, Edited by J. Bensted and P. Barnes, Spon Press, London, 2002, ISBN 0–419–23330–X."
       },
       {
-       "titolo": "Cement Chemistry,",
+       "titolo": "Cement Chemistry",
        "autori": "H. F. W. Taylor",
        "editore": null,
        "anno": 1997,
@@ -12210,7 +12210,7 @@
       {
        "titolo": "Strumenti finanziari",
        "autori": null,
-       "editore": null,
+       "editore": "2025) Create McGraw-Hill ISBN 9798219008047",
        "anno": 2025,
        "edizione": null,
        "isbn": "9798219008047",
@@ -15188,7 +15188,7 @@
       {
        "titolo": "Strumenti finanziari",
        "autori": null,
-       "editore": null,
+       "editore": "2025) Create McGraw-Hill ISBN 9798219008047",
        "anno": 2025,
        "edizione": null,
        "isbn": "9798219008047",
@@ -16805,7 +16805,7 @@
       {
        "titolo": "Il Core Competence dell'educatore professionale",
        "autori": "Crisafulli, Molteni, Paoletti, Scarpa, Sambugaro, Giuliodoro",
-       "editore": null,
+       "editore": "Edizioni UNICOPLI. Maida",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -17569,7 +17569,7 @@
       {
        "titolo": "Introduzione alle scienze infermieristiche",
        "autori": "P.C. Motta",
-       "editore": null,
+       "editore": "Carocci Faber",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -17581,7 +17581,7 @@
       {
        "titolo": "Storia e filosofia dell’assistenza infermieristica",
        "autori": "E. Manzoni, M. Lusignani, B. Mazzoleni, 2^ edizione",
-       "editore": null,
+       "editore": "Masson-Elsevier",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -18720,7 +18720,7 @@
       {
        "titolo": "La forma della cura. Tecniche socio e psicodrammatiche nella formazione degli operatori educativi e della cura",
        "autori": "Luigi Dotti",
-       "editore": null,
+       "editore": "Franco Angeli-Psicoterapie 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -35058,7 +35058,7 @@
       {
        "titolo": "Fisica",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "\"Fisica\" Vol. 1 EdiSES",
+       "editore": "Vol. 1 EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38940,7 +38940,7 @@
       {
        "titolo": "ECDL HEATH Sistemi informativi per la sanità",
        "autori": "Teti, Festa",
-       "editore": null,
+       "editore": "Apogeo 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -51943,7 +51943,7 @@
       {
        "titolo": "Psicologia generale sociale e clinica",
        "autori": "Perna Colamonico",
-       "editore": "“Psicologia generale sociale e clinica” Ed. Carocci Faber",
+       "editore": "Ed. Carocci Faber",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -65000,7 +65000,7 @@
       {
        "titolo": "Il linguaggio C. Fondamenti e tecniche di programmazione",
        "autori": "Paul Deitel, Harvey Deitel",
-       "editore": null,
+       "editore": "Pearson Italia",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -67637,7 +67637,7 @@
       {
        "titolo": "Il linguaggio C. Fondamenti e tecniche di programmazione",
        "autori": "Paul Deitel, Harvey Deitel",
-       "editore": null,
+       "editore": "Pearson Italia",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -93196,7 +93196,7 @@
       {
        "titolo": "Workers of All Colors Unite! Race and the Origins of American Socialism",
        "autori": "Lorenzo Costaguta",
-       "editore": null,
+       "editore": "Chicago: University of Illinois Press",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -104788,7 +104788,7 @@
       {
        "titolo": "Workers of All Colors Unite! Race and the Origins of American Socialism",
        "autori": "Lorenzo Costaguta",
-       "editore": null,
+       "editore": "Chicago: University of Illinois Press",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -104979,7 +104979,7 @@
       {
        "titolo": "Workers of All Colors Unite! Race and the Origins of American Socialism",
        "autori": "Lorenzo Costaguta",
-       "editore": null,
+       "editore": "Chicago: University of Illinois Press",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -114180,7 +114180,7 @@
       {
        "titolo": "MANUALE KOTTAK - PARTI DA STUDIARE.PDF",
        "autori": null,
-       "editore": null,
+       "editore": "McGraw-Hill (Solo i capitoli indicati nel documento",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -118519,7 +118519,7 @@
       {
        "titolo": "Igiene",
        "autori": "Barbuti S., Belelli E., Fara G.M., Giammanco G., Monduzzi Editore",
-       "editore": "Monduzzi Editore. «Igiene»",
+       "editore": "Monduzzi Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -121630,7 +121630,7 @@
       {
        "titolo": "Igiene",
        "autori": "Barbuti S., Belelli E., Fara G.M., Giammanco G., Monduzzi Editore",
-       "editore": "Monduzzi Editore. «Igiene»",
+       "editore": "Monduzzi Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -126801,7 +126801,7 @@
       {
        "titolo": "Salute e qualità della vita nella società del benessere",
        "autori": "De Piccoli N. (2014)",
-       "editore": null,
+       "editore": "Carocci",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -139257,7 +139257,7 @@
       {
        "titolo": "Igiene Medicina preventiva Sanità pubblica",
        "autori": "S. Barbuti, G.M. Fara, G. Giammanco",
-       "editore": null,
+       "editore": "Edises",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -139269,7 +139269,7 @@
       {
        "titolo": "Compendio di diritto alimentare",
        "autori": "P. Borghi, L. Costato, V. Paganizza, S. Rizzioli, L. Salvi",
-       "editore": "L. Salvi «Compendio di diritto alimentare». CEDAM",
+       "editore": "CEDAM",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -141682,7 +141682,7 @@
       {
        "titolo": "Le basi molecolari della Nutrizione",
        "autori": null,
-       "editore": null,
+       "editore": "Giuseppe Arienti. Piccin ISBN 978-88-299-2698-5",
        "anno": null,
        "edizione": null,
        "isbn": "9788829926985",
@@ -150027,7 +150027,7 @@
       {
        "titolo": "Yardbird",
        "autori": "Ross Russell, Bird Lives! The High Life and Hard Times of Charlie (",
-       "editore": null,
+       "editore": "Parker. New York: Da Capo Press",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -155128,7 +155128,7 @@
       {
        "titolo": "Persiles",
        "autori": "Per l’eventuale uso di edizioni del",
-       "editore": null,
+       "editore": "Per l’eventuale uso di edizioni del",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163305,7 +163305,7 @@
       {
        "titolo": "Yardbird",
        "autori": "Ross Russell, Bird Lives! The High Life and Hard Times of Charlie (",
-       "editore": null,
+       "editore": "Parker. New York: Da Capo Press",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -169966,7 +169966,7 @@
       {
        "titolo": "Persiles",
        "autori": "Per l’eventuale uso di edizioni del",
-       "editore": null,
+       "editore": "Per l’eventuale uso di edizioni del",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -185785,7 +185785,7 @@
      "url": "https://of.uniupo.it/syllabus/2026/300073/A116/C142584",
      "libri": [
       {
-       "titolo": "Distributed Systems, 4th ed.,",
+       "titolo": "Distributed Systems, 4th ed.",
        "autori": "M. van Steen e A.S. Tanenbaum",
        "editore": null,
        "anno": 2023,
@@ -185797,7 +185797,7 @@
        "citazione": "M. van Steen e A.S. Tanenbaum, \"Distributed Systems, 4th ed.,\" 2023 (scaricabile gratuitamente dal sito web: https://www.distributed-systems.net)."
       },
       {
-       "titolo": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems,",
+       "titolo": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
        "autori": "M. Kleppman",
        "editore": "O'Reilly",
        "anno": 2017,
@@ -185809,7 +185809,7 @@
        "citazione": "M. Kleppman, \"Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems,\" O'Reilly, 2017."
       },
       {
-       "titolo": "Learning Spark: Lightning-Fast Data Analytics, 2/E,",
+       "titolo": "Learning Spark: Lightning-Fast Data Analytics, 2/E",
        "autori": "J. S. Damji, B. Wenig, T. Das, e D. Lee",
        "editore": "O'Reilly",
        "anno": 2020,
@@ -192341,7 +192341,7 @@
       {
        "titolo": "Yardbird",
        "autori": "Ross Russell, Bird Lives! The High Life and Hard Times of Charlie (",
-       "editore": null,
+       "editore": "Parker. New York: Da Capo Press",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -196575,7 +196575,7 @@
       {
        "titolo": "Persiles",
        "autori": "Per l’eventuale uso di edizioni del",
-       "editore": null,
+       "editore": "Per l’eventuale uso di edizioni del",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -206656,7 +206656,7 @@
      "url": "https://of.uniupo.it/syllabus/2026/300073/A134/C138307",
      "libri": [
       {
-       "titolo": "Modern Quantum Chemistry: Introduction to Advanced Electronic Structure Theory,",
+       "titolo": "Modern Quantum Chemistry: Introduction to Advanced Electronic Structure Theory",
        "autori": "A. Szabo and N. S. Ostlund",
        "editore": null,
        "anno": 1996,
@@ -206670,7 +206670,7 @@
       {
        "titolo": "Methods of Molecular Quantum Mechanics. 2nd Ed.",
        "autori": "R. McWeeny",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -206682,7 +206682,7 @@
       {
        "titolo": "Molecular Electronic Structure Theory",
        "autori": "T. Helgaker, P. Jørgensen, and J. Olsen",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -206908,7 +206908,7 @@
       {
        "titolo": "Advanced Organic Chemistry: Reactions and Synthesis",
        "autori": "Carey, Sundberg",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208364,7 +208364,7 @@
       {
        "titolo": "Advanced Organic Chemistry: Reactions and Synthesis",
        "autori": "Carey, Sundberg",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -212673,7 +212673,7 @@
       {
        "titolo": "Biochimica Applicata",
        "autori": "Stoppini, M e Bellotti, V",
-       "editore": "V “Biochimica Applicata” Ed. EdiSES ISBN",
+       "editore": "Ed. EdiSES ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9788879597135",
@@ -232439,7 +232439,7 @@
       {
        "titolo": "Critical thinking: un’introduzione",
        "autori": "Canale, D., Ciuni, R:, Frigerio, A., Tuzet, G",
-       "editore": "G. “Critical thinking: un’introduzione”. Egea",
+       "editore": "Egea",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -237068,7 +237068,7 @@
       {
        "titolo": "Patologia generale e fisiopatologia generale",
        "autori": "A) Materiale didattico fornito dal Docente; capitoli selezionati dai testi",
-       "editore": null,
+       "editore": "Volume 1- Edizione:VII 2026 - Editore:Piccin",
        "anno": 2026,
        "edizione": null,
        "isbn": null,
@@ -240057,7 +240057,7 @@
       {
        "titolo": "Patologia generale e fisiopatologia generale",
        "autori": "A) Materiale didattico fornito dal Docente; capitoli selezionati dai testi",
-       "editore": null,
+       "editore": "Volume 1- Edizione:VII 2026 - Editore:Piccin",
        "anno": 2026,
        "edizione": null,
        "isbn": null,

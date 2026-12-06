@@ -11245,7 +11245,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "Stanfield C.L",
-       "editore": "Stanfield C.L. “Fisiologia” EdiSES 2023 (VI ediz.)",
+       "editore": "EdiSES 2023 (VI ediz",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -11836,7 +11836,7 @@
       {
        "titolo": "Professione Igieneista Manuale dell’Igiene Ambientale e territorial",
        "autori": "Libri di testo: G. Gilli",
-       "editore": null,
+       "editore": "Ed. Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -14185,7 +14185,7 @@
       {
        "titolo": "Introduzione alla Chimica Organica",
        "autori": "Per la parte generale: W.H. Brown e T. Poon",
-       "editore": null,
+       "editore": "EDISES",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -14197,7 +14197,7 @@
       {
        "titolo": "Guida alla soluzione dei problemi da Introduzione alla Chimica Organica",
        "autori": "Per gli esercizi: F.S. Lee, W.H. Brown e T. Poon",
-       "editore": null,
+       "editore": "EDISES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -16798,7 +16798,7 @@
       {
        "titolo": "La chimica organica in laboratorio",
        "autori": null,
-       "editore": null,
+       "editore": "Autore: Marco D’Ischia Editore: Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18270,7 +18270,7 @@
       {
        "titolo": "Introduction to Proteomics",
        "autori": "Liebler, Daniel C",
-       "editore": "Daniel C. “Introduction to Proteomics” Humana Press",
+       "editore": "Humana Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18282,7 +18282,7 @@
       {
        "titolo": "Proteomica",
        "autori": "T. Alberio, M. Fasano, P. Roncada",
-       "editore": "P. Roncada “Proteomica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19600,7 +19600,7 @@
       {
        "titolo": "Chimica Analitica Quantitativa",
        "autori": "HARRIS",
-       "editore": "HARRIS “Chimica Analitica Quantitativa” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19612,7 +19612,7 @@
       {
        "titolo": "Chimica Analitica Strumentale",
        "autori": "SKOOG HOLLER",
-       "editore": "SKOOG HOLLER “Chimica Analitica Strumentale” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22320,7 +22320,7 @@
       {
        "titolo": "Principles of polymer morphology",
        "autori": "D, C. Bassett",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22576,7 +22576,7 @@
       {
        "titolo": "Scienza e tecnologia dei materiali",
        "autori": "W.F. Smith",
-       "editore": null,
+       "editore": "McGraw-Hill Libri Italia srl –1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -25064,7 +25064,7 @@
       {
        "titolo": "Biochimica",
        "autori": "M. K. Campbell, S. O. Farrel",
-       "editore": "S. O. Farrel. \"Biochimica\" EdiSES (ultima edizione)",
+       "editore": "EdiSES (ultima edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -25310,7 +25310,7 @@
       {
        "titolo": "Introduzione alla Chimica organica",
        "autori": "W. Brown e T. Poon",
-       "editore": "“Introduzione alla Chimica organica” ed. EdiSES",
+       "editore": "ed. EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -25854,7 +25854,7 @@
       {
        "titolo": "Quality systems and controls for pharmaceuticals",
        "autori": "Dipak K. Sarker",
-       "editore": null,
+       "editore": "Wiley (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -31893,7 +31893,7 @@
       {
        "titolo": "Pediatria Generale e Specialistica",
        "autori": "Pediatria: - Principi, Rubino, Vierucci",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32615,7 +32615,7 @@
       {
        "titolo": "Manuale di Nutrizione Applicata",
        "autori": "Scienze Tecniche Dietetiche Applicate",
-       "editore": null,
+       "editore": "VI Edizione 2024 Idelson Gnocchi Ed. Bozzetto",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -50556,7 +50556,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -50568,7 +50568,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -50580,7 +50580,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55044,7 +55044,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. Editore",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55306,7 +55306,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. Editore",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57472,7 +57472,7 @@
       {
        "titolo": "Il mondo invisibile dei pazienti fragili",
        "autori": "De Toni, Giacomelli, Isis",
-       "editore": "Isis “Il mondo invisibile dei pazienti fragili” UTET 2010",
+       "editore": "UTET 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -58988,7 +58988,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. EdiSES",
+       "editore": "EdiSES",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -60393,7 +60393,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. Editore",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60429,7 +60429,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. EdiSES",
+       "editore": "EdiSES",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -61670,7 +61670,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. Editore",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -61706,7 +61706,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. EdiSES",
+       "editore": "EdiSES",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -63636,7 +63636,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63648,7 +63648,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63660,7 +63660,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63805,7 +63805,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -65191,7 +65191,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -67473,7 +67473,7 @@
        "citazione": "I.D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -68817,7 +68817,7 @@
       {
        "titolo": "Fondamenti di “Algebra Lineare e Geometria",
        "autori": "C. Zanella",
-       "editore": null,
+       "editore": "Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69243,7 +69243,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69255,7 +69255,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69267,7 +69267,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69506,7 +69506,7 @@
       {
        "titolo": "Elementi di Fisica - Elettromagnetismo e Onde",
        "autori": "Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69518,7 +69518,7 @@
       {
        "titolo": "Fisica II",
        "autori": "C. Mencuccini, V. Silvestrini",
-       "editore": "V. Silvestrini - \"Fisica II\" - Ed. Liguori",
+       "editore": "Ed. Liguori",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69626,7 +69626,7 @@
        "citazione": "I.D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -75555,7 +75555,7 @@
       {
        "titolo": "Le radici dell’Informatica. Dal bit alla programmazione strutturata",
        "autori": "Chianese A., Moscato V., Picariello A. (2017)",
-       "editore": null,
+       "editore": "Maggioli Ed",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -76365,7 +76365,7 @@
       {
        "titolo": "Materiali da costruzione",
        "autori": "L. Bertolini",
-       "editore": "“Materiali da costruzione” - Vol. I - Città Studi Edizioni",
+       "editore": "Vol. I - Città Studi Edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77318,7 +77318,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -79184,7 +79184,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -79616,7 +79616,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79628,7 +79628,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79640,7 +79640,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -80233,7 +80233,7 @@
        "citazione": "I.D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -80505,7 +80505,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -80517,7 +80517,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: o Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -81784,7 +81784,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81796,7 +81796,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81808,7 +81808,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81868,7 +81868,7 @@
       {
        "titolo": "Fondamenti di “Algebra Lineare e Geometria",
        "autori": "C. Zanella",
-       "editore": null,
+       "editore": "Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82097,7 +82097,7 @@
       {
        "titolo": "Elementi di Fisica - Elettromagnetismo e Onde",
        "autori": "Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82109,7 +82109,7 @@
       {
        "titolo": "Fisica II",
        "autori": "C. Mencuccini, V. Silvestrini",
-       "editore": "V. Silvestrini - \"Fisica II\" - Ed. Liguori",
+       "editore": "Ed. Liguori",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82203,7 +82203,7 @@
        "citazione": "I.D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -83103,7 +83103,7 @@
      "url": "https://www.corsi.unina.it/P39/insegnamenti/2024/U2803",
      "libri": [
       {
-       "titolo": "Antenna Theory: Analysis and Design,",
+       "titolo": "Antenna Theory: Analysis and Design",
        "autori": "C.A. Balanis",
        "editore": "Wiley",
        "anno": null,
@@ -83115,7 +83115,7 @@
        "citazione": "C.A. Balanis, \"Antenna Theory: Analysis and Design,\" Wiley."
       },
       {
-       "titolo": "Antennas and Radiowave propagation,",
+       "titolo": "Antennas and Radiowave propagation",
        "autori": "R.E. Collin",
        "editore": "McGraw-Hill",
        "anno": null,
@@ -85829,7 +85829,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85841,7 +85841,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85853,7 +85853,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -87651,7 +87651,7 @@
       {
        "titolo": "Impianti Elettrici vol. 1",
        "autori": "F. M. Gatta",
-       "editore": "\"Impianti Elettrici vol. 1\" Società Editrice Esculapio",
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -87663,7 +87663,7 @@
       {
        "titolo": "Impianti di Produzione dell’Energia Elettrica",
        "autori": "R. Caldon, F. Bignucolo",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -88168,7 +88168,7 @@
       {
        "titolo": "Fondamenti di “Algebra Lineare e Geometria",
        "autori": "C. Zanella",
-       "editore": null,
+       "editore": "Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -88560,7 +88560,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -88572,7 +88572,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -88584,7 +88584,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -88728,7 +88728,7 @@
        "citazione": "I.D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -88740,7 +88740,7 @@
        "citazione": "H. A. Haus, J.R. Melcher, “Electromagnetic Fields And Energy,” Prentice Hall, 1989 Per Ulteriori Esercizi Svolti"
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -89225,7 +89225,7 @@
      "url": "https://www.corsi.unina.it/N43/insegnamenti/2024/U2803",
      "libri": [
       {
-       "titolo": "Antenna Theory: Analysis and Design,",
+       "titolo": "Antenna Theory: Analysis and Design",
        "autori": "C.A. Balanis",
        "editore": "Wiley",
        "anno": null,
@@ -89237,7 +89237,7 @@
        "citazione": "C.A. Balanis, \"Antenna Theory: Analysis and Design,\" Wiley."
       },
       {
-       "titolo": "Antennas and Radiowave propagation,",
+       "titolo": "Antennas and Radiowave propagation",
        "autori": "R.E. Collin",
        "editore": "McGraw-Hill",
        "anno": null,
@@ -89272,7 +89272,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -89284,7 +89284,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: o Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -90249,7 +90249,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Complementi di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -90261,7 +90261,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Applicazioni di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91815,7 +91815,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91827,7 +91827,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91839,7 +91839,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -92325,7 +92325,7 @@
       {
        "titolo": "Felder's Elementary Principles of Chemical Processes",
        "autori": "Felder R.M., Rousseau R.W., Bullard L.G. (2016)",
-       "editore": null,
+       "editore": "Wiley Ed. (IV Edizione",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -92337,7 +92337,7 @@
       {
        "titolo": "Process Heat Transfer",
        "autori": "Kern D.K. (1950)",
-       "editore": "Kern D.K. (1950). \"Process Heat Transfer\". McGraw Hill Ed",
+       "editore": "McGraw Hill Ed",
        "anno": 1950,
        "edizione": null,
        "isbn": null,
@@ -92349,7 +92349,7 @@
       {
        "titolo": "Unit Operations of Chemical Engineering",
        "autori": "McCabe W., Smith J., Harriott P. (2004)",
-       "editore": null,
+       "editore": "McGraw Hill Ed. (VII Edizione",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -92361,7 +92361,7 @@
       {
        "titolo": "Chemical Reaction Engineering",
        "autori": "Levenspiel O. (1998)",
-       "editore": null,
+       "editore": "Wiley Ed. (III Edizione",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -92928,7 +92928,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -92940,7 +92940,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: o Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -93924,7 +93924,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Complementi di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -93936,7 +93936,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Applicazioni di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -96960,7 +96960,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -97428,7 +97428,7 @@
       {
        "titolo": "Elementi di Fisica - Meccanica e Termodinamica",
        "autori": "MNV: Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97440,7 +97440,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "HR: Halliday, Resnick, Walker",
-       "editore": "\"Fondamenti di Fisica\". Ambrosiana Milano",
+       "editore": "Ambrosiana Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97452,7 +97452,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "SJ: Serway, Jewett",
-       "editore": "\"Principi di Fisica\". Edises Napoli",
+       "editore": "Edises Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97629,7 +97629,7 @@
       {
        "titolo": "Elementi di Fisica - Elettromagnetismo e Onde",
        "autori": "Mazzoldi, Nigro, Voci",
-       "editore": null,
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97641,7 +97641,7 @@
       {
        "titolo": "Fisica II",
        "autori": "C. Mencuccini, V. Silvestrini",
-       "editore": "V. Silvestrini - \"Fisica II\" - Ed. Liguori",
+       "editore": "Ed. Liguori",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97913,7 +97913,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -97925,7 +97925,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: o Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -98141,7 +98141,7 @@
        "citazione": "D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -98261,7 +98261,7 @@
        "citazione": "I.D. Mayergoyz, W. Lawson, Elementi Di Teoria Dei Circuiti, Utet, 2000."
       },
       {
-       "titolo": "Electromagnetic Fields And Energy,",
+       "titolo": "Electromagnetic Fields And Energy",
        "autori": "H. A. Haus, J.R. Melcher",
        "editore": "Prentice Hall",
        "anno": 1989,
@@ -98648,7 +98648,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -98660,7 +98660,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Libro di testo: o Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -101640,7 +101640,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -105685,7 +105685,7 @@
       {
        "titolo": "Dispense di Idraulica",
        "autori": "TESTO CONSIGLIATO",
-       "editore": "TESTO CONSIGLIATO: \"Dispense di Idraulica\"",
+       "editore": null,
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -109907,7 +109907,7 @@
       {
        "titolo": "Materiali da costruzione",
        "autori": "L. Bertolini",
-       "editore": "“Materiali da costruzione” - Vol. I - Città Studi Edizioni",
+       "editore": "Vol. I - Città Studi Edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -120210,7 +120210,7 @@
       {
        "titolo": "Quaderni di linguistica e linguaggi specialistici dell’Università di Teramo/Indagini",
        "autori": null,
-       "editore": null,
+       "editore": "Aracne",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -125128,7 +125128,7 @@
       {
        "titolo": "Lezioni di Meccanica Razionale",
        "autori": "Salvatore Rionero",
-       "editore": null,
+       "editore": "Nuova Edizione (Prefazione di Florinda Capone). Aracne",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -125140,7 +125140,7 @@
       {
        "titolo": "Meccanica Razionale",
        "autori": "P. Biscari; T. Ruggeri; G. Saccomandi; M. Vianello",
-       "editore": "M. Vianello: \"Meccanica Razionale\". Springer Verlag (2022)",
+       "editore": "Springer Verlag (2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -125152,7 +125152,7 @@
       {
        "titolo": "Lezioni di Meccanica Razionale",
        "autori": "S. Rionero",
-       "editore": null,
+       "editore": "Nuova edizione. Aracne",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -125164,7 +125164,7 @@
       {
        "titolo": "Lezioni di Meccanica Razionale",
        "autori": "T. Levi-Civita; U. Amaldi",
-       "editore": null,
+       "editore": "Zanichelli Editore (2016). Terza edizione",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -125742,7 +125742,7 @@
       {
        "titolo": "Existence and optimality of competitive equilibria",
        "autori": "C.D. Aliprantis, D.J. Brown, O. Burkinshaw",
-       "editore": null,
+       "editore": "Springer-Verlag (1990",
        "anno": 1990,
        "edizione": null,
        "isbn": null,
@@ -125754,7 +125754,7 @@
       {
        "titolo": "Advanced microeconomic theory",
        "autori": "G.A. Jehle, P.J. Reny",
-       "editore": null,
+       "editore": "Addison Wesley (2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -125766,7 +125766,7 @@
       {
        "titolo": "Microeconomic theory",
        "autori": "A. Mas Colell, M.D. Whinston, J.R. Green",
-       "editore": null,
+       "editore": "Oxford University Press (1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -126034,7 +126034,7 @@
       {
        "titolo": "Logica",
        "autori": "Vito M. Abrusci e Lorenzo Tortora de Falco",
-       "editore": null,
+       "editore": "Volume 2 Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -126046,7 +126046,7 @@
       {
        "titolo": "Elements of set theory",
        "autori": "Herbert B. Enderton",
-       "editore": "Herbert B. Enderton \"Elements of set theory\" Accademic Press",
+       "editore": "Accademic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -128043,7 +128043,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "Solomon, Martin C, Martin D, Berg",
-       "editore": "Berg. “Elementi di Biologia”. EdiSES",
+       "editore": "EdiSES",
        "anno": 2017,
        "edizione": null,
        "isbn": "9788879599382",
@@ -133684,7 +133684,7 @@
       {
        "titolo": "Meccanica dei Fluidi",
        "autori": "Il testo di riferimento è: Yunus A. Cengel, John M. Cimbala",
-       "editore": "“Meccanica dei Fluidi” (McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -160236,7 +160236,7 @@
       {
        "titolo": "Tabelle di Composizione degli Alimenti",
        "autori": "Vitale, Giacco",
-       "editore": null,
+       "editore": "Ed. Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -162298,7 +162298,7 @@
       {
        "titolo": "The science and archaeology of materials. An investigation of inorganic materials",
        "autori": "J. Henderson",
-       "editore": null,
+       "editore": "Routledge ed. London and New York",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -162310,7 +162310,7 @@
       {
        "titolo": "Introduzione alla petrografia ottica",
        "autori": "A.Peccerillo and D.Perugini",
-       "editore": null,
+       "editore": "Morlacchi Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163346,7 +163346,7 @@
       {
        "titolo": "The science and archaeology of materials. An investigation of inorganic materials",
        "autori": "J. Henderson",
-       "editore": null,
+       "editore": "Routledge ed. London and New York",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163358,7 +163358,7 @@
       {
        "titolo": "Introduzione alla petrografia ottica",
        "autori": "A.Peccerillo and D.Perugini",
-       "editore": null,
+       "editore": "Morlacchi Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -164065,7 +164065,7 @@
       {
        "titolo": "Metodi spettroscopici in chimica organica",
        "autori": "M. Hesse, H. Meier, B. Zeeh",
-       "editore": null,
+       "editore": "Ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -188965,7 +188965,7 @@
       {
        "titolo": "Primer on the Autonomic Nervous System",
        "autori": "Robertson et al",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -197786,7 +197786,7 @@
       {
        "titolo": "Geometria descrittiva. Metodi e costruzioni (Vol. 1)",
        "autori": "R. Migliari (2009)",
-       "editore": null,
+       "editore": "Città Studi Edizioni",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -197810,7 +197810,7 @@
       {
        "titolo": "Sistemi Informativi Territoriali. Principi e applicazioni",
        "autori": "F. Migliaccio, D. Carrion (2020)",
-       "editore": null,
+       "editore": "UTET Università",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -210379,7 +210379,7 @@
        "citazione": "Radovan Miucic, Connected Vehicles: Intelligent Transportation Systems (2019) 10.1007/978-3-319-94785-3 Springer International Publishing"
       },
       {
-       "titolo": "Foundations of Robotics,",
+       "titolo": "Foundations of Robotics",
        "autori": "B. Siciliano, L. Villani, G. Oriolo, A. De Luca",
        "editore": "Springer",
        "anno": 2025,
@@ -210391,7 +210391,7 @@
        "citazione": "B. Siciliano, L. Villani, G. Oriolo, A. De Luca, “Foundations of Robotics,” Springer, London, 2025, ISBN: 978-3-031-85523-8"
       },
       {
-       "titolo": "Introduction to Autonomous Mobile Robots,",
+       "titolo": "Introduction to Autonomous Mobile Robots",
        "autori": "R. Siegwart, I. R. Nourbakhsh, D. Scaramuzza",
        "editore": "MIT Press",
        "anno": 2011,
@@ -210403,7 +210403,7 @@
        "citazione": "R. Siegwart, I. R. Nourbakhsh, D. Scaramuzza, “Introduction to Autonomous Mobile Robots,” 2nd edition, MIT Press, 2011, ISBN: 9780262015356"
       },
       {
-       "titolo": "Modern Robotics: Mechanics, Planning, and Control,",
+       "titolo": "Modern Robotics: Mechanics, Planning, and Control",
        "autori": "K. M. Lynch, F. C. Park",
        "editore": "Cambridge University Press",
        "anno": 2017,
@@ -210415,7 +210415,7 @@
        "citazione": "K. M. Lynch, F. C. Park “Modern Robotics: Mechanics, Planning, and Control,” Cambridge University Press, 2017, ISBN: 9781107156302"
       },
       {
-       "titolo": "Principles of Robot Motion: Theory, Algorithms and Implementations,",
+       "titolo": "Principles of Robot Motion: Theory, Algorithms and Implementations",
        "autori": "H. Choset, K. Lynch, S. Hutchinson, G. Kantor, W. Burgard, L. Kavraki, S. Thrun",
        "editore": "MIT Press",
        "anno": 2005,
@@ -212038,7 +212038,7 @@
       {
        "titolo": "I principi di Biochimica di Lehninger",
        "autori": "D. Nelson, Michael M. Cox",
-       "editore": null,
+       "editore": "Ottava edizione Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -219081,7 +219081,7 @@
       {
        "titolo": "Introduction to Proteomics",
        "autori": "Liebler, Daniel C",
-       "editore": "Daniel C. “Introduction to Proteomics” Humana Press",
+       "editore": "Humana Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -219093,7 +219093,7 @@
       {
        "titolo": "Proteomica",
        "autori": "T. Alberio, M. Fasano, P. Roncada",
-       "editore": "P. Roncada “Proteomica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -222426,7 +222426,7 @@
       {
        "titolo": "Yeast: physiology and biotechnology",
        "autori": "G. M. Walker",
-       "editore": null,
+       "editore": "Wiley ed. 1998",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -222438,7 +222438,7 @@
       {
        "titolo": "Biotecnologia molecolare",
        "autori": "B.R. Glick, J.J. Pasternak",
-       "editore": null,
+       "editore": "Edizioni Zanichelli",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -222450,7 +222450,7 @@
       {
        "titolo": "Biotecnologie microbiche",
        "autori": "Donadio S. e Marino G (a cura di)",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -227573,7 +227573,7 @@
       {
        "titolo": "Database systems and applications.",
        "autori": "Libri di testo: Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. September 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -235632,7 +235632,7 @@
       {
        "titolo": "Multinational Business Finance",
        "autori": "D.K. Eitemann – A.I. Stonehill – M.H. Moffet",
-       "editore": null,
+       "editore": "Addison Wesley Boston",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -238170,7 +238170,7 @@
       {
        "titolo": "Politica Economica.",
        "autori": "Bénassy-Quèrè, Coeurè, Jacquet, Pisani-Ferry. 2014",
-       "editore": null,
+       "editore": "Seconda edizione italiana. Il Mulino",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -238182,7 +238182,7 @@
       {
        "titolo": "Bancarotta",
        "autori": "(2) J. Stiglitz. 2010. Freefall. Norton ed. (ed. Italiana",
-       "editore": null,
+       "editore": "di Einaudi",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -238218,7 +238218,7 @@
       {
        "titolo": "Government Versus Markets.",
        "autori": "(5) V. Tanzi",
-       "editore": null,
+       "editore": "2011. Cambridge University Press",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -238230,7 +238230,7 @@
       {
        "titolo": "Il Capitale nel XXI secolo.",
        "autori": "(6) T. Piketty",
-       "editore": "(6) T. Piketty “Il Capitale nel XXI secolo.” 2014. Bompiani",
+       "editore": "2014. Bompiani",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -238242,7 +238242,7 @@
       {
        "titolo": "Wrong: nine economic policy disasters and what we can learn from them.",
        "autori": "(7) R. Grossman",
-       "editore": null,
+       "editore": "2013. Oxford University Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -238290,7 +238290,7 @@
       {
        "titolo": "Politica Economica.",
        "autori": "Bénassy-Quèrè, Coeurè, Jacquet, Pisani-Ferry. 2014",
-       "editore": null,
+       "editore": "Seconda edizione italiana. Il Mulino",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -238302,7 +238302,7 @@
       {
        "titolo": "Bancarotta",
        "autori": "(2) J. Stiglitz. 2010. Freefall. Norton ed. (ed. Italiana",
-       "editore": null,
+       "editore": "di Einaudi",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -238338,7 +238338,7 @@
       {
        "titolo": "Government Versus Markets.",
        "autori": "(5) V. Tanzi",
-       "editore": null,
+       "editore": "2011. Cambridge University Press",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -238350,7 +238350,7 @@
       {
        "titolo": "Il Capitale nel XXI secolo.",
        "autori": "(6) T. Piketty",
-       "editore": "(6) T. Piketty “Il Capitale nel XXI secolo.” 2014. Bompiani",
+       "editore": "2014. Bompiani",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -238362,7 +238362,7 @@
       {
        "titolo": "Wrong: nine economic policy disasters and what we can learn from them.",
        "autori": "(7) R. Grossman",
-       "editore": null,
+       "editore": "2013. Oxford University Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -239319,7 +239319,7 @@
      "url": "https://www.corsi.unina.it/D78/insegnamenti/2026/U6420",
      "libri": [
       {
-       "titolo": "International Macroeconomics: A Modern Approach,",
+       "titolo": "International Macroeconomics: A Modern Approach",
        "autori": null,
        "editore": null,
        "anno": 2022,
@@ -239548,7 +239548,7 @@
       {
        "titolo": "Antitrust. Economia e politica della Concorrenza",
        "autori": "Il testo di riferimento è: M. Motta e M. Polo. (2005)",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -239560,7 +239560,7 @@
       {
        "titolo": "Competition Policy: Theory and Practise",
        "autori": "Un utile testo per possibili approfondimenti è: M. Motta (2004)",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -240783,7 +240783,7 @@
       {
        "titolo": "Game Theory: An Introduction.",
        "autori": "S. Tadelis (2013)",
-       "editore": "“Game Theory: An Introduction.” Princeton University Press",
+       "editore": "Princeton University Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -240795,7 +240795,7 @@
       {
        "titolo": "An Introduction to Game Theory.",
        "autori": "M. Osborne (2003)",
-       "editore": "“An Introduction to Game Theory.” Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -252097,7 +252097,7 @@
       {
        "titolo": "Finanza Matematica. Un’introduzione all'ingegneria finanziaria",
        "autori": "E. Barucci, D. Marazzina, M. Nencini",
-       "editore": null,
+       "editore": "EGEA (2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -252109,7 +252109,7 @@
       {
        "titolo": "Introduction to Insurance Mathematics - Technical and Financial Features of Risk Transfers",
        "autori": "Annamaria Olivieri, Ermanno Pitacco",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -252377,7 +252377,7 @@
       {
        "titolo": "Multinational Business Finance",
        "autori": "D.K. Eitemann – A.I. Stonehill – M.H. Moffet",
-       "editore": null,
+       "editore": "Addison Wesley Boston",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -253379,7 +253379,7 @@
       {
        "titolo": "Introduzione alla meccanica quantistica",
        "autori": "David J. Griffiths, Darrell F. Schroeter",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -253391,7 +253391,7 @@
       {
        "titolo": "Meccanica quantistica moderna",
        "autori": "Jun John Sakurai, Jim Napolitano",
-       "editore": "Jim Napolitano \"Meccanica quantistica moderna\" - Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -253968,7 +253968,7 @@
       {
        "titolo": "Gravitation and Cosmology",
        "autori": "S. Weinberg",
-       "editore": "\"Gravitation and Cosmology\" (Wiley",
+       "editore": "Wiley",
        "anno": 1972,
        "edizione": null,
        "isbn": null,
@@ -254575,7 +254575,7 @@
       {
        "titolo": "Modern Particle Physics",
        "autori": "M. Thomson",
-       "editore": "M. Thomson “Modern Particle Physics” (Cambridge Univ. Press",
+       "editore": "Cambridge Univ. Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -254587,7 +254587,7 @@
       {
        "titolo": "The experimental foundations of particle physics",
        "autori": "R. Cahn, G. Goldhaber",
-       "editore": null,
+       "editore": "2nd edition) (Cambridge Univ. Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -254727,7 +254727,7 @@
       {
        "titolo": "Introduction to Percolation Theory",
        "autori": "D. Stauffer, A. Aharony",
-       "editore": "A. Aharony “Introduction to Percolation Theory” CRC Press",
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -256706,7 +256706,7 @@
       {
        "titolo": "Introduction to Percolation Theory",
        "autori": "D. Stauffer, A. Aharony",
-       "editore": "A. Aharony “Introduction to Percolation Theory” CRC Press",
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -260085,7 +260085,7 @@
       {
        "titolo": "Meccanica dei Fluidi",
        "autori": "Il testo di riferimento è: Yunus A. Cengel, John M. Cimbala",
-       "editore": "“Meccanica dei Fluidi” (McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -261171,7 +261171,7 @@
       {
        "titolo": "The science and archaeology of materials. An investigation of inorganic materials",
        "autori": "J. Henderson",
-       "editore": null,
+       "editore": "Routledge ed. London and New York",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -261183,7 +261183,7 @@
       {
        "titolo": "Introduzione alla petrografia ottica",
        "autori": "A.Peccerillo and D.Perugini",
-       "editore": null,
+       "editore": "Morlacchi Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -262797,7 +262797,7 @@
       {
        "titolo": "Meccanica dei Fluidi",
        "autori": "Il testo di riferimento è: Yunus A. Cengel, John M. Cimbala",
-       "editore": "“Meccanica dei Fluidi” (McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -263762,7 +263762,7 @@
       {
        "titolo": "The science and archaeology of materials. An investigation of inorganic materials",
        "autori": "J. Henderson",
-       "editore": null,
+       "editore": "Routledge ed. London and New York",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -263774,7 +263774,7 @@
       {
        "titolo": "Introduzione alla petrografia ottica",
        "autori": "A.Peccerillo and D.Perugini",
-       "editore": null,
+       "editore": "Morlacchi Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -264732,7 +264732,7 @@
       {
        "titolo": "Economia Politica Terzo settore",
        "autori": "M. Musella - S. D'Acunto – F. Amati",
-       "editore": null,
+       "editore": "Giappichelli editore",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -266353,7 +266353,7 @@
       {
        "titolo": "Introduction to Biomaterials Basic Theory with Engineering Applications",
        "autori": "Parte biomateriali: CM.Agrawal, JL.Ong, MR.Appleford",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -266365,7 +266365,7 @@
       {
        "titolo": "Nonlinear Continuum Mechanics for Finite Element Analysis",
        "autori": "Parte meccanica: J.Bonet, RD.Wood",
-       "editore": null,
+       "editore": "Cambridge Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -267416,7 +267416,7 @@
        "citazione": "W.L. McCabe, J.C. Smith, P. Harriott, “ Unit Operation of Chemical Engineering”, McGraw-Hill"
       },
       {
-       "titolo": "Principles of Unit Operation,",
+       "titolo": "Principles of Unit Operation",
        "autori": "A.S. Foust, L.A. Wenzel, C.W. Clump, L. Maus, L.B. Anderson",
        "editore": "Wiley",
        "anno": null,
@@ -271729,7 +271729,7 @@
      "url": "https://www.corsi.unina.it/DF5/insegnamenti/2026/U3860",
      "libri": [
       {
-       "titolo": "Fondamenti di Onde Elettromagnetiche, McGraw-Hill; R. E. Collin,",
+       "titolo": "Fondamenti di Onde Elettromagnetiche, McGraw-Hill; R. E. Collin",
        "autori": "Libri di testo: G. Conciauro, L. Perregrini",
        "editore": "McGraw-Hill",
        "anno": null,
@@ -272904,7 +272904,7 @@
       {
        "titolo": "Le apparecchiature biomediche e la loro gestione",
        "autori": "C. Lamberti, W. Reiner",
-       "editore": null,
+       "editore": "Patron editore (ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "8855524453",
@@ -272916,7 +272916,7 @@
       {
        "titolo": "Fondamenti di sicurezza elettrica",
        "autori": "V. Carrescia",
-       "editore": null,
+       "editore": "Hoepli editore (ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "8820314339",
@@ -272928,7 +272928,7 @@
       {
        "titolo": "Clinical Engineering Handbook",
        "autori": "J. F. Dyro",
-       "editore": null,
+       "editore": "Academic Press (ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780122265709",
@@ -272940,7 +272940,7 @@
       {
        "titolo": "Management of medical technology",
        "autori": "J.D. Bronzino",
-       "editore": null,
+       "editore": "Butterworth-Heinemann editore (ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "0750692529",
@@ -273223,7 +273223,7 @@
       {
        "titolo": "Medical Instrumentation: application and design",
        "autori": "J.G. Webster",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273235,7 +273235,7 @@
       {
        "titolo": "Strumentazione biomedica progetto ed impiego dei sistemi di misura",
        "autori": "G. Avanzolini",
-       "editore": null,
+       "editore": "Patron",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273247,7 +273247,7 @@
       {
        "titolo": "Fondamenti di Ingegneria Clinica. Volume 1",
        "autori": "F.P. Branca",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273259,7 +273259,7 @@
       {
        "titolo": "Fondamenti di Ingegneria Clinica. Volume 2: Ecotomografia",
        "autori": "F.P. Branca",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273271,7 +273271,7 @@
       {
        "titolo": "Sensori per misure biomediche",
        "autori": "D. De Rossi et al",
-       "editore": "D. De Rossi et al. \"Sensori per misure biomediche\". Patron",
+       "editore": "Patron",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -274793,7 +274793,7 @@
       {
        "titolo": "EEG-Based Brain-Computer Interfaces: Cognitive Analysis and Control Applications",
        "autori": "D. Bansal, and M. Rashima",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -274805,7 +274805,7 @@
       {
        "titolo": "Wearable Brain-Computer Interfaces: Prototyping EEG-Based Instruments for Monitoring and Control",
        "autori": "P. Arpaia, A. Esposito, L. Gargiulo, and N. Moccaldi",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -281500,7 +281500,7 @@
      "url": "https://www.corsi.unina.it/DD6/insegnamenti/2025/U3612",
      "libri": [
       {
-       "titolo": "The Hitch Hiker’s Guide to LCA: An Orientation in Life Cycle Assessment Methodology and Application,",
+       "titolo": "The Hitch Hiker’s Guide to LCA: An Orientation in Life Cycle Assessment Methodology and Application",
        "autori": "H. Baumann and A. M. Tillman",
        "editore": null,
        "anno": 2004,
@@ -284198,7 +284198,7 @@
      "url": "https://www.corsi.unina.it/DD6/insegnamenti/2025/U3612",
      "libri": [
       {
-       "titolo": "The Hitch Hiker’s Guide to LCA: An Orientation in Life Cycle Assessment Methodology and Application,",
+       "titolo": "The Hitch Hiker’s Guide to LCA: An Orientation in Life Cycle Assessment Methodology and Application",
        "autori": "H. Baumann and A. M. Tillman",
        "editore": null,
        "anno": 2004,
@@ -285797,7 +285797,7 @@
       {
        "titolo": "Lezioni di Meccanica dei Robot",
        "autori": "Libro di testo: C. Rossi",
-       "editore": null,
+       "editore": "Edizioni ESA",
        "anno": null,
        "edizione": null,
        "isbn": "9788895430188",
@@ -286590,7 +286590,7 @@
        "citazione": "Radovan Miucic, Connected Vehicles: Intelligent Transportation Systems (2019) 10.1007/978-3-319-94785-3 Springer International Publishing"
       },
       {
-       "titolo": "Foundations of Robotics,",
+       "titolo": "Foundations of Robotics",
        "autori": "B. Siciliano, L. Villani, G. Oriolo, A. De Luca",
        "editore": "Springer",
        "anno": 2025,
@@ -286602,7 +286602,7 @@
        "citazione": "B. Siciliano, L. Villani, G. Oriolo, A. De Luca, “Foundations of Robotics,” Springer, London, 2025, ISBN: 978-3-031-85523-8"
       },
       {
-       "titolo": "Introduction to Autonomous Mobile Robots,",
+       "titolo": "Introduction to Autonomous Mobile Robots",
        "autori": "R. Siegwart, I. R. Nourbakhsh, D. Scaramuzza",
        "editore": "MIT Press",
        "anno": 2011,
@@ -286614,7 +286614,7 @@
        "citazione": "R. Siegwart, I. R. Nourbakhsh, D. Scaramuzza, “Introduction to Autonomous Mobile Robots,” 2nd edition, MIT Press, 2011, ISBN: 9780262015356"
       },
       {
-       "titolo": "Modern Robotics: Mechanics, Planning, and Control,",
+       "titolo": "Modern Robotics: Mechanics, Planning, and Control",
        "autori": "K. M. Lynch, F. C. Park",
        "editore": "Cambridge University Press",
        "anno": 2017,
@@ -286626,7 +286626,7 @@
        "citazione": "K. M. Lynch, F. C. Park “Modern Robotics: Mechanics, Planning, and Control,” Cambridge University Press, 2017, ISBN: 9781107156302"
       },
       {
-       "titolo": "Principles of Robot Motion: Theory, Algorithms and Implementations,",
+       "titolo": "Principles of Robot Motion: Theory, Algorithms and Implementations",
        "autori": "H. Choset, K. Lynch, S. Hutchinson, G. Kantor, W. Burgard, L. Kavraki, S. Thrun",
        "editore": "MIT Press",
        "anno": 2005,
@@ -287242,7 +287242,7 @@
       {
        "titolo": "EEG-Based Brain-Computer Interfaces: Cognitive Analysis and Control Applications",
        "autori": "D. Bansal, and M. Rashima",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -287254,7 +287254,7 @@
       {
        "titolo": "Wearable Brain-Computer Interfaces: Prototyping EEG-Based Instruments for Monitoring and Control",
        "autori": "P. Arpaia, A. Esposito, L. Gargiulo, and N. Moccaldi",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -287602,7 +287602,7 @@
       {
        "titolo": "Artificial intelligence: a modern approach",
        "autori": "Russell, Stuart J., and Peter Norvig",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -287614,7 +287614,7 @@
       {
        "titolo": "Planning algorithms",
        "autori": "LaValle, Steven M",
-       "editore": "Steven M. “Planning algorithms”. Cambridge university press",
+       "editore": "Cambridge university press",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -287723,7 +287723,7 @@
      "url": "https://www.corsi.unina.it/DE6/insegnamenti/2026/U7177",
      "libri": [
       {
-       "titolo": "A fast design method for robust industrial controllers of MIMO time-delay plants,",
+       "titolo": "A fast design method for robust industrial controllers of MIMO time-delay plants",
        "autori": "L. Celentano",
        "editore": null,
        "anno": 2026,
@@ -287735,7 +287735,7 @@
        "citazione": "L. Celentano, “A fast design method for robust industrial controllers of MIMO time-delay plants,” International Journal of Systems Science, vol. 57, no. 8, pp. 2336-2359, 2026."
       },
       {
-       "titolo": "A fast design technique for robust industrial controllers,",
+       "titolo": "A fast design technique for robust industrial controllers",
        "autori": "L. Celentano",
        "editore": null,
        "anno": 2023,
@@ -287747,7 +287747,7 @@
        "citazione": "L. Celentano, “A fast design technique for robust industrial controllers,” Journal of the Franklin Institute, vol. 360, no. 8, pp. 5689-5727, 2023."
       },
       {
-       "titolo": "Majorant-based control methodology for mechatronic and transportation processes,",
+       "titolo": "Majorant-based control methodology for mechatronic and transportation processes",
        "autori": "L. Celentano, M.V. Basin, and P. Shi",
        "editore": null,
        "anno": 2021,
@@ -287759,7 +287759,7 @@
        "citazione": "L. Celentano, M.V. Basin, and P. Shi, “Majorant-based control methodology for mechatronic and transportation processes,” IEEE Access, vol. 9, pp. 157916-157939, 2021."
       },
       {
-       "titolo": "Robust tracking design for uncertain MIMO systems using proportional-integral controller of order v,",
+       "titolo": "Robust tracking design for uncertain MIMO systems using proportional-integral controller of order v",
        "autori": "L. Celentano, M.V. Basin, and M. Chadli",
        "editore": null,
        "anno": 2021,
@@ -287771,7 +287771,7 @@
        "citazione": "L. Celentano, M.V. Basin, and M. Chadli, “Robust tracking design for uncertain MIMO systems using proportional-integral controller of order v,” Asian Journal of Control, vol. 23, no. 5, pp. 2042-2063, 2021."
       },
       {
-       "titolo": "Optimal estimator design for LTI systems with bounded noises, disturbances, and nonlinearities,",
+       "titolo": "Optimal estimator design for LTI systems with bounded noises, disturbances, and nonlinearities",
        "autori": "L. Celentano and M. Basin",
        "editore": null,
        "anno": 2021,
@@ -287783,7 +287783,7 @@
        "citazione": "L. Celentano and M. Basin, “Optimal estimator design for LTI systems with bounded noises, disturbances, and nonlinearities,” Circuits, Systems, and Signal Processing, vol. 40, no. 7, pp. 1476-1489, 2021."
       },
       {
-       "titolo": "A robust tracking method for MIMO uncertain discrete-time systems: mechatronic applications,",
+       "titolo": "A robust tracking method for MIMO uncertain discrete-time systems: mechatronic applications",
        "autori": "L. Celentano and M. Basin",
        "editore": null,
        "anno": 2020,
@@ -288863,7 +288863,7 @@
       {
        "titolo": "EEG-Based Brain-Computer Interfaces: Cognitive Analysis and Control Applications",
        "autori": "D. Bansal, and M. Rashima",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -288875,7 +288875,7 @@
       {
        "titolo": "Wearable Brain-Computer Interfaces: Prototyping EEG-Based Instruments for Monitoring and Control",
        "autori": "P. Arpaia, A. Esposito, L. Gargiulo, and N. Moccaldi",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -289673,7 +289673,7 @@
       {
        "titolo": "EEG-Based Brain-Computer Interfaces: Cognitive Analysis and Control Applications",
        "autori": "D. Bansal, and M. Rashima",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -289685,7 +289685,7 @@
       {
        "titolo": "Wearable Brain-Computer Interfaces: Prototyping EEG-Based Instruments for Monitoring and Control",
        "autori": "P. Arpaia, A. Esposito, L. Gargiulo, and N. Moccaldi",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -293408,7 +293408,7 @@
       {
        "titolo": "Introduzione alla Meccanica Quantistica",
        "autori": "David J. Griffiths",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -294049,7 +294049,7 @@
       {
        "titolo": "Impianti di Produzione dell’Energia Elettrica",
        "autori": "R. Caldon, F. Bignucolo",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -294061,7 +294061,7 @@
       {
        "titolo": "Sector Coupling - Energy-Sustainable Economy of the Future",
        "autori": "P. Komarnicki, M. Kranhold, Z. A. Styczynski",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -296254,7 +296254,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Complementi di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -296266,7 +296266,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Applicazioni di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -297255,7 +297255,7 @@
       {
        "titolo": "EEG-Based Brain-Computer Interfaces: Cognitive Analysis and Control Applications",
        "autori": "D. Bansal, and M. Rashima",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -297267,7 +297267,7 @@
       {
        "titolo": "Wearable Brain-Computer Interfaces: Prototyping EEG-Based Instruments for Monitoring and Control",
        "autori": "P. Arpaia, A. Esposito, L. Gargiulo, and N. Moccaldi",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -298094,7 +298094,7 @@
       {
        "titolo": "Impianti di Produzione dell’Energia Elettrica",
        "autori": "R. Caldon, F. Bignucolo",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -298530,7 +298530,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Complementi di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -298542,7 +298542,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Applicazioni di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -299733,7 +299733,7 @@
       {
        "titolo": "Supply Chain: Fundamentals and Best Practices to Compete by Leveraging the Network",
        "autori": "Rizzi, A. (2022)",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -302303,7 +302303,7 @@
       {
        "titolo": "EEG-Based Brain-Computer Interfaces: Cognitive Analysis and Control Applications",
        "autori": "D. Bansal, and M. Rashima",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -302315,7 +302315,7 @@
       {
        "titolo": "Wearable Brain-Computer Interfaces: Prototyping EEG-Based Instruments for Monitoring and Control",
        "autori": "P. Arpaia, A. Esposito, L. Gargiulo, and N. Moccaldi",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -303209,7 +303209,7 @@
       {
        "titolo": "Electrical railway transportation systems",
        "autori": "Morris Brenna, Frica Foiadelli, Dario Zaninelli",
-       "editore": null,
+       "editore": "Wiley-IEEE Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303221,7 +303221,7 @@
       {
        "titolo": "Plug In Electric Vehicles in Smart Grids Energy Management",
        "autori": "Sumedha Rajakaruna, Farhad Shahnia, Arindam Ghosh",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303233,7 +303233,7 @@
       {
        "titolo": "E-Mobility : A New Era in Automotive Technology",
        "autori": "M. Kathiresh, G. R Kanagachidambaresan, Sheldon S Williamson",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303683,7 +303683,7 @@
       {
        "titolo": "Impianti Elettrici",
        "autori": "F. Iliceto",
-       "editore": "F. Iliceto “Impianti Elettrici” Patron Editore",
+       "editore": "Patron Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303695,7 +303695,7 @@
       {
        "titolo": "Manuale di Impianti Elettrici",
        "autori": "F. Conte",
-       "editore": "F. Conte “Manuale di Impianti Elettrici” Hoepli editore",
+       "editore": "Hoepli editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303707,7 +303707,7 @@
       {
        "titolo": "Impianti Elettrici",
        "autori": "V. Cataliotti",
-       "editore": "V. Cataliotti “Impianti Elettrici” Flaccovio editore",
+       "editore": "Flaccovio editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303864,7 +303864,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Complementi di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -303876,7 +303876,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Applicazioni di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -310012,7 +310012,7 @@
       {
        "titolo": "Electrical railway transportation systems",
        "autori": "Morris Brenna, Frica Foiadelli, Dario Zaninelli",
-       "editore": null,
+       "editore": "Wiley-IEEE Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -310024,7 +310024,7 @@
       {
        "titolo": "Plug In Electric Vehicles in Smart Grids Energy Management",
        "autori": "Sumedha Rajakaruna, Farhad Shahnia, Arindam Ghosh",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -310036,7 +310036,7 @@
       {
        "titolo": "E-Mobility : A New Era in Automotive Technology",
        "autori": "M. Kathiresh, G. R Kanagachidambaresan, Sheldon S Williamson",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -310648,7 +310648,7 @@
       {
        "titolo": "Lezioni di Meccanica dei Robot",
        "autori": "Libro di testo: C. Rossi",
-       "editore": null,
+       "editore": "Edizioni ESA. ISBN9788895430188",
        "anno": null,
        "edizione": null,
        "isbn": "9788895430188",
@@ -311988,7 +311988,7 @@
       {
        "titolo": "Impianti di Produzione dell’Energia Elettrica",
        "autori": "R. Caldon, F. Bignucolo",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -312755,7 +312755,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Complementi di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -312767,7 +312767,7 @@
       {
        "titolo": "NA 1",
        "autori": "O. Manca, V. Naso, Applicazioni di trasmissione del calore, E.DI.SU",
-       "editore": "E.DI.SU. “NA 1” editore",
+       "editore": "editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -315539,7 +315539,7 @@
      "url": "https://www.corsi.unina.it/DD9/insegnamenti/2026/U3612",
      "libri": [
       {
-       "titolo": "The Hitch Hiker’s Guide to LCA: An Orientation in Life Cycle Assessment Methodology and Application,",
+       "titolo": "The Hitch Hiker’s Guide to LCA: An Orientation in Life Cycle Assessment Methodology and Application",
        "autori": "H. Baumann and A. M. Tillman",
        "editore": null,
        "anno": 2004,
@@ -317728,7 +317728,7 @@
       {
        "titolo": "The finite element method",
        "autori": "Hughes, T.J.R",
-       "editore": "T.J.R. \"The finite element method\". Prentice-Hall",
+       "editore": "Prentice-Hall",
        "anno": 1987,
        "edizione": null,
        "isbn": null,
@@ -317740,7 +317740,7 @@
       {
        "titolo": "Non-linear finite element analysis of solids and structures - Vol. 1 Basics",
        "autori": "Crisfield, M.A",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -317752,7 +317752,7 @@
       {
        "titolo": "Non-linear finite element analysis of solids and structures - Vol. 2 Advanced topics",
        "autori": "Crisfield, M.A",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -332647,7 +332647,7 @@
        "citazione": "Carte ridenti III: XV secolo. Seconda parte, a cura di R. Arqués Corominas e S. Ferrara (Firenze: Franco Cesati Editore, 2019)."
       },
       {
-       "titolo": "Florentine Illuminations for Dante’s Divine Comedy: A Critical Assessment,",
+       "titolo": "Florentine Illuminations for Dante’s Divine Comedy: A Critical Assessment",
        "autori": "F. Pasut",
        "editore": null,
        "anno": 2012,
@@ -332659,7 +332659,7 @@
        "citazione": "F. Pasut, “Florentine Illuminations for Dante’s Divine Comedy: A Critical Assessment,” in Florence at the Dawn of the Renaissance: Painting and Illumination, 1300–1350, 155–69. Los Angeles: J. Paul Getty Museum, 2012."
       },
       {
-       "titolo": "Percorsi di miniatura dantesca nella Bologna del Trecento,",
+       "titolo": "Percorsi di miniatura dantesca nella Bologna del Trecento",
        "autori": "L. Zabeo",
        "editore": null,
        "anno": 2022,
@@ -337210,7 +337210,7 @@
       {
        "titolo": "A guide to classical and Modern Model Theroy",
        "autori": "Annalisa Marcja, Carlo Toffalori",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -337436,7 +337436,7 @@
       {
        "titolo": "Lezioni di Meccanica Razionale",
        "autori": "Salvatore Rionero",
-       "editore": null,
+       "editore": "Nuova Edizione (Prefazione di Florinda Capone). Aracne",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -337757,7 +337757,7 @@
       {
        "titolo": "Existence and optimality of competitive equilibria",
        "autori": "C.D. Aliprantis, D.J. Brown, O. Burkinshaw",
-       "editore": null,
+       "editore": "Springer-Verlag (1990",
        "anno": 1990,
        "edizione": null,
        "isbn": null,
@@ -337769,7 +337769,7 @@
       {
        "titolo": "Advanced microeconomic theory",
        "autori": "G.A. Jehle, P.J. Reny",
-       "editore": null,
+       "editore": "Addison Wesley (2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -337781,7 +337781,7 @@
       {
        "titolo": "Microeconomic theory",
        "autori": "A. Mas Colell, M.D. Whinston, J.R. Green",
-       "editore": null,
+       "editore": "Oxford University Press (1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -347246,7 +347246,7 @@
        "citazione": "Coppola E. (2021), “Modelli di pianificazione e di gestione del verde” in Urbanistica Informazioni n. 298-299, 0392-5005, pp. 11-44"
       },
       {
-       "titolo": "Frontiers in Plant Science,",
+       "titolo": "Frontiers in Plant Science",
        "autori": null,
        "editore": null,
        "anno": 2019,
@@ -350662,7 +350662,7 @@
       {
        "titolo": "Daliento - Irace: Elettronica Generale. Ed McGraw Hill",
        "autori": null,
-       "editore": "\"Daliento - Irace: Elettronica Generale. Ed McGraw Hill\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -358824,7 +358824,7 @@
       {
        "titolo": "Introduzione allo studio delle proteine",
        "autori": null,
-       "editore": null,
+       "editore": "M. Duranti (Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -358836,7 +358836,7 @@
       {
        "titolo": "Come funzionano le proteine",
        "autori": null,
-       "editore": "“Come funzionano le proteine” M. Williamson (Zanichelli)",
+       "editore": "M. Williamson (Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -358848,7 +358848,7 @@
       {
        "titolo": "Enzimi in azione. Fondamenti di cinetica e regolazione delle funzioni enzimatiche.",
        "autori": null,
-       "editore": null,
+       "editore": "U. Mura (Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -360762,7 +360762,7 @@
       {
        "titolo": "Scienza e tecnologia dei materiali",
        "autori": "W. F. Smith",
-       "editore": null,
+       "editore": "McGraw-Hill Libri Italia srl –1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -360822,7 +360822,7 @@
       {
        "titolo": "Chimica Analitica Strumentale",
        "autori": "D.HOLLER, J.SKOOG,S.R. CROUCH",
-       "editore": "S.R. CROUCH “Chimica Analitica Strumentale” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -360870,7 +360870,7 @@
       {
        "titolo": "Forensic Chemistry",
        "autori": "Testo consigliato: Suzanne Bell",
-       "editore": "“Forensic Chemistry” Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -361291,7 +361291,7 @@
       {
        "titolo": "Scienza e tecnologia dei materiali",
        "autori": "W. F. Smith",
-       "editore": null,
+       "editore": "McGraw-Hill Libri Italia srl –1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -362516,7 +362516,7 @@
       {
        "titolo": "Introduction to Proteomics",
        "autori": "Liebler, Daniel C",
-       "editore": "Daniel C. “Introduction to Proteomics” Humana Press",
+       "editore": "Humana Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -362528,7 +362528,7 @@
       {
        "titolo": "Proteomica",
        "autori": "T. Alberio, M. Fasano, P. Roncada",
-       "editore": "P. Roncada “Proteomica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -363857,7 +363857,7 @@
       {
        "titolo": "Scienza e tecnologia dei materiali",
        "autori": "W. F. Smith",
-       "editore": null,
+       "editore": "McGraw-Hill Libri Italia srl –1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -363917,7 +363917,7 @@
       {
        "titolo": "Chimica Analitica Strumentale",
        "autori": "D.HOLLER, J.SKOOG,S.R. CROUCH",
-       "editore": "S.R. CROUCH “Chimica Analitica Strumentale” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -363952,7 +363952,7 @@
       {
        "titolo": "Forensic Chemistry",
        "autori": "Testo consigliato: Suzanne Bell",
-       "editore": "“Forensic Chemistry” Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -364361,7 +364361,7 @@
       {
        "titolo": "Scienza e tecnologia dei materiali",
        "autori": "W. F. Smith",
-       "editore": null,
+       "editore": "McGraw-Hill Libri Italia srl –1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -365362,7 +365362,7 @@
       {
        "titolo": "Introduction to Proteomics",
        "autori": "Liebler, Daniel C",
-       "editore": "Daniel C. “Introduction to Proteomics” Humana Press",
+       "editore": "Humana Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -365374,7 +365374,7 @@
       {
        "titolo": "Proteomica",
        "autori": "T. Alberio, M. Fasano, P. Roncada",
-       "editore": "P. Roncada “Proteomica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -368781,7 +368781,7 @@
       {
        "titolo": "Tabelle di Composizione degli Alimenti",
        "autori": "Vitale, Giacco",
-       "editore": null,
+       "editore": "Ed. Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -378346,7 +378346,7 @@
       {
        "titolo": "Industrial polymers handbook",
        "autori": "Edward S. Wilks",
-       "editore": null,
+       "editore": "Wiley-VCH (2001) – Vol. 1-3",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -378602,7 +378602,7 @@
       {
        "titolo": "Scienza e tecnologia dei materiali",
        "autori": "W. F. Smith",
-       "editore": null,
+       "editore": "McGraw-Hill Libri Italia srl –1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -379350,7 +379350,7 @@
       {
        "titolo": "Essentials of Computational Chemistry: Theories and Models",
        "autori": "Per la parte di Chimica Computazionale: Cristopher J. Cramer",
-       "editore": null,
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -379397,7 +379397,7 @@
       {
        "titolo": "Essential NMR",
        "autori": "B. Blümich",
-       "editore": "B. Blümich “Essential NMR” Springer Ed. 2005",
+       "editore": "Springer Ed. 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -379409,7 +379409,7 @@
       {
        "titolo": "Spectrometric Identification of Organic Compound",
        "autori": "R.M. Silverstein, F.X. Webster, D.J. Kiemle",
-       "editore": null,
+       "editore": "John Wiley &Sons Ed. 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -385438,7 +385438,7 @@
       {
        "titolo": "Elementi di Genetica ecologica",
        "autori": "J.K. Conner – D.L. Hartl",
-       "editore": null,
+       "editore": "Piccin editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -385450,7 +385450,7 @@
       {
        "titolo": "Introduction to Conservation Genetics",
        "autori": "D. Frankham – J. Ballou – D. Briscoe",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -385734,7 +385734,7 @@
       {
        "titolo": "Società paleontologica italiana",
        "autori": "Manuale di paleontologia. Fondamenti. Applicazioni (2020). A cura di",
-       "editore": null,
+       "editore": "Idelson-Gnocchi",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -386099,7 +386099,7 @@
       {
        "titolo": "bicchieri a metà",
        "autori": "Bruno Sabelli,2010, Museologia naturalistica, trent’anni d",
-       "editore": "trent’anni d “bicchieri a metà”. Bononia University Press",
+       "editore": "Bononia University Press",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -387136,7 +387136,7 @@
       {
        "titolo": "Elementi di Genetica ecologica",
        "autori": "J.K. Conner – D.L. Hartl",
-       "editore": null,
+       "editore": "Piccin editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -387148,7 +387148,7 @@
       {
        "titolo": "Introduction to Conservation Genetics",
        "autori": "D. Frankham – J. Ballou – D. Briscoe",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -387299,7 +387299,7 @@
       {
        "titolo": "Società paleontologica italiana",
        "autori": "Manuale di paleontologia. Fondamenti. Applicazioni (2020). A cura di",
-       "editore": null,
+       "editore": "Idelson-Gnocchi",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -387652,7 +387652,7 @@
       {
        "titolo": "bicchieri a metà",
        "autori": "Bruno Sabelli,2010, Museologia naturalistica, trent’anni d",
-       "editore": "trent’anni d “bicchieri a metà”. Bononia University Press",
+       "editore": "Bononia University Press",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -400239,7 +400239,7 @@
       {
        "titolo": "Chimica Ambientale",
        "autori": "C. Baird e M. Cann",
-       "editore": "C. Baird e M. Cann “Chimica Ambientale” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -401633,7 +401633,7 @@
       {
        "titolo": "Electrical railway transportation systems",
        "autori": "Morris Brenna, Frica Foiadelli, Dario Zaninelli",
-       "editore": null,
+       "editore": "Wiley-IEEE Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -401645,7 +401645,7 @@
       {
        "titolo": "Plug In Electric Vehicles in Smart Grids Energy Management",
        "autori": "Sumedha Rajakaruna, Farhad Shahnia, Arindam Ghosh",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -401657,7 +401657,7 @@
       {
        "titolo": "E-Mobility : A New Era in Automotive Technology",
        "autori": "M. Kathiresh, G. R Kanagachidambaresan, Sheldon S Williamson",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -414793,7 +414793,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "M. Loudon",
-       "editore": "“Chimica Organica” Ed. Edises",
+       "editore": "Ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -416173,7 +416173,7 @@
       {
        "titolo": "Principi di Tecnologia Farmaceutica",
        "autori": "P. Colombo, A. Gazzaniga, E. Vidale",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9788808186720",
@@ -416185,7 +416185,7 @@
       {
        "titolo": "Principi di calcolo farmaceutico",
        "autori": "H.C. Ansel, S.J. Stockton",
-       "editore": "“Principi di calcolo farmaceutico”. Editore Edra",
+       "editore": "Editore Edra",
        "anno": 2017,
        "edizione": null,
        "isbn": "9788821443947",
@@ -416374,7 +416374,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "M. Loudon",
-       "editore": "“Chimica Organica” Ed. Edises",
+       "editore": "Ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -438909,7 +438909,7 @@
       {
        "titolo": "Algebra Lineare e Geometria Analitica",
        "autori": "G. Anichini, G. Conti, R. Paoletti",
-       "editore": null,
+       "editore": "Eserciziario). Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -450925,7 +450925,7 @@
       {
        "titolo": "Manuale di Urologia e Andrologia",
        "autori": "Collegio dei Professori Universitari di Prima Fascia in ruolo e fuori ruolo",
-       "editore": null,
+       "editore": "Pacini Editore Medicina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -456260,7 +456260,7 @@
       {
        "titolo": "Liquid Biopsy-New Challenges in the Era of Immunotherapy and Precision Oncology",
        "autori": null,
-       "editore": null,
+       "editore": "Elsevier",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -463213,7 +463213,7 @@
       {
        "titolo": "Radiologia Veterinaria",
        "autori": "G. Bertoni, A. Brunetti, L. Pozzi",
-       "editore": ": “Radiologia Veterinaria” - Casa Editrice Idelson-Gnocchi",
+       "editore": "Casa Editrice Idelson-Gnocchi",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -463351,7 +463351,7 @@
       {
        "titolo": "Appunti di Medicina Operatoria Veterinaria",
        "autori": "Spadari",
-       "editore": null,
+       "editore": "Cristiano Giraldi Editore",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -472239,7 +472239,7 @@
      "url": "https://www.corsi.unina.it/D36/insegnamenti/2026/U2183",
      "libri": [
       {
-       "titolo": "Elettronica Generale,",
+       "titolo": "Elettronica Generale",
        "autori": "Libri consigliati: S. Daliento and A.Irace",
        "editore": null,
        "anno": 2011,
@@ -473055,7 +473055,7 @@
      "url": "https://www.corsi.unina.it/D36/insegnamenti/2026/U2188",
      "libri": [
       {
-       "titolo": "Foundations of Robotics,",
+       "titolo": "Foundations of Robotics",
        "autori": "B. Siciliano, L. Villani, G. Oriolo, A. De Luca",
        "editore": "Springer",
        "anno": 2025,
@@ -473067,7 +473067,7 @@
        "citazione": "B. Siciliano, L. Villani, G. Oriolo, A. De Luca, “Foundations of Robotics,” Springer, London, 2025, ISBN: 978-3-031-85523-8"
       },
       {
-       "titolo": "Modern Robotics: Mechanics, Planning, and Control,",
+       "titolo": "Modern Robotics: Mechanics, Planning, and Control",
        "autori": "K. M. Lynch, F. C. Park",
        "editore": "Cambridge University Press",
        "anno": 2017,

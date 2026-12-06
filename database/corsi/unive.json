@@ -1966,7 +1966,7 @@
       {
        "titolo": "Stechiometria con Complementi di Chimica",
        "autori": "Bandoli, Nicolini e Uguagliati",
-       "editore": null,
+       "editore": "Edizioni Progetto Padova",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2326,7 +2326,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "CLAYDEN, J",
-       "editore": "J. \"Chimica Organica\" Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2338,7 +2338,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "GORZYNSKI SMITH, J",
-       "editore": "J. \"Chimica Organica\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2350,7 +2350,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "BROWN, W. H.; FOOTE, C. S",
-       "editore": "C. S. \"Chimica Organica\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2362,7 +2362,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "BRUICE, P. Y",
-       "editore": "P. Y. \"Chimica Organica\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2374,7 +2374,7 @@
       {
        "titolo": "moodle",
        "autori": "Nella piattaforma",
-       "editore": null,
+       "editore": "di Ateneo sono presenti le dispense delle esperienze",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2398,7 +2398,7 @@
       {
        "titolo": "La Chimica Organica in Laboratorio",
        "autori": "D'ISCHIA, M",
-       "editore": "M. \"La Chimica Organica in Laboratorio\" (Tomo I e II) Piccin",
+       "editore": "Tomo I e II) Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2433,7 +2433,7 @@
       {
        "titolo": "Elementi di Fisica. Elettromagnetismo e Onde",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "“Elementi di Fisica. Elettromagnetismo e Onde” EdiSES",
+       "editore": "EdiSES",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -3823,7 +3823,7 @@
       {
        "titolo": "Microeconomia",
        "autori": "Hal R. Varian",
-       "editore": "Hal R. Varian \"Microeconomia\". Libreria Editrice Cafoscarina",
+       "editore": "Libreria Editrice Cafoscarina",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -12229,7 +12229,7 @@
       {
        "titolo": "La civiltà dei Fenici. Un percorso mediterraneo nel I millennio a.C",
        "autori": "Corinne Bonnet, Elodie Guillon e Fabio Porzia",
-       "editore": null,
+       "editore": "Carocci 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -20939,7 +20939,7 @@
       {
        "titolo": "Microeconomia",
        "autori": "Hal R. Varian",
-       "editore": "Hal R. Varian \"Microeconomia\". Libreria Editrice Cafoscarina",
+       "editore": "Libreria Editrice Cafoscarina",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -21725,7 +21725,7 @@
        "citazione": "Bondioli M., Zan L, 2026, “L’ultima riforma dell’officina delle meraviglie. Il Piano Meccanico, Economico, Materiale e Politico degli Inquisitori dell’Arsenale di Venezia (1782-1792)”, WP."
       },
       {
-       "titolo": "The Spanish Royal Tobacco Factory,",
+       "titolo": "The Spanish Royal Tobacco Factory",
        "autori": "Carmona, S., Ezzamel, M., and Gutierrez, F. (1997)",
        "editore": null,
        "anno": 1997,
@@ -23660,7 +23660,7 @@
       {
        "titolo": "Microeconomia",
        "autori": "Hal R. Varian",
-       "editore": "Hal R. Varian \"Microeconomia\". Libreria Editrice Cafoscarina",
+       "editore": "Libreria Editrice Cafoscarina",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -24401,7 +24401,7 @@
       {
        "titolo": "Essential Mathematics for Economic Analysis",
        "autori": "Sydsaeter, Hammond, Seierstad, e Strom",
-       "editore": null,
+       "editore": "Pearson Education. (2012). Quarta Edizione. Capitoli 12",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -24413,7 +24413,7 @@
       {
        "titolo": "Further Mathematics for Economic Analysis",
        "autori": "Sydsaeter, Hammond, Seierstad, e Strom",
-       "editore": null,
+       "editore": "Pearson Education. (2008). Seconda Edizione. Capitoli 1",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -24740,7 +24740,7 @@
       {
        "titolo": "Investments",
        "autori": "Bodie, Kane and Markus",
-       "editore": "Kane and Markus \"Investments\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32379,7 +32379,7 @@
       {
        "titolo": "Storia del pensiero sociologico",
        "autori": "Izzo, A. (2005)",
-       "editore": null,
+       "editore": "Bologna: Il Mulino SOLO IL CAPITOLO 10",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -33110,7 +33110,7 @@
       {
        "titolo": "Filosofia sociale del linguaggio",
        "autori": "C. Bianchi, L. Caponetto",
-       "editore": "\"Filosofia sociale del linguaggio\". (Laterza",
+       "editore": "Laterza",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -33122,7 +33122,7 @@
       {
        "titolo": "Semantica e pragmatica. Un'introduzione. Da Grice ai giorni nostri",
        "autori": "D. Belleri",
-       "editore": null,
+       "editore": "Clueb 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -35516,7 +35516,7 @@
       {
        "titolo": "Storia del pensiero sociologico",
        "autori": "Izzo, A. (2005)",
-       "editore": null,
+       "editore": "Bologna: Il Mulino SOLO IL CAPITOLO 10",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -36801,7 +36801,7 @@
       {
        "titolo": "Economia del Turismo e delle Destinazioni",
        "autori": "Candela G. e P. Figini (2010)",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -37417,7 +37417,7 @@
       {
        "titolo": "Economic Principles for the Hospitality Industry",
        "autori": "Ricardo C.S. Siu (2019)",
-       "editore": null,
+       "editore": "Routledge. ISBN:9781138090651",
        "anno": 2019,
        "edizione": null,
        "isbn": "9781138090651",
@@ -38059,7 +38059,7 @@
       {
        "titolo": "La Cina contemporanea. Dalla fine dell'Impero a oggi",
        "autori": "Consigliato: Samarani, Guido (2017)",
-       "editore": null,
+       "editore": "Nuova edizione aggiornata e ampliata. Torino: Einaudi",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -40995,7 +40995,7 @@
       {
        "titolo": "Lectures On Intelligent Systems",
        "autori": "Vanneschi, Silva",
-       "editore": "Silva. \"Lectures On Intelligent Systems\". Springer",
+       "editore": "Springer",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -42889,7 +42889,7 @@
       {
        "titolo": "Elementi di Fisica. Elettromagnetismo e Onde",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "“Elementi di Fisica. Elettromagnetismo e Onde” EdiSES",
+       "editore": "EdiSES",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -45431,7 +45431,7 @@
       {
        "titolo": "Lectures On Intelligent Systems",
        "autori": "Vanneschi, Silva",
-       "editore": "Silva. \"Lectures On Intelligent Systems\". Springer",
+       "editore": "Springer",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -45905,7 +45905,7 @@
       {
        "titolo": "Europe",
        "autori": "De Genova, N., ed. 2017. The Borders of",
-       "editore": "ed. 2017. The Borders of “Europe”. Duke University Press",
+       "editore": "Duke University Press",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -55693,7 +55693,7 @@
       {
        "titolo": "Piccola Biblioteca Einaudi",
        "autori": null,
-       "editore": "Einaudi (coll. “Piccola Biblioteca Einaudi”",
+       "editore": "Einaudi (coll",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -55814,7 +55814,7 @@
       {
        "titolo": "Dai Beatles a Blair : la cultura inglese contemporanea",
        "autori": "R. Bertinetti",
-       "editore": null,
+       "editore": "Carocci) - Biblioteca BALI ECS BER/Dai",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55850,7 +55850,7 @@
       {
        "titolo": "Shakespeare: Guida al Macbeth",
        "autori": "testo critico-introduttivo consigliato: L. Tosi",
-       "editore": "\"Shakespeare: Guida al Macbeth\" (Carocci",
+       "editore": "Carocci",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -56220,7 +56220,7 @@
       {
        "titolo": "La figlia del capitano",
        "autori": "A. Puškin",
-       "editore": "\"La figlia del capitano\" (Garzanti",
+       "editore": "Garzanti",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60413,7 +60413,7 @@
       {
        "titolo": "Fratellino",
        "autori": "ARZALLUS, Amets e BALDE Ibraima",
-       "editore": "Amets e BALDE Ibraima. \"Fratellino\". Feltrinelli",
+       "editore": "Feltrinelli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -60461,7 +60461,7 @@
       {
        "titolo": "Cento metri",
        "autori": "SAIZARBITORIA, Ramon",
-       "editore": "Ramon. \"Cento metri\". Memoranda Edizioni",
+       "editore": "Memoranda Edizioni",
        "anno": 1985,
        "edizione": null,
        "isbn": null,
@@ -68098,7 +68098,7 @@
       {
        "titolo": "La corsia n. 6",
        "autori": "A. Čechov",
-       "editore": null,
+       "editore": "in un'edizione di racconti a scelta tra BUR e Garzanti",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68146,7 +68146,7 @@
       {
        "titolo": "L'armata a cavallo",
        "autori": "I. Babel'",
-       "editore": "\"L'armata a cavallo\" (un'edizione a scelta tra Einaudi",
+       "editore": "un'edizione a scelta tra Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68216,7 +68216,7 @@
        "citazione": "C. Traini, \"La satira grottesca nelle tre ‘povesti’ di Michail Bulgakov: la tragica carnevalizzazione della Russia degli anni Venti”, in \"Chi ride ultimo. Parodia satira umorismi, a cura di E. Abignente, F. Cattani, F. de Cristofaro, G. Maffei, U. M. Olivieri, \"Between\", 6, 12 (2016), pp. 1-20"
       },
       {
-       "titolo": "Isaak Emmanuilovič Babel',",
+       "titolo": "Isaak Emmanuilovič Babel'",
        "autori": "M. Colucci",
        "editore": null,
        "anno": 1985,
@@ -68762,7 +68762,7 @@
        "citazione": "Audre Lorde, “Poetry is Not a Luxury.” Sister/Outsider. Essays and Speeches. Freedom, CA: The Crossing Press, 1984. 36-39."
       },
       {
-       "titolo": "Linguistic Exoticism and Literary Alienation: Gertrude Stein’s Tender Buttons,",
+       "titolo": "Linguistic Exoticism and Literary Alienation: Gertrude Stein’s Tender Buttons",
        "autori": "M. Mitrano",
        "editore": null,
        "anno": 1998,
@@ -68774,7 +68774,7 @@
        "citazione": "M. Mitrano, “Linguistic Exoticism and Literary Alienation: Gertrude Stein’s Tender Buttons,” Modern Language Studies 28.2 (Spring 1998): 95-110."
       },
       {
-       "titolo": "A Conversation with Yusef Komunyakaa,",
+       "titolo": "A Conversation with Yusef Komunyakaa",
        "autori": "M. Mitrano",
        "editore": null,
        "anno": 2005,
@@ -70704,7 +70704,7 @@
       {
        "titolo": "Fratellino",
        "autori": "ARZALLUS, Amets e BALDE Ibraima",
-       "editore": "Amets e BALDE Ibraima. \"Fratellino\". Feltrinelli",
+       "editore": "Feltrinelli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -70752,7 +70752,7 @@
       {
        "titolo": "Cento metri",
        "autori": "SAIZARBITORIA, Ramon",
-       "editore": "Ramon. \"Cento metri\". Memoranda Edizioni",
+       "editore": "Memoranda Edizioni",
        "anno": 1985,
        "edizione": null,
        "isbn": null,
@@ -73265,7 +73265,7 @@
       {
        "titolo": "Russian Cultural Studies. An Introduction",
        "autori": "C. Kelly, D. Shepherd (eds.)",
-       "editore": "\"Russian Cultural Studies. An Introduction\" (Oxford: OUP",
+       "editore": "Oxford",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -73385,7 +73385,7 @@
       {
        "titolo": "The Great Terror. Reassessment",
        "autori": "Robert Conquest",
-       "editore": "\"The Great Terror. Reassessment\" (Oxford",
+       "editore": "Oxford",
        "anno": 1990,
        "edizione": null,
        "isbn": null,
@@ -73409,7 +73409,7 @@
       {
        "titolo": "Everyday Stalinism",
        "autori": "Sheila Fitzpatrick",
-       "editore": "\"Everyday Stalinism\" (Oxford",
+       "editore": "Oxford",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -76478,7 +76478,7 @@
       {
        "titolo": "La figlia del capitano",
        "autori": "A. Puškin",
-       "editore": "\"La figlia del capitano\" (Garzanti",
+       "editore": "Garzanti",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82225,7 +82225,7 @@
        "citazione": "Vogelsang, Kai. Cina. Una storia millenaria. Torino: Einaudi, 2014 [fino alla fine della dinastia Yuan, p. 335] [in biblioteca: LIBRITESTO B889]"
       },
       {
-       "titolo": "The Qin and Han Empires,",
+       "titolo": "The Qin and Han Empires",
        "autori": "Leese-Messing, Kathrin",
        "editore": null,
        "anno": 2020,
@@ -82249,7 +82249,7 @@
        "citazione": "Hammond, Kenneth J.; Xiong, Cunrui Victor. Routledge Handbook of Imperial Chinese History. Routledge, 2018 (SECTION 3) [in biblioteca: LIBRITESTO B920]"
       },
       {
-       "titolo": "Gli imperi nomadi nella storia della Cina imperiale,",
+       "titolo": "Gli imperi nomadi nella storia della Cina imperiale",
        "autori": "Di Cosmo, Nicola",
        "editore": null,
        "anno": 2010,
@@ -82852,7 +82852,7 @@
       {
        "titolo": "The Cambridge History of Japanese Literature",
        "autori": "Shirane, Haruo, Tomi Suzuki, and David Lurie",
-       "editore": "\"The Cambridge History of Japanese Literature\"",
+       "editore": null,
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -83404,7 +83404,7 @@
       {
        "titolo": "La corsia n. 6",
        "autori": "A. Čechov",
-       "editore": null,
+       "editore": "in un'edizione di racconti a scelta tra BUR e Garzanti",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83452,7 +83452,7 @@
       {
        "titolo": "L'armata a cavallo",
        "autori": "I. Babel'",
-       "editore": "\"L'armata a cavallo\" (un'edizione a scelta tra Einaudi",
+       "editore": "un'edizione a scelta tra Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83522,7 +83522,7 @@
        "citazione": "E. Proffer, \"Bulgakov: life and work\", Ann Arbor (Michigan), Ardis, 1984 (limitatamente alle pp. 105-133)"
       },
       {
-       "titolo": "Isaak Emmanuilovič Babel',",
+       "titolo": "Isaak Emmanuilovič Babel'",
        "autori": "M. Colucci",
        "editore": null,
        "anno": 1985,
@@ -89738,7 +89738,7 @@
       {
        "titolo": "The Cambridge History of Japanese Literature",
        "autori": "Shirane, Haruo, Tomi Suzuki, and David Lurie",
-       "editore": "\"The Cambridge History of Japanese Literature\"",
+       "editore": null,
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -100499,7 +100499,7 @@
       {
        "titolo": "The Oxford Handbook of Political Ideologies",
        "autori": "Mudde, C. and C. R. Kaltwasser, ‘Populism’, in M. Freeden and M. Stears (eds.)",
-       "editore": "“The Oxford Handbook of Political Ideologies”",
+       "editore": null,
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -100523,7 +100523,7 @@
       {
        "titolo": "The Cambridge Companion to Tocqueville",
        "autori": "Richter, M. ‘Tocqueville on Threats to Liberty in Democracies’, in Welch, C. (ed.)",
-       "editore": "“The Cambridge Companion to Tocqueville”",
+       "editore": null,
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -102687,7 +102687,7 @@
        "citazione": "Prajda, Katalin, Italy and Hungary in the Early Renaissance, Viella, 2023, 207-216."
       },
       {
-       "titolo": "Venice and its Minorities,",
+       "titolo": "Venice and its Minorities",
        "autori": "Ravid, Benjamin",
        "editore": null,
        "anno": 2013,
@@ -103260,7 +103260,7 @@
       {
        "titolo": "Principi di Economia",
        "autori": "Lieberman, Hall",
-       "editore": null,
+       "editore": "Apogeo Editore (qualsiasi edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105194,7 +105194,7 @@
       {
        "titolo": "Il primo libro di sociologia",
        "autori": "Plummer, L. (2023)",
-       "editore": "L. (2023). \"Il primo libro di sociologia\". Torino: Einaudi",
+       "editore": "Torino: Einaudi",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -105747,7 +105747,7 @@
       {
        "titolo": "E i figli dopo di loro",
        "autori": "Mathieu, N. (2019)",
-       "editore": "N. (2019). “E i figli dopo di loro”. Feltrinelli",
+       "editore": "Feltrinelli",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -111803,7 +111803,7 @@
       {
        "titolo": "Il primo libro di sociologia",
        "autori": "Plummer, L. (2023)",
-       "editore": "L. (2023). \"Il primo libro di sociologia\". Torino: Einaudi",
+       "editore": "Torino: Einaudi",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -113832,7 +113832,7 @@
       {
        "titolo": "Storia del pensiero sociologico",
        "autori": "Izzo, A. (2005)",
-       "editore": null,
+       "editore": "Bologna: Il Mulino SOLO IL CAPITOLO 10",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -114643,7 +114643,7 @@
       {
        "titolo": "Filosofia sociale del linguaggio",
        "autori": "C. Bianchi, L. Caponetto",
-       "editore": "\"Filosofia sociale del linguaggio\". (Laterza",
+       "editore": "Laterza",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -114655,7 +114655,7 @@
       {
        "titolo": "Semantica e pragmatica. Un'introduzione. Da Grice ai giorni nostri",
        "autori": "D. Belleri",
-       "editore": null,
+       "editore": "Clueb 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -117999,7 +117999,7 @@
       {
        "titolo": "La civiltà dei Fenici. Un percorso mediterraneo nel I millennio a.C",
        "autori": "Corinne Bonnet, Elodie Guillon e Fabio Porzia",
-       "editore": null,
+       "editore": "Carocci 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -120149,7 +120149,7 @@
       {
        "titolo": "Storia del pensiero sociologico",
        "autori": "Izzo, A. (2005)",
-       "editore": null,
+       "editore": "Bologna: Il Mulino SOLO IL CAPITOLO 10",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -121523,7 +121523,7 @@
        "citazione": "Vogelsang, Kai. Cina. Una storia millenaria. Torino: Einaudi, 2014 [fino alla fine della dinastia Yuan, p. 335] [in biblioteca: LIBRITESTO B889]"
       },
       {
-       "titolo": "The Qin and Han Empires,",
+       "titolo": "The Qin and Han Empires",
        "autori": "Leese-Messing, Kathrin",
        "editore": null,
        "anno": 2020,
@@ -121547,7 +121547,7 @@
        "citazione": "Hammond, Kenneth J.; Xiong, Cunrui Victor. Routledge Handbook of Imperial Chinese History. Routledge, 2018 (SECTION 3) [in biblioteca: LIBRITESTO B920]"
       },
       {
-       "titolo": "Gli imperi nomadi nella storia della Cina imperiale,",
+       "titolo": "Gli imperi nomadi nella storia della Cina imperiale",
        "autori": "Di Cosmo, Nicola",
        "editore": null,
        "anno": 2010,
@@ -126551,7 +126551,7 @@
       {
        "titolo": "Palace without Rival",
        "autori": "Russell, John Malcolm. Sennacherib's",
-       "editore": null,
+       "editore": "at Nineveh. Chicago: University of Chicago Press",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -131776,7 +131776,7 @@
      "url": "https://www.unive.it/data/insegnamento/741334",
      "libri": [
       {
-       "titolo": "Introduction: problematizing syncretism,",
+       "titolo": "Introduction: problematizing syncretism",
        "autori": "Shaw R. and Stewart C",
        "editore": "Routledge",
        "anno": null,
@@ -133794,7 +133794,7 @@
       {
        "titolo": "Introduzione Alla Chemiometria",
        "autori": "Roberto Todeschini",
-       "editore": "Roberto Todeschini: \"Introduzione Alla Chemiometria\". EDiSES",
+       "editore": "EDiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -134437,7 +134437,7 @@
       {
        "titolo": "Biochemistry. An Organic Chemistry Approach",
        "autori": "Richard B. Smith",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2020,
        "edizione": null,
        "isbn": "9780815367130",
@@ -134664,7 +134664,7 @@
       {
        "titolo": "Principles of catalyst development",
        "autori": "James T. Richardson",
-       "editore": null,
+       "editore": "Plenum Press",
        "anno": 1989,
        "edizione": null,
        "isbn": null,
@@ -134676,7 +134676,7 @@
       {
        "titolo": "Handbook of Heterogeneous Catalysis",
        "autori": "Hertl G., Knozinger H., Weitkamp J",
-       "editore": null,
+       "editore": "VCH-Wiley Vol.1-5",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -135518,7 +135518,7 @@
       {
        "titolo": "La Chimica Organica in Laboratorio",
        "autori": "M. D'Ischia",
-       "editore": "\"La Chimica Organica in Laboratorio\" (Tomo I e II) Piccin",
+       "editore": "Tomo I e II) Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148839,7 +148839,7 @@
       {
        "titolo": "The economics of art and culture",
        "autori": "Borowiecki, Gray and Heilbrun",
-       "editore": null,
+       "editore": "Cambridge University Press (third edition): Chapter 3",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148851,7 +148851,7 @@
       {
        "titolo": "The economics of art and culture",
        "autori": "Borowiecki, Gray and Heilbrun",
-       "editore": null,
+       "editore": "Cambridge University Press (third edition): Chapter 12",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148887,7 +148887,7 @@
       {
        "titolo": "The economics of art and culture",
        "autori": "Borowiecki, Heilbrun e Gray",
-       "editore": null,
+       "editore": "Cambridge University Press (third edition): Capitoli 3",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -159746,7 +159746,7 @@
       {
        "titolo": "Routledge Handboook of Environmental Migration",
        "autori": "McLeman, R. and Gemenne, F",
-       "editore": "F. \"Routledge Handboook of Environmental Migration\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -161098,7 +161098,7 @@
        "citazione": "Pietro Daniel Omodeo, Political Epistemology: The Problem of Ideology in Science Studies (Dordrecht: Springer, 2019), Chap. 2, \"Towards a Political Epistemology: Positioning Science Studies\""
       },
       {
-       "titolo": "Geopraxis: A Concept for the Anthropocene,",
+       "titolo": "Geopraxis: A Concept for the Anthropocene",
        "autori": "idem",
        "editore": null,
        "anno": 2022,
@@ -162807,7 +162807,7 @@
        "citazione": "T. Braccini, La scienza dei testi antichi, Milano 2026 (II ed.)"
       },
       {
-       "titolo": "Il metodo di Lachmann,",
+       "titolo": "Il metodo di Lachmann",
        "autori": "i capitoli",
        "editore": null,
        "anno": 1952,
@@ -165662,7 +165662,7 @@
       {
        "titolo": "Devisement dou monde",
        "autori": "I testi delle edizioni di riferimento del",
-       "editore": null,
+       "editore": "I testi delle edizioni di riferimento del",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -166249,7 +166249,7 @@
       {
        "titolo": "Piccola Biblioteca Einaudi",
        "autori": "Roland Bourneuf-Réal Ouellet, L'universo del romanzo (",
-       "editore": "L'universo del romanzo (\"Piccola Biblioteca Einaudi\" 1976",
+       "editore": null,
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -170320,7 +170320,7 @@
       {
        "titolo": "Tax by Design: The Mirrlees Review.",
        "autori": "Mirrlees, J",
-       "editore": null,
+       "editore": "Institute for Fiscal Studies/Oxford University Press (2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -178283,7 +178283,7 @@
        "citazione": "Felix Wemheuer, A Social History of Maoist China: Conflict and Change, 1949–1978, Cambridge: Cambridge University Press, 2019"
       },
       {
-       "titolo": "Introduction,",
+       "titolo": "Introduction",
        "autori": null,
        "editore": null,
        "anno": 2019,
@@ -178295,7 +178295,7 @@
        "citazione": "“Introduction,” from Qian Liqun, The Mao Zedong Era and the Post-Mao era 1949-2009, Another Historical View .In Cheek, Timothy, David Ownby, and Joshua A. Fogel, eds. Voices from the Chinese Century: Public Intellectual Debate from Contemporary China. Columbia University Press, 2019. Pp. 175-198"
       },
       {
-       "titolo": "Total Centralism at Work,",
+       "titolo": "Total Centralism at Work",
        "autori": "Chapter 10",
        "editore": null,
        "anno": 2020,
@@ -179289,7 +179289,7 @@
      "url": "https://www.unive.it/data/insegnamento/743201",
      "libri": [
       {
-       "titolo": "Big Business and Industry Association Lobbying in China: The Paradox of Contrasting Styles,",
+       "titolo": "Big Business and Industry Association Lobbying in China: The Paradox of Contrasting Styles",
        "autori": "Deng Guosheng, Kennedy, Scott 2010",
        "editore": null,
        "anno": 2010,
@@ -183874,7 +183874,7 @@
        "citazione": "Wu, Jiang and Lucille Chia, eds., Spreading Buddha's Word in East Asia: The Formation and Transformation of the Chinese Buddhist Canon, 2015."
       },
       {
-       "titolo": "On the Category of East Asian Buddhist Texts that Matter: Shengjiao and Shōgyō 聖教 as a Fundamental and Overlooked Category of Premodern East Asian Buddhists' Books,",
+       "titolo": "On the Category of East Asian Buddhist Texts that Matter: Shengjiao and Shōgyō 聖教 as a Fundamental and Overlooked Category of Premodern East Asian Buddhists' Books",
        "autori": "Brian Ruppert",
        "editore": null,
        "anno": 2025,
@@ -184269,7 +184269,7 @@
        "citazione": "Felix Wemheuer, A Social History of Maoist China: Conflict and Change, 1949–1978, Cambridge: Cambridge University Press, 2019"
       },
       {
-       "titolo": "Introduction,",
+       "titolo": "Introduction",
        "autori": null,
        "editore": null,
        "anno": 2019,
@@ -184281,7 +184281,7 @@
        "citazione": "“Introduction,” from Qian Liqun, The Mao Zedong Era and the Post-Mao era 1949-2009, Another Historical View .In Cheek, Timothy, David Ownby, and Joshua A. Fogel, eds. Voices from the Chinese Century: Public Intellectual Debate from Contemporary China. Columbia University Press, 2019. Pp. 175-198"
       },
       {
-       "titolo": "Total Centralism at Work,",
+       "titolo": "Total Centralism at Work",
        "autori": "Chapter 10",
        "editore": null,
        "anno": 2020,
@@ -184713,7 +184713,7 @@
        "citazione": "Hakeda, Yoshito, Kūkai: Major Works, New York: Columbia University Press, 1972."
       },
       {
-       "titolo": "The ‘Great Teaching of Yoga,’ the Chinese Appropriation of the Tantras, and the Question of Esoteric Buddhism,",
+       "titolo": "The ‘Great Teaching of Yoga,’ the Chinese Appropriation of the Tantras, and the Question of Esoteric Buddhism",
        "autori": "Orzech, Charles",
        "editore": null,
        "anno": 2006,
@@ -184725,7 +184725,7 @@
        "citazione": "Orzech, Charles, “The ‘Great Teaching of Yoga,’ the Chinese Appropriation of the Tantras, and the Question of Esoteric Buddhism,” Journal of Chinese Religions 34 (2006): 29-78."
       },
       {
-       "titolo": "Reconsidering the taxonomy of the esoteric: Taimitsu Hermeneutical and ritual practices,",
+       "titolo": "Reconsidering the taxonomy of the esoteric: Taimitsu Hermeneutical and ritual practices",
        "autori": "Dolce, Lucia",
        "editore": "London: Routledge",
        "anno": 2006,
@@ -184749,7 +184749,7 @@
        "citazione": "Goble, Geoffrey, Chinese Esoteric Buddhism: Amooghavajra, the ruling elite and the emergence of a tradition, Columbia UP, 2019."
       },
       {
-       "titolo": "The Hidden Link: Tracing Liao Buddhism in Shingon Ritual,",
+       "titolo": "The Hidden Link: Tracing Liao Buddhism in Shingon Ritual",
        "autori": "Youn-mi Kim",
        "editore": null,
        "anno": 2013,
@@ -184797,7 +184797,7 @@
        "citazione": "Chen Jinhua, Legend and Legitimation: The Formation of Tendai Esoteric Buddhism in Japan, Louvain: Peeters Press, 2009"
       },
       {
-       "titolo": "True Words, Silence and the Adamantine Dance: On Japanese Mikkyō and the Formation of the Shingon Discourse,",
+       "titolo": "True Words, Silence and the Adamantine Dance: On Japanese Mikkyō and the Formation of the Shingon Discourse",
        "autori": "Rambelli, Fabio",
        "editore": null,
        "anno": 1994,
@@ -184821,7 +184821,7 @@
        "citazione": "Strickman, Michel, Chinese Magical Medicine, Stanford, Stanford University Press, 2002."
       },
       {
-       "titolo": "The Embryonic Generation of the Perfect Body: Ritual Embryology from Japanese Tantric Sources,",
+       "titolo": "The Embryonic Generation of the Perfect Body: Ritual Embryology from Japanese Tantric Sources",
        "autori": "Dolce, Lucia",
        "editore": null,
        "anno": 2015,
@@ -185191,7 +185191,7 @@
        "citazione": "Dolce, Lucia, The Practice of Religion in Japan: An Exploration of the State of the Field, in Handbook of Modern Japanese Studies, James Babb ed., Sage Publications, 2015, pp. 33-63"
       },
       {
-       "titolo": "Mapping the “Divine Country:",
+       "titolo": "Mapping the “Divine Country",
        "autori": "Dolce, Lucia",
        "editore": null,
        "anno": 2007,
@@ -185203,7 +185203,7 @@
        "citazione": "Dolce, Lucia, “Mapping the “Divine Country:” Sacred Geography and International Concerns in Mediaeval Japan,” in Korea in the Middle, Remco E. Breuker ed., Leiden: CNWS Publications, 2007, pp. 288-312."
       },
       {
-       "titolo": "The Buddhist Icon and the Modern Gaze,",
+       "titolo": "The Buddhist Icon and the Modern Gaze",
        "autori": "Faure, Bernard",
        "editore": null,
        "anno": 1998,
@@ -185287,7 +185287,7 @@
        "citazione": "Hirasawa, Caroline, Hell-Bent for Heaven in Tateyama: Painting and Religious Practice at a Japanese Mountain, Brill, 2013."
       },
       {
-       "titolo": "On Zen Art,",
+       "titolo": "On Zen Art",
        "autori": "Hisamatsu Shin’ichi",
        "editore": null,
        "anno": 2013,
@@ -185299,7 +185299,7 @@
        "citazione": "Hisamatsu Shin’ichi, “On Zen Art,” Marburg Journal of Religion, 17, 2013."
       },
       {
-       "titolo": "Accession Rituals and Buddhism in Medieval Japan,",
+       "titolo": "Accession Rituals and Buddhism in Medieval Japan",
        "autori": "Kamikawa Michio",
        "editore": null,
        "anno": 1990,
@@ -185323,7 +185323,7 @@
        "citazione": "Kaminishi, Ikumi, Explaining Pictures: Buddhist Propaganda and Etoki Storytelling in Japan. Honolulu: University of Hawaii Press, 2006."
       },
       {
-       "titolo": "Mediterranean,",
+       "titolo": "Mediterranean",
        "autori": "Kim, Sujung, Shinra Myōjin and Buddhist Networks of the East Asian",
        "editore": null,
        "anno": 2019,
@@ -185443,7 +185443,7 @@
        "citazione": "Sharf, Robert, and Elizabeth Horton Sharf, ed., Living Images: Japanese Buddhist Icons in Context, Stanford: Stanford University Press, 2001."
       },
       {
-       "titolo": "Temple as Museum, Buddha as Art. Hôryûji Kidara Kannon and its great repository,",
+       "titolo": "Temple as Museum, Buddha as Art. Hôryûji Kidara Kannon and its great repository",
        "autori": "Suzuki, Yui",
        "editore": null,
        "anno": 2007,
@@ -185575,7 +185575,7 @@
        "citazione": "M. Beard, J. North, and S. Price, Religions of Rome, Vol. 2: A Sourcebook (Cambridge: Cambridge University Press, 1998), selections."
       },
       {
-       "titolo": "Satana e Satani nell'ebraismo antico,",
+       "titolo": "Satana e Satani nell'ebraismo antico",
        "autori": "P. Cappelli",
        "editore": null,
        "anno": 2020,
@@ -185587,7 +185587,7 @@
        "citazione": "P. Cappelli, \"Satana e Satani nell'ebraismo antico,\" Humanitas 75 (2020): 329–39."
       },
       {
-       "titolo": "The Irresistible Attraction of Purity,",
+       "titolo": "The Irresistible Attraction of Purity",
        "autori": "M. Blanco Cesteros and E. Chronopolou",
        "editore": null,
        "anno": 2018,
@@ -185599,7 +185599,7 @@
        "citazione": "M. Blanco Cesteros and E. Chronopolou, \"The Irresistible Attraction of Purity,\" in Purity and Purification in the Ancient Greek World, ed. J.-M. Carbon and S. Peels-Matthey (Liège: Presses Universitaires de Liège, 2018), 281-98."
       },
       {
-       "titolo": "Scriptural Practices in Early Christianity: Towards a New History of the New Testament Canon,",
+       "titolo": "Scriptural Practices in Early Christianity: Towards a New History of the New Testament Canon",
        "autori": "David Brakke",
        "editore": null,
        "anno": 2012,
@@ -185611,7 +185611,7 @@
        "citazione": "David Brakke, \"Scriptural Practices in Early Christianity: Towards a New History of the New Testament Canon,\" in Invention, Rewriting, Usurpation, ed. J. Ulrich, A.-C. Jacobsen, and D. Brakke (Berlin: Peter Lang, 2012), 263–80."
       },
       {
-       "titolo": "The Greco-Egyptian Magical Papyri,",
+       "titolo": "The Greco-Egyptian Magical Papyri",
        "autori": "Jacco Dieleman",
        "editore": null,
        "anno": 2019,
@@ -185659,7 +185659,7 @@
        "citazione": "David Frankfurter, Dynamics of Ritual Expertise in Antiquity and Beyond: Towards a New Taxonomy of 'Magicians',\" in Magic and Ritual in the Ancient World, ed. P. Mirecki and M. Meyer (Leiden: Brill, 2002), 159–78."
       },
       {
-       "titolo": "Intiation and the Ritual Purification of Sin: Between Qumran and the Apostolic Tradition,",
+       "titolo": "Intiation and the Ritual Purification of Sin: Between Qumran and the Apostolic Tradition",
        "autori": "Y. Furstenberg",
        "editore": null,
        "anno": 2016,
@@ -185683,7 +185683,7 @@
        "citazione": "J. G. Gager, Curse Tablets and Binding Spells from the Ancient World (Oxford: Oxford University Press, 1992)."
       },
       {
-       "titolo": "Il mago e i suoi clienti,",
+       "titolo": "Il mago e i suoi clienti",
        "autori": "G. Sfameni Gasparro",
        "editore": null,
        "anno": 2017,
@@ -185695,7 +185695,7 @@
        "citazione": "G. Sfameni Gasparro, \"Il mago e i suoi clienti,\" in Magikè téchne: Formación y consideración social del mago en el Mundo Antiguo, ed. E. Suárez, M. Blanco et al. (Madrid: Clásicos Dykinson, 2017), 47–64."
       },
       {
-       "titolo": "Performing the Sacred: Prayers and Hymns,",
+       "titolo": "Performing the Sacred: Prayers and Hymns",
        "autori": "Frances Hickson Hahn",
        "editore": null,
        "anno": 2007,
@@ -185707,7 +185707,7 @@
        "citazione": "Frances Hickson Hahn, \"Performing the Sacred: Prayers and Hymns,\" in A Companion to Roman Religion, ed. J. Rüpke (Malden, MA: Blackwell, 2007), 235–48."
       },
       {
-       "titolo": "Sacrifice in the Greek Magical Papyri,",
+       "titolo": "Sacrifice in the Greek Magical Papyri",
        "autori": "Sarah I. Johnston",
        "editore": null,
        "anno": 2002,
@@ -185719,7 +185719,7 @@
        "citazione": "Sarah I. Johnston, \"Sacrifice in the Greek Magical Papyri,\" in Magic and Ritual in the Ancient World, ed. P. Mirecki and M. Meyer (Leiden: Brill, 2002), 344–58.File"
       },
       {
-       "titolo": "Bible Bible Everywhere? Reviewing the Distribution of Biblical Quotes in Ancient Amulets,",
+       "titolo": "Bible Bible Everywhere? Reviewing the Distribution of Biblical Quotes in Ancient Amulets",
        "autori": "Nils H. Korsvoll",
        "editore": null,
        "anno": 2018,
@@ -185755,7 +185755,7 @@
        "citazione": "Brent Nongbri, Before Religion: A History of a Modern Concept (New Haven: Yale University Press, 2013), Chapter 1 (and notes)."
       },
       {
-       "titolo": "Towards Historicizing 'Magic' in Antiquity,",
+       "titolo": "Towards Historicizing 'Magic' in Antiquity",
        "autori": "Bernd-Christian Otto",
        "editore": null,
        "anno": 2013,
@@ -189222,7 +189222,7 @@
        "citazione": "Dickins J; Hervey S., Higgins I, “Thinking Arabic Translation”, Routledge, 2013"
       },
       {
-       "titolo": "THE ROUTLEDGE HANDBOOK OF ARABIC TRANSLATION,",
+       "titolo": "THE ROUTLEDGE HANDBOOK OF ARABIC TRANSLATION",
        "autori": "Estratti da",
        "editore": "Estratti da \"THE ROUTLEDGE HANDBOOK OF ARABIC TRANSLATION",
        "anno": 2019,
@@ -191551,7 +191551,7 @@
      "url": "https://www.unive.it/data/insegnamento/744120",
      "libri": [
       {
-       "titolo": "Wilshire Bus,",
+       "titolo": "Wilshire Bus",
        "autori": "Hisaye Yamamoto",
        "editore": null,
        "anno": 1988,
@@ -191563,7 +191563,7 @@
        "citazione": "Hisaye Yamamoto, “Wilshire Bus,” 1950 (Seventeen Syllables and Other Stories, 1988)"
       },
       {
-       "titolo": "Salton Sea Notes,",
+       "titolo": "Salton Sea Notes",
        "autori": "Lawrence Ferlinghetti",
        "editore": null,
        "anno": 2013,
@@ -191671,7 +191671,7 @@
        "citazione": "Pierre Lagayette, “California in Late Settlement”, in The Cambridge Companion of the Literature of the West (ed. S. Frye, Cambridge UP, 2016) pp. 73-88."
       },
       {
-       "titolo": "The Twenties and Beyond: Oil, Movies and Salvation,",
+       "titolo": "The Twenties and Beyond: Oil, Movies and Salvation",
        "autori": "David Fine",
        "editore": null,
        "anno": null,
@@ -192222,7 +192222,7 @@
        "citazione": "Judith Butler, “Promiscuous Obedience.” In Feminist Readings of Antigone. Ed. Fanny Soderback. New York: State University of New York Press, 2010. To read: pp. 45-55, and Conclusion: 59-60. Moodle."
       },
       {
-       "titolo": "The Public Realm: The Common,",
+       "titolo": "The Public Realm: The Common",
        "autori": "Arendt, Hannah",
        "editore": null,
        "anno": 1998,
@@ -198527,7 +198527,7 @@
        "citazione": "Mena Mitrano, English for American Studies: The Delectable Speaker. Venice: Libreria Editrice Cafoscarina, 2021). Stampa."
       },
       {
-       "titolo": "Language,",
+       "titolo": "Language",
        "autori": "Ralph Waldo Emerson",
        "editore": null,
        "anno": 1990,
@@ -198553,7 +198553,7 @@
       {
        "titolo": "Words and Sentences.",
        "autori": "Stanley Cavell",
-       "editore": null,
+       "editore": "The Cavell Reader. Ed. Stephen Mulhall. Oxford: Blackwell",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -201519,7 +201519,7 @@
        "citazione": "Maibom, Heidi L. Empathy. Londond and New York: Routledge, 2020."
       },
       {
-       "titolo": "Negative Empathy: History, Theory, Criticism,",
+       "titolo": "Negative Empathy: History, Theory, Criticism",
        "autori": "Ercolino, Stefano",
        "editore": null,
        "anno": 2018,
@@ -201914,7 +201914,7 @@
       {
        "titolo": "English Literature: From the Origins to the Eighteenth century",
        "autori": "R. Coronato",
-       "editore": null,
+       "editore": "Le Monnier Università 2025",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -208883,7 +208883,7 @@
       {
        "titolo": "Sustainable Business Models. La sostenibilità come driver di innovazione strategica",
        "autori": "C. Bagnoli e F. Dal Mas (2025)",
-       "editore": null,
+       "editore": "Giappichelli editore",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -208895,7 +208895,7 @@
       {
        "titolo": "Modelli di business circolari",
        "autori": "C. Bagnoli e A. Maura (2021)",
-       "editore": null,
+       "editore": "Giappichelli editore",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -214198,7 +214198,7 @@
       {
        "titolo": "The Oxford Handbook of Political Ideologies",
        "autori": "Mudde, C. and C. R. Kaltwasser, ‘Populism’, in M. Freeden and M. Stears (eds.)",
-       "editore": "“The Oxford Handbook of Political Ideologies”",
+       "editore": null,
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -214222,7 +214222,7 @@
       {
        "titolo": "The Cambridge Companion to Tocqueville",
        "autori": "Richter, M. ‘Tocqueville on Threats to Liberty in Democracies’, in Welch, C. (ed.)",
-       "editore": "“The Cambridge Companion to Tocqueville”",
+       "editore": null,
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -214732,7 +214732,7 @@
        "citazione": "Judith Butler, “Promiscuous Obedience.” In Feminist Readings of Antigone. Ed. Fanny Soderback. New York: State University of New York Press, 2010. To read: pp. 45-55, and Conclusion: 59-60. Moodle."
       },
       {
-       "titolo": "The Public Realm: The Common,",
+       "titolo": "The Public Realm: The Common",
        "autori": "Arendt, Hannah",
        "editore": null,
        "anno": 1998,
@@ -218326,7 +218326,7 @@
       {
        "titolo": "Introduzione Alla Chemiometria",
        "autori": "Roberto Todeschini",
-       "editore": "Roberto Todeschini: \"Introduzione Alla Chemiometria\". EDiSES",
+       "editore": "EDiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -222164,7 +222164,7 @@
      "url": "https://www.unive.it/data/insegnamento/721939",
      "libri": [
       {
-       "titolo": "Wilshire Bus,",
+       "titolo": "Wilshire Bus",
        "autori": "Hisaye Yamamoto",
        "editore": null,
        "anno": 1988,
@@ -222176,7 +222176,7 @@
        "citazione": "Hisaye Yamamoto, “Wilshire Bus,” 1950 (Seventeen Syllables and Other Stories, 1988)"
       },
       {
-       "titolo": "Salton Sea Notes,",
+       "titolo": "Salton Sea Notes",
        "autori": "Lawrence Ferlinghetti",
        "editore": null,
        "anno": 2013,
@@ -222284,7 +222284,7 @@
        "citazione": "Pierre Lagayette, “California in Late Settlement”, in The Cambridge Companion of the Literature of the West (ed. S. Frye, Cambridge UP, 2016) pp. 73-88."
       },
       {
-       "titolo": "The Twenties and Beyond: Oil, Movies and Salvation,",
+       "titolo": "The Twenties and Beyond: Oil, Movies and Salvation",
        "autori": "David Fine",
        "editore": null,
        "anno": null,
@@ -223234,7 +223234,7 @@
       {
        "titolo": "English Literature: From the Origins to the Eighteenth century",
        "autori": "R. Coronato",
-       "editore": null,
+       "editore": "Le Monnier Università 2025",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -227013,7 +227013,7 @@
        "citazione": "Mena Mitrano, English for American Studies: The Delectable Speaker. Venice: Libreria Editrice Cafoscarina, 2021). Stampa."
       },
       {
-       "titolo": "Language,",
+       "titolo": "Language",
        "autori": "Ralph Waldo Emerson",
        "editore": null,
        "anno": 1990,
@@ -227039,7 +227039,7 @@
       {
        "titolo": "Words and Sentences.",
        "autori": "Stanley Cavell",
-       "editore": null,
+       "editore": "The Cavell Reader. Ed. Stephen Mulhall. Oxford: Blackwell",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -233107,7 +233107,7 @@
        "citazione": "T. Braccini, La scienza dei testi antichi, Milano 2026 (II ed.)"
       },
       {
-       "titolo": "Il metodo di Lachmann,",
+       "titolo": "Il metodo di Lachmann",
        "autori": "i capitoli",
        "editore": null,
        "anno": 1952,
@@ -234246,7 +234246,7 @@
       {
        "titolo": "Palace without Rival",
        "autori": "Russell, John Malcolm. Sennacherib's",
-       "editore": null,
+       "editore": "at Nineveh. Chicago: University of Chicago Press",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -234475,7 +234475,7 @@
       {
        "titolo": "Palace without Rival",
        "autori": "Russell, John Malcolm. Sennacherib's",
-       "editore": null,
+       "editore": "at Nineveh. Chicago: University of Chicago Press",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -234559,7 +234559,7 @@
       {
        "titolo": "Palace without Rival",
        "autori": "Russell, John Malcolm. Sennacherib's",
-       "editore": null,
+       "editore": "at Nineveh. Chicago: University of Chicago Press",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -235320,7 +235320,7 @@
       {
        "titolo": "Palace without Rival",
        "autori": "Russell, John Malcolm. Sennacherib's",
-       "editore": null,
+       "editore": "at Nineveh. Chicago: University of Chicago Press",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -236300,7 +236300,7 @@
       {
        "titolo": "Devisement dou monde",
        "autori": "I testi delle edizioni di riferimento del",
-       "editore": null,
+       "editore": "I testi delle edizioni di riferimento del",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -237754,7 +237754,7 @@
       {
        "titolo": "Periegesis",
        "autori": "W. E. Hutton, Describing Greece: landscape and literature in the",
-       "editore": null,
+       "editore": "of Pausanias. Cambridge",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -239862,7 +239862,7 @@
       {
        "titolo": "Periegesis",
        "autori": "W. E. Hutton, Describing Greece: landscape and literature in the",
-       "editore": null,
+       "editore": "of Pausanias. Cambridge",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -244208,7 +244208,7 @@
      "url": "https://www.unive.it/data/insegnamento/577960",
      "libri": [
       {
-       "titolo": "Introduction: problematizing syncretism,",
+       "titolo": "Introduction: problematizing syncretism",
        "autori": "Shaw R. and Stewart C",
        "editore": "Routledge",
        "anno": null,
@@ -250623,7 +250623,7 @@
      "url": "https://www.unive.it/data/insegnamento/579062",
      "libri": [
       {
-       "titolo": "Introduction: problematizing syncretism,",
+       "titolo": "Introduction: problematizing syncretism",
        "autori": "Shaw R. and Stewart C",
        "editore": "Routledge",
        "anno": null,
@@ -255615,7 +255615,7 @@
      "url": "https://www.unive.it/data/insegnamento/719787",
      "libri": [
       {
-       "titolo": "Introduction: problematizing syncretism,",
+       "titolo": "Introduction: problematizing syncretism",
        "autori": "Shaw R. and Stewart C",
        "editore": "Routledge",
        "anno": null,
@@ -256324,7 +256324,7 @@
       {
        "titolo": "Devisement dou monde",
        "autori": "I testi delle edizioni di riferimento del",
-       "editore": null,
+       "editore": "I testi delle edizioni di riferimento del",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -260392,7 +260392,7 @@
       {
        "titolo": "Routledge Handboook of Environmental Migration",
        "autori": "McLeman, R. and Gemenne, F",
-       "editore": "F. \"Routledge Handboook of Environmental Migration\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -263551,7 +263551,7 @@
       {
        "titolo": "L’interprete di lingua dei segni italiana",
        "autori": "Valeria Buonomo, Pietro Celo",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -263563,7 +263563,7 @@
       {
        "titolo": "Manuale dell’interprete di lingua dei segni italiana",
        "autori": "M.L. Franchi, S. Maragna",
-       "editore": null,
+       "editore": "FrancoAngeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -263575,7 +263575,7 @@
       {
        "titolo": "L’interprete di lingua dei segni italiana",
        "autori": "Buonomo Valeria, Celo Pietro",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -263623,7 +263623,7 @@
       {
        "titolo": "Manuale dell’interprete di lingua dei segni italiana",
        "autori": "Franchi Maria Luisa, Maragna Simonetta",
-       "editore": null,
+       "editore": "FrancoAngeli",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -266348,7 +266348,7 @@
       {
        "titolo": "L’interprete di lingua dei segni italiana",
        "autori": "Valeria Buonomo, Pietro Celo",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -266360,7 +266360,7 @@
       {
        "titolo": "Manuale dell’interprete di lingua dei segni italiana",
        "autori": "M.L. Franchi, S. Maragna",
-       "editore": null,
+       "editore": "FrancoAngeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -266372,7 +266372,7 @@
       {
        "titolo": "L’interprete di lingua dei segni italiana",
        "autori": "Buonomo Valeria, Celo Pietro",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -266420,7 +266420,7 @@
       {
        "titolo": "Manuale dell’interprete di lingua dei segni italiana",
        "autori": "Franchi Maria Luisa, Maragna Simonetta",
-       "editore": null,
+       "editore": "FrancoAngeli",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -267434,7 +267434,7 @@
       {
        "titolo": "La ricerca qualitativa",
        "autori": "Cardano, M. (2011)",
-       "editore": "M. (2011). \"La ricerca qualitativa\". Il Mulino",
+       "editore": "Il Mulino",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -267446,7 +267446,7 @@
       {
        "titolo": "Centrato e aperto. Dare vita a interviste dialogiche",
        "autori": "La Mendola, S. (2009)",
-       "editore": null,
+       "editore": "Utet",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -267458,7 +267458,7 @@
       {
        "titolo": "Esplorare i mondi quotidiani",
        "autori": "Augustoni, A. e Veraldi, R. (2012)",
-       "editore": "R. (2012) \"Esplorare i mondi quotidiani\". Carocci",
+       "editore": "Carocci",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -267470,7 +267470,7 @@
       {
        "titolo": "Etnografia delle migrazioni",
        "autori": "Capello, C. Cingolani, P. e Vietti, F. (2023)",
-       "editore": "F. (2023) \"Etnografia delle migrazioni\". Carocci",
+       "editore": "Carocci",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -267482,7 +267482,7 @@
       {
        "titolo": "L'osservazione partecipante. Una guida pratica",
        "autori": "Semi, G. (2010)",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -267494,7 +267494,7 @@
       {
        "titolo": "Metodologia e tecniche partecipative. La ricerca sociologica nel tempo della complessità",
        "autori": "De Cataldo, A. e Russo, C. (2022)",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -267506,7 +267506,7 @@
       {
        "titolo": "Ricerca visuale e trasformazioni socio-culturali",
        "autori": "Frisina, A. (2013)",
-       "editore": null,
+       "editore": "Utet",
        "anno": 2013,
        "edizione": null,
        "isbn": null,

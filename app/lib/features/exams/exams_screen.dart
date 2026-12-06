@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 
 import '../../core/constants/enums.dart';
@@ -201,7 +202,8 @@ class _ExamsScreenState extends State<ExamsScreen>
                             children: [
                               leaveRoom(pending),
                               leaveRoom(taken),
-                              averages,
+                              // posto vero di «Medie» per il pannello
+                              _MedieProbe(shift: _shift, child: averages),
                             ],
                           ),
                         ),
@@ -257,14 +259,25 @@ class _ExamsScreenState extends State<ExamsScreen>
 /// tocco su una scheda a due posti il TabBarView mette la pagina di partenza
 /// accanto a «Medie» e scorre di una sola larghezza, e con un tocco a metà
 /// di un altro passaggio pagina e valore non vanno più insieme (05/12/2026:
-/// pannello fuori posto di centinaia di pixel). «Medie» è sempre la terza
-/// pagina e il pannello appartiene a quella subito prima: spostamento =
-/// posizione - 1, fra 0 e 1, in ogni caso (trascinamento, tocco, salto,
-/// passaggio interrotto).
+/// pannello fuori posto di centinaia di pixel).
+///
+/// Il pannello sta attaccato a sinistra di «Medie», ovunque sia: nel salto
+/// all'indietro «Medie» → «Da sostenere» il TabBarView sposta «Medie» al
+/// secondo posto e scorre da lì (06/12/2026: con «Medie» data sempre per
+/// terza il pannello restava fermo e si vedeva una striscia vuota). Il posto
+/// vero di «Medie» si legge dalla sua posizione nella lista delle pagine
+/// ([_MedieProbe], layoutOffset); spostamento = posizione - (posto - 1), fra 0 e
+/// 1. Il valore si legge al momento del disegno (buco nelle schede e
+/// traslazione del pannello), dopo la disposizione delle pagine dello
+/// stesso fotogramma: il primo fotogramma di un salto è già giusto.
 class _PaneShift extends ChangeNotifier {
   _PaneShift(int index) : _page = index.toDouble();
 
+  /// Pagina «Medie» quando è disposta (solo nella disposizione larga).
+  RenderObject? _medie;
+
   double _page;
+  double _viewport = 0;
   bool _disposed = false;
 
   @override
@@ -273,7 +286,22 @@ class _PaneShift extends ChangeNotifier {
     super.dispose();
   }
 
-  double get value => (_page - 1).clamp(0.0, 1.0);
+  /// Posto di «Medie» fra le pagine (2 se non è disposta, cioè lontana).
+  double get _medieSlot {
+    if (_viewport <= 0) return 2;
+    RenderObject? ro = _medie;
+    if (ro == null || !ro.attached) return 2;
+    while (ro != null && ro.parent is! RenderSliverMultiBoxAdaptor) {
+      ro = ro.parent;
+    }
+    final data = ro?.parentData;
+    if (data is! SliverMultiBoxAdaptorParentData) return 2;
+    final offset = data.layoutOffset;
+    if (offset == null) return 2;
+    return (offset / _viewport).roundToDouble();
+  }
+
+  double get value => (_page - (_medieSlot - 1)).clamp(0.0, 1.0);
 
   /// Disposizione stretta: senza pannello; alla prossima larga si riparte
   /// dalla scheda [index] (nessun avviso: si sta costruendo).
@@ -290,6 +318,7 @@ class _PaneShift extends ChangeNotifier {
       return false;
     }
     final page = m.pixels / m.viewportDimension;
+    _viewport = m.viewportDimension;
     if (page == _page) return false;
     _page = page;
     // un salto di pagina può arrivare durante la costruzione o la
@@ -365,8 +394,9 @@ class _DetailPane extends StatelessWidget {
               excluding: s > 0,
               child: IgnorePointer(
                 ignoring: s > 0,
-                child: Transform.translate(
-                  offset: Offset(-s * pageWidth, 0),
+                child: _PaneSlide(
+                  shift: shift,
+                  pageWidth: pageWidth,
                   child: child,
                 ),
               ),
@@ -375,5 +405,132 @@ class _DetailPane extends StatelessWidget {
         );
       },
     );
+  }
+}
+
+/// Traslazione del pannello letta al momento del disegno (dopo la
+/// disposizione delle pagine), non durante la costruzione: vedi
+/// [_PaneShift]. Livello a sé: a ogni fotogramma si ridisegna solo lui.
+class _PaneSlide extends SingleChildRenderObjectWidget {
+  const _PaneSlide({
+    required this.shift,
+    required this.pageWidth,
+    required super.child,
+  });
+
+  final _PaneShift shift;
+  final double pageWidth;
+
+  @override
+  RenderObject createRenderObject(BuildContext context) =>
+      _RenderPaneSlide(shift, pageWidth);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderPaneSlide ro) {
+    ro
+      ..shift = shift
+      ..pageWidth = pageWidth;
+  }
+}
+
+class _RenderPaneSlide extends RenderProxyBox {
+  _RenderPaneSlide(this._shift, this._pageWidth);
+
+  _PaneShift _shift;
+  double _pageWidth;
+
+  set shift(_PaneShift v) {
+    if (identical(v, _shift)) return;
+    if (attached) _shift.removeListener(markNeedsPaint);
+    _shift = v;
+    if (attached) _shift.addListener(markNeedsPaint);
+    markNeedsPaint();
+  }
+
+  set pageWidth(double v) {
+    if (v == _pageWidth) return;
+    _pageWidth = v;
+    markNeedsPaint();
+  }
+
+  double get _dx => -_shift.value * _pageWidth;
+
+  @override
+  bool get isRepaintBoundary => true;
+
+  @override
+  void attach(PipelineOwner owner) {
+    super.attach(owner);
+    _shift.addListener(markNeedsPaint);
+  }
+
+  @override
+  void detach() {
+    _shift.removeListener(markNeedsPaint);
+    super.detach();
+  }
+
+  @override
+  void paint(PaintingContext context, Offset offset) {
+    final c = child;
+    if (c != null) context.paintChild(c, offset.translate(_dx, 0));
+  }
+
+  @override
+  bool hitTestChildren(BoxHitTestResult result, {required Offset position}) {
+    final c = child;
+    if (c == null) return false;
+    return result.addWithPaintOffset(
+      offset: Offset(_dx, 0),
+      position: position,
+      hitTest: (r, p) => c.hitTest(r, position: p),
+    );
+  }
+
+  @override
+  void applyPaintTransform(RenderBox child, Matrix4 transform) {
+    transform.multiply(Matrix4.translationValues(_dx, 0, 0));
+  }
+}
+
+/// Segna la pagina «Medie» per [_PaneShift] finché è nell'albero di
+/// disposizione (attach/detach), senza chiavi globali.
+class _MedieProbe extends SingleChildRenderObjectWidget {
+  const _MedieProbe({required this.shift, required super.child});
+
+  final _PaneShift shift;
+
+  @override
+  RenderObject createRenderObject(BuildContext context) =>
+      _RenderMedieProbe(shift);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderMedieProbe ro) {
+    ro.shift = shift;
+  }
+}
+
+class _RenderMedieProbe extends RenderProxyBox {
+  _RenderMedieProbe(this._shift);
+
+  _PaneShift _shift;
+
+  set shift(_PaneShift v) {
+    if (identical(v, _shift)) return;
+    if (identical(_shift._medie, this)) _shift._medie = null;
+    _shift = v;
+    if (attached) _shift._medie = this;
+  }
+
+  @override
+  void attach(PipelineOwner owner) {
+    super.attach(owner);
+    _shift._medie = this;
+  }
+
+  @override
+  void detach() {
+    if (identical(_shift._medie, this)) _shift._medie = null;
+    super.detach();
   }
 }

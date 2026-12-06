@@ -42,7 +42,7 @@
       {
        "titolo": "Abilità Informatiche",
        "autori": "Francesco Napolitano",
-       "editore": "\"Abilità Informatiche\" (Dispense del corso)",
+       "editore": "Dispense del corso",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -1340,7 +1340,7 @@
       {
        "titolo": "Handy",
        "autori": null,
-       "editore": null,
+       "editore": "Include dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2067,7 +2067,7 @@
       {
        "titolo": "Anatomia Veterinaria",
        "autori": "K.M. DYCE, W.O. SACK, C.J.G. WENSING",
-       "editore": null,
+       "editore": "Parte I e II. IV edizione - ANTONIO DELFINO EDITORE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15826,7 +15826,7 @@
       {
        "titolo": "Fondazioni",
        "autori": null,
-       "editore": "\"Fondazioni\" di C. Viggiani. Edizioni Hevelius",
+       "editore": "di C. Viggiani. Edizioni Hevelius",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -21021,7 +21021,7 @@
       {
        "titolo": "Strumentazione biomedica. Progetto ed applicazioni",
        "autori": "John G. Webster",
-       "editore": "“Strumentazione biomedica. Progetto ed applicazioni”. Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33478,7 +33478,7 @@
       {
        "titolo": "Citologia e Istologia",
        "autori": "Dalle Donne",
-       "editore": "Dalle Donne \"Citologia e Istologia\" Edises editore",
+       "editore": "Edises editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33490,7 +33490,7 @@
       {
        "titolo": "Istologia",
        "autori": "Monesi",
-       "editore": "Monesi \"Istologia\" Piccin editore",
+       "editore": "Piccin editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -35060,7 +35060,7 @@
       {
        "titolo": "Fisiologia Vegetale",
        "autori": "Taiz L. e Zeiger E",
-       "editore": "Taiz L. e Zeiger E. \"Fisiologia Vegetale\" Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -35072,7 +35072,7 @@
       {
        "titolo": "Fisiologia delle Piante",
        "autori": "Alpi A., Pupillo P., Rigano C",
-       "editore": "\"Fisiologia delle Piante\" Società Editrice Scientifica",
+       "editore": "Società Editrice Scientifica",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -35084,7 +35084,7 @@
       {
        "titolo": "Biochimica Vegetale",
        "autori": "Maffei M",
-       "editore": "Maffei M. \"Biochimica Vegetale\" Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -35388,7 +35388,7 @@
       {
        "titolo": "Laboratory and Field Exercises in Sport and Exercise Biomechanics",
        "autori": null,
-       "editore": null,
+       "editore": "JAMES WATKINS Routledge",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -40014,7 +40014,7 @@
       {
        "titolo": "3-D Structural Geology",
        "autori": "Groshong R.H. (2006)",
-       "editore": null,
+       "editore": "2nd ed. Springer",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -40050,7 +40050,7 @@
       {
        "titolo": "Rilevamento Geologico. Dati di terreno - Carte - Sezioni - Relazioni",
        "autori": "Venturini (2023)",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -40062,7 +40062,7 @@
       {
        "titolo": "3-D Structural Geology",
        "autori": "Groshong (2006)",
-       "editore": "Groshong (2006) “3-D Structural Geology” 2nd ed. Springer",
+       "editore": "2nd ed. Springer",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -40122,7 +40122,7 @@
       {
        "titolo": "Four dimensional analysis of geological maps. Techniques of interpretation",
        "autori": "Boulter C.A. (1989)",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 1989,
        "edizione": null,
        "isbn": null,
@@ -40446,7 +40446,7 @@
       {
        "titolo": "Rilevamento geomorfologico e cartografia: Realizzazione - Lettura – Interpretazione",
        "autori": "D'Orefice, M., Graciotti, R. (2021)",
-       "editore": null,
+       "editore": "Dario Flaccovio Editore",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -40848,7 +40848,7 @@
       {
        "titolo": "Rilevamento Geologico. Dati di terreno - Carte - Sezioni - Relazioni",
        "autori": "Venturini (2023)",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -40872,7 +40872,7 @@
       {
        "titolo": "3-D Structural Geology",
        "autori": "Groshong (2006)",
-       "editore": "Groshong (2006) “3-D Structural Geology” 2nd ed. Springer",
+       "editore": "2nd ed. Springer",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -40896,7 +40896,7 @@
       {
        "titolo": "Geological maps. An introduction",
        "autori": "Maltman (1998)",
-       "editore": null,
+       "editore": "2nd ed. Wiley",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -40920,7 +40920,7 @@
       {
        "titolo": "Four dimensional analysis of geological maps. Techniques of interpretation",
        "autori": "Boulter C.A. (1989)",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 1989,
        "edizione": null,
        "isbn": null,
@@ -41579,7 +41579,7 @@
       {
        "titolo": "Physics of the human body",
        "autori": null,
-       "editore": " “Physics of the human body” – I. Herman - Springer",
+       "editore": "I. Herman - Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -41591,7 +41591,7 @@
       {
        "titolo": "Elaborazione statistica dei dati sperimentali con elementi di laboratorio",
        "autori": " G. Filatrella – P. Romano",
-       "editore": null,
+       "editore": "Edises Università",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -42548,7 +42548,7 @@
       {
        "titolo": "Laboratory and Field Exercises in Sport and Exercise Biomechanics",
        "autori": null,
-       "editore": null,
+       "editore": "JAMES WATKINS Routledge",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45608,7 +45608,7 @@
       {
        "titolo": "Appunti di analisi multidimensionale dei dati",
        "autori": "Gherghi M., Lauro C. (2008)",
-       "editore": null,
+       "editore": "Metodologia ed esempi - RCE edizioni",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -45816,7 +45816,7 @@
       {
        "titolo": "Manuale di gestione assicurativa",
        "autori": null,
-       "editore": null,
+       "editore": "A cura di Fabrizio Santoboni (Walters Kluwer - CEDAM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46096,7 +46096,7 @@
       {
        "titolo": "Fisiologia Vegetale",
        "autori": "Taiz L. e Zeiger E",
-       "editore": "Taiz L. e Zeiger E. \"Fisiologia Vegetale\" Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55356,7 +55356,7 @@
       {
        "titolo": "Optimal Control: Linear Quadratic Methods",
        "autori": "Anderson, B.D.O. and Moore, J.B",
-       "editore": null,
+       "editore": "Prentice-Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55368,7 +55368,7 @@
       {
        "titolo": "Fondamenti di Controlli Automatici",
        "autori": "Bolzern - Scattolini - Schiavoni",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57617,7 +57617,7 @@
       {
        "titolo": "Rilevamento Geologico. Dati di terreno - Carte - Sezioni - Relazioni",
        "autori": "Venturini (2023)",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -57629,7 +57629,7 @@
       {
        "titolo": "3-D Structural Geology",
        "autori": "Groshong (2006)",
-       "editore": "Groshong (2006) “3-D Structural Geology” 2nd ed. Springer",
+       "editore": "2nd ed. Springer",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -59251,7 +59251,7 @@
       {
        "titolo": "Soil Behaviour and Critical State Soil Mechanics",
        "autori": "Libri consigliati",
-       "editore": null,
+       "editore": "David Muir Wood. Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59263,7 +59263,7 @@
       {
        "titolo": "Meccanica delle Terre",
        "autori": null,
-       "editore": null,
+       "editore": "Alberto Burghignoli - Edizioni Hevelius-Efesto",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62519,7 +62519,7 @@
       {
        "titolo": "Metodi Matematici per la Gestione dei Sistemi Elettrici",
        "autori": "A. Vaccaro, S. Iuliano",
-       "editore": null,
+       "editore": "Ed. Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,

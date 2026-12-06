@@ -306,9 +306,12 @@ Nella stessa misura il motore scrive su stderr circa 3.400 righe
 «Failed to update ui::AXTree … will not be in the tree» (albero di
 accessibilità di Windows), circa 200 per scena e sempre sullo stesso nodo
 dall'avvio. Ci sono uguali con `app/lib` di prima delle correzioni
-(121b071d3: 3.352 righe), quindi non vengono da queste modifiche; la causa
-è da cercare (riguarda chi usa l'Assistente vocale). La misura scrive ora
-`BENCH_SCENA <nome>` su stderr, per vedere in che scena nascono.
+(121b071d3: 3.352 righe), quindi non vengono da queste modifiche. La misura
+scrive ora `BENCH_SCENA <nome>` su stderr, per vedere in che scena nascono.
+Causa trovata e corretta il 06/12/2026 (difetto di Flutter con gli
+OverlayPortal, lo Slider di Impostazioni nella sezione nascosta): vedi
+docs/avvio_ed_errori.md, «Albero di accessibilità di Windows rotto
+fino alla chiusura».
 
 Regole per le modifiche future:
 

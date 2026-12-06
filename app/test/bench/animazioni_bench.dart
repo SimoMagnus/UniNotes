@@ -19,7 +19,12 @@
 // Altre opzioni (--dart-define): UNINOTES_BENCH_SCENE=a,b (solo quelle
 // scene), UNINOTES_BENCH_TEMA=scuro|chiaro, UNINOTES_BENCH_DIETRO=true
 // (finestra lasciata dov'è), UNINOTES_BENCH_SENZA_SVEGLIA=true (senza
-// FrameKeepAlive, per il confronto). Le opzioni del motore si passano anche
+// FrameKeepAlive, per il confronto), UNINOTES_BENCH_SEMANTICA=true (accende
+// la semantica e controlla ogni aggiornamento come il ponte di accessibilità
+// del motore: test/support/controllo_semantica.dart). Con UniNotes già
+// aperto la copia unica chiude subito la misura: avviarla con
+// `uninotes.exe --disinstalla` (salta solo il blocco nativo; la misura passa
+// `const []` a main). Le opzioni del motore si passano anche
 // dall'ambiente, senza ricostruire (solo build non release):
 // FLUTTER_ENGINE_SWITCHES=1 e FLUTTER_ENGINE_SWITCH_1=<opzione>.
 // Il mouse è finto ma si muove come una mano vera (~500 ms prima di ogni
@@ -61,6 +66,7 @@ import 'package:window_manager/window_manager.dart';
 import 'package:window_to_front/window_to_front.dart';
 
 import '../screenshot/portfolio_dati.dart';
+import '../support/controllo_semantica.dart';
 
 /// Acceso solo con `--dart-define=UNINOTES_BENCH=1`.
 const bool kBench = String.fromEnvironment('UNINOTES_BENCH') == '1';
@@ -78,6 +84,15 @@ const bool kPrimoPiano = !bool.fromEnvironment('UNINOTES_BENCH_DIETRO');
 /// nelle pause, come prima del 06/11/2026).
 const bool kSenzaSveglia = bool.fromEnvironment('UNINOTES_BENCH_SENZA_SVEGLIA');
 
+/// Controllo dell'albero semantico come lo riceve il ponte di accessibilità
+/// del motore (vedi controllo_semantica.dart): resoconto su stderr al primo
+/// aggiornamento che il motore rifiuterebbe.
+const bool kControlloSemantica = bool.fromEnvironment(
+  'UNINOTES_BENCH_SEMANTICA',
+);
+
+final _controlloSemantica = ControlloAlberoSemantico(stderr.writeln);
+
 /// La finestra aveva il fuoco all'inizio delle scene.
 bool _primoPiano = false;
 
@@ -89,7 +104,18 @@ Future<void> main() async {
     );
     exit(2);
   }
+  if (kControlloSemantica) {
+    BindingConControlloSemantica(_controlloSemantica);
+  }
   WidgetsFlutterBinding.ensureInitialized();
+  if (kControlloSemantica) {
+    stderr.writeln(
+      'CONTROLLO_SEMANTICA: acceso (semantica chiesta dal sistema: '
+      '${WidgetsBinding.instance.platformDispatcher.semanticsEnabled})',
+    );
+    // anche senza lettore di schermo: l'albero si controlla qui, in Dart
+    WidgetsBinding.instance.ensureSemantics();
+  }
   installTestDataDir();
   Intl.defaultLocale = 'it_IT';
   await initializeDateFormatting('it_IT');
@@ -841,6 +867,12 @@ Future<void> _pilota(_Misura m) async {
     'tema': Theme.of(appNavigatorKey.currentContext!).brightness.name,
     'primo_piano': _primoPiano,
     'presentazione_sveglia': FrameKeepAlive.enabled,
+    if (kControlloSemantica)
+      'semantica': {
+        'aggiornamenti': _controlloSemantica.lotti,
+        'errori': _controlloSemantica.errori,
+        'riassunti': _controlloSemantica.riassunti,
+      },
   });
   exit(0);
 }

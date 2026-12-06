@@ -79,48 +79,59 @@ class WeeklyStudyCard extends StatelessWidget {
                 children: [
                   for (var i = 0; i < 7; i++)
                     Expanded(
-                      child: Tooltip(
-                        message: formatMinutes(perDay[i]),
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.end,
-                          children: [
-                            Expanded(
-                              child: Align(
-                                alignment: Alignment.bottomCenter,
-                                child: FractionallySizedBox(
-                                  heightFactor: math.max(
-                                    0.04,
-                                    perDay[i] / maxMinutes,
-                                  ),
-                                  widthFactor: 0.55,
-                                  child: Container(
-                                    decoration: BoxDecoration(
-                                      color: i == todayIndex
-                                          ? theme.colorScheme.primary
-                                          : theme.colorScheme.primary
-                                                .withValues(
-                                                  alpha: perDay[i] == 0
-                                                      ? 0.12
-                                                      : 0.45,
-                                                ),
-                                      borderRadius: const BorderRadius.vertical(
-                                        top: Radius.circular(4),
+                      // un nodo semantico per barra: i suggerimenti di più
+                      // barre nello stesso nodo (quello della scheda) davano
+                      // a Windows nodi senza genitore e il lettore di
+                      // schermo si rompeva fino alla chiusura (difetto di
+                      // Flutter, test/semantica_overlay_test.dart)
+                      child: Semantics(
+                        container: true,
+                        child: Tooltip(
+                          message: formatMinutes(perDay[i]),
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.end,
+                            children: [
+                              Expanded(
+                                child: Align(
+                                  alignment: Alignment.bottomCenter,
+                                  child: FractionallySizedBox(
+                                    heightFactor: math.max(
+                                      0.04,
+                                      perDay[i] / maxMinutes,
+                                    ),
+                                    widthFactor: 0.55,
+                                    child: Container(
+                                      decoration: BoxDecoration(
+                                        color: i == todayIndex
+                                            ? theme.colorScheme.primary
+                                            : theme.colorScheme.primary
+                                                  .withValues(
+                                                    alpha: perDay[i] == 0
+                                                        ? 0.12
+                                                        : 0.45,
+                                                  ),
+                                        borderRadius:
+                                            const BorderRadius.vertical(
+                                              top: Radius.circular(4),
+                                            ),
                                       ),
                                     ),
                                   ),
                                 ),
                               ),
-                            ),
-                            const SizedBox(height: 4),
-                            Text(
-                              capitalize(wd.format(addDays(data.weekStart, i))),
-                              style: theme.textTheme.labelSmall?.copyWith(
-                                fontWeight: i == todayIndex
-                                    ? FontWeight.bold
-                                    : null,
+                              const SizedBox(height: 4),
+                              Text(
+                                capitalize(
+                                  wd.format(addDays(data.weekStart, i)),
+                                ),
+                                style: theme.textTheme.labelSmall?.copyWith(
+                                  fontWeight: i == todayIndex
+                                      ? FontWeight.bold
+                                      : null,
+                                ),
                               ),
-                            ),
-                          ],
+                            ],
+                          ),
                         ),
                       ),
                     ),

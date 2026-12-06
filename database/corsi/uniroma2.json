@@ -962,7 +962,7 @@
       {
        "titolo": "Generale",
        "autori": "Dispensa a cura del docente (i testi saranno disponibili in pdf nella classe Teams del corso, nella sezione",
-       "editore": "nella sezione \"Generale\" > \"File\" > cartella “\"Dispense\")",
+       "editore": "> \"File\" > cartella “\"Dispense\"",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -6308,7 +6308,7 @@
        "citazione": "John Varriano, “Plautilla Bricci (Rome, 1619-1690).” Grove Art Online, 2003; https://doi.org/10.1093/gao/9781884446054.article.T011192"
       },
       {
-       "titolo": "A Tale of Two Women Painters: Sofonisba Anguissola and Lavinia Fontana,",
+       "titolo": "A Tale of Two Women Painters: Sofonisba Anguissola and Lavinia Fontana",
        "autori": null,
        "editore": null,
        "anno": 2020,
@@ -6422,7 +6422,7 @@
       {
        "titolo": "Una passione infiammabile. Guida allo studio del cinema muto",
        "autori": "Paolo Cherchi Usai",
-       "editore": null,
+       "editore": "UTET Università",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -7540,7 +7540,7 @@
       {
        "titolo": "Dalla collezione al Museo",
        "autori": "B. Cacciotti",
-       "editore": "\"Dalla collezione al Museo\" (Dispense)",
+       "editore": "Dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12620,7 +12620,7 @@
       {
        "titolo": "Generale",
        "autori": "Dispensa a cura del docente (i testi saranno disponibili in pdf nella classe Teams del corso, nella sezione",
-       "editore": "nella sezione \"Generale\" > \"File\" > cartella “\"Dispense\")",
+       "editore": "> \"File\" > cartella “\"Dispense\"",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12680,7 +12680,7 @@
       {
        "titolo": "Generale",
        "autori": null,
-       "editore": "nella sezione \"Generale\" > \"File\" > cartella “\"Dispense\")",
+       "editore": "> \"File\" > cartella “\"Dispense\"",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -16653,7 +16653,7 @@
        "citazione": "John Varriano, “Plautilla Bricci (Rome, 1619-1690).” Grove Art Online, 2003; https://doi.org/10.1093/gao/9781884446054.article.T011192"
       },
       {
-       "titolo": "A Tale of Two Women Painters: Sofonisba Anguissola and Lavinia Fontana,",
+       "titolo": "A Tale of Two Women Painters: Sofonisba Anguissola and Lavinia Fontana",
        "autori": null,
        "editore": null,
        "anno": 2020,
@@ -16829,7 +16829,7 @@
       {
        "titolo": "Una passione infiammabile. Guida allo studio del cinema muto",
        "autori": "Paolo Cherchi Usai",
-       "editore": null,
+       "editore": "UTET Università",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -17528,7 +17528,7 @@
       {
        "titolo": "Dalla collezione al Museo",
        "autori": "B. Cacciotti",
-       "editore": "\"Dalla collezione al Museo\" (Dispense)",
+       "editore": "Dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22035,7 +22035,7 @@
       {
        "titolo": "Generale",
        "autori": "Dispensa a cura del docente (i testi saranno disponibili in pdf nella classe Teams del corso, nella sezione",
-       "editore": "nella sezione \"Generale\" > \"File\" > cartella “\"Dispense\")",
+       "editore": "> \"File\" > cartella “\"Dispense\"",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -28671,7 +28671,7 @@
       {
        "titolo": "Una passione infiammabile. Guida allo studio del cinema muto",
        "autori": "Paolo Cherchi Usai",
-       "editore": null,
+       "editore": "UTET Università",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -30183,7 +30183,7 @@
       {
        "titolo": "Dalla collezione al Museo",
        "autori": "B. Cacciotti",
-       "editore": "\"Dalla collezione al Museo\" (Dispense)",
+       "editore": "Dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -40218,7 +40218,7 @@
       {
        "titolo": "Principles of Corporate Finance",
        "autori": "Brealey, Myers, Allen",
-       "editore": "Allen - \"Principles of Corporate Finance\" - McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -40230,7 +40230,7 @@
       {
        "titolo": "Special Cases of Business Valuation",
        "autori": "M. Vulpiani",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -41206,7 +41206,7 @@
        "citazione": "1 D. Miles, A. Scott and F. Breedon (2012), Macroeconomics, Understanding the Global Economy, Chs. 1, 2."
       },
       {
-       "titolo": "Business Cycles in International Historical Perspective,",
+       "titolo": "Business Cycles in International Historical Perspective",
        "autori": "2 S. Basu and A. M. Taylor (1999)",
        "editore": null,
        "anno": 1999,
@@ -41218,7 +41218,7 @@
        "citazione": "2 S. Basu and A. M. Taylor (1999), \"Business Cycles in International Historical Perspective,”\" Journal of Economic Perspectives 13, pp. 45–-68."
       },
       {
-       "titolo": "The Age of Milton Friedman,",
+       "titolo": "The Age of Milton Friedman",
        "autori": "3 A. Shleifer (2009)",
        "editore": null,
        "anno": 2009,
@@ -41230,7 +41230,7 @@
        "citazione": "3 A. Shleifer (2009), \"The Age of Milton Friedman,”\" Journal of Economic Literature 47, pp."
       },
       {
-       "titolo": "Over the Cliff: From the Subprime to the Global Financial Crisis,",
+       "titolo": "Over the Cliff: From the Subprime to the Global Financial Crisis",
        "autori": "5 F. S. Mishkin (2011)",
        "editore": null,
        "anno": 2011,
@@ -41242,7 +41242,7 @@
        "citazione": "5 F. S. Mishkin (2011), \"Over the Cliff: From the Subprime to the Global Financial Crisis,\" Journal of Economic Perspectives 25, pp. 49-70."
       },
       {
-       "titolo": "Modern Infectious Diseases: Macroeconomic Impacts and Policy Responses,",
+       "titolo": "Modern Infectious Diseases: Macroeconomic Impacts and Policy Responses",
        "autori": "6 D. E. Bloom, M. Kuhn and K. Prettner (2022)",
        "editore": null,
        "anno": 2022,
@@ -41278,7 +41278,7 @@
        "citazione": "1 D. Miles, A. Scott and F. Breedon (2012), Macroeconomics, Understanding the Global Economy, Chs. 10 (up to 10.7), 14, 18."
       },
       {
-       "titolo": "The Life-Cycle Model of Consumption and Saving,",
+       "titolo": "The Life-Cycle Model of Consumption and Saving",
        "autori": "2 M. Browning and T. F. Crossley (2001)",
        "editore": null,
        "anno": 2001,
@@ -41290,7 +41290,7 @@
        "citazione": "2 M. Browning and T. F. Crossley (2001), \"The Life-Cycle Model of Consumption and Saving,”\" Journal of Economic Perspectives 15, pp. 3–-22."
       },
       {
-       "titolo": "The Triumphant Return of John Maynard Keynes,",
+       "titolo": "The Triumphant Return of John Maynard Keynes",
        "autori": "3 J. Stiglitz (2008)",
        "editore": null,
        "anno": 2008,
@@ -41302,7 +41302,7 @@
        "citazione": "3 J. Stiglitz (2008), \"The Triumphant Return of John Maynard Keynes,”\" Project Syndicate."
       },
       {
-       "titolo": "Questions about Fiscal Policy: Implications from the Financial Crisis of 2008–-2009,",
+       "titolo": "Questions about Fiscal Policy: Implications from the Financial Crisis of 2008–-2009",
        "autori": "4 N. G. Mankiw (2010)",
        "editore": null,
        "anno": 2009,
@@ -41314,7 +41314,7 @@
        "citazione": "4 N. G. Mankiw (2010), \"Questions about Fiscal Policy: Implications from the Financial Crisis of 2008–-2009,”\" Federal Reserve Bank of St. Louis Review, May/June, pp. 177–-183."
       },
       {
-       "titolo": "Activist Fiscal Policy,",
+       "titolo": "Activist Fiscal Policy",
        "autori": "5 A. J. Auerbach, W. G. Gale and B. H. Harris (2010)",
        "editore": null,
        "anno": 2010,
@@ -41326,7 +41326,7 @@
        "citazione": "5 A. J. Auerbach, W. G. Gale and B. H. Harris (2010), \"Activist Fiscal Policy,”\" Journal of"
       },
       {
-       "titolo": "The European Sovereign Debt Crisis,",
+       "titolo": "The European Sovereign Debt Crisis",
        "autori": "6 P. R. Lane (2012)",
        "editore": null,
        "anno": 2012,
@@ -41338,7 +41338,7 @@
        "citazione": "6 P. R. Lane (2012), \"The European Sovereign Debt Crisis,”\" Journal of Economic Perspectives 26, pp. 49-68."
       },
       {
-       "titolo": "Sovereign Debt: A Modern Greek Tragedy,",
+       "titolo": "Sovereign Debt: A Modern Greek Tragedy",
        "autori": "7 F. M. Martin and C. J. Waller (2012)",
        "editore": null,
        "anno": 2012,
@@ -41350,7 +41350,7 @@
        "citazione": "7 F. M. Martin and C. J. Waller (2012), \"Sovereign Debt: A Modern Greek Tragedy,”\" Federal Reserve Bank of St. Louis Review, Sept/Oct, pp. 321–.340."
       },
       {
-       "titolo": "A Surplus of Ambition: Can Europe Rely on Large Primary Surpluses to Solve its Debt Problem?,",
+       "titolo": "A Surplus of Ambition: Can Europe Rely on Large Primary Surpluses to Solve its Debt Problem?",
        "autori": "8 B. Eichengreen and U. Panizza (2014)",
        "editore": null,
        "anno": 2014,
@@ -41362,7 +41362,7 @@
        "citazione": "8 B. Eichengreen and U. Panizza (2014), \"A Surplus of Ambition: Can Europe Rely on Large Primary Surpluses to Solve its Debt Problem?,”\" NBER Working Paper 20316."
       },
       {
-       "titolo": "Government Debt Reduction Strategies in the Euro Area,",
+       "titolo": "Government Debt Reduction Strategies in the Euro Area",
        "autori": "9 European Central Bank (2016)",
        "editore": null,
        "anno": 2016,
@@ -41374,7 +41374,7 @@
        "citazione": "9 European Central Bank (2016), \"Government Debt Reduction Strategies in the Euro Area,”\" Economic Bulletin 3."
       },
       {
-       "titolo": "Universal Basic Incomes versus Targeted Transfers,",
+       "titolo": "Universal Basic Incomes versus Targeted Transfers",
        "autori": "10 R. Hanna and B. A. Olken (2018)",
        "editore": null,
        "anno": 2018,
@@ -41386,7 +41386,7 @@
        "citazione": "10 R. Hanna and B. A. Olken (2018), \"Universal Basic Incomes versus Targeted Transfers,”\" Journal of Economic Perspectives 32, pp. 201–-226."
       },
       {
-       "titolo": "Rising Government Debt: Causes and Solutions for a Decades-Old Trend,",
+       "titolo": "Rising Government Debt: Causes and Solutions for a Decades-Old Trend",
        "autori": "11 P. Yared (2019)",
        "editore": null,
        "anno": 2019,
@@ -41398,7 +41398,7 @@
        "citazione": "11 P. Yared (2019), \"Rising Government Debt: Causes and Solutions for a Decades-Old Trend,”\" Journal of Economic Perspectives 33, pp. 115-140."
       },
       {
-       "titolo": "Next Generation EU: A Euro Area Perspective,",
+       "titolo": "Next Generation EU: A Euro Area Perspective",
        "autori": "13 European Central Bank (2022)",
        "editore": null,
        "anno": 2022,
@@ -41410,7 +41410,7 @@
        "citazione": "13 European Central Bank (2022), \"Next Generation EU: A Euro Area Perspective,”\" Economic Bulletin 1."
       },
       {
-       "titolo": "Effects of Austerity: Expenditure- and Tax-Based Approaches,",
+       "titolo": "Effects of Austerity: Expenditure- and Tax-Based Approaches",
        "autori": "14 A. Alesina, C. Favero and F. Giavazzi (2019)",
        "editore": null,
        "anno": 2019,
@@ -41422,7 +41422,7 @@
        "citazione": "14 A. Alesina, C. Favero and F. Giavazzi (2019), \"Effects of Austerity: Expenditure- and Tax-Based Approaches,”\" Journal of Economic Perspectives 33, pp. 141-162."
       },
       {
-       "titolo": "Redesigning EU Fiscal Rules: From Rules to Standards,",
+       "titolo": "Redesigning EU Fiscal Rules: From Rules to Standards",
        "autori": "15 O. Blanchard, A. Leandro and J. Zettelmeyer (2020)",
        "editore": null,
        "anno": 2020,
@@ -41434,7 +41434,7 @@
        "citazione": "15 O. Blanchard, A. Leandro and J. Zettelmeyer (2020), \"Redesigning EU Fiscal Rules: From Rules to Standards,”\" Economic Policy."
       },
       {
-       "titolo": "Debt Revenue and the Sustainability of Public Debt,",
+       "titolo": "Debt Revenue and the Sustainability of Public Debt",
        "autori": "16 R. Reis (2022)",
        "editore": null,
        "anno": 2022,
@@ -41446,7 +41446,7 @@
        "citazione": "16 R. Reis (2022), \"Debt Revenue and the Sustainability of Public Debt,”\" Journal of Economic Perspectives 36, pp. 103-124."
       },
       {
-       "titolo": "Sovereign Debt in the 21st Century,",
+       "titolo": "Sovereign Debt in the 21st Century",
        "autori": "17 K. J. Mitchener and C. Trebesch (2023)",
        "editore": null,
        "anno": 2023,
@@ -41470,7 +41470,7 @@
        "citazione": "1 D. Miles, A. Scott and F. Breedon (2012), Macroeconomics, Understanding the Global Economy, Chs. 10 (from 10.8), 13."
       },
       {
-       "titolo": "The Evolution of Central Bank Governance around the World,",
+       "titolo": "The Evolution of Central Bank Governance around the World",
        "autori": "2 C. Crowe and E. E. Meade (2007)",
        "editore": null,
        "anno": 2007,
@@ -41482,7 +41482,7 @@
        "citazione": "2 C. Crowe and E. E. Meade (2007), \"The Evolution of Central Bank Governance around the World,”\" Journal of Economic Perspectives 21, pp. 69–-90."
       },
       {
-       "titolo": "A Century of US Central Banking,",
+       "titolo": "A Century of US Central Banking",
        "autori": "3 B. S. Bernanke (2013)",
        "editore": null,
        "anno": 2013,
@@ -41494,7 +41494,7 @@
        "citazione": "3 B. S. Bernanke (2013), \"A Century of US Central Banking,”\" Journal of Economic Perspectives 27, pp. 3-16."
       },
       {
-       "titolo": "The Monetary Mechanics of the Crisis,",
+       "titolo": "The Monetary Mechanics of the Crisis",
        "autori": "4 J. von Hagen (2009)",
        "editore": null,
        "anno": 2009,
@@ -41506,7 +41506,7 @@
        "citazione": "4 J. von Hagen (2009), \"The Monetary Mechanics of the Crisis,”\" Bruegel Policy Contributions 3-35."
       },
       {
-       "titolo": "Lessons Learned? Comparing the Federal Reserve's Responses to the Crises of 1929-1933 and 2007-2009,",
+       "titolo": "Lessons Learned? Comparing the Federal Reserve's Responses to the Crises of 1929-1933 and 2007-2009",
        "autori": "5 D. C. Wheelock (2010)",
        "editore": null,
        "anno": 2009,
@@ -41518,7 +41518,7 @@
        "citazione": "5 D. C. Wheelock (2010), \"Lessons Learned? Comparing the Federal Reserve's Responses to the Crises of 1929-1933 and 2007-2009,”\" Federal Reserve Bank of St. Louis Review, Mar/Apr, pp. 89–-107."
       },
       {
-       "titolo": "Credit, Money, and Aggregate Demand,",
+       "titolo": "Credit, Money, and Aggregate Demand",
        "autori": "7 B. S. Bernanke and A. S. Blinder (1988)",
        "editore": null,
        "anno": 1988,
@@ -41530,7 +41530,7 @@
        "citazione": "7 B. S. Bernanke and A. S. Blinder (1988), \"Credit, Money, and Aggregate Demand,”\" American Economic Review 78(2), pp. 435–439."
       },
       {
-       "titolo": "Inside the Black Box: The Credit Channel of Monetary Policy Transmission,",
+       "titolo": "Inside the Black Box: The Credit Channel of Monetary Policy Transmission",
        "autori": "8 B. S. Bernanke and M. Gertler (1995)",
        "editore": null,
        "anno": 1995,
@@ -41542,7 +41542,7 @@
        "citazione": "8 B. S. Bernanke and M. Gertler (1995), \"Inside the Black Box: The Credit Channel of Monetary Policy Transmission,”\" Journal of Economic Perspectives 9, pp. 27-48."
       },
       {
-       "titolo": "Central Bank Design,",
+       "titolo": "Central Bank Design",
        "autori": "9 R. Reis (2013)",
        "editore": null,
        "anno": 2013,
@@ -41554,7 +41554,7 @@
        "citazione": "9 R. Reis (2013), \"Central Bank Design,” Journal of Economic Perspectives 27, pp. 17–44."
       },
       {
-       "titolo": "Rewriting Monetary Policy 101,",
+       "titolo": "Rewriting Monetary Policy 101",
        "autori": "10 J. E. Ihrig, E. E. Meade and G. C. Weinbach (2015)",
        "editore": null,
        "anno": 2015,
@@ -41566,7 +41566,7 @@
        "citazione": "10 J. E. Ihrig, E. E. Meade and G. C. Weinbach (2015), \"Rewriting Monetary Policy 101,”\"Journal of Economic Perspectives 29, pp. 177–-198."
       },
       {
-       "titolo": "Bitcoin: Economics, Technology, and Governance,",
+       "titolo": "Bitcoin: Economics, Technology, and Governance",
        "autori": "11 R. Böhme, N. Christin, B. Edelman and T. Moore (2015)",
        "editore": null,
        "anno": 2015,
@@ -41578,7 +41578,7 @@
        "citazione": "11 R. Böhme, N. Christin, B. Edelman and T. Moore (2015), \"Bitcoin: Economics, Technology, and Governance,”\"Journal of Economic Perspectives 29, pp. 213-238."
       },
       {
-       "titolo": "Unconventional Monetary Policies in the Euro Area, Japan, and the UK,",
+       "titolo": "Unconventional Monetary Policies in the Euro Area, Japan, and the UK",
        "autori": "13 G. Dell’'Ariccia, P. Rabanal and D. Sandri (2018)",
        "editore": null,
        "anno": 2018,
@@ -41602,7 +41602,7 @@
        "citazione": "14 R. Baldwin and B. W. di Mauro (Eds.) (2020), Mitigating the COVID Economic Crisis: Act Fast and Do Whatever It Takes, CEPR Press."
       },
       {
-       "titolo": "Negative Rates and the Transmission of Monetary Policy,",
+       "titolo": "Negative Rates and the Transmission of Monetary Policy",
        "autori": "15 European Central Bank (2020)",
        "editore": null,
        "anno": 2020,
@@ -41614,7 +41614,7 @@
        "citazione": "15 European Central Bank (2020), \"Negative Rates and the Transmission of Monetary Policy,\" Economic Bulletin 3."
       },
       {
-       "titolo": "The Failure of Silicon Valley Bank and the Panic of 2023,",
+       "titolo": "The Failure of Silicon Valley Bank and the Panic of 2023",
        "autori": "16 A. Metrick (2023)",
        "editore": null,
        "anno": 2023,
@@ -41626,7 +41626,7 @@
        "citazione": "16 A. Metrick (2023), \"The Failure of Silicon Valley Bank and the Panic of 2023,” Journal of Economic Perspectives 38, pp. 133–-152."
       },
       {
-       "titolo": "Landings, Soft and Hard: The Federal Reserve, 1965–-2022,",
+       "titolo": "Landings, Soft and Hard: The Federal Reserve, 1965–-2022",
        "autori": "17 A. S. Blinder (2023)",
        "editore": null,
        "anno": 2022,
@@ -41650,7 +41650,7 @@
        "citazione": "1 D. Miles, A. Scott and F. Breedon (2012), Macroeconomics, Understanding the Global Economy, Chs. 19, 21."
       },
       {
-       "titolo": "Classification of Exchange Rate Arrangements and Monetary Policy Frameworks,",
+       "titolo": "Classification of Exchange Rate Arrangements and Monetary Policy Frameworks",
        "autori": "2 IMF (2004)",
        "editore": null,
        "anno": 2004,
@@ -41674,7 +41674,7 @@
        "citazione": "4 B. Laurence and E. G. de la Piedra (1998), \"Coordination of Monetary and Fiscal Policies,”\" IMF Working Paper 98/25."
       },
       {
-       "titolo": "The Monetary and Fiscal Policy Interactions in a Monetary Union,",
+       "titolo": "The Monetary and Fiscal Policy Interactions in a Monetary Union",
        "autori": "5 European Central Bank (2012)",
        "editore": null,
        "anno": 2012,
@@ -41698,7 +41698,7 @@
        "citazione": "7 R. Beetsma and M. Giuliodori (2010), \"The Macroeconomic Costs and Benefits of the EMU,”\" Journal of Economic Literature 48, pp. 603–-641."
       },
       {
-       "titolo": "The Mother of All Sudden Stops: Capital Flows and Reversals in Europe, 1919-32,",
+       "titolo": "The Mother of All Sudden Stops: Capital Flows and Reversals in Europe, 1919-32",
        "autori": "8 O. Accominotti and B. Eichengreen (2013)",
        "editore": null,
        "anno": 2013,
@@ -41722,7 +41722,7 @@
        "citazione": "9 J. Stiglitz (2014), \"Can the Euro Be Saved?”\" Rivista di Politica Economica 3, pp. 7–42."
       },
       {
-       "titolo": "International Monetary Relations: Taking Finance Seriously,",
+       "titolo": "International Monetary Relations: Taking Finance Seriously",
        "autori": "10 M. Obstfeld and A. M. Taylor (2017)",
        "editore": null,
        "anno": 2017,
@@ -41734,7 +41734,7 @@
        "citazione": "10 M. Obstfeld and A. M. Taylor (2017), \"International Monetary Relations: Taking Finance Seriously,”\" Journal of Economic Perspectives 31, pp. 3-28."
       },
       {
-       "titolo": "Brexit: The Economics of International Disintegration,",
+       "titolo": "Brexit: The Economics of International Disintegration",
        "autori": "11 T. Sampson (2017)",
        "editore": null,
        "anno": 2017,
@@ -41746,7 +41746,7 @@
        "citazione": "11 T. Sampson (2017), \"Brexit: The Economics of International Disintegration,”\" Journal of"
       },
       {
-       "titolo": "The Resilience of the Euro,",
+       "titolo": "The Resilience of the Euro",
        "autori": "12 P. R. Lane (2021)",
        "editore": null,
        "anno": 2021,
@@ -41758,7 +41758,7 @@
        "citazione": "12 P. R. Lane (2021), \"The Resilience of the Euro,”\" Journal of Economic Perspectives 35, pp. 3-22."
       },
       {
-       "titolo": "Emerging Market Sovereign Debt in the Aftermath of the Pandemic,",
+       "titolo": "Emerging Market Sovereign Debt in the Aftermath of the Pandemic",
        "autori": "13 K. Rogoff (2022)",
        "editore": null,
        "anno": 2022,
@@ -41782,7 +41782,7 @@
        "citazione": "1 D. Miles, A. Scott and F. Breedon (2012), Macroeconomics, Understanding the Global Economy, Chs. 7, 11, 12, 15."
       },
       {
-       "titolo": "Keynesian Macroeconomics without the LM Curve,",
+       "titolo": "Keynesian Macroeconomics without the LM Curve",
        "autori": "2 D. Romer (2000)",
        "editore": null,
        "anno": 2000,
@@ -41794,7 +41794,7 @@
        "citazione": "2 D. Romer (2000), \"Keynesian Macroeconomics without the LM Curve,”\" Journal of Economic Perspectives 14, pp. 149-169."
       },
       {
-       "titolo": "The Crisis: Basic Mechanisms, and Appropriate Policies,",
+       "titolo": "The Crisis: Basic Mechanisms, and Appropriate Policies",
        "autori": "3 O. J. Blanchard (2008)",
        "editore": null,
        "anno": 2008,
@@ -41806,7 +41806,7 @@
        "citazione": "3 O. J. Blanchard (2008), \"The Crisis: Basic Mechanisms, and Appropriate Policies,”\" MIT"
       },
       {
-       "titolo": "The ECB’'s Response to the Financial Crisis,",
+       "titolo": "The ECB’'s Response to the Financial Crisis",
        "autori": "4 European Central Bank (2010)",
        "editore": null,
        "anno": 2010,
@@ -41818,7 +41818,7 @@
        "citazione": "4 European Central Bank (2010), \"The ECB’'s Response to the Financial Crisis,”\" ECB Monthly Bulletin, Oct, pp. 59-74."
       },
       {
-       "titolo": "New Economic Challenges and the Fed’s Monetary Policy Review,",
+       "titolo": "New Economic Challenges and the Fed’s Monetary Policy Review",
        "autori": "5 J. H. Powell (2020)",
        "editore": null,
        "anno": 2020,
@@ -41830,7 +41830,7 @@
        "citazione": "5 J. H. Powell (2020), \"New Economic Challenges and the Fed’s Monetary Policy Review,”\" Federal Reserve Bank of Kansas City Economic Symposium, Jackson Hole."
       },
       {
-       "titolo": "From Sick Man of Europe to Economic Superstar: Germany's Resurgent Economy,",
+       "titolo": "From Sick Man of Europe to Economic Superstar: Germany's Resurgent Economy",
        "autori": "6 C. Dustmann, B. Fitzenberger, U. Schönberg and A. Spitz-Oener (2014)",
        "editore": null,
        "anno": 2014,
@@ -41842,7 +41842,7 @@
        "citazione": "6 C. Dustmann, B. Fitzenberger, U. Schönberg and A. Spitz-Oener (2014), \"From Sick Man of Europe to Economic Superstar: Germany's Resurgent Economy,”\" Journal of Economic Perspectives, pp. 167-188."
       },
       {
-       "titolo": "The Role of Monetary Policy,",
+       "titolo": "The Role of Monetary Policy",
        "autori": "7 M. Friedman (1968)",
        "editore": null,
        "anno": 1968,
@@ -41854,7 +41854,7 @@
        "citazione": "7 M. Friedman (1968), \"The Role of Monetary Policy,”\" American Economic Review 58, pp. 1-17."
       },
       {
-       "titolo": "Are We All Keynesian Now?,",
+       "titolo": "Are We All Keynesian Now?",
        "autori": "8 J. Cochrane (2009)",
        "editore": null,
        "anno": 2009,
@@ -41866,7 +41866,7 @@
        "citazione": "8 J. Cochrane (2009), \"Are We All Keynesian Now?,” University of Chicago."
       },
       {
-       "titolo": "The Economic Crisis from A Neoclassical Perspective,",
+       "titolo": "The Economic Crisis from A Neoclassical Perspective",
        "autori": "9 L. E. Ohanian (2010)",
        "editore": null,
        "anno": 2010,
@@ -41878,7 +41878,7 @@
        "citazione": "9 L. E. Ohanian (2010), \"The Economic Crisis from A Neoclassical Perspective,” Journal of Economic Perspectives 24, pp. 45–-66."
       },
       {
-       "titolo": "The History of the Phillips Curve: Consensus and Bifurcation,",
+       "titolo": "The History of the Phillips Curve: Consensus and Bifurcation",
        "autori": "10 R. J. Gordon (2011)",
        "editore": null,
        "anno": 2011,
@@ -41890,7 +41890,7 @@
        "citazione": "10 R. J. Gordon (2011), \"The History of the Phillips Curve: Consensus and Bifurcation,”\" Economica 78, Special Issue: A. W. H. Phillips 50th Anniversary Symposium, pp. 10-50."
       },
       {
-       "titolo": "Reading about the Financial Crisis: A Twenty-One-Book Review,",
+       "titolo": "Reading about the Financial Crisis: A Twenty-One-Book Review",
        "autori": "11 A.W. Lo (2012)",
        "editore": null,
        "anno": 2012,
@@ -41914,7 +41914,7 @@
        "citazione": "12 S. Contessi, P. De Pace and L. Li (2014), \"An International Perspective on the Recent"
       },
       {
-       "titolo": "Drivers of Underlying Inflation in the Euro Area Over Time: A Phillips Curve Perspective,",
+       "titolo": "Drivers of Underlying Inflation in the Euro Area Over Time: A Phillips Curve Perspective",
        "autori": "13 European Central Bank (2019)",
        "editore": null,
        "anno": 2019,
@@ -41926,7 +41926,7 @@
        "citazione": "13 European Central Bank (2019), \"Drivers of Underlying Inflation in the Euro Area Over Time: A Phillips Curve Perspective,”\" Economic Bulletin 4."
       },
       {
-       "titolo": "Comparing Recent Inflation Developments in the United States and the Euro Area,",
+       "titolo": "Comparing Recent Inflation Developments in the United States and the Euro Area",
        "autori": "14 European Central Bank (2021)",
        "editore": null,
        "anno": 2021,
@@ -41938,7 +41938,7 @@
        "citazione": "14 European Central Bank (2021), \"Comparing Recent Inflation Developments in the United States and the Euro Area,”\" Economic Bulletin 6."
       },
       {
-       "titolo": "Expected and Realized Inflation in Historical Perspective,",
+       "titolo": "Expected and Realized Inflation in Historical Perspective",
        "autori": "15 C. Binder and R. Kamdar (2022)",
        "editore": null,
        "anno": 2022,
@@ -41950,7 +41950,7 @@
        "citazione": "15 C. Binder and R. Kamdar (2022), \"Expected and Realized Inflation in Historical Perspective,” Journal of Economic Perspectives 36, pp. 131-156."
       },
       {
-       "titolo": "Fiscal Histories,",
+       "titolo": "Fiscal Histories",
        "autori": "16 J. H. Cochrane (2022)",
        "editore": null,
        "anno": 2022,
@@ -42748,7 +42748,7 @@
        "citazione": "Cox (2004), How to identify trust and reciprocity, Games and Economic Behavior, 46: 260-281."
       },
       {
-       "titolo": "Trust and reciprocity: Extensions and robustness of triadic design,",
+       "titolo": "Trust and reciprocity: Extensions and robustness of triadic design",
        "autori": "Di Bartolomeo G. e S. Papa (2016)",
        "editore": "Springer",
        "anno": 2016,
@@ -42772,7 +42772,7 @@
        "citazione": "Charness, G. and Dufwenberg M. (2006), \"Promises and Partnership\" Econometrica 74: 1579-1601."
       },
       {
-       "titolo": "Why do people keep their promises? An experimental test of two explanations,",
+       "titolo": "Why do people keep their promises? An experimental test of two explanations",
        "autori": "Vanberg, C. (2008)",
        "editore": null,
        "anno": 2008,
@@ -42796,7 +42796,7 @@
        "citazione": "Di Bartolomeo, G. Duwfenberg, M. Papa, S. Passarelli F. (2019), \"Promises, Expectations & Causation\", Games and Economic Behavior, 114: 137-146."
       },
       {
-       "titolo": "Group identity and social preferences,",
+       "titolo": "Group identity and social preferences",
        "autori": "Chen, Y. and S. X. Li (2009)",
        "editore": null,
        "anno": 2009,
@@ -46012,7 +46012,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch, R. Dal Passo e L. Giacomelli",
-       "editore": "\"Analisi Matematica\" (McGraw Hill)",
+       "editore": "McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46590,7 +46590,7 @@
       {
        "titolo": "FONDAMENTI DI FISICA",
        "autori": "D. Halliday, R. Resnick, J. Walker",
-       "editore": "\"FONDAMENTI DI FISICA\" - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -47802,7 +47802,7 @@
       {
        "titolo": "Metodologie Biochimiche",
        "autori": null,
-       "editore": null,
+       "editore": "Bonaccorsi di Patti MC et al. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -47814,7 +47814,7 @@
       {
        "titolo": "Metodologie di base per la Biochimica e la Biotecnologia",
        "autori": null,
-       "editore": null,
+       "editore": "A.J. Ninfa e D.P. Ballau. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -47826,7 +47826,7 @@
       {
        "titolo": "Metodologie Biochimiche e Biomolecolari",
        "autori": null,
-       "editore": null,
+       "editore": "M Maccarrone. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -50156,7 +50156,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch, R. Dal Passo e L. Giacomelli",
-       "editore": "\"Analisi Matematica\" (McGraw Hill)",
+       "editore": "McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57054,7 +57054,7 @@
       {
        "titolo": "Statistica economica",
        "autori": "R.Guarini, F. Tassinari",
-       "editore": "F. Tassinari “Statistica economica” ed. Il Mulino",
+       "editore": "ed. Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57090,7 +57090,7 @@
       {
        "titolo": "Statistica economica",
        "autori": "G.Marbach (a cura di)",
-       "editore": "G.Marbach (a cura di) “Statistica economica” ed. UTET",
+       "editore": "ed. UTET",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -57102,7 +57102,7 @@
       {
        "titolo": "Sistemi di contabilità economica e sociale",
        "autori": "A.Giannone",
-       "editore": null,
+       "editore": "ed. CEDAM",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -58623,7 +58623,7 @@
       {
        "titolo": "Lezioni di Econometria",
        "autori": "Amisano",
-       "editore": null,
+       "editore": "http://wpage.unina.it/fdiiorio/portici/dispense_amisano.pdf",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62559,7 +62559,7 @@
       {
        "titolo": "Microeconomia",
        "autori": "Becchetti – Bruni – Zamagni",
-       "editore": null,
+       "editore": "Seconda edizione). Edito da Il Mulino. Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63008,7 +63008,7 @@
       {
        "titolo": "Statistica economica",
        "autori": "R.Guarini, F. Tassinari",
-       "editore": "F. Tassinari “Statistica economica” ed. Il Mulino",
+       "editore": "ed. Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63044,7 +63044,7 @@
       {
        "titolo": "Statistica economica",
        "autori": "G.Marbach (a cura di)",
-       "editore": "G.Marbach (a cura di) “Statistica economica” ed. UTET",
+       "editore": "ed. UTET",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -63056,7 +63056,7 @@
       {
        "titolo": "Sistemi di contabilità economica e sociale",
        "autori": "A.Giannone",
-       "editore": null,
+       "editore": "ed. CEDAM",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -66494,7 +66494,7 @@
       {
        "titolo": "Contributo allo studio del bilancio finale di liquidazione delle società di capitali",
        "autori": "Giuseppe Niccolini",
-       "editore": null,
+       "editore": "Giappichelli 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -80296,7 +80296,7 @@
       {
        "titolo": "Fisica",
        "autori": "Mazzoldi, Nigro, Voci",
-       "editore": "Voci: “Fisica” Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -80659,7 +80659,7 @@
       {
        "titolo": "A Student's Guide to Python for Physical Modeling",
        "autori": "J M Kinder, P Nelson",
-       "editore": null,
+       "editore": "Princeton University Press (2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -80683,7 +80683,7 @@
       {
        "titolo": "Learning Scientific Programming with Python",
        "autori": "C Hill",
-       "editore": null,
+       "editore": "Cambridge University Press (2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -80695,7 +80695,7 @@
       {
        "titolo": "A Primer on Scientific Programming with Python",
        "autori": "H P Langtangen",
-       "editore": null,
+       "editore": "Springer (2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -86101,7 +86101,7 @@
        "citazione": "Pozzo, Riccardo (2021): History of Philosophy and the Reflective Society. Berlin/Boston: De Gruyter. DOI 10.1515/9783110709292."
       },
       {
-       "titolo": "A Future Agenda for Migration Studies,",
+       "titolo": "A Future Agenda for Migration Studies",
        "autori": "Pozzo, Riccardo/Boubtane, Ekrame/d’Albis, Hippolyte/Greco Tonegutti, Raffaella/Paravati, Claudio (2022)",
        "editore": "ed. Peter Scholten (Cham: Springer)",
        "anno": 2022,
@@ -86318,7 +86318,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=a1d61d6d-e527-49ed-a1f0-430176744f99&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [
       {
-       "titolo": "Exclusionary Practices,",
+       "titolo": "Exclusionary Practices",
        "autori": null,
        "editore": null,
        "anno": 2018,
@@ -86986,7 +86986,7 @@
       {
        "titolo": "Statistics: The Art and Science of Learning from Data",
        "autori": "Alan Agresti, Christine Franklin",
-       "editore": null,
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": "9781447964186",
@@ -87411,7 +87411,7 @@
       {
        "titolo": "Noi siamo natura",
        "autori": "D) Gianfranco Bologna (2023, 2a edizione)",
-       "editore": "2a edizione). \"Noi siamo natura\". Milano: Edizioni Ambiente",
+       "editore": "Milano: Edizioni Ambiente",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -87423,7 +87423,7 @@
       {
        "titolo": "Delivering a Climate Neutral Europe",
        "autori": "E) Jos Delbeke (ed.) (2024)",
-       "editore": null,
+       "editore": "Earthscan Routledge",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -87435,7 +87435,7 @@
       {
        "titolo": "Stopping Climate Change: Policies for Real Zero",
        "autori": "F) Paul Ekins (2024)",
-       "editore": null,
+       "editore": "Earthscan Routledge",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -89350,7 +89350,7 @@
       {
        "titolo": "Le basi della Microbiologia",
        "autori": "Harvey",
-       "editore": "Harvey “Le basi della Microbiologia” Zanichelli Ed",
+       "editore": "Zanichelli Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -99946,7 +99946,7 @@
       {
        "titolo": "Metodi Numerici",
        "autori": "Bevilacqua R., Bini D., Capovani M., Menchi O",
-       "editore": "Menchi O. \"Metodi Numerici\". Zanichelli (1992)",
+       "editore": "Zanichelli (1992",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -99958,7 +99958,7 @@
       {
        "titolo": "Metodi Numerici per l'Algebra Lineare",
        "autori": "Bini D., Capovani M., Menchi O",
-       "editore": null,
+       "editore": "Zanichelli (1988",
        "anno": 1988,
        "edizione": null,
        "isbn": null,
@@ -101169,7 +101169,7 @@
       {
        "titolo": "Metodi Numerici",
        "autori": "Bevilacqua R., Bini D., Capovani M., Menchi O",
-       "editore": "Menchi O. \"Metodi Numerici\". Zanichelli (1992)",
+       "editore": "Zanichelli (1992",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -101181,7 +101181,7 @@
       {
        "titolo": "Metodi Numerici per l'Algebra Lineare",
        "autori": "Bini D., Capovani M., Menchi O",
-       "editore": null,
+       "editore": "Zanichelli (1988",
        "anno": 1988,
        "edizione": null,
        "isbn": null,
@@ -101579,7 +101579,7 @@
       {
        "titolo": "Elementi di trasmissione del calore",
        "autori": "Guglielmini e Pisoni",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -104918,7 +104918,7 @@
       {
        "titolo": "Progettare costruzioni in acciaio",
        "autori": "G. Ballio, C. Bernuzzi",
-       "editore": "C. Bernuzzi “Progettare costruzioni in acciaio” Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -104966,7 +104966,7 @@
       {
        "titolo": "Strutture in acciaio",
        "autori": "G. Ballio, F.M. Mazzolani",
-       "editore": "F.M. Mazzolani “Strutture in acciaio” Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -107162,7 +107162,7 @@
       {
        "titolo": "Fibre ottiche e componenti optoelettronici",
        "autori": "A. Reale, A. Di Carlo, P. Lugli",
-       "editore": "\"Fibre ottiche e componenti optoelettronici\" - Aracne",
+       "editore": "Aracne",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -108681,7 +108681,7 @@
       {
        "titolo": "Elementi di Fisica- Elettromagnetismo ed ottica.",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": null,
+       "editore": "III Edizione. EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -111036,7 +111036,7 @@
       {
        "titolo": "Sistemi Dinamici",
        "autori": null,
-       "editore": "Hoepli \"Sistemi Dinamici\"",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -115798,7 +115798,7 @@
       {
        "titolo": "Sistemi Dinamici",
        "autori": null,
-       "editore": "Hoepli \"Sistemi Dinamici\"",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -116602,7 +116602,7 @@
       {
        "titolo": "gestione della produzione industriale",
        "autori": "A. Brandolese, A. Pozzetti, A. Sianesi",
-       "editore": "“gestione della produzione industriale” Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122615,7 +122615,7 @@
       {
        "titolo": "Impianti Industriali",
        "autori": "Pareschi",
-       "editore": "\"Impianti Industriali\" - Esculapio",
+       "editore": "Esculapio",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -122627,7 +122627,7 @@
       {
        "titolo": "Logistica integrata e flessibile",
        "autori": "Pareschi",
-       "editore": "\"Logistica integrata e flessibile\" - Esculapio",
+       "editore": "Esculapio",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -124159,7 +124159,7 @@
       {
        "titolo": "Fondamenti di Fisiologia Umana",
        "autori": "L. Sherwood",
-       "editore": "L. Sherwood “Fondamenti di Fisiologia Umana” – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -124171,7 +124171,7 @@
       {
        "titolo": "Fisiologia Umana",
        "autori": "Dee U. Silverthorn",
-       "editore": "Dee U. Silverthorn “Fisiologia Umana” – Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -124183,7 +124183,7 @@
       {
        "titolo": "Fisiologia Medica",
        "autori": "Guyton & Hall",
-       "editore": "Guyton & Hall “Fisiologia Medica” – Edra",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -131048,7 +131048,7 @@
        "citazione": "H. FOLLIERI, \"Codices graeci Bibliothecae Vaticanae selecti\", apud Bibliothecam Vaticanam 1969"
       },
       {
-       "titolo": ", I:",
+       "titolo": ", I",
        "autori": "Vaticana",
        "editore": null,
        "anno": 1998,
@@ -149665,7 +149665,7 @@
       {
        "titolo": "MARINO",
        "autori": "SECONDO MODULO: EMILIO RUSSO",
-       "editore": null,
+       "editore": "SALERNO EDITRICE ROMA 2008. SI CONSIGLIA",
        "anno": 1990,
        "edizione": null,
        "isbn": null,
@@ -151346,7 +151346,7 @@
        "citazione": "H. FOLLIERI, \"Codices graeci Bibliothecae Vaticanae selecti\", apud Bibliothecam Vaticanam 1969"
       },
       {
-       "titolo": ", I:",
+       "titolo": ", I",
        "autori": "Vaticana",
        "editore": null,
        "anno": 1998,
@@ -186718,7 +186718,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch, R. Dal Passo e L. Giacomelli",
-       "editore": "\"Analisi Matematica\" (McGraw Hill)",
+       "editore": "McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -191855,7 +191855,7 @@
       {
        "titolo": "Criminologia e prova penale",
        "autori": "Taormina",
-       "editore": null,
+       "editore": "Giappichelli Editore - Torino 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -191867,7 +191867,7 @@
       {
        "titolo": "L'Investigazione",
        "autori": "Taormina",
-       "editore": null,
+       "editore": "Giappichelli Editore - Torino 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -195256,7 +195256,7 @@
       {
        "titolo": "Genetica Medica",
        "autori": "DALLAPICCOLA-NOVELLI",
-       "editore": null,
+       "editore": "Edizioni Scientifiche Falco",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195671,7 +195671,7 @@
       {
        "titolo": "Fisiologia umana - Un approccio integrato",
        "autori": "SILVERTHORN",
-       "editore": null,
+       "editore": "VIII ed. – Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195683,7 +195683,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "STANFIELD",
-       "editore": "STANFIELD \"Fisiologia\" VI ed. - EdiSES",
+       "editore": "VI ed. - EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195695,7 +195695,7 @@
       {
        "titolo": "Fondamenti di fisiologia umana",
        "autori": "SHERWOOD",
-       "editore": "SHERWOOD “Fondamenti di fisiologia umana” IV ed. – Piccin",
+       "editore": "IV ed. – Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195707,7 +195707,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "PURVES",
-       "editore": "PURVES “Neuroscienze” V ed. - Zanichelli",
+       "editore": "V ed. - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195719,7 +195719,7 @@
       {
        "titolo": "Fisiologia umana - Un approccio integrato",
        "autori": "D. U. et al. SILVERTHORN",
-       "editore": null,
+       "editore": "VIII ed. – Pearson",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788891909732",
@@ -195731,7 +195731,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "C. STANFIELD et al",
-       "editore": "C. STANFIELD et al. \"Fisiologia\" VI ed. – EdiSES",
+       "editore": "VI ed. – EdiSES",
        "anno": 2023,
        "edizione": null,
        "isbn": "9788836231508",
@@ -195743,7 +195743,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "D. PURVES et al",
-       "editore": "D. PURVES et al. “Neuroscienze” V ed. – Zanichelli",
+       "editore": "V ed. – Zanichelli",
        "anno": 2021,
        "edizione": null,
        "isbn": "9788808720498",
@@ -207949,7 +207949,7 @@
       {
        "titolo": "Psicologia dello sviluppo e dell'educazione",
        "autori": "Caravita S., Milani L., Traficante D. (2024)",
-       "editore": null,
+       "editore": "Il Mulino. (alcuni capitoli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -207961,7 +207961,7 @@
       {
        "titolo": "Psicologia dello sviluppo",
        "autori": "Leman, P., Bremner, A., Parke, R. D., Gauvain, M. (2023)",
-       "editore": null,
+       "editore": "McGraw Hill. (alcuni capitoli",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -208683,7 +208683,7 @@
        "citazione": "Rice, T. R., & Hoffman, L. (2014). Defense mechanisms and implicit emotion regulation: a comparison of a psychodynamic construct with one from contemporary neuroscience. Journal of the American Psychoanalytic Association, 62(4), 693–708. https://doi.org/10.1177/0003065114546746"
       },
       {
-       "titolo": "Jack,",
+       "titolo": "Jack",
        "autori": null,
        "editore": null,
        "anno": 2025,
@@ -221059,7 +221059,7 @@
       {
        "titolo": "Microbiologia Clinica",
        "autori": "C. Favalli et al. SHERRIS Microbiologia Medica - VI EDIZIONE -EMSI E. Lanciotti",
-       "editore": null,
+       "editore": "IV EDIZIONE”- Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -223660,7 +223660,7 @@
       {
        "titolo": "Microbiologia Clinica",
        "autori": "R. Cevenini",
-       "editore": null,
+       "editore": "II EDIZIONE”- PICCIN DIAGNOSTICA VIROLOGICA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -226710,7 +226710,7 @@
       {
        "titolo": "ORTOPEDIA E TRAUMATOLOGIA",
        "autori": "dispense oppure",
-       "editore": "dispense oppure “ORTOPEDIA E TRAUMATOLOGIA” Ippolito E",
+       "editore": "dispense oppure",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -249872,7 +249872,7 @@
       {
        "titolo": "Analisi statistica dei dati biologici",
        "autori": "Il testo consigliato è",
-       "editore": null,
+       "editore": "di Michael C. Whitlock e Dolph Schluter (Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -254993,7 +254993,7 @@
       {
        "titolo": "Genetica e Genomica nelle Scienze Agrarie",
        "autori": "F. Lorenzetti, S. Ceccarelli et al",
-       "editore": null,
+       "editore": "Ed. Liguori",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -257748,7 +257748,7 @@
       {
        "titolo": "Enterprise Risk Management: From Incentives to Controls",
        "autori": "James Lam",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -258032,7 +258032,7 @@
        "citazione": "Beugelsdijk, S., Kostova, T., & Roth, K. (2017). An overview of Hofstede-inspired country-level culture research in international business since 2006. Journal of International business studies, 48, 30-47."
       },
       {
-       "titolo": "The Hofstede model: Applications to global branding and advertising strategy and research,",
+       "titolo": "The Hofstede model: Applications to global branding and advertising strategy and research",
        "autori": "de Mooij, Marieke, and Geert Hofstede (2010)",
        "editore": null,
        "anno": 2010,
@@ -261090,7 +261090,7 @@
       {
        "titolo": "Introduction to Nanoscience",
        "autori": "S. Lindsay",
-       "editore": "\"Introduction to Nanoscience\" Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -272099,7 +272099,7 @@
       {
        "titolo": "The Cambridge Companion to Harold Pinter",
        "autori": "Peter Raby",
-       "editore": "\"The Cambridge Companion to Harold Pinter\"",
+       "editore": null,
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -272111,7 +272111,7 @@
       {
        "titolo": "The Cambridge Companion to Tom Stoppard",
        "autori": "Katherine E. Kelly",
-       "editore": "\"The Cambridge Companion to Tom Stoppard\"",
+       "editore": null,
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -276693,7 +276693,7 @@
        "citazione": "Charness, G. and Dufwenberg M. (2006), \"Promises and Partnership\" Econometrica 74: 1579-1601."
       },
       {
-       "titolo": "Group identity and social preferences,",
+       "titolo": "Group identity and social preferences",
        "autori": "Chen, Y. and S. X. Li (2009)",
        "editore": null,
        "anno": 2009,
@@ -276801,7 +276801,7 @@
        "citazione": "Thaler R.H., (2015), Misbehaving: The Making of Behavioral Economics, NY: W.W. Norton"
       },
       {
-       "titolo": "Why do people keep their promises? An experimental test of two explanations,",
+       "titolo": "Why do people keep their promises? An experimental test of two explanations",
        "autori": "Vanberg, C. (2008)",
        "editore": null,
        "anno": 2008,
@@ -278798,7 +278798,7 @@
        "citazione": "Mergel, I., Edelmann, N., & Haug, N. (2019). Defining digital transformation: Results from expert interviews. Government Information Quarterly, 36(4), 101385."
       },
       {
-       "titolo": "The AI Index 2024 Annual Report,",
+       "titolo": "The AI Index 2024 Annual Report",
        "autori": null,
        "editore": null,
        "anno": 2024,
@@ -281672,7 +281672,7 @@
        "citazione": "R. Fincham, P. Rhodes, Principles Of Organizational Behaviour, Oxford University Press, 2005"
       },
       {
-       "titolo": "The IDEO Difference,",
+       "titolo": "The IDEO Difference",
        "autori": "C. Fredman, 2002",
        "editore": null,
        "anno": 2002,
@@ -281684,7 +281684,7 @@
        "citazione": "C. Fredman, 2002. “The IDEO Difference,” pp. 52-57 in Hemispheres, Magazine of United Airlines. August."
       },
       {
-       "titolo": "Organizational Frame Bending: Principles for Managing Reorientation,",
+       "titolo": "Organizational Frame Bending: Principles for Managing Reorientation",
        "autori": "D.A. Nadler and M.L. Tushman, 1989",
        "editore": null,
        "anno": 1989,
@@ -281744,7 +281744,7 @@
        "citazione": "“Subprime Suspect: “The Man Merrill Lynch Loved to Hate” New Yorker, March 31, 2008 (Abbreviated)."
       },
       {
-       "titolo": "Radical Change the Quiet Way,",
+       "titolo": "Radical Change the Quiet Way",
        "autori": "D.E. Meyerson, 2001",
        "editore": null,
        "anno": 2001,
@@ -281756,7 +281756,7 @@
        "citazione": "D.E. Meyerson, 2001. “Radical Change the Quiet Way,” Harvard Business Review. October."
       },
       {
-       "titolo": "In Praise of Middle Managers,",
+       "titolo": "In Praise of Middle Managers",
        "autori": "Q. N. Huy, 2001",
        "editore": null,
        "anno": 2001,
@@ -281780,7 +281780,7 @@
        "citazione": "T. Reay, K. Golden -Biddle and K GermAnn, 2003. “How Nurse Practitioners and Middle Managers are Acting to Create Work Role Changes. Best Papers Proceedings of the Academy of Management in Seattle, Washington."
       },
       {
-       "titolo": "Windows of Opportunity: Temporal Patterns of Technological Adaptation in Organizations,",
+       "titolo": "Windows of Opportunity: Temporal Patterns of Technological Adaptation in Organizations",
        "autori": "M. Tyre and W. Orlikowski, 1994",
        "editore": null,
        "anno": 1994,
@@ -281828,7 +281828,7 @@
        "citazione": "E. H. Schein, 1999. Why Does Corporate Culture Matter? In The Corporate Culture Survival Guide, San Francisco: Jossey-Bass Publishers: 3-58."
       },
       {
-       "titolo": "Chapter 4: Single Perspective Theories of Culture,",
+       "titolo": "Chapter 4: Single Perspective Theories of Culture",
        "autori": "J. Martin, 2002",
        "editore": "In Organizational Culture. Sage Publications",
        "anno": 2002,
@@ -281888,7 +281888,7 @@
        "citazione": "“Best Practices in Change Management”, Prosci Benchmarking Report, 2014"
       },
       {
-       "titolo": "Change Management is Bigger than Leadership,",
+       "titolo": "Change Management is Bigger than Leadership",
        "autori": null,
        "editore": null,
        "anno": 2013,
@@ -281900,7 +281900,7 @@
        "citazione": "“Change Management is Bigger than Leadership,” G. Shea and C. Solomon, HBR Blog Network, March 29, 2013, 2."
       },
       {
-       "titolo": "Why It’s So Hard to Be Fair,",
+       "titolo": "Why It’s So Hard to Be Fair",
        "autori": null,
        "editore": null,
        "anno": 2006,
@@ -281912,7 +281912,7 @@
        "citazione": "“Why It’s So Hard to Be Fair,” Joel Brockner, HBR, March 2006."
       },
       {
-       "titolo": "Driving Change Through Corporate Programs,",
+       "titolo": "Driving Change Through Corporate Programs",
        "autori": null,
        "editore": null,
        "anno": 2013,
@@ -281924,7 +281924,7 @@
        "citazione": "“Driving Change Through Corporate Programs,” Boppel, Kunisch, Keil and Lechner, Sloan Management Review, Sept 2013"
       },
       {
-       "titolo": "Power Dynamics in Organizations,",
+       "titolo": "Power Dynamics in Organizations",
        "autori": "L. Hill, 1995",
        "editore": null,
        "anno": 1995,
@@ -281936,7 +281936,7 @@
        "citazione": "L. Hill, 1995. “Power Dynamics in Organizations,” Harvard Business School Note."
       },
       {
-       "titolo": "Stirrers and Shakers,",
+       "titolo": "Stirrers and Shakers",
        "autori": null,
        "editore": null,
        "anno": 2012,
@@ -282092,7 +282092,7 @@
        "citazione": "J. Dutton and E. Heaphy, 2003. “Coming to Life: The Power of High Quality Connections at Work”. In K. Cameron, J. Dutton, R. E. Quinn, Positive Organizational Scholarship, San Francisco: Berrett-Koehler."
       },
       {
-       "titolo": "Investing in Relationships,",
+       "titolo": "Investing in Relationships",
        "autori": "J. H. Gittell, 2001",
        "editore": null,
        "anno": 2001,
@@ -282116,7 +282116,7 @@
        "citazione": "“Relationships: The New Bottom Line.“ Roger Lewin and Birute Regine, Weaving Complexity and Business, New York: Textere, 2001."
       },
       {
-       "titolo": "Where Process Improvements Go Wrong,",
+       "titolo": "Where Process Improvements Go Wrong",
        "autori": null,
        "editore": null,
        "anno": 2010,
@@ -282224,7 +282224,7 @@
        "citazione": "Merrill Lynch Evolution, Revolution, and Sale, 1996-2008"
       },
       {
-       "titolo": "Private-Equity Investors Show Supervalu Who’s the Boss,",
+       "titolo": "Private-Equity Investors Show Supervalu Who’s the Boss",
        "autori": "SuperValu Case",
        "editore": null,
        "anno": 2013,
@@ -282236,7 +282236,7 @@
        "citazione": "SuperValu Case: “Private-Equity Investors Show Supervalu Who’s the Boss,” Wall Street Journal, B1-2, Jan 11, 2013."
       },
       {
-       "titolo": "Impatience,",
+       "titolo": "Impatience",
        "autori": "Reader’s Digest",
        "editore": null,
        "anno": 2008,
@@ -284908,7 +284908,7 @@
        "citazione": "Mergel, I., Edelmann, N., & Haug, N. (2019). Defining digital transformation: Results from expert interviews. Government Information Quarterly, 36(4), 101385."
       },
       {
-       "titolo": "The AI Index 2024 Annual Report,",
+       "titolo": "The AI Index 2024 Annual Report",
        "autori": null,
        "editore": null,
        "anno": 2024,
@@ -288152,7 +288152,7 @@
       {
        "titolo": "The book of R",
        "autori": "Davies (2016)",
-       "editore": "Davies (2016). \"The book of R\". No starch press",
+       "editore": "No starch press",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -288164,7 +288164,7 @@
       {
        "titolo": "Statistics in MATLAB: A Primer",
        "autori": "Cho, Martinez (2014)",
-       "editore": null,
+       "editore": "Chapman and Hall/CRC",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -291046,7 +291046,7 @@
        "citazione": "Tyler, J., R. Murnane, J. Willet (2000) “Estimating the Signaling Value of the GED”,"
       },
       {
-       "titolo": "The Return to Attending a More Selective College: 1960 to the Present,",
+       "titolo": "The Return to Attending a More Selective College: 1960 to the Present",
        "autori": "Hoxby",
        "editore": null,
        "anno": 1960,
@@ -298573,7 +298573,7 @@
       {
        "titolo": "The Cambridge Companion to Harold Pinter",
        "autori": "Peter Raby",
-       "editore": "\"The Cambridge Companion to Harold Pinter\"",
+       "editore": null,
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -298585,7 +298585,7 @@
       {
        "titolo": "The Cambridge Companion to Tom Stoppard",
        "autori": "Katherine E. Kelly",
-       "editore": "\"The Cambridge Companion to Tom Stoppard\"",
+       "editore": null,
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -325536,7 +325536,7 @@
       {
        "titolo": "Dispense del Corso di Cibernetica Generale",
        "autori": "G.V. Pallottino (rev. L.Zanello)",
-       "editore": "“Dispense del Corso di Cibernetica Generale”",
+       "editore": null,
        "anno": 1969,
        "edizione": null,
        "isbn": null,
@@ -326027,7 +326027,7 @@
       {
        "titolo": "Nuclear Physics in a Nutshell",
        "autori": null,
-       "editore": null,
+       "editore": "Carlos A. Bertulani. Princeton University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -326051,7 +326051,7 @@
       {
        "titolo": "The Structure of the Nucleon",
        "autori": null,
-       "editore": null,
+       "editore": "Anthony W. Thomas and Wolfram Weise. Wiley-VCH",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327168,7 +327168,7 @@
       {
        "titolo": "Nuclear Physics in a Nutshell",
        "autori": null,
-       "editore": null,
+       "editore": "Carlos A. Bertulani. Princeton University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327192,7 +327192,7 @@
       {
        "titolo": "The Structure of the Nucleon",
        "autori": null,
-       "editore": null,
+       "editore": "Anthony W. Thomas and Wolfram Weise. Wiley-VCH",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -329079,7 +329079,7 @@
       {
        "titolo": "Accretion Power in Astrophysics",
        "autori": "J. Frank, A.R. King, D.J. Raine",
-       "editore": null,
+       "editore": "1994 Cambridge Univ. Press",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -329762,7 +329762,7 @@
       {
        "titolo": "Stochastic Methods: A Handbook for the Natural and Social Sciences",
        "autori": "C Gardiner",
-       "editore": null,
+       "editore": "Springer (2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -329774,7 +329774,7 @@
       {
        "titolo": "Networks",
        "autori": "M Newman",
-       "editore": "M Newman. \"Networks\". Oxford University Press (2018)",
+       "editore": "Oxford University Press (2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -329786,7 +329786,7 @@
       {
        "titolo": "Complexity Science: The Study of Emergence",
        "autori": "H J Jensen",
-       "editore": null,
+       "editore": "Cambridge University Press (2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -329871,7 +329871,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=faeb296e-6e70-4710-98de-f68c4cfe7637&mode=CourseDetail&iso=ita&academicYear=2025",
      "libri": [
       {
-       "titolo": "Quantum field theory and critical phenomena,",
+       "titolo": "Quantum field theory and critical phenomena",
        "autori": "[ 3] J. Zinn-Justin",
        "editore": null,
        "anno": 2002,
@@ -329883,7 +329883,7 @@
        "citazione": "[ 3] J. Zinn-Justin, “Quantum field theory and critical phenomena,” Int. Ser. Monogr. Phys. 113 (2002) 1."
       },
       {
-       "titolo": "Lie algebras in particle physics,",
+       "titolo": "Lie algebras in particle physics",
        "autori": "[ 5] H. Georgi",
        "editore": null,
        "anno": 1999,
@@ -329895,7 +329895,7 @@
        "citazione": "[ 5] H. Georgi, “Lie algebras in particle physics,” Front. Phys. 54 (1999) 1."
       },
       {
-       "titolo": "Quantum Field Theory,",
+       "titolo": "Quantum Field Theory",
        "autori": "[ 6] C. Itzykson and J. B. Zuber",
        "editore": null,
        "anno": 1980,
@@ -329907,7 +329907,7 @@
        "citazione": "[ 6] C. Itzykson and J. B. Zuber, “Quantum Field Theory,” New York, Usa: Mcgraw-hill (1980) 705 P.(International Series In Pure and Applied Physics)"
       },
       {
-       "titolo": "Scattering Theory Of Waves And Particles,",
+       "titolo": "Scattering Theory Of Waves And Particles",
        "autori": "R. G. Newton",
        "editore": "Usa: Springer ( 1982) 743p",
        "anno": 1982,
@@ -330012,7 +330012,7 @@
       {
        "titolo": "Statistical data analysis",
        "autori": "G. Cowan",
-       "editore": "“Statistical data analysis” Oxford Science Publications",
+       "editore": "Oxford Science Publications",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -330363,7 +330363,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=faeb296e-6e70-4710-98de-f68c4cfe7637&mode=CourseDetail&iso=ita&academicYear=2025",
      "libri": [
       {
-       "titolo": "Quantum field theory and critical phenomena,",
+       "titolo": "Quantum field theory and critical phenomena",
        "autori": "[ 3] J. Zinn-Justin",
        "editore": null,
        "anno": 2002,
@@ -330437,7 +330437,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=faeb296e-6e70-4710-98de-f68c4cfe7637&mode=CourseDetail&iso=ita&academicYear=2025",
      "libri": [
       {
-       "titolo": "Quantum field theory and critical phenomena,",
+       "titolo": "Quantum field theory and critical phenomena",
        "autori": "[ 3] J. Zinn-Justin",
        "editore": null,
        "anno": 2002,
@@ -331329,7 +331329,7 @@
       {
        "titolo": "Nonequilibrium Many Body Theory of Quantum Systems: A Modern Introduction",
        "autori": "G. Stefanucci and R. van Leeuwen",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -331364,7 +331364,7 @@
       {
        "titolo": "Nonequilibrium Many Body Theory of Quantum Systems: A Modern Introduction",
        "autori": "G. Stefanucci and R. van Leeuwen",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -332790,7 +332790,7 @@
       {
        "titolo": "Fundamentals of Communication Systems",
        "autori": "testo: Proakis, Salehi",
-       "editore": "Salehi \"Fundamentals of Communication Systems\" Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -334456,7 +334456,7 @@
       {
        "titolo": "Operating Systems",
        "autori": "Abraham Silberschatz, Peter B. Galvin",
-       "editore": "\"Operating Systems\". Addison",
+       "editore": "Addison",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -336696,7 +336696,7 @@
       {
        "titolo": "MapReduce Design Patterns: Building Effective Algorithms and Analytics for Hadoop and Other Systems.",
        "autori": "Donald Miner, Adam Shook",
-       "editore": null,
+       "editore": "O'Reilly",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -337876,7 +337876,7 @@
       {
        "titolo": "Idraulica",
        "autori": "Citrini D., Noseda G",
-       "editore": "“Idraulica” – Ed.Ambrosiana",
+       "editore": "Ed.Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -339955,7 +339955,7 @@
       {
        "titolo": "Stable Adaptive Systems",
        "autori": "K. S. Narendra, A. M. Annaswamy",
-       "editore": "A. M. Annaswamy \"Stable Adaptive Systems\" Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -341042,7 +341042,7 @@
       {
        "titolo": "Continuous Delivery",
        "autori": "J. Humble, D. Farley",
-       "editore": "D. Farley: “Continuous Delivery”. Addison-Wesley",
+       "editore": "Addison-Wesley",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -342065,7 +342065,7 @@
       {
        "titolo": "Operating Systems",
        "autori": "Abraham Silberschatz, Peter B. Galvin",
-       "editore": "\"Operating Systems\". Addison Wesley",
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -342680,7 +342680,7 @@
       {
        "titolo": "Idraulica",
        "autori": "Citrini D., Noseda G",
-       "editore": "“Idraulica” – Ed.Ambrosiana",
+       "editore": "Ed.Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -342692,7 +342692,7 @@
       {
        "titolo": "Lezioni di Idraulica",
        "autori": "Michele Viparelli",
-       "editore": "“Lezioni di Idraulica” – Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -342704,7 +342704,7 @@
       {
        "titolo": "Appunti di Costruzioni Idrauliche",
        "autori": "Girolamo Ippolito",
-       "editore": "“Appunti di Costruzioni Idrauliche” – Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -342716,7 +342716,7 @@
       {
        "titolo": "Lezioni di Acquedotti e Fognatura",
        "autori": "Frega G",
-       "editore": null,
+       "editore": "Liguori Editore Arredi F",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -344565,7 +344565,7 @@
       {
        "titolo": "Introduzione alla composizione architettonica",
        "autori": "Flaminio Lucchini",
-       "editore": "\"Introduzione alla composizione architettonica\" (ed.CAROCCI)",
+       "editore": "ed.CAROCCI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -345221,7 +345221,7 @@
       {
        "titolo": "Microwave Circuit Design using Linear and Nonlinear Techniques",
        "autori": "Vendelin, Pavio, Rohde",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -345233,7 +345233,7 @@
       {
        "titolo": "Microwave Solid-State Circuit Design",
        "autori": "Bahl, Bhartia",
-       "editore": "“Microwave Solid-State Circuit Design” John Wiley & Sons",
+       "editore": "John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -345410,7 +345410,7 @@
       {
        "titolo": "Optical Electronics in modern Communications",
        "autori": "A. Yariv",
-       "editore": null,
+       "editore": "Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -345422,7 +345422,7 @@
       {
        "titolo": "Light-Emitting Diodes",
        "autori": "E. F. Schubert",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -346538,7 +346538,7 @@
        "citazione": "Libro di testo: P. Colantonio, “Elettronica di Alta Frequenza”, Universitalia, 2009 (ISBN: 978-88-6507-009-3)"
       },
       {
-       "titolo": "High Efficiency RF and Microwave Solid State Power Amplifiers,",
+       "titolo": "High Efficiency RF and Microwave Solid State Power Amplifiers",
        "autori": "P. Colantonio, F. Giannini and E. Limiti",
        "editore": "John Wiley & Sons",
        "anno": 2009,
@@ -347888,7 +347888,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=40560065-3661-4725-9578-73b7994b8d98&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [
       {
-       "titolo": "A General Waveguide Circuit Theory,",
+       "titolo": "A General Waveguide Circuit Theory",
        "autori": "R. B. Marks and D. F. Williams",
        "editore": null,
        "anno": 1992,
@@ -347900,7 +347900,7 @@
        "citazione": "R. B. Marks and D. F. Williams, \"A General Waveguide Circuit Theory,\" Journal of Research of the National Institute of Standards and Technology, vol. 97, no. 5, pp. 533-562, Sep.-Oct. 1992."
       },
       {
-       "titolo": "Power waves and the scattering matrix,",
+       "titolo": "Power waves and the scattering matrix",
        "autori": "K. Kurokawa",
        "editore": null,
        "anno": 1965,
@@ -350297,7 +350297,7 @@
       {
        "titolo": "Il metodo degli elementi finiti nella progettazione meccanica",
        "autori": "G. Belingardi",
-       "editore": null,
+       "editore": "Ed. Levrotto & Bella",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -350309,7 +350309,7 @@
       {
        "titolo": "Numerical methods in finite element analysis",
        "autori": "K.J. Bathe, E.L. Wilson",
-       "editore": null,
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -354042,7 +354042,7 @@
       {
        "titolo": "La scelta dei materiali nella progettazione industriale",
        "autori": "M. F. Asby, Casa Editrice Ambrosiana",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -354429,7 +354429,7 @@
       {
        "titolo": "Machine Learning - A First Course for Engineers and Scientists",
        "autori": "Andreas Lindolm, Niklas Wahlstrom, Fredrik Lindsten, Thomas Schon",
-       "editore": null,
+       "editore": "Cambridge University Press (2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -356066,7 +356066,7 @@
       {
        "titolo": "Continuous Delivery",
        "autori": "J. Humble, D. Farley",
-       "editore": "D. Farley: “Continuous Delivery”. Addison-Wesley",
+       "editore": "Addison-Wesley",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -357215,7 +357215,7 @@
       {
        "titolo": "Operating Systems",
        "autori": "Abraham Silberschatz, Peter B. Galvin",
-       "editore": "\"Operating Systems\". Addison Wesley",
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -358762,7 +358762,7 @@
       {
        "titolo": "Il metodo degli elementi finiti nella progettazione meccanica",
        "autori": "G. Belingardi",
-       "editore": null,
+       "editore": "Ed. Levrotto & Bella",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -358774,7 +358774,7 @@
       {
        "titolo": "Numerical methods in finite element analysis",
        "autori": "K.J. Bathe, E.L. Wilson",
-       "editore": null,
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -361288,7 +361288,7 @@
       {
        "titolo": "Segnali",
        "autori": "G. Galati, G. Pavan",
-       "editore": "G. Pavan \"Segnali\" Edizioni TEXMAT",
+       "editore": "Edizioni TEXMAT",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -361300,7 +361300,7 @@
       {
        "titolo": "Elaborazione Numerica dei Segnali",
        "autori": "Oppenheim, Schafer",
-       "editore": null,
+       "editore": "Editore Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -361312,7 +361312,7 @@
       {
        "titolo": "Teoria dei segnali",
        "autori": "Luise, Vitetta",
-       "editore": "Vitetta \"Teoria dei segnali\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -363209,7 +363209,7 @@
       {
        "titolo": "La scelta dei materiali nella progettazione industriale",
        "autori": "M. F. Asby, Casa Editrice Ambrosiana",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -363294,7 +363294,7 @@
       {
        "titolo": "La scelta dei materiali nella progettazione industriale",
        "autori": "M. F. Asby, Casa Editrice Ambrosiana",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -363635,7 +363635,7 @@
       {
        "titolo": "Computer Security",
        "autori": "W. Stalling & L. Brown",
-       "editore": null,
+       "editore": "Ed Pearson ISBN-13",
        "anno": null,
        "edizione": null,
        "isbn": "9780132775069",
@@ -363647,7 +363647,7 @@
       {
        "titolo": "Computer Networks",
        "autori": "A Tanenbaum",
-       "editore": null,
+       "editore": "Pearson 2011 8-th Ed ISBN 978-81-7758-165-2",
        "anno": 2011,
        "edizione": null,
        "isbn": "9788177581652",
@@ -363671,7 +363671,7 @@
       {
        "titolo": "Algebra",
        "autori": "G.M. Piacentini Cattaneo",
-       "editore": null,
+       "editore": "Zanichelli 2012 (Th. dei numeri",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -363880,7 +363880,7 @@
       {
        "titolo": "Manuale teorico pratico di Elettroencefalografia",
        "autori": "Oriano Mecarelli",
-       "editore": null,
+       "editore": "Wolters Kluwer Health Italia",
        "anno": 2009,
        "edizione": null,
        "isbn": "9788875564278",
@@ -364689,7 +364689,7 @@
       {
        "titolo": "Idraulica",
        "autori": "Citrini D., Noseda G",
-       "editore": "“Idraulica” – Ed.Ambrosiana",
+       "editore": "Ed.Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -373338,7 +373338,7 @@
       {
        "titolo": "The Cambridge Companion to Harold Pinter",
        "autori": "Peter Raby",
-       "editore": "\"The Cambridge Companion to Harold Pinter\"",
+       "editore": null,
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -373350,7 +373350,7 @@
       {
        "titolo": "The Cambridge Companion to Tom Stoppard",
        "autori": "Katherine E. Kelly",
-       "editore": "\"The Cambridge Companion to Tom Stoppard\"",
+       "editore": null,
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -384265,7 +384265,7 @@
       {
        "titolo": "The Cambridge Companion to Harold Pinter",
        "autori": "Peter Raby",
-       "editore": "\"The Cambridge Companion to Harold Pinter\"",
+       "editore": null,
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -384277,7 +384277,7 @@
       {
        "titolo": "The Cambridge Companion to Tom Stoppard",
        "autori": "Katherine E. Kelly",
-       "editore": "\"The Cambridge Companion to Tom Stoppard\"",
+       "editore": null,
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -384444,7 +384444,7 @@
       {
        "titolo": "The Cambridge Companion to Harold Pinter",
        "autori": "Peter Raby",
-       "editore": "\"The Cambridge Companion to Harold Pinter\"",
+       "editore": null,
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -384456,7 +384456,7 @@
       {
        "titolo": "The Cambridge Companion to Tom Stoppard",
        "autori": "Katherine E. Kelly",
-       "editore": "\"The Cambridge Companion to Tom Stoppard\"",
+       "editore": null,
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -396800,7 +396800,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=a35731fe-4b16-41f7-9a43-9d699cbf8868&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [
       {
-       "titolo": "Il teatro dei nervi. Fantasmi del moderno da Mesmer a Charcot,",
+       "titolo": "Il teatro dei nervi. Fantasmi del moderno da Mesmer a Charcot",
        "autori": "A. Violi",
        "editore": "Mondadorii",
        "anno": 2004,
@@ -398992,7 +398992,7 @@
       {
        "titolo": "utile",
        "autori": "Commesse e viaggiatori. Tracce, tratte e traiettorie del cinema",
-       "editore": null,
+       "editore": "nel secondo dopoguerra italiano di Simone Dotto (pp. 445-458",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -399602,7 +399602,7 @@
      "url": "https://uniroma2public.gomp.it/PublicData?uid=a35731fe-4b16-41f7-9a43-9d699cbf8868&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [
       {
-       "titolo": "Il teatro dei nervi. Fantasmi del moderno da Mesmer a Charcot,",
+       "titolo": "Il teatro dei nervi. Fantasmi del moderno da Mesmer a Charcot",
        "autori": "A. Violi",
        "editore": "Mondadorii",
        "anno": 2004,
@@ -399650,7 +399650,7 @@
        "citazione": "Didi_Huberman, L'’invenzione dell’'Isteria, Charcot e l’'iconografia fotografica, Marietti, Milano 2008"
       },
       {
-       "titolo": "Il teatro dei nervi. Fantasmi del moderno da Mesmer a Charcot,",
+       "titolo": "Il teatro dei nervi. Fantasmi del moderno da Mesmer a Charcot",
        "autori": "Violi",
        "editore": "Mondadorii",
        "anno": 2004,
@@ -401159,7 +401159,7 @@
       {
        "titolo": "Oxford Textbook of Psychopathology",
        "autori": "Blaney, P. H., Millon, T., & Davis, R. D. (a cura di) (2022)",
-       "editore": null,
+       "editore": "3ª ed.). Oxford University Press",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -402687,7 +402687,7 @@
       {
        "titolo": "Optoelectronics an introduction",
        "autori": "J. Wilson and J. Hawkes",
-       "editore": "“Optoelectronics an introduction” Prentice Hall 1998",
+       "editore": "Prentice Hall 1998",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -403245,7 +403245,7 @@
       {
        "titolo": "The physical Chemistry of solids",
        "autori": "1-R.J. Borg, G.J. Dienes",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -404756,7 +404756,7 @@
       {
        "titolo": "Lezioni di Microeconomia",
        "autori": "G. Piga",
-       "editore": "“Lezioni di Microeconomia” - G. Giappichelli Editore",
+       "editore": "G. Giappichelli Editore",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -422020,7 +422020,7 @@
       {
        "titolo": "Biochimica dell'attività motoria",
        "autori": "Testo, G. Arienti - A. Fiorilli",
-       "editore": null,
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -425752,7 +425752,7 @@
       {
        "titolo": "Psicologia dei processi di sviluppo e adattamento in classe",
        "autori": "Molinari, L., Corsano, P., Cigala, A. (2018)",
-       "editore": null,
+       "editore": "Il Mulino. [CAPITOLI 1-6]",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -425764,7 +425764,7 @@
       {
        "titolo": "Psicologia per insegnare. Un percorso di formazione",
        "autori": "D'Amico S., Piccardi, L. (2019)",
-       "editore": null,
+       "editore": "Zanichelli. [CAPITOLI 2-3",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -435086,7 +435086,7 @@
       {
        "titolo": "Good Life",
        "autori": "Clancy, M. (ed.) Slow Tourism, Food and Cities:Pace and the Search for the",
-       "editore": null,
+       "editore": "Routledge",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -437486,7 +437486,7 @@
        "citazione": "Catherine Puglisi, Caravaggio (London 1998), Ch. 4, pp. 142-199."
       },
       {
-       "titolo": "Divine Inspiration in Caravaggio's Two St. Matthews,",
+       "titolo": "Divine Inspiration in Caravaggio's Two St. Matthews",
        "autori": "Irving Lavin",
        "editore": null,
        "anno": 1974,
@@ -438062,7 +438062,7 @@
       {
        "titolo": "Tourism and Music.",
        "autori": "Krüger Bridge, Simone",
-       "editore": null,
+       "editore": "In The SAGE International Encyclopedia of Music and Culture",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -460145,7 +460145,7 @@
       {
        "titolo": "Psicologia investigativa. Profilazione degli autori di reato e analisi dell'azione criminale",
        "autori": "Canter, Youngs a cura di Manzi & Seragusa",
-       "editore": null,
+       "editore": "Fioriti editore",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -460711,7 +460711,7 @@
       {
        "titolo": "Psicologia investigativa. Profilazione degli autori di reato e analisi dell'azione criminale",
        "autori": "Canter, Youngs a cura di Manzi & Seragusa",
-       "editore": null,
+       "editore": "Fioriti editore",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -463057,7 +463057,7 @@
       {
        "titolo": "Introduzione alla composizione architettonica",
        "autori": "Flaminio Lucchini",
-       "editore": "\"Introduzione alla composizione architettonica\" (ed.CAROCCI)",
+       "editore": "ed.CAROCCI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -463451,7 +463451,7 @@
       {
        "titolo": "Lezioni di Idraulica",
        "autori": "Michele Viparelli",
-       "editore": "“Lezioni di Idraulica” – Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -463463,7 +463463,7 @@
       {
        "titolo": "Appunti di Costruzioni Idrauliche",
        "autori": "Girolamo Ippolito",
-       "editore": "“Appunti di Costruzioni Idrauliche” – Liguori Editore",
+       "editore": "Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -463475,7 +463475,7 @@
       {
        "titolo": "Lezioni di Acquedotti e Fognatura",
        "autori": "Frega G",
-       "editore": null,
+       "editore": "Liguori Editore Arredi F",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -463511,7 +463511,7 @@
       {
        "titolo": "Idraulica",
        "autori": "Augusto Ghetti",
-       "editore": "“Idraulica” – Edizioni Libreria Cortina",
+       "editore": "Edizioni Libreria Cortina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -463965,7 +463965,7 @@
       {
        "titolo": "Progettare costruzioni in acciaio",
        "autori": "G. Ballio, C. Bernuzzi",
-       "editore": "C. Bernuzzi “Progettare costruzioni in acciaio” Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -464013,7 +464013,7 @@
       {
        "titolo": "Strutture in acciaio",
        "autori": "G. Ballio, F.M. Mazzolani",
-       "editore": "F.M. Mazzolani “Strutture in acciaio” Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -466570,7 +466570,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "Ragozzino, E. (a cura di R. Velotta). *Manuale di Fisica Generale per il semestre filtro. Basato su",
-       "editore": null,
+       "editore": "di Ezio Ragozzino*. EdiSES",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -466840,7 +466840,7 @@
       {
        "titolo": "L’Essenziale di Biologia Molecolare della Cellula",
        "autori": "ALBERTS et al",
-       "editore": null,
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -467098,7 +467098,7 @@
       {
        "titolo": "Eserciziario di biochimica",
        "autori": "MEI, ROSSI",
-       "editore": "ROSSI \"Eserciziario di biochimica\" PICCIN (2017)",
+       "editore": "PICCIN (2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -467110,7 +467110,7 @@
       {
        "titolo": "Fondamenti di Biochimica",
        "autori": "VOET, VOET, PRATT",
-       "editore": "PRATT“ Fondamenti di Biochimica” PICCIN (2013)",
+       "editore": "PICCIN (2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -467122,7 +467122,7 @@
       {
        "titolo": "Biochimica con aspetti clinici",
        "autori": "GARRETT, GRISHAM ''Principi di biochimica'' PICCIN (2014) Letture consigliate: DEVLIN",
-       "editore": null,
+       "editore": "5a Ed. Edises (2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -467864,7 +467864,7 @@
       {
        "titolo": "Microbiologia Clinica",
        "autori": "MIMS",
-       "editore": null,
+       "editore": "EMSI - CEVENINI “Microbiologia Clinica” PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -468697,7 +468697,7 @@
       {
        "titolo": "Manuale di semeiotica medica",
        "autori": "G.M. RASARIO",
-       "editore": "G.M. RASARIO “Manuale di semeiotica medica” – IDELSON",
+       "editore": "IDELSON",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -468897,7 +468897,7 @@
       {
        "titolo": "Le Basi Farmacologiche della Terapia",
        "autori": "LL Brunton, BA Chabner, BC Knollmann. Goodman & Gilman",
-       "editore": null,
+       "editore": "XII Edizione- Zanichelli Milano",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -469669,7 +469669,7 @@
       {
        "titolo": "Malattie Infettive",
        "autori": "LAZZARIN A, ANDREONI M, ANGARANO G, CAROSI G, DI PERRI G, SAGNELLI E",
-       "editore": "SAGNELLI E. “Malattie Infettive”. Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -470678,7 +470678,7 @@
       {
        "titolo": "Le Basi Farmacologiche della Terapia",
        "autori": "LL Brunton, BA Chabner, BC Knollmann. Goodman & Gilman",
-       "editore": null,
+       "editore": "XII Edizione- Zanichelli Milano",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -472031,7 +472031,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "Ragozzino, E. (a cura di R. Velotta). *Manuale di Fisica Generale per il semestre filtro. Basato su",
-       "editore": null,
+       "editore": "di Ezio Ragozzino*. EdiSES",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -474133,7 +474133,7 @@
       {
        "titolo": "Manuale di semeiotica medica",
        "autori": "G.M. RASARIO",
-       "editore": "G.M. RASARIO “Manuale di semeiotica medica” – IDELSON",
+       "editore": "IDELSON",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -474649,7 +474649,7 @@
       {
        "titolo": "Le Basi Farmacologiche della Terapia",
        "autori": "LL Brunton, BA Chabner, BC Knollmann. Goodman & Gilman",
-       "editore": null,
+       "editore": "XII Edizione- Zanichelli Milano",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -475085,7 +475085,7 @@
       {
        "titolo": "Malattie Infettive",
        "autori": "LAZZARIN A, ANDREONI M, ANGARANO G, CAROSI G, DI PERRI G, SAGNELLI E",
-       "editore": "SAGNELLI E. “Malattie Infettive”. Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -477835,7 +477835,7 @@
       {
        "titolo": "Manuale di semeiotica medica",
        "autori": "G.M. RASARIO",
-       "editore": "G.M. RASARIO “Manuale di semeiotica medica” – IDELSON",
+       "editore": "IDELSON",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -478311,7 +478311,7 @@
       {
        "titolo": "Le Basi Farmacologiche della Terapia",
        "autori": "LL Brunton, BA Chabner, BC Knollmann. Goodman & Gilman",
-       "editore": null,
+       "editore": "XII Edizione- Zanichelli Milano",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -478707,7 +478707,7 @@
       {
        "titolo": "Malattie Infettive",
        "autori": "LAZZARIN A, ANDREONI M, ANGARANO G, CAROSI G, DI PERRI G, SAGNELLI E",
-       "editore": "SAGNELLI E. “Malattie Infettive”. Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -480434,7 +480434,7 @@
       {
        "titolo": "Principi di Fisica",
        "autori": "Ragozzino, E. (a cura di R. Velotta). *Manuale di Fisica Generale per il semestre filtro. Basato su",
-       "editore": null,
+       "editore": "di Ezio Ragozzino*. EdiSES",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -481629,7 +481629,7 @@
       {
        "titolo": "Craniofacial 3Dimaging in oral surgery",
        "autori": "O.Kadioglu, F.Currier",
-       "editore": null,
+       "editore": "Ed. Springer 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,

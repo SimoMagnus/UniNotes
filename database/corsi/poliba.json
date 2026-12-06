@@ -2384,7 +2384,7 @@
       {
        "titolo": "Progetto grafico",
        "autori": null,
-       "editore": "“Progetto grafico” Rivista (Aiap edizioni",
+       "editore": "Rivista (Aiap edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -4250,7 +4250,7 @@
       {
        "titolo": "Trattamento delle osservazioni topografiche",
        "autori": "Cina, A",
-       "editore": "A.: “Trattamento delle osservazioni topografiche”. Celid",
+       "editore": "Celid",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -6637,7 +6637,7 @@
       {
        "titolo": "Elementi di Geotecnica",
        "autori": "Colombo P., Colleselli F",
-       "editore": "Colleselli F. “Elementi di Geotecnica” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8099,7 +8099,7 @@
       {
        "titolo": "Trattamento delle osservazioni topografiche",
        "autori": "Cina, A",
-       "editore": "A.: “Trattamento delle osservazioni topografiche”. Celid",
+       "editore": "Celid",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -8962,7 +8962,7 @@
       {
        "titolo": "Teoria e pratica delle costruzioni in cemento armato",
        "autori": "1 M. Mezzina, D. Raffaele, A. Vitone, (a cura di)",
-       "editore": null,
+       "editore": "Città Studi Edizioni di De Agostini Scuola – Novara",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -9291,7 +9291,7 @@
       {
        "titolo": "Elementi di Geotecnica",
        "autori": "Colombo P., Colleselli F",
-       "editore": "Colleselli F. “Elementi di Geotecnica” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -11789,7 +11789,7 @@
       {
        "titolo": "Teoria della probabilità",
        "autori": "C.M. Monti, G. Pierobon",
-       "editore": "G. Pierobon “Teoria della probabilità” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -13860,7 +13860,7 @@
       {
        "titolo": "Circuiti Elettrici",
        "autori": "C. Alexander, M. Sadiku",
-       "editore": "\"Circuiti Elettrici\" - McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -13872,7 +13872,7 @@
       {
        "titolo": "Circuiti elettrici",
        "autori": "R. Perfetti",
-       "editore": "“Circuiti elettrici” – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -14392,7 +14392,7 @@
       {
        "titolo": "Algoritmi e strutture dati in Java",
        "autori": "M. T. Goodrich, R. Tamassia, M.H. Goldwasser",
-       "editore": "“Algoritmi e strutture dati in Java” - Edizioni Apogeo",
+       "editore": "Edizioni Apogeo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -14404,7 +14404,7 @@
       {
        "titolo": "Il nuovo Java-Guida completa alla programmazione moderna",
        "autori": "Claudio De Sio Cesari",
-       "editore": null,
+       "editore": "Edizioni Hoeply",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -14416,7 +14416,7 @@
       {
        "titolo": "UML Pratico con elementi di ingegneria del sodtware",
        "autori": "E. Damiani, M. Madravio",
-       "editore": null,
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -14644,7 +14644,7 @@
       {
        "titolo": "Controlli Automatici",
        "autori": "G. Marro",
-       "editore": "G. Marro: “Controlli Automatici”- Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -15837,7 +15837,7 @@
       {
        "titolo": "Microelettronica",
        "autori": "R.C. Jaeger, T.N. Blalock",
-       "editore": "T.N. Blalock: “Microelettronica” McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -15849,7 +15849,7 @@
       {
        "titolo": "Handbook for sound engineers",
        "autori": "G. Ballou",
-       "editore": null,
+       "editore": "Focal Press-Elsevier",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -15861,7 +15861,7 @@
       {
        "titolo": "Controlli Automatici",
        "autori": "G. Marro",
-       "editore": "G. Marro: “Controlli Automatici”- Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -15960,7 +15960,7 @@
       {
        "titolo": "Design with Operational Amplifiers and Analog Integrated Circuits",
        "autori": "S. Franco",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -15972,7 +15972,7 @@
       {
        "titolo": "Handbook for sound engineers",
        "autori": "G. Ballou",
-       "editore": null,
+       "editore": "Focal Press-Elsevier",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -15984,7 +15984,7 @@
       {
        "titolo": "Circuiti integrati Digitali: L'ottica del progettista",
        "autori": "J.M. Rabaey, A.P. Chandrakasan, B. Nicolic",
-       "editore": null,
+       "editore": "Pearson 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -16033,7 +16033,7 @@
       {
        "titolo": "Design with Operational Amplifiers and Analog Integrated Circuits",
        "autori": "S. Franco",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -16045,7 +16045,7 @@
       {
        "titolo": "Handbook for sound engineers",
        "autori": "G. Ballou",
-       "editore": null,
+       "editore": "Focal Press-Elsevier",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -16057,7 +16057,7 @@
       {
        "titolo": "Circuiti integrati Digitali: L'ottica del progettista",
        "autori": "J.M. Rabaey, A.P. Chandrakasan, B. Nicolic",
-       "editore": null,
+       "editore": "Pearson 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -19036,7 +19036,7 @@
       {
        "titolo": "Microelettronica",
        "autori": "R.C. Jaeger, T.N. Blalock, B.J. Blalock, P. Bardella, F. Maddaleno",
-       "editore": "F. Maddaleno: “Microelettronica” McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -19289,7 +19289,7 @@
       {
        "titolo": "MODERN MEASUREMENTS-Fundamentals and Applications",
        "autori": "A. Ferrero, D. Petri, P. Carbone, M. Catelani",
-       "editore": null,
+       "editore": "Wiley-IEEE Press",
        "anno": null,
        "edizione": null,
        "isbn": "9781118171318",
@@ -19764,7 +19764,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.1 - Dispositivi e circuiti",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -19776,7 +19776,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.2 - Applicazioni.",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -21487,7 +21487,7 @@
       {
        "titolo": "Trattamento delle osservazioni topografiche",
        "autori": "Cina, A",
-       "editore": "A.: “Trattamento delle osservazioni topografiche”. Celid",
+       "editore": "Celid",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -22623,7 +22623,7 @@
       {
        "titolo": "Elementi di Geotecnica",
        "autori": "Colombo P., Colleselli F",
-       "editore": "Colleselli F. “Elementi di Geotecnica” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -25486,7 +25486,7 @@
       {
        "titolo": "Reti di calcolatori. Un approccio top-down",
        "autori": "B. A. Forouzan, F. Mosharraf, \"",
-       "editore": "\"\"Reti di calcolatori. Un approccio top-down\"\". McGraw Hill",
+       "editore": "\". McGraw Hill",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -28761,7 +28761,7 @@
       {
        "titolo": "Le energie rinnovabili",
        "autori": "Sangiorgio, Silvia; Rubini, Luca",
-       "editore": null,
+       "editore": "Hoepli Print Replica. Kindle Edition",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31690,7 +31690,7 @@
       {
        "titolo": "Circuiti elettrici",
        "autori": "R. Perfetti",
-       "editore": "“Circuiti elettrici” – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31702,7 +31702,7 @@
       {
        "titolo": "Circuiti Elettrici",
        "autori": "C. Alexander, M. Sadiku",
-       "editore": "\"Circuiti Elettrici\" - McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32090,7 +32090,7 @@
       {
        "titolo": "Electric Machines and Drives: A First Course",
        "autori": "N. Mohan",
-       "editore": null,
+       "editore": "Wiley 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -34757,7 +34757,7 @@
       {
        "titolo": "Sistemi di Controllo Digitale",
        "autori": "C. Bonivento, C. Melchiorri, R. Zanasi",
-       "editore": "R. Zanasi \"Sistemi di Controllo Digitale\" Progetto Leonardo",
+       "editore": "Progetto Leonardo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34769,7 +34769,7 @@
       {
        "titolo": "Digital Control of Dynamical Systems",
        "autori": "G.F. Franklin, J.D. Powell, M.L. Workman",
-       "editore": null,
+       "editore": "Addison-Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34781,7 +34781,7 @@
       {
        "titolo": "Complementi di Controlli Automatici",
        "autori": "G. Marro",
-       "editore": "G. Marro \"Complementi di Controlli Automatici\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34793,7 +34793,7 @@
       {
        "titolo": "Digital Control Systems Analysis and Design",
        "autori": "C.L. Philips, H.T. Nagle",
-       "editore": null,
+       "editore": "Prentice-Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34805,7 +34805,7 @@
       {
        "titolo": "Computer Controlled Systems: Theory and Design",
        "autori": "K.J. Astrom, B. Wittenmark",
-       "editore": null,
+       "editore": "Prentice-Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -35047,7 +35047,7 @@
       {
        "titolo": "Reti di calcolatori. Un approccio top-down",
        "autori": "B. A. Forouzan, F. Mosharraf",
-       "editore": "\"Reti di calcolatori. Un approccio top-down\". McGraw Hill",
+       "editore": "McGraw Hill",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -36544,7 +36544,7 @@
       {
        "titolo": "Fondamenti di Controlli Automatici",
        "autori": "P. Bolzern, R. Scattolini, N. Schiavoni",
-       "editore": "“Fondamenti di Controlli Automatici”. McGraw-Hill. 2010",
+       "editore": "McGraw-Hill. 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -36556,7 +36556,7 @@
       {
        "titolo": "Sistemi di controllo digitale",
        "autori": "C. Bonivento, C. Melchiorri, R. Zanasi",
-       "editore": "\"Sistemi di controllo digitale\". Esculapio",
+       "editore": "Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38501,7 +38501,7 @@
       {
        "titolo": "Termodinamica e trasmissione del calore",
        "autori": "Libro di testo: Y. A. Çengel",
-       "editore": "“Termodinamica e trasmissione del calore” - McGraw Hill",
+       "editore": "McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38513,7 +38513,7 @@
       {
        "titolo": "Esercizi di Fisica Tecnica – Termodinamica e Termocinetica",
        "autori": "Libro di esercizi: G. Evola, L. Marletta, G. Piccione",
-       "editore": null,
+       "editore": "Città Studi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43241,7 +43241,7 @@
       {
        "titolo": "Elementi di impianti industriali",
        "autori": "A. Monte",
-       "editore": null,
+       "editore": "Vol 1 e Vol 2 (Cap. 32 e 33) . Ed. Libreria Cortina Torino",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -43301,7 +43301,7 @@
       {
        "titolo": "Intermodal Freight Transport",
        "autori": "D. Lowe",
-       "editore": null,
+       "editore": "Ed. Routledge - London - 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -44502,7 +44502,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.1 - Dispositivi e circuiti",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -44514,7 +44514,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.2 - Applicazioni.",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -45402,7 +45402,7 @@
        "citazione": "W. G. Rees, “Physical Principles of Remote Sensing”, Cambridge University Press, 2011. Chapter 10 (pp. 325-345)"
       },
       {
-       "titolo": "Satellite Orbits,",
+       "titolo": "Satellite Orbits",
        "autori": "R. E. Deakin",
        "editore": null,
        "anno": 2007,
@@ -49980,7 +49980,7 @@
       {
        "titolo": "Analysis and Design of Analog Integrated Circuits",
        "autori": "P. Gray, P. Hurst, S. Lewis, R. Meyer",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -50055,7 +50055,7 @@
       {
        "titolo": "Switching and Finite Automata Theory",
        "autori": "Zvi Kohavi, Niraj K. Jha",
-       "editore": null,
+       "editore": "Cambridge University press 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -50067,7 +50067,7 @@
       {
        "titolo": "Circuiti integrati Digitali: L'ottica del progettista",
        "autori": "J.M. Rabaey, A.P. Chandrakasan, B. Nicolic",
-       "editore": null,
+       "editore": "Pearson 2020",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -50079,7 +50079,7 @@
       {
        "titolo": "Embedded System Design with ARM Cortex-M Microcontrollers",
        "autori": "Cem Ünsalan, ‎Hüseyin Deniz Gürhan, ‎Mehmet Erkin Yücel",
-       "editore": null,
+       "editore": "Springer 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -51231,7 +51231,7 @@
       {
        "titolo": "Design of Analog CMOS Integrated Circuits",
        "autori": "Behad Razavi",
-       "editore": null,
+       "editore": "McGraw Hill 2001",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -57138,7 +57138,7 @@
       {
        "titolo": "Progetto e verifica delle strutture in acciaio",
        "autori": "Bernuzzi C",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -58898,7 +58898,7 @@
       {
        "titolo": "Strumentazione biomedica. Progetto ed applicazioni",
        "autori": "John G. Webster",
-       "editore": null,
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62409,7 +62409,7 @@
       {
        "titolo": "MODERN MEASUREMENTS-Fundamentals and Applications",
        "autori": "A. Ferrero, D. Petri, P. Carbone, M. Catelani",
-       "editore": null,
+       "editore": "Wiley-IEEE Press",
        "anno": null,
        "edizione": null,
        "isbn": "9781118171318",
@@ -63452,7 +63452,7 @@
       {
        "titolo": "Renewable and Efficient Electric Power System",
        "autori": "G.M. Masters",
-       "editore": null,
+       "editore": "Wiley- Interscience 2004. ULTERIORI TESTI SUGGERITI",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -63636,7 +63636,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.1 - Dispositivi e circuiti",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -63648,7 +63648,7 @@
       {
        "titolo": "Elettronica di potenza. Vol.2 - Applicazioni.",
        "autori": "M.H.RASHID",
-       "editore": null,
+       "editore": "Pearson Prentice Hall 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -64639,7 +64639,7 @@
       {
        "titolo": "Fondamenti di Controlli Automatici",
        "autori": "P. Bolzern, R. Scattolini, N. Schiavoni",
-       "editore": null,
+       "editore": "Seconda Edizione. McGraw-Hill. 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -65086,7 +65086,7 @@
       {
        "titolo": "Fondamenti di Controlli Automatici",
        "autori": "P. Bolzern, R. Scattolini, N. Schiavoni",
-       "editore": "“Fondamenti di Controlli Automatici”. McGraw-Hill. 2010",
+       "editore": "McGraw-Hill. 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -65123,7 +65123,7 @@
       {
        "titolo": "Fondamenti di Controlli Automatici",
        "autori": "P. Bolzern, R. Scattolini, N. Schiavoni",
-       "editore": "“Fondamenti di Controlli Automatici”. McGraw-Hill. 2010",
+       "editore": "McGraw-Hill. 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -66813,7 +66813,7 @@
       {
        "titolo": "Renewable and Efficient Electric Power System",
        "autori": "G.M. Masters",
-       "editore": null,
+       "editore": "Wiley- Interscience 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -66849,7 +66849,7 @@
       {
        "titolo": "Power System SCADA and Smart Grids",
        "autori": "M.S. Thomas, J. D. McDonald",
-       "editore": "“Power System SCADA and Smart Grids” CRC Press 2015",
+       "editore": "CRC Press 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -69527,7 +69527,7 @@
       {
        "titolo": "Elementi di impianti industriali",
        "autori": "A. Monte",
-       "editore": null,
+       "editore": "Vol 1 e Vol 2 (Cap. 32 e 33) . Ed. Libreria Cortina Torino",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -69587,7 +69587,7 @@
       {
        "titolo": "Intermodal Freight Transport",
        "autori": "D. Lowe",
-       "editore": null,
+       "editore": "Ed. Routledge - London - 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -70555,7 +70555,7 @@
       {
        "titolo": "Statistica per l'ingegneria",
        "autori": "Montgomery, Runger, Hubele",
-       "editore": "Hubele: \"Statistica per l'ingegneria\" EGEA edizioni",
+       "editore": "EGEA edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70567,7 +70567,7 @@
       {
        "titolo": "Reliability Design of Mechanical Systems - A Guide for Mechanical and Civil Engineer",
        "autori": "Seong-woo Woo",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70579,7 +70579,7 @@
       {
        "titolo": "Affidabilità delle costruzioni meccaniche",
        "autori": "Consigliato: Beretta",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -74250,7 +74250,7 @@
       {
        "titolo": "Additive ManufacturingTechnologies",
        "autori": "I. Gibson, D. Rosen, B. Stucker , M. Khorasani",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -76003,7 +76003,7 @@
       {
        "titolo": "La sistemazione dei bacini idrografici",
        "autori": "Ferro V",
-       "editore": "“La sistemazione dei bacini idrografici”. McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -77971,7 +77971,7 @@
       {
        "titolo": "An Introduction to Combustion",
        "autori": "Turns, S.R",
-       "editore": "S.R. “An Introduction to Combustion”. McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -78007,7 +78007,7 @@
       {
        "titolo": "Wind Energy Explained",
        "autori": "Manwell J.F., McGowan J.G., Rogers A.L",
-       "editore": "Rogers A.L. “Wind Energy Explained” Ed. Wiley",
+       "editore": "Ed. Wiley",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -78131,7 +78131,7 @@
       {
        "titolo": "Fondamenti di Controlli Automatici",
        "autori": "P. Bolzern, R. Scattolini, N. Schiavoni",
-       "editore": "“Fondamenti di Controlli Automatici”. McGraw-Hill. 2010",
+       "editore": "McGraw-Hill. 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -78426,7 +78426,7 @@
       {
        "titolo": "Power Electronics: A First Course",
        "autori": "N. Mohan",
-       "editore": "N. Mohan: \" Power Electronics: A First Course\" – Wiley 2012",
+       "editore": "Wiley 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -78475,7 +78475,7 @@
       {
        "titolo": "Finite element analysis of structures through Unified Formulation",
        "autori": "E. Carrera, M. Cinefra, M. Petrolo and E. Zappino",
-       "editore": null,
+       "editore": "John Wiley & Sons(2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -78487,7 +78487,7 @@
       {
        "titolo": "Fluid Structure Interaction: applied numericalmethods",
        "autori": "H. J-P Morand R. Ohayon",
-       "editore": null,
+       "editore": "Wiley(1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -87806,7 +87806,7 @@
       {
        "titolo": "Trattamento delle osservazioni topografiche",
        "autori": "Cina, A",
-       "editore": "A.: “Trattamento delle osservazioni topografiche”. Celid",
+       "editore": "Celid",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -88220,7 +88220,7 @@
       {
        "titolo": "Trattamento delle osservazioni topografiche",
        "autori": "Cina, A",
-       "editore": "A.: “Trattamento delle osservazioni topografiche”. Celid",
+       "editore": "Celid",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -88475,7 +88475,7 @@
       {
        "titolo": "Teoria e pratica delle costruzioni in cemento armato",
        "autori": "M. Mezzina, D. Raffaele, A.Vitone, (a cura di)",
-       "editore": null,
+       "editore": "Città Studi Edizioni di De Agostini scuola – Novara 20017",
        "anno": null,
        "edizione": null,
        "isbn": null,

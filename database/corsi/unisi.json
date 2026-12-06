@@ -1618,7 +1618,7 @@
       {
        "titolo": "Fondamenti di Chimica Organica",
        "autori": "Janice Gorzynski Smith",
-       "editore": null,
+       "editore": "ed. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1630,7 +1630,7 @@
       {
        "titolo": "Introduzione alla Chimica Organica",
        "autori": "Brown, Poon",
-       "editore": "Poon \"Introduzione alla Chimica Organica\" Edises Ed",
+       "editore": "Edises Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7149,7 +7149,7 @@
       {
        "titolo": "Manuale di Medicina Interna",
        "autori": "Ranuccio Nuti",
-       "editore": null,
+       "editore": "Edizioni Minerva Medica",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10585,7 +10585,7 @@
       {
        "titolo": "Fondamenti di economia e gestione delle imprese",
        "autori": "Altri testi di utile consultazione: Ciampi F",
-       "editore": null,
+       "editore": "Firenze University Press",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -18165,7 +18165,7 @@
       {
        "titolo": "Chimica",
        "autori": "Kotz-Treichel-Townsed",
-       "editore": "Kotz-Treichel-Townsed “Chimica” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18177,7 +18177,7 @@
       {
        "titolo": "Chimica",
        "autori": "Silberberg - Amateis",
-       "editore": "Silberberg - Amateis “Chimica” – Edizioni McGraw-Hill",
+       "editore": "Edizioni McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18189,7 +18189,7 @@
       {
        "titolo": "Principi di Chimica",
        "autori": "Atkins-Jones-Laverman",
-       "editore": null,
+       "editore": "Edizioni Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18201,7 +18201,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "Bertini-Luchinat-Mani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18213,7 +18213,7 @@
       {
        "titolo": "Fondamenti di Stechiometria",
        "autori": "Giomini-Balestrieri-Giustini",
-       "editore": null,
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18225,7 +18225,7 @@
       {
        "titolo": "Esercizi di Chimica Generale",
        "autori": "Del Zotto",
-       "editore": "Del Zotto “Esercizi di Chimica Generale” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18472,7 +18472,7 @@
       {
        "titolo": "Fisica",
        "autori": "Mazzoldi-Nigro-Voci",
-       "editore": "\"Fisica\" Vol.1 - EdiSES esercizi svolti Mazzoldi",
+       "editore": "Vol.1 - EdiSES esercizi svolti Mazzoldi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18484,7 +18484,7 @@
       {
        "titolo": "Fisica Meccanica e Termodinamica",
        "autori": "Mazzoldi-Nigro-Voci",
-       "editore": "\"Fisica Meccanica e Termodinamica\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18496,7 +18496,7 @@
       {
        "titolo": "Problemi di Fisica Generale",
        "autori": "Mazzoldi, Saggion, Voci",
-       "editore": null,
+       "editore": "Edizioni Cortina - Padova",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -25255,7 +25255,7 @@
       {
        "titolo": "Urgenze ed Emergenze - Istituzioni",
        "autori": "Chiaranda M",
-       "editore": null,
+       "editore": "Piccin 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -28875,7 +28875,7 @@
       {
        "titolo": "Farmaci e infermiere un prontuario per la somministrazione",
        "autori": "o M. Vanzetta – M. Volterrani",
-       "editore": null,
+       "editore": "Quarta Edizione Casa editrice Mc Graw – Hill",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -28947,7 +28947,7 @@
       {
        "titolo": "Farmaci e infermiere un prontuario per la somministrazione",
        "autori": "M. Vanzetta – M. Volterrani",
-       "editore": null,
+       "editore": "Quarta Edizione Casa editrice Mc Graw – Hill",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -29127,7 +29127,7 @@
       {
        "titolo": "Infermieristica Medico – Chirurgica",
        "autori": "Brunner - Suddart",
-       "editore": null,
+       "editore": "Sesta Edizione Casa Editrice Ambrosiana",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -29139,7 +29139,7 @@
       {
        "titolo": "Diagnosi Infermieristiche applicazione alla pratica clinica",
        "autori": "L.J. Carpenito – Moyet",
-       "editore": null,
+       "editore": "Quinta Edizione Casa Editrice Ambrosiana",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -29163,7 +29163,7 @@
       {
        "titolo": "Aspetti giuridici della professione infermieristica",
        "autori": "L. Benci",
-       "editore": null,
+       "editore": "Ottava Edizione 2019 - Casa Editrice Mc Graw – Hill",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -29295,7 +29295,7 @@
       {
        "titolo": "Infermieristica Medico – Chirurgica",
        "autori": "Brunner - Suddart",
-       "editore": null,
+       "editore": "Sesta Edizione. Milano: Casa Editrice Ambrosiana",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -29923,7 +29923,7 @@
       {
        "titolo": "Farmaci e infermiere un prontuario per la somministrazione",
        "autori": "o M. Vanzetta – M. Volterrani",
-       "editore": null,
+       "editore": "Quarta Edizione Casa editrice Mc Graw – Hill",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -30043,7 +30043,7 @@
       {
        "titolo": "Diagnosi Infermieristiche applicazione alla pratica clinica",
        "autori": "L.J. Carpenito – Moyet",
-       "editore": null,
+       "editore": "Quinta Edizione Casa Editrice Ambrosiana",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -30127,7 +30127,7 @@
       {
        "titolo": "PRINCIPI FONDAMENTALI DELL'ASSSISTENZA INFERFMIERISTICA",
        "autori": "R.F. CRAVEN - C.J. HIRNLE",
-       "editore": null,
+       "editore": "settima edizione) Casa Editrice Ambrosiana 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -33730,7 +33730,7 @@
       {
        "titolo": "Infermiere di famiglia scenari assistenziale e orientamenti futuri",
        "autori": null,
-       "editore": null,
+       "editore": "Sasso L. Gamberoni L. Ferrares McGraw Hill 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -35833,7 +35833,7 @@
       {
        "titolo": "Urgenze ed Emergenze - Istituzioni",
        "autori": "Chiaranda M",
-       "editore": null,
+       "editore": "Piccin 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -37004,7 +37004,7 @@
       {
        "titolo": "Commentario al codice deontologico dell'infermiere 2009",
        "autori": null,
-       "editore": null,
+       "editore": "Mcgraw-Hill",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -37613,7 +37613,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/17884/2026/9999?coorte=2026",
      "libri": [
       {
-       "titolo": "Algorithms in C++ (Parts 1-4),",
+       "titolo": "Algorithms in C++ (Parts 1-4)",
        "autori": "Robert Sedgewick",
        "editore": null,
        "anno": 1998,
@@ -37625,7 +37625,7 @@
        "citazione": "Robert Sedgewick, \"Algorithms in C++ (Parts 1-4),\" Third Edition, 1998 Addison-Wesley (good reference for learning how to code)"
       },
       {
-       "titolo": "Discrete Mathematics,",
+       "titolo": "Discrete Mathematics",
        "autori": "Richard Johnsonbaugh",
        "editore": "2009 Prentice Hall (basic principles",
        "anno": 2009,
@@ -37637,7 +37637,7 @@
        "citazione": "Richard Johnsonbaugh, \"Discrete Mathematics,\" 2009 Prentice Hall (basic principles, ideal for curious people who want something more ...)"
       },
       {
-       "titolo": "Logic,",
+       "titolo": "Logic",
        "autori": "John Nilt, Dennis Rohatyn, and Achille Varzi",
        "editore": null,
        "anno": 1998,
@@ -38204,7 +38204,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/24917/2025/2?coorte=2025",
      "libri": [
       {
-       "titolo": "Circuiti Elettrici,",
+       "titolo": "Circuiti Elettrici",
        "autori": "C. K. Alexander, M. N. O. Sadiku",
        "editore": "McGraw-Hill",
        "anno": 2001,
@@ -38216,7 +38216,7 @@
        "citazione": "C. K. Alexander, M. N. O. Sadiku, “Circuiti Elettrici,” McGraw-Hill, New York, 2001"
       },
       {
-       "titolo": "Elettrotecnica,",
+       "titolo": "Elettrotecnica",
        "autori": "V. Daniele, A. Liberatore, R. Graglia, S. Manetti",
        "editore": "Monduzzi Editore",
        "anno": null,
@@ -38228,7 +38228,7 @@
        "citazione": "V. Daniele, A. Liberatore, R. Graglia, S. Manetti, “Elettrotecnica,” Monduzzi Editore, Bologna"
       },
       {
-       "titolo": "Linear and Non Linear Circuits,",
+       "titolo": "Linear and Non Linear Circuits",
        "autori": "L. O. Chua, C. A. Desoer, E. S. Kuh",
        "editore": "McGraw-Hill",
        "anno": 1987,
@@ -38637,7 +38637,7 @@
        "citazione": "Millman, Grabel, Terreni, \"Elettronica di Millmann\", McGraw-Hill"
       },
       {
-       "titolo": "Circuiti Elettrici,",
+       "titolo": "Circuiti Elettrici",
        "autori": "C. K. Alexander, M. N. O. Sadiku",
        "editore": "McGraw-Hill",
        "anno": 2001,
@@ -38649,7 +38649,7 @@
        "citazione": "C. K. Alexander, M. N. O. Sadiku, “Circuiti Elettrici,” McGraw-Hill, New York, 2001"
       },
       {
-       "titolo": "Elettrotecnica,",
+       "titolo": "Elettrotecnica",
        "autori": "V. Daniele, A. Liberatore, R. Graglia, S. Manetti",
        "editore": "Monduzzi Editore",
        "anno": null,
@@ -38661,7 +38661,7 @@
        "citazione": "V. Daniele, A. Liberatore, R. Graglia, S. Manetti, “Elettrotecnica,” Monduzzi Editore, Bologna"
       },
       {
-       "titolo": "Linear and Non Linear Circuits,",
+       "titolo": "Linear and Non Linear Circuits",
        "autori": "L. O. Chua, C. A. Desoer, E. S. Kuh",
        "editore": "McGraw-Hill",
        "anno": 1987,
@@ -38808,7 +38808,7 @@
       {
        "titolo": "Esercizi svolti di Teoria dei Segnali",
        "autori": "A. De Rosa, M. Barni",
-       "editore": "\"Esercizi svolti di Teoria dei Segnali\" - dispense",
+       "editore": "dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38820,7 +38820,7 @@
       {
        "titolo": "Information Theory and Coding",
        "autori": "M. Barni, B. Tondi",
-       "editore": "\"Information Theory and Coding\" - dispense",
+       "editore": "dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -39055,7 +39055,7 @@
       {
        "titolo": "Esercizi svolti di Teoria dei Segnali",
        "autori": "A. De Rosa, M. Barni",
-       "editore": "\"Esercizi svolti di Teoria dei Segnali\" - dispense",
+       "editore": "dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -39067,7 +39067,7 @@
       {
        "titolo": "Information Theory and Coding",
        "autori": "M. Barni, B. Tondi",
-       "editore": "\"Information Theory and Coding\" - dispense",
+       "editore": "dispense",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -39117,7 +39117,7 @@
       {
        "titolo": "Linear and nonlinear circuits",
        "autori": "Leon O. Chua, Charles A. Desoer, Ernest S. Kuh",
-       "editore": null,
+       "editore": "McGraw‐Hill 2. A. E. Fitzgerald",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -39524,7 +39524,7 @@
       {
        "titolo": "La gestione dei processi aziendali",
        "autori": "Cagliano R., Caniato F",
-       "editore": null,
+       "editore": "Mondadori Università",
        "anno": null,
        "edizione": null,
        "isbn": "9788861848627",
@@ -39536,7 +39536,7 @@
       {
        "titolo": "Creare modelli di business",
        "autori": "Osterwalder A., Pigneur Y",
-       "editore": null,
+       "editore": "Edizioni LSWR. ISBN-13",
        "anno": null,
        "edizione": null,
        "isbn": "9788868957377",
@@ -39993,7 +39993,7 @@
       {
        "titolo": "La gestione dei processi aziendali",
        "autori": "Cagliano R., Caniato F",
-       "editore": null,
+       "editore": "Mondadori Università",
        "anno": null,
        "edizione": null,
        "isbn": "9788861848627",
@@ -40005,7 +40005,7 @@
       {
        "titolo": "Creare modelli di business",
        "autori": "Osterwalder A., Pigneur Y",
-       "editore": null,
+       "editore": "Edizioni LSWR. ISBN-13",
        "anno": null,
        "edizione": null,
        "isbn": "9788868957377",
@@ -41270,7 +41270,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/18350/2025/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "Fondamenti di Elettrotecnica,",
+       "titolo": "Fondamenti di Elettrotecnica",
        "autori": "G. Martinelli, M. Salerno",
        "editore": "Edizioni Siderea",
        "anno": null,
@@ -41282,7 +41282,7 @@
        "citazione": "G. Martinelli, M. Salerno, “Fondamenti di Elettrotecnica,” Edizioni Siderea, Roma"
       },
       {
-       "titolo": "Circuiti Elettrici,",
+       "titolo": "Circuiti Elettrici",
        "autori": "C. K. Alexander, M. N. O. Sadiku",
        "editore": "McGraw-Hill",
        "anno": 2001,
@@ -41294,7 +41294,7 @@
        "citazione": "C. K. Alexander, M. N. O. Sadiku, “Circuiti Elettrici,” McGraw-Hill, New York, 2001"
       },
       {
-       "titolo": "Elettrotecnica,",
+       "titolo": "Elettrotecnica",
        "autori": "V. Daniele, A. Liberatore, R. Graglia, S. Manetti",
        "editore": "Monduzzi Editore",
        "anno": null,
@@ -41306,7 +41306,7 @@
        "citazione": "V. Daniele, A. Liberatore, R. Graglia, S. Manetti, “Elettrotecnica,” Monduzzi Editore, Bologna"
       },
       {
-       "titolo": "Introduzione allo Studio dei Circuiti Elettrici Lineari,",
+       "titolo": "Introduzione allo Studio dei Circuiti Elettrici Lineari",
        "autori": "Borchi, R. Nicoletti",
        "editore": "Progetto Leonardo",
        "anno": 1996,
@@ -41330,7 +41330,7 @@
        "citazione": "R. Perfetti, “Circuiti Elettrici”, Zanichelli, Bologna, 2013."
       },
       {
-       "titolo": "Linear and Non Linear Circuits,",
+       "titolo": "Linear and Non Linear Circuits",
        "autori": "L. O. Chua, C. A. Desoer, E. S. Kuh",
        "editore": "McGraw-Hill",
        "anno": 1987,
@@ -42521,7 +42521,7 @@
       {
        "titolo": "La gestione dei processi aziendali",
        "autori": "Cagliano R., Caniato F",
-       "editore": null,
+       "editore": "Mondadori Università",
        "anno": null,
        "edizione": null,
        "isbn": "9788861848627",
@@ -42533,7 +42533,7 @@
       {
        "titolo": "Creare modelli di business",
        "autori": "Osterwalder A., Pigneur Y",
-       "editore": null,
+       "editore": "Edizioni LSWR. ISBN-13",
        "anno": null,
        "edizione": null,
        "isbn": "9788868957377",
@@ -43050,7 +43050,7 @@
       {
        "titolo": "Linear and nonlinear circuits",
        "autori": "Leon O. Chua, Charles A. Desoer, Ernest S. Kuh",
-       "editore": null,
+       "editore": "McGraw‐Hill 2. A. E. Fitzgerald",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44777,7 +44777,7 @@
       {
        "titolo": "Universale Economica",
        "autori": "Franca Cavagnoli, La voce del testo. L’arte e il mestiere di tradurre, Feltrinelli",
-       "editore": "Feltrinelli “Universale Economica” – SAGGI",
+       "editore": "Feltrinelli",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -51955,7 +51955,7 @@
       {
        "titolo": "Universale Economica",
        "autori": "Franca Cavagnoli, La voce del testo. L’arte e il mestiere di tradurre, Feltrinelli",
-       "editore": "Feltrinelli “Universale Economica” – SAGGI",
+       "editore": "Feltrinelli",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -57950,7 +57950,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno",
        "autori": "Stuart Russell e Peter Norvig",
-       "editore": "\"Intelligenza artificiale. Un approccio moderno\". Pearson",
+       "editore": "Pearson",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -58000,7 +58000,7 @@
       {
        "titolo": "Fisica - Elettromagnetismo e Onde",
        "autori": "U.Gasparini M.Margoni F.Simonetto",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59244,7 +59244,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno",
        "autori": "Stuart Russell e Peter Norvig",
-       "editore": "\"Intelligenza artificiale. Un approccio moderno\". Pearson",
+       "editore": "Pearson",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -64574,7 +64574,7 @@
       {
        "titolo": "Igiene e Sanità Pubblica",
        "autori": "N. Comodo – G. Maciocco",
-       "editore": null,
+       "editore": "Ed. Carocci Faber",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -64682,7 +64682,7 @@
       {
        "titolo": "Igiene per le lauree delle professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di C. MELONI – Casa ed. Ambrosiana",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -69421,7 +69421,7 @@
       {
        "titolo": "Universale Economica",
        "autori": "Franca Cavagnoli, La voce del testo. L’arte e il mestiere di tradurre, Feltrinelli",
-       "editore": "Feltrinelli “Universale Economica” – SAGGI",
+       "editore": "Feltrinelli",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -71198,7 +71198,7 @@
       {
        "titolo": "Chimica",
        "autori": "Kotz-Treichel-Townsed",
-       "editore": "Kotz-Treichel-Townsed “Chimica” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71210,7 +71210,7 @@
       {
        "titolo": "Chimica",
        "autori": "Silberberg - Amateis",
-       "editore": "Silberberg - Amateis “Chimica” – Edizioni McGraw-Hill",
+       "editore": "Edizioni McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71222,7 +71222,7 @@
       {
        "titolo": "Principi di Chimica",
        "autori": "Atkins-Jones-Laverman",
-       "editore": null,
+       "editore": "Edizioni Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71234,7 +71234,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "Bertini-Luchinat-Mani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71246,7 +71246,7 @@
       {
        "titolo": "Fondamenti di Stechiometria",
        "autori": "Giomini-Balestrieri-Giustini",
-       "editore": null,
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71258,7 +71258,7 @@
       {
        "titolo": "Esercizi di Chimica Generale",
        "autori": "Del Zotto",
-       "editore": "Del Zotto “Esercizi di Chimica Generale” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71979,7 +71979,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "Bertini-Luchinat-Mani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71991,7 +71991,7 @@
       {
        "titolo": "Fondamenti di Stechiometria",
        "autori": "Giomini-Balestrieri-Giustini",
-       "editore": null,
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72003,7 +72003,7 @@
       {
        "titolo": "Esercizi di Chimica Generale",
        "autori": "Del Zotto",
-       "editore": "Del Zotto “Esercizi di Chimica Generale” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78398,7 +78398,7 @@
       {
        "titolo": "Chimica",
        "autori": "Kotz, Treichel, Townsend, Treichel",
-       "editore": "Treichel «Chimica» – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78410,7 +78410,7 @@
       {
        "titolo": "Principi di chimica",
        "autori": "Atkins, Jones, Laverman",
-       "editore": "Laverman «Principi di chimica» – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78422,7 +78422,7 @@
       {
        "titolo": "Le Basi della Chimica",
        "autori": "Borocci, Crucianelli, di Vona, Fraschetti, Lamponi, Leone, Magnani, Monti, Rossi",
-       "editore": "Rossi «Le Basi della Chimica» – Edizioni A.L.E",
+       "editore": "Edizioni A.L.E",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78434,7 +78434,7 @@
       {
        "titolo": "Chimica un approccio molecolare",
        "autori": "Tro",
-       "editore": "Tro «Chimica un approccio molecolare» – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78446,7 +78446,7 @@
       {
        "titolo": "Stechiometria: un avvio allo studio della chimica",
        "autori": "Bertini, Luchinat, Mani, Ravera",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78458,7 +78458,7 @@
       {
        "titolo": "Stechiometria – Chimica Generale attraverso gli esercizi",
        "autori": "Aschi, Di Vona, Filippi, Fraschetti, Grandinetti, Leone, Sanna, Tagliatesta",
-       "editore": null,
+       "editore": "Edizioni A.L.E",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78861,7 +78861,7 @@
       {
        "titolo": "La chimica organica attraverso gli esercizi",
        "autori": "Solomons, Fryhle, Johnson",
-       "editore": null,
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79749,7 +79749,7 @@
       {
        "titolo": "Chimica Inorganica",
        "autori": "G. L. Miessler, D.A. Tarr",
-       "editore": null,
+       "editore": "Piccin Ed. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9788829920969",
@@ -85828,7 +85828,7 @@
       {
        "titolo": "Chimica inorganica",
        "autori": "P. Atkins, T. Overton, J. Rourke, M. Weller, F. Armstrong",
-       "editore": "F. Armstrong. “Chimica inorganica” 2 ed. – Zanichelli",
+       "editore": "2 ed. – Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85852,7 +85852,7 @@
       {
        "titolo": "Chimica inorganica",
        "autori": "G.L. Miessler, D.A. Tarr",
-       "editore": "D.A. Tarr. “Chimica inorganica” 4 ed. – Piccin",
+       "editore": "4 ed. – Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85864,7 +85864,7 @@
       {
        "titolo": "Reaction mechanisms of Inorganic and Organometallic Systems",
        "autori": "R.B. Jordan",
-       "editore": null,
+       "editore": "3rd edition – Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85888,7 +85888,7 @@
       {
        "titolo": "Fondamenti di chimica generale",
        "autori": "P. Atkins, L. Jones",
-       "editore": "L. Jones. “Fondamenti di chimica generale” – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85900,7 +85900,7 @@
       {
        "titolo": "Chimica",
        "autori": "K.W. Whitten, R.E. Davis, M.L. Peck, G.G. Stanley",
-       "editore": "G.G. Stanley. “Chimica” 10 ed. – Piccin",
+       "editore": "10 ed. – Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85912,7 +85912,7 @@
       {
        "titolo": "Le Basi della Chimica",
        "autori": "P. Zanello, S. Mangani, G. Valensin",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95449,7 +95449,7 @@
       {
        "titolo": "Psicologia dello sviluppo",
        "autori": "Leman P. (et alii)",
-       "editore": "\"Psicologia dello sviluppo\" McGraw Hill",
+       "editore": "McGraw Hill",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -109811,7 +109811,7 @@
       {
        "titolo": "Chimica",
        "autori": "Kotz-Treichel-Townsed",
-       "editore": "Kotz-Treichel-Townsed “Chimica” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109823,7 +109823,7 @@
       {
        "titolo": "Chimica",
        "autori": "Silberberg - Amateis",
-       "editore": "Silberberg - Amateis “Chimica” – Edizioni McGraw-Hill",
+       "editore": "Edizioni McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109835,7 +109835,7 @@
       {
        "titolo": "Principi di Chimica",
        "autori": "Atkins-Jones-Laverman",
-       "editore": null,
+       "editore": "Edizioni Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109847,7 +109847,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "Bertini-Luchinat-Mani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109859,7 +109859,7 @@
       {
        "titolo": "Fondamenti di Stechiometria",
        "autori": "Giomini-Balestrieri-Giustini",
-       "editore": null,
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109871,7 +109871,7 @@
       {
        "titolo": "Esercizi di Chimica Generale",
        "autori": "Del Zotto",
-       "editore": "Del Zotto “Esercizi di Chimica Generale” – Edizioni EdiSES",
+       "editore": "Edizioni EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -110837,7 +110837,7 @@
       {
        "titolo": "Storia Geologica d'Italia - Gli ultimi 200 Milioni di Anni",
        "autori": "Alfonso Bosellini",
-       "editore": null,
+       "editore": "Zanichelli Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -110861,7 +110861,7 @@
       {
        "titolo": "Le Montagne di San Francesco",
        "autori": "Walter Alvarez (2010)",
-       "editore": null,
+       "editore": "Fazi Editore",
        "anno": 2010,
        "edizione": null,
        "isbn": "9788864111155",
@@ -110885,7 +110885,7 @@
       {
        "titolo": "Com'è nata l'Italia: all'origine della grande bellezza",
        "autori": "Mario Tozzi",
-       "editore": null,
+       "editore": "Mondadori Libri S.p.A",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160246,7 +160246,7 @@
       {
        "titolo": "Metodologia Biochimica",
        "autori": "K. Wilson, J. Walker",
-       "editore": "J. Walker \"Metodologia Biochimica\" Raffaello Cortina Ed",
+       "editore": "Raffaello Cortina Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160342,7 +160342,7 @@
       {
        "titolo": "Biochimica e Biologia molecolare clinica – Principi e tecniche",
        "autori": "K. Wilson, J. Walker",
-       "editore": null,
+       "editore": "Raffaello Cortina Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163562,7 +163562,7 @@
       {
        "titolo": "Urgenze ed Emergenze - Istituzioni",
        "autori": "Chiaranda M",
-       "editore": null,
+       "editore": "Piccin 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -166786,7 +166786,7 @@
       {
        "titolo": "The Oxford Handbook of the European Bronze Age",
        "autori": "Fokkens H, Harding A. (eds) 2013",
-       "editore": "“The Oxford Handbook of the European Bronze Age”",
+       "editore": null,
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -166798,7 +166798,7 @@
       {
        "titolo": "The Oxford Handbook of Neolithic Europe",
        "autori": "Fowler C., Harding J., Hofmann D. (eds) 2018",
-       "editore": "“The Oxford Handbook of Neolithic Europe”",
+       "editore": null,
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -170191,7 +170191,7 @@
       {
        "titolo": "Linear and nonlinear circuits",
        "autori": "Leon O. Chua, Charles A. Desoer, Ernest S. Kuh",
-       "editore": null,
+       "editore": "McGraw‐Hill 2. A. E. Fitzgerald",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -170263,7 +170263,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/20550/2025/1?coorte=2025",
      "libri": [
       {
-       "titolo": "Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics,",
+       "titolo": "Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics",
        "autori": "Jurafsky, Daniel and James H. Martin",
        "editore": "Prentice-Hall",
        "anno": null,
@@ -170275,7 +170275,7 @@
        "citazione": "Jurafsky, Daniel and James H. Martin, \"Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics,\" Prentice-Hall"
       },
       {
-       "titolo": "Compilers: Principles, Techniques, and Tools,",
+       "titolo": "Compilers: Principles, Techniques, and Tools",
        "autori": "Alfred V. Aho, Ravi Sethi, and Jeffrey D. Ullman",
        "editore": "Prentice Hall",
        "anno": null,
@@ -177429,7 +177429,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/20550/2025/2?coorte=2026",
      "libri": [
       {
-       "titolo": "Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics,",
+       "titolo": "Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics",
        "autori": "Jurafsky, Daniel and James H. Martin",
        "editore": "Prentice-Hall",
        "anno": null,
@@ -177441,7 +177441,7 @@
        "citazione": "Jurafsky, Daniel and James H. Martin, \"Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics,\" Prentice-Hall"
       },
       {
-       "titolo": "Compilers: Principles, Techniques, and Tools,",
+       "titolo": "Compilers: Principles, Techniques, and Tools",
        "autori": "Alfred V. Aho, Ravi Sethi, and Jeffrey D. Ullman",
        "editore": "Prentice Hall",
        "anno": null,
@@ -178613,7 +178613,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/20550/2025/1?coorte=2025",
      "libri": [
       {
-       "titolo": "Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics,",
+       "titolo": "Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics",
        "autori": "Jurafsky, Daniel and James H. Martin",
        "editore": "Prentice-Hall",
        "anno": null,
@@ -178625,7 +178625,7 @@
        "citazione": "Jurafsky, Daniel and James H. Martin, \"Speech and Language Processing: An Introduction to Natural Language Processing, Speech Recognition, and Computational Linguistics,\" Prentice-Hall"
       },
       {
-       "titolo": "Compilers: Principles, Techniques, and Tools,",
+       "titolo": "Compilers: Principles, Techniques, and Tools",
        "autori": "Alfred V. Aho, Ravi Sethi, and Jeffrey D. Ullman",
        "editore": "Prentice Hall",
        "anno": null,
@@ -181948,7 +181948,7 @@
       {
        "titolo": "Nutrizione e dietologia – aspetti clinici dell’alimentazione",
        "autori": null,
-       "editore": null,
+       "editore": "di Gianfranco Liguori",
        "anno": null,
        "edizione": null,
        "isbn": "9788808253811",
@@ -187462,7 +187462,7 @@
       {
        "titolo": "Basic Statistics and Epidemiology: A Practical Guide",
        "autori": null,
-       "editore": null,
+       "editore": "4th ed. di A. STEWART - Radcliffe Medical Press",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -188781,7 +188781,7 @@
       {
        "titolo": "Inorganic Chemistry",
        "autori": "G.L. Miessler, D.A. Tarr",
-       "editore": null,
+       "editore": "4 ed. – Prentice Hall. Englewood Cliffs",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -188793,7 +188793,7 @@
       {
        "titolo": "Reaction mechanisms of Inorganic and Organometallic Systems",
        "autori": "R.B. Jordan",
-       "editore": null,
+       "editore": "3rd edition – Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -195778,7 +195778,7 @@
       {
        "titolo": "Calculus Vol.1 One-Variable Calculus",
        "autori": "Tom Max Apostol",
-       "editore": null,
+       "editore": "and \"Calculus Vol.2 Linear Algebra\" Yohn Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199955,7 +199955,7 @@
       {
        "titolo": "Linear and nonlinear circuits",
        "autori": "Leon O. Chua, Charles A. Desoer, Ernest S. Kuh",
-       "editore": null,
+       "editore": "McGraw‐Hill 2. A. E. Fitzgerald",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -200814,7 +200814,7 @@
       {
        "titolo": "Modeling and Analysis of Computer Communications Networks",
        "autori": "Jeremiah F. Hayes",
-       "editore": null,
+       "editore": "Plenum Press",
        "anno": 1984,
        "edizione": null,
        "isbn": null,
@@ -201077,7 +201077,7 @@
       {
        "titolo": "Linear and nonlinear circuits",
        "autori": "Leon O. Chua, Charles A. Desoer, Ernest S. Kuh",
-       "editore": null,
+       "editore": "McGraw‐Hill 2. A. E. Fitzgerald",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -201679,7 +201679,7 @@
       {
        "titolo": "Modeling and Analysis of Computer Communications Networks",
        "autori": "Jeremiah F. Hayes",
-       "editore": null,
+       "editore": "Plenum Press",
        "anno": 1984,
        "edizione": null,
        "isbn": null,
@@ -201984,7 +201984,7 @@
       {
        "titolo": "Managerial economics and business strategy",
        "autori": "Baye M.R., Prince J.T",
-       "editore": null,
+       "editore": "Mcgraw-hill Cabral",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -211839,7 +211839,7 @@
       {
        "titolo": "Scrittori greci e latini",
        "autori": null,
-       "editore": null,
+       "editore": "testo critico di Lara Nicolini. Milano: Valla-Mondadori",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -211863,7 +211863,7 @@
       {
        "titolo": "Scrittori greci e latini",
        "autori": null,
-       "editore": null,
+       "editore": "testo critico di Lara Nicolini. Milano: Valla-Mondadori",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -215936,7 +215936,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/11387/2026/1?coorte=2026",
      "libri": [
       {
-       "titolo": "A History of American Literature,",
+       "titolo": "A History of American Literature",
        "autori": "Per la STORIA DELLA LETTERATURA AMERICANA gli studenti possono scegliere uno dei seguenti testi: 1) R. Gray",
        "editore": "Malden and Oxford",
        "anno": 2026,
@@ -216011,7 +216011,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/20644/2025/2?coorte=2026",
      "libri": [
       {
-       "titolo": "A History of American Literature,",
+       "titolo": "A History of American Literature",
        "autori": "Per la STORIA DELLA LETTERATURA AMERICANA gli studenti possono scegliere uno dei seguenti testi: 1) R. Gray",
        "editore": "Malden and Oxford",
        "anno": 2026,
@@ -218232,7 +218232,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/11386/2025/2?coorte=2026",
      "libri": [
       {
-       "titolo": "A History of American Literature,",
+       "titolo": "A History of American Literature",
        "autori": "Per la STORIA DELLA LETTERATURA AMERICANA gli studenti possono scegliere uno dei seguenti testi: 1) R. Gray",
        "editore": "Malden and Oxford",
        "anno": 2026,
@@ -218454,7 +218454,7 @@
       {
        "titolo": "Meridiani",
        "autori": "Come tu mi vuoi, in Maschere nude, Milano, Mondadori (",
-       "editore": "Mondadori («Meridiani»)",
+       "editore": "Mondadori",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -218722,7 +218722,7 @@
       {
        "titolo": "I Meridiani",
        "autori": null,
-       "editore": "Mondadori («I Meridiani»)",
+       "editore": "Mondadori",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -219148,7 +219148,7 @@
       {
        "titolo": "Boccaccio editore e commentatore di Dante",
        "autori": "A.E. Mecca",
-       "editore": "“Boccaccio editore e commentatore di Dante”",
+       "editore": null,
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -220765,7 +220765,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/20644/2025/2?coorte=2025",
      "libri": [
       {
-       "titolo": "A History of American Literature,",
+       "titolo": "A History of American Literature",
        "autori": "Per la STORIA DELLA LETTERATURA AMERICANA gli studenti possono scegliere uno dei seguenti testi: 1) R. Gray",
        "editore": "Malden and Oxford",
        "anno": 2026,
@@ -221721,7 +221721,7 @@
      "url": "https://unisi.coursecatalogue.cineca.it/insegnamenti/2026/11386/2025/1?coorte=2025",
      "libri": [
       {
-       "titolo": "A History of American Literature,",
+       "titolo": "A History of American Literature",
        "autori": "Per la STORIA DELLA LETTERATURA AMERICANA gli studenti possono scegliere uno dei seguenti testi: 1) R. Gray",
        "editore": "Malden and Oxford",
        "anno": 2026,
@@ -222075,7 +222075,7 @@
       {
        "titolo": "I Meridiani",
        "autori": null,
-       "editore": "Mondadori («I Meridiani»)",
+       "editore": "Mondadori",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -232429,7 +232429,7 @@
       {
        "titolo": "The Oxford Handbook of the European Bronze Age",
        "autori": "Fokkens H, Harding A. (eds) 2013",
-       "editore": "“The Oxford Handbook of the European Bronze Age”",
+       "editore": null,
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -232441,7 +232441,7 @@
       {
        "titolo": "The Oxford Handbook of Neolithic Europe",
        "autori": "Fowler C., Harding J., Hofmann D. (eds) 2018",
-       "editore": "“The Oxford Handbook of Neolithic Europe”",
+       "editore": null,
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -233521,7 +233521,7 @@
       {
        "titolo": "The Oxford Handbook of the European Bronze Age",
        "autori": "Fokkens H, Harding A. (eds) 2013",
-       "editore": "“The Oxford Handbook of the European Bronze Age”",
+       "editore": null,
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -233533,7 +233533,7 @@
       {
        "titolo": "The Oxford Handbook of Neolithic Europe",
        "autori": "Fowler C., Harding J., Hofmann D. (eds) 2018",
-       "editore": "“The Oxford Handbook of Neolithic Europe”",
+       "editore": null,
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -241032,7 +241032,7 @@
       {
        "titolo": "Igiene e Sanità Pubblica",
        "autori": "C. Signorelli",
-       "editore": null,
+       "editore": "Società Editrice Universo - II Edizione 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -242223,7 +242223,7 @@
       {
        "titolo": "Igiene e Sanità Pubblica",
        "autori": "C.Signorelli",
-       "editore": null,
+       "editore": "Società Editrice Universo - II Edizione 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -242235,7 +242235,7 @@
       {
        "titolo": "Manuale di programmazione e organizzazione sanitaria",
        "autori": "G. Damiani, G. Ricciardi",
-       "editore": null,
+       "editore": "Ed. Idelson Gnocchi",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -258725,7 +258725,7 @@
       {
        "titolo": "Un “sistema deliberativo",
        "autori": "Antonio Floridia (2012). La Democrazia Deliberativa: Teorie, Processi e Sistemi. Carocci editore solo la parte prima (",
-       "editore": null,
+       "editore": "Processi e Sistemi. Carocci editore solo la parte prima",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -258859,7 +258859,7 @@
       {
        "titolo": "Fondamenti di psicologia della comunicazione",
        "autori": "Luigi Anolli (2006)",
-       "editore": null,
+       "editore": "2° Ed.). Il Mulino. Capitoli I",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -259920,7 +259920,7 @@
       {
        "titolo": "Intelligenza artificiale. Un approccio moderno",
        "autori": "Stuart Russell e Peter Norvig",
-       "editore": "\"Intelligenza artificiale. Un approccio moderno\". Pearson",
+       "editore": "Pearson",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -261224,7 +261224,7 @@
       {
        "titolo": "The Oxford Handbook of the European Bronze Age",
        "autori": "Fokkens H, Harding A. (eds) 2013",
-       "editore": "“The Oxford Handbook of the European Bronze Age”",
+       "editore": null,
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -261236,7 +261236,7 @@
       {
        "titolo": "The Oxford Handbook of Neolithic Europe",
        "autori": "Fowler C., Harding J., Hofmann D. (eds) 2018",
-       "editore": "“The Oxford Handbook of Neolithic Europe”",
+       "editore": null,
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -265625,7 +265625,7 @@
       {
        "titolo": "Fondamenti di Chimica Analitica",
        "autori": "D. Skoog, D. West, F. James Holler, S. Crouch",
-       "editore": "S. Crouch - \"Fondamenti di Chimica Analitica\" - EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -270398,7 +270398,7 @@
       {
        "titolo": "An Introduction to Medical Statistics",
        "autori": "Martin Bland",
-       "editore": null,
+       "editore": "3rd edition. Oxford Medical Publications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275133,7 +275133,7 @@
       {
        "titolo": "Chimica",
        "autori": "Kotz, Treichel, Townsend, Treichel",
-       "editore": "Treichel «Chimica» – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275145,7 +275145,7 @@
       {
        "titolo": "Principi di chimica",
        "autori": "Atkins, Jones, Laverman",
-       "editore": "Laverman «Principi di chimica» – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275157,7 +275157,7 @@
       {
        "titolo": "Le Basi della Chimica",
        "autori": "Borocci, Crucianelli, di Vona, Fraschetti, Lamponi, Leone, Magnani, Monti, Rossi",
-       "editore": "Rossi «Le Basi della Chimica» – Edizioni A.L.E",
+       "editore": "Edizioni A.L.E",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275169,7 +275169,7 @@
       {
        "titolo": "Chimica un approccio molecolare",
        "autori": "Tro",
-       "editore": "Tro «Chimica un approccio molecolare» – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275181,7 +275181,7 @@
       {
        "titolo": "Stechiometria: un avvio allo studio della chimica",
        "autori": "Bertini, Luchinat, Mani, Ravera",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275193,7 +275193,7 @@
       {
        "titolo": "Stechiometria – Chimica Generale attraverso gli esercizi",
        "autori": "Aschi, Di Vona, Filippi, Fraschetti, Grandinetti, Leone, Sanna, Tagliatesta",
-       "editore": null,
+       "editore": "Edizioni A.L.E",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275586,7 +275586,7 @@
       {
        "titolo": "Fondamenti di Chimica Organica",
        "autori": "Janice Gorzynski Smith",
-       "editore": null,
+       "editore": "ed. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275598,7 +275598,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "Solomons, Fryhle",
-       "editore": "Fryhle \"Chimica Organica\" Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275610,7 +275610,7 @@
       {
        "titolo": "Introduzione alla Chimica Organica",
        "autori": "Brown, Poon",
-       "editore": "Poon \"Introduzione alla Chimica Organica\" Edises Ed",
+       "editore": "Edises Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275622,7 +275622,7 @@
       {
        "titolo": "La chimica organica attraverso gli esercizi",
        "autori": "Solomons, Fryhle, Johnson",
-       "editore": null,
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -297887,7 +297887,7 @@
       {
        "titolo": "Basic Statistics and Epidemiology: A Practical Guide",
        "autori": null,
-       "editore": null,
+       "editore": "3Rd ed. di A. STEWART - Radcliffe Medical Press",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -298431,7 +298431,7 @@
       {
        "titolo": "Principi di Microbiologia Medica",
        "autori": "La Placa M",
-       "editore": null,
+       "editore": "Esculapio ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -306001,7 +306001,7 @@
       {
        "titolo": "Manuale di Medicina Interna",
        "autori": "Ranuccio Nuti",
-       "editore": null,
+       "editore": "Edizioni Minerva Medica",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -308772,7 +308772,7 @@
       {
        "titolo": "Igiene e Sanità Pubblica",
        "autori": "C.Signorelli",
-       "editore": null,
+       "editore": "Società Editrice Universo - II Edizione 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,

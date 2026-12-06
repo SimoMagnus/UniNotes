@@ -3606,7 +3606,7 @@
       {
        "titolo": "Viaggio nella chimica",
        "autori": "A. Credi, A. Del Zotto, A. Gasparotto, F. Marchetti, D. Zuccaccia",
-       "editore": "D. Zuccaccia \"Viaggio nella chimica\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3618,7 +3618,7 @@
       {
        "titolo": "Principi di chimica",
        "autori": "P. Atkins, L. Jones, L. Laverman",
-       "editore": "L. Laverman \"Principi di chimica\" - Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3630,7 +3630,7 @@
       {
        "titolo": "Chimica",
        "autori": "K.W. Whitten, R.E. Davis, M.L. Peck, G.G. Stanley",
-       "editore": "G.G. Stanley \"Chimica\" - Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3642,7 +3642,7 @@
       {
        "titolo": "Esercizi di Chimica Generale",
        "autori": "A. Del Zotto",
-       "editore": "A. Del Zotto \"Esercizi di Chimica Generale\" - EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3654,7 +3654,7 @@
       {
        "titolo": "Chimica Generale - Principi ed applicazioni moderne - Esercizi svolti",
        "autori": "A. Paterno Parsi, A. Parsi, T. Pintauer, L. Gelmini, R.W. Hilts",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3904,7 +3904,7 @@
       {
        "titolo": "Dai geni ai genomi",
        "autori": "Dale - von Schantz",
-       "editore": "Dale - von Schantz: “Dai geni ai genomi” (ed. Edises)",
+       "editore": "ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8191,7 +8191,7 @@
       {
        "titolo": "La Chimica alle Elementari",
        "autori": "Autori vari",
-       "editore": "“La Chimica alle Elementari” Giunti Lisciani Editori: 1996",
+       "editore": "Giunti Lisciani Editori",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -8617,7 +8617,7 @@
       {
        "titolo": "Fondamenti di chimica industriale. Materie prime - Prodotti - Processi – Sostenibilità",
        "autori": null,
-       "editore": null,
+       "editore": "784 pp.) Zanichelli",
        "anno": 2022,
        "edizione": null,
        "isbn": "9788808320193",
@@ -10580,7 +10580,7 @@
       {
        "titolo": "Chimica Generale e Inorganica",
        "autori": "Bertani et al",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -10604,7 +10604,7 @@
       {
        "titolo": "Stechiometria e laboratorio di chimica generale",
        "autori": "M. Bruschi",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -10616,7 +10616,7 @@
       {
        "titolo": "Stechiometria per la Chimica Generale",
        "autori": "P.Michelin Lausarot, G.A.Vaglio",
-       "editore": null,
+       "editore": "Piccin",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -10628,7 +10628,7 @@
       {
        "titolo": "Stechiometria",
        "autori": "I.Bertini, C.Luchinat, F.Mani",
-       "editore": "F.Mani - “Stechiometria” - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -12645,7 +12645,7 @@
       {
        "titolo": "Fondamenti di chimica Industriale",
        "autori": "Agli studenti verranno fornite le slides e il materiale didattico. E' suggerito il testo",
-       "editore": null,
+       "editore": "Zanichelli 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -12767,7 +12767,7 @@
       {
        "titolo": "La Chimica alle Elementari",
        "autori": "Autori vari",
-       "editore": "“La Chimica alle Elementari” Giunti Lisciani Editori: 1996",
+       "editore": "Giunti Lisciani Editori",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -15909,7 +15909,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15921,7 +15921,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -16305,7 +16305,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -16317,7 +16317,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -16329,7 +16329,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -17140,7 +17140,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone - Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -17152,7 +17152,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -22668,7 +22668,7 @@
       {
        "titolo": "Diritto penitenziario",
        "autori": "S. ARDITA - L. DEGL’INNOCENTI - F. FALDI",
-       "editore": "“Diritto penitenziario” (Laurus Robuﬀo editore)",
+       "editore": "Laurus Robuﬀo editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22692,7 +22692,7 @@
       {
        "titolo": "Manuale di diritto penitenziario",
        "autori": "F.Fiorentin - C. Fiorio",
-       "editore": null,
+       "editore": "Il foro italiano - La tribuna editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -37215,7 +37215,7 @@
       {
        "titolo": "MOVIE CLUSTER E GREEN SET Il GEA Green Entertainment Act",
        "autori": "U. DI TULLIO – D. MARZANO",
-       "editore": null,
+       "editore": "Felici Editore",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -37227,7 +37227,7 @@
       {
        "titolo": "CINEMA IN RETE Come streaming e pirateria hanno cambiato l'audiovisivo",
        "autori": "C. PRONTELLI (Prefazione di U. DI TULLIO)",
-       "editore": null,
+       "editore": "Felici Editore",
        "anno": 2026,
        "edizione": null,
        "isbn": null,
@@ -37239,7 +37239,7 @@
       {
        "titolo": "LA GESTIONE DEI PROGETTI DI SPETTACOLO",
        "autori": "L.ARGANO",
-       "editore": null,
+       "editore": "Edizioni Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -40283,7 +40283,7 @@
       {
        "titolo": "All’hôtel de la Mole",
        "autori": "1-Erich Auerbach, Mimesis, Torino, Einaudi (limitatamente ai capp",
-       "editore": null,
+       "editore": "Einaudi (limitatamente ai capp",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -40415,7 +40415,7 @@
       {
        "titolo": "Ritorno alla realtà?",
        "autori": "Carlo Tirinanzi De Medici, Il romanzo italiano contemporaneo, Roma, Carocci (limitatamente ai capp. 4.3",
-       "editore": null,
+       "editore": "Carocci (limitatamente ai capp. 4.3",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45161,7 +45161,7 @@
       {
        "titolo": "Scienza delle Finanze",
        "autori": "Balestrino, A., Galli, E. e Spataro, L. (a cura di)",
-       "editore": null,
+       "editore": "Terza edizione. UTET",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -55268,7 +55268,7 @@
       {
        "titolo": "Sistemi di trasporto: Tecnica e Economia",
        "autori": "Cantarella G. E. ( a cura di)",
-       "editore": null,
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -56169,7 +56169,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -56181,7 +56181,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57003,7 +57003,7 @@
       {
        "titolo": "Manuale di Pediatria",
        "autori": "Lissauer, Carroll",
-       "editore": "Carroll \"Manuale di Pediatria\" Edra Ed. 2018",
+       "editore": "Edra Ed. 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -57027,7 +57027,7 @@
       {
        "titolo": "Neurologia e psichiatria dello sviluppo",
        "autori": "M.Ruggieri, E.Franzoni",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -57147,7 +57147,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -57159,7 +57159,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone - Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -57171,7 +57171,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -57183,7 +57183,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -61722,7 +61722,7 @@
       {
        "titolo": "Moia la carestia",
        "autori": "F. Vaquero Piñeiro, G. Ferrari (a cura di)",
-       "editore": null,
+       "editore": "La scarsità alimentare in età preindustriale (Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62737,7 +62737,7 @@
       {
        "titolo": "A mathematical introduction to logic",
        "autori": "Enderton",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -64381,7 +64381,7 @@
       {
        "titolo": "Il sapere del filosofo: epistemologia e metafisica",
        "autori": "Ferrari, F. La Repubblica di Platone, Bologna, Il Mulino 2022 (cap. VI",
-       "editore": null,
+       "editore": "Il Mulino 2022 (cap. VI",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -66808,7 +66808,7 @@
       {
        "titolo": "I Meridiani",
        "autori": "Spinoza, Etica, in Opere, Mondadori (collana",
-       "editore": "Mondadori (collana «I Meridiani»)",
+       "editore": "Mondadori (collana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71742,7 +71742,7 @@
       {
        "titolo": "A mathematical introduction to logic",
        "autori": "Enderton",
-       "editore": null,
+       "editore": "Academic Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -76653,7 +76653,7 @@
       {
        "titolo": "Moia la carestia",
        "autori": "F. Vaquero Piñeiro, G. Ferrari (a cura di)",
-       "editore": null,
+       "editore": "La scarsità alimentare in età preindustriale (Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77267,7 +77267,7 @@
       {
        "titolo": "Il sapere del filosofo: epistemologia e metafisica",
        "autori": "Ferrari, F. La Repubblica di Platone, Bologna, Il Mulino 2022 (cap. VI",
-       "editore": null,
+       "editore": "Il Mulino 2022 (cap. VI",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -77593,7 +77593,7 @@
       {
        "titolo": "I Meridiani",
        "autori": "Spinoza, Etica, in Opere, Mondadori (collana",
-       "editore": "Mondadori (collana «I Meridiani»)",
+       "editore": "Mondadori (collana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78955,7 +78955,7 @@
       {
        "titolo": "Analisi matematica 1",
        "autori": "Pagani - Salsa",
-       "editore": "Pagani - Salsa \"Analisi matematica 1\" ed Zanichelli",
+       "editore": "ed Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81618,7 +81618,7 @@
       {
        "titolo": "Optics",
        "autori": "Eugene Hecht",
-       "editore": "Eugene Hecht \"Optics\" Addison Wesley",
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81630,7 +81630,7 @@
       {
        "titolo": "Principles of Optics",
        "autori": "Max Born & Emil Wolf",
-       "editore": "Max Born & Emil Wolf “Principles of Optics” Pergamon Press",
+       "editore": "Pergamon Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81654,7 +81654,7 @@
       {
        "titolo": "Introduction to optics",
        "autori": "Pedrotti's",
-       "editore": "Pedrotti's \"Introduction to optics\" Cambridge",
+       "editore": "Cambridge",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81989,7 +81989,7 @@
       {
        "titolo": "Light-Matter Interaction (Volume 1)",
        "autori": "John Weiner and P.-T. Ho",
-       "editore": null,
+       "editore": "John Wiley & Sons 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -82001,7 +82001,7 @@
       {
        "titolo": "Lezioni di Struttura della Materia",
        "autori": "Ennio Arimondo",
-       "editore": "\"Lezioni di Struttura della Materia\" - Edizioni ETS 1998",
+       "editore": "Edizioni ETS 1998",
        "anno": 1998,
        "edizione": null,
        "isbn": null,
@@ -82013,7 +82013,7 @@
       {
        "titolo": "Statistical Mechanics",
        "autori": "R. K. Pathria",
-       "editore": "\"Statistical Mechanics\" - Pergamon Press 1972",
+       "editore": "Pergamon Press 1972",
        "anno": 1972,
        "edizione": null,
        "isbn": null,
@@ -82355,7 +82355,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82367,7 +82367,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83472,7 +83472,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -83484,7 +83484,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone - Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -83496,7 +83496,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -83508,7 +83508,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -85886,7 +85886,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85898,7 +85898,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -86134,7 +86134,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -86146,7 +86146,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -86158,7 +86158,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -88496,7 +88496,7 @@
       {
        "titolo": "Infermieristica in area materno-infantile",
        "autori": "G. Marchioni, S.Salerno, S. Scalorbi, P. Quarella",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -90367,7 +90367,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -90379,7 +90379,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -90391,7 +90391,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -90403,7 +90403,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -90617,7 +90617,7 @@
       {
        "titolo": "La qualità in sanità. Metodi e strumenti di clinical governance",
        "autori": "MALINVERNO E",
-       "editore": null,
+       "editore": "Carocci",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -90629,7 +90629,7 @@
       {
        "titolo": "Le ISO 9000 in sanità",
        "autori": "BARAGHINI G., TREVISANI B., ROLI L",
-       "editore": "ROLI L. “Le ISO 9000 in sanità” Franco Angeli Milano 2002",
+       "editore": "Franco Angeli Milano 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -90641,7 +90641,7 @@
       {
        "titolo": "La qualità condivisa fra servizi sanitari e cittadini",
        "autori": "CINOTTI R., CIPOLLA C",
-       "editore": null,
+       "editore": "Franco Angeli Milano 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -90653,7 +90653,7 @@
       {
        "titolo": "La Valutazione della Performance in Sanità",
        "autori": "NUTI S",
-       "editore": null,
+       "editore": "Il Mulino Bologna 2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -92471,7 +92471,7 @@
       {
        "titolo": "Probabilità e Statistica per l'Ingegneria e le Scienze",
        "autori": "S. Ross",
-       "editore": null,
+       "editore": "Apogeo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97591,7 +97591,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch - R. Dal Passo - L. Giacomelli",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97603,7 +97603,7 @@
       {
        "titolo": "Analisi Matematica 1",
        "autori": "M. Bramanti - C.D. Pagani - S. Salsa",
-       "editore": null,
+       "editore": "Ed.Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -97615,7 +97615,7 @@
       {
        "titolo": "Analisi Matematica 1 - Teoria ed esercizi",
        "autori": "A. Languasco",
-       "editore": null,
+       "editore": "Ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -98545,7 +98545,7 @@
       {
        "titolo": "La Chimica di Base",
        "autori": null,
-       "editore": null,
+       "editore": "di F. Nobile e P. Mastrorilli – Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -98753,7 +98753,7 @@
       {
        "titolo": "Disegno Tecnico Industriale - Seconda Edizione",
        "autori": "S. Barone, A. Paoli, A.V. Razionale, M. Beretta, P. Neri",
-       "editore": null,
+       "editore": "Città Studi Edizioni",
        "anno": 2024,
        "edizione": null,
        "isbn": "9788825174663",
@@ -101277,7 +101277,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch - R. Dal Passo - L. Giacomelli",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -101289,7 +101289,7 @@
       {
        "titolo": "Analisi Matematica 1",
        "autori": "M. Bramanti - C.D. Pagani - S. Salsa",
-       "editore": null,
+       "editore": "Ed.Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -101301,7 +101301,7 @@
       {
        "titolo": "Analisi Matematica 1 - Teoria ed esercizi",
        "autori": "A. Languasco",
-       "editore": null,
+       "editore": "Ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -104981,7 +104981,7 @@
       {
        "titolo": "I principi di Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "Settima Edizione. ed. Zanichelli (2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -104993,7 +104993,7 @@
       {
        "titolo": "Fondamenti di Biochimica",
        "autori": "D. Voet, J.G. Voet, C. W. Pratt",
-       "editore": null,
+       "editore": "Quarta Edizione. Ed. Zanichelli. (2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -105616,7 +105616,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch - R. Dal Passo - L. Giacomelli",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105628,7 +105628,7 @@
       {
        "titolo": "Analisi Matematica 1",
        "autori": "M. Bramanti - C.D. Pagani - S. Salsa",
-       "editore": null,
+       "editore": "Ed.Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105640,7 +105640,7 @@
       {
        "titolo": "Analisi Matematica 1 - Teoria ed esercizi",
        "autori": "A. Languasco",
-       "editore": null,
+       "editore": "Ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -106656,7 +106656,7 @@
       {
        "titolo": "Disegno Tecnico Industriale",
        "autori": "S. Barone, A. Paoli, A.V. Razionale, M. Beretta",
-       "editore": "\"Disegno Tecnico Industriale\". Città Studi Edizioni",
+       "editore": "Città Studi Edizioni",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788825174328",
@@ -108804,7 +108804,7 @@
       {
        "titolo": "Scienza delle Costruzioni",
        "autori": "Odone Belluzzi",
-       "editore": "“Scienza delle Costruzioni” vol. 1 - Zanichelli",
+       "editore": "vol. 1 - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -108816,7 +108816,7 @@
       {
        "titolo": "Esercitazioni di scienza delle costruzioni",
        "autori": "Erasmo Viola",
-       "editore": "\"Esercitazioni di scienza delle costruzioni\" Ed. Feltrinelli",
+       "editore": "Ed. Feltrinelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109738,7 +109738,7 @@
       {
        "titolo": "Termodinamica Applicata",
        "autori": "Cavallini, Mattarolo",
-       "editore": "Mattarolo \"Termodinamica Applicata\" CLEUP editore",
+       "editore": "CLEUP editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -110648,7 +110648,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch - R. Dal Passo - L. Giacomelli",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -110660,7 +110660,7 @@
       {
        "titolo": "Analisi Matematica 1",
        "autori": "M. Bramanti - C.D. Pagani - S. Salsa",
-       "editore": null,
+       "editore": "Ed.Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -110672,7 +110672,7 @@
       {
        "titolo": "Analisi Matematica 1 - Teoria ed esercizi",
        "autori": "A. Languasco",
-       "editore": null,
+       "editore": "Ed. Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -115788,7 +115788,7 @@
       {
        "titolo": "Disegno Tecnico Industriale",
        "autori": "S. Barone, A. Paoli, A.V. Razionale, M. Berretta, P.Neri",
-       "editore": "\"Disegno Tecnico Industriale\". Città Studi ed",
+       "editore": "Città Studi ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -116766,7 +116766,7 @@
       {
        "titolo": "Termodinamica e trasmissione del calore",
        "autori": "Yunus A. Cengel",
-       "editore": "\"Termodinamica e trasmissione del calore\" MCGraw-Hill",
+       "editore": "MCGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117026,7 +117026,7 @@
       {
        "titolo": "Le basi dell’elettromagnetismo",
        "autori": "I.E. IRODOV",
-       "editore": null,
+       "editore": "Edizioni ETS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117148,7 +117148,7 @@
       {
        "titolo": "Scienza delle Costruzioni",
        "autori": "Odone Belluzzi",
-       "editore": "“Scienza delle Costruzioni” vol. 1 - Zanichelli",
+       "editore": "vol. 1 - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117160,7 +117160,7 @@
       {
        "titolo": "Esercitazioni di scienza delle costruzioni",
        "autori": "Erasmo Viola",
-       "editore": "\"Esercitazioni di scienza delle costruzioni\" Ed. Feltrinelli",
+       "editore": "Ed. Feltrinelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118587,7 +118587,7 @@
       {
        "titolo": "Termoenergetica dell’edificio – Volume primo",
        "autori": null,
-       "editore": null,
+       "editore": "W. Grassi. Maggioli (2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -127404,7 +127404,7 @@
       {
        "titolo": "Disegno Tecnico Industriale - Seconda Edizione",
        "autori": "S. Barone, A. Paoli, A.V. Razionale, M. Beretta, P. Neri",
-       "editore": null,
+       "editore": "Città Studi Edizioni",
        "anno": 2024,
        "edizione": null,
        "isbn": "9788825174663",
@@ -128041,7 +128041,7 @@
       {
        "titolo": "Meccanica Applicata alle Macchine",
        "autori": "Per approfondimenti eventuali: E. Funaioli, A. Maggiore, U. Meneghetti",
-       "editore": "\"Meccanica Applicata alle Macchine\". Patron Editore",
+       "editore": "Patron Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -128703,7 +128703,7 @@
       {
        "titolo": "La gestione della qualità nelle Organizzazioni: dalla conformità all’eccellenza gestionale",
        "autori": "L.Bonechi, G.Carmignani, R.Mirandola",
-       "editore": null,
+       "editore": "Ed. PLUS",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -134791,7 +134791,7 @@
       {
        "titolo": "Le basi dell’elettromagnetismo",
        "autori": "I.E. IRODOV",
-       "editore": null,
+       "editore": "Edizioni ETS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -135035,7 +135035,7 @@
       {
        "titolo": "MATLAB 7 per l’ingegneria e le scienze",
        "autori": null,
-       "editore": null,
+       "editore": "della McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137011,7 +137011,7 @@
       {
        "titolo": "Fundamentals of Electric Power Engineering Engineering",
        "autori": "M. Ceraolo/D. Poli",
-       "editore": null,
+       "editore": "IEEE/Wiley ISBN 978-1-118-67969-2",
        "anno": null,
        "edizione": null,
        "isbn": "9781118679692",
@@ -137719,7 +137719,7 @@
       {
        "titolo": "Design-driven-innovation",
        "autori": "Verganti R., (2009)",
-       "editore": "(2009) “Design-driven-innovation” Harvard Business Press",
+       "editore": "Harvard Business Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -138358,7 +138358,7 @@
       {
        "titolo": "Disegno Tecnico Industriale",
        "autori": "S. Barone, A. Paoli, A.V. Razionale, M. Beretta",
-       "editore": "\"Disegno Tecnico Industriale\". Città Studi Edizioni",
+       "editore": "Città Studi Edizioni",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788825174328",
@@ -138370,7 +138370,7 @@
       {
        "titolo": "Disegno Tecnico Industriale",
        "autori": "S. Barone, A. Paoli, A.V. Razionale, M. Berretta, P.Neri",
-       "editore": "\"Disegno Tecnico Industriale\". Città Studi ed",
+       "editore": "Città Studi ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -142309,7 +142309,7 @@
       {
        "titolo": "Word Formation in English",
        "autori": "Ingo Plag",
-       "editore": null,
+       "editore": "Cambridge Textbooks in Linguistics",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -148628,7 +148628,7 @@
       {
        "titolo": "L’ambiguo volto dell’Italia nella letteratura inglese del Cinquecento",
        "autori": "Nicoletta Caputo",
-       "editore": null,
+       "editore": "Pisa: Pisa University Press",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -149202,7 +149202,7 @@
       {
        "titolo": "All’hôtel de la Mole",
        "autori": "1-Erich Auerbach, Mimesis, Torino, Einaudi (limitatamente ai capp",
-       "editore": null,
+       "editore": "Einaudi (limitatamente ai capp",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -149334,7 +149334,7 @@
       {
        "titolo": "Ritorno alla realtà?",
        "autori": "Carlo Tirinanzi De Medici, Il romanzo italiano contemporaneo, Roma, Carocci (limitatamente ai capp. 4.3",
-       "editore": null,
+       "editore": "Carocci (limitatamente ai capp. 4.3",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -158141,7 +158141,7 @@
       {
        "titolo": "Moia la carestia",
        "autori": "F. Vaquero Piñeiro, G. Ferrari (a cura di)",
-       "editore": null,
+       "editore": "La scarsità alimentare in età preindustriale (Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160978,7 +160978,7 @@
       {
        "titolo": "L’età della Restaurazione",
        "autori": "C. Capra, Storia moderna (1492-1848) (si consiglia la quarta e ultima ed.), Mondadori (fino al capitolo",
-       "editore": null,
+       "editore": "Mondadori (fino al capitolo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -177193,7 +177193,7 @@
       {
        "titolo": "The General Prologue",
        "autori": "Helen Cooper",
-       "editore": null,
+       "editore": "in Oxford Guides to Chaucer",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -189770,7 +189770,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -189782,7 +189782,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -191102,7 +191102,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -191114,7 +191114,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone - Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -191126,7 +191126,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -191138,7 +191138,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -194939,7 +194939,7 @@
       {
        "titolo": "Lezioni di Fisica Generale 2",
        "autori": null,
-       "editore": "\"Lezioni di Fisica Generale 2\" di L. Picasso (edizioni ETS)",
+       "editore": "di L. Picasso (edizioni ETS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199550,7 +199550,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -199562,7 +199562,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -200370,7 +200370,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -200382,7 +200382,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone - Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -200394,7 +200394,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -200406,7 +200406,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -208578,7 +208578,7 @@
       {
        "titolo": "Botanica Generale e diversità vegetale",
        "autori": "Pasqua, Abbate, Forni",
-       "editore": "Forni “Botanica Generale e diversità vegetale”. Piccin Ed",
+       "editore": "Piccin Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208590,7 +208590,7 @@
       {
        "titolo": "Biologia delle piante di Raven",
        "autori": "Evert, Eichhorn",
-       "editore": "Eichhorn \"Biologia delle piante di Raven\". Zanichelli Ed",
+       "editore": "Zanichelli Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208602,7 +208602,7 @@
       {
        "titolo": "Fondamenti di Botanica generale - teoria e pratica in laboratorio",
        "autori": "Pancaldi, Baldisserotto, Ferroni, Pantaleoni",
-       "editore": null,
+       "editore": "McGraw-Hill Ed. Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -208614,7 +208614,7 @@
       {
        "titolo": "Struttura delle piante in immagini",
        "autori": "Speranza, Calzoni",
-       "editore": "Calzoni \"Struttura delle piante in immagini\". Zanichelli Ed",
+       "editore": "Zanichelli Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -209561,7 +209561,7 @@
       {
        "titolo": "Dai geni ai genomi",
        "autori": "Dale - von Schantz",
-       "editore": "Dale - von Schantz: “Dai geni ai genomi” (ed. Edises)",
+       "editore": "ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -209672,7 +209672,7 @@
       {
        "titolo": "Experiments in ecology: their logical design and interpretation using analysis of variance",
        "autori": "Underwood, A. J. 1997",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -210659,7 +210659,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "D. Purves, et al",
-       "editore": "et al. \"Neuroscienze\" (2000). Zanichelli",
+       "editore": "2000). Zanichelli",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -211309,7 +211309,7 @@
       {
        "titolo": "Il comportamento animale",
        "autori": "Manning e M. Stamp Dawkins",
-       "editore": "Manning e M. Stamp Dawkins “ Il comportamento animale”",
+       "editore": "Manning e M. Stamp Dawkins",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -212634,7 +212634,7 @@
       {
        "titolo": "Organic Chemistry",
        "autori": "Clayden, Greeves, Warren, Wothers",
-       "editore": "Wothers \"Organic Chemistry\" Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -217839,7 +217839,7 @@
       {
        "titolo": "L’età della Restaurazione",
        "autori": "C. Capra, Storia moderna (1492-1848) (si consiglia la quarta e ultima ed.), Mondadori (fino al capitolo",
-       "editore": null,
+       "editore": "Mondadori (fino al capitolo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -241338,7 +241338,7 @@
       {
        "titolo": "Principi di Biochimica",
        "autori": "A. L. Lehninger, D. L. Nelson, M. M. Cox",
-       "editore": "M. M. Cox “Principi di Biochimica” ed. Zanichelli",
+       "editore": "ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -243549,7 +243549,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -243561,7 +243561,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -243573,7 +243573,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -243805,7 +243805,7 @@
       {
        "titolo": "Tossicologia forense",
        "autori": null,
-       "editore": null,
+       "editore": "R. Gagliano Candela - Giuffrè Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -245654,7 +245654,7 @@
       {
        "titolo": "Biologia cellulare & Biotecnologie vegetali",
        "autori": "Pasqua G",
-       "editore": null,
+       "editore": "Piccin Ed. 2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -247238,7 +247238,7 @@
       {
        "titolo": "Principi di tecnologia farmaceutica",
        "autori": null,
-       "editore": null,
+       "editore": "a cura P.Colombo et al. Ed. Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -248251,7 +248251,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -248263,7 +248263,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -248275,7 +248275,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -248747,7 +248747,7 @@
       {
        "titolo": "Tossicologia forense",
        "autori": null,
-       "editore": null,
+       "editore": "R. Gagliano Candela - Giuffrè Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -256933,7 +256933,7 @@
       {
        "titolo": "Medicina Psicosomatica e psicologia clinica",
        "autori": "Piero Porcelli",
-       "editore": null,
+       "editore": "Raffaello Cortina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -257849,7 +257849,7 @@
       {
        "titolo": "Elementi di Genetica",
        "autori": "P. Russel, P.E. Hertz, B. McMillan",
-       "editore": "B. McMillan “Elementi di Genetica” Edises 2016",
+       "editore": "Edises 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -257861,7 +257861,7 @@
       {
        "titolo": "Animal Breeding - Uso delle nuove tecnologie",
        "autori": "Kinghorn et al",
-       "editore": null,
+       "editore": "Edizioni Plus",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -259535,7 +259535,7 @@
       {
        "titolo": "Malattie Infettive degli Animali domestici",
        "autori": "Testo consigliato: R. Farina, F. Scatozza",
-       "editore": null,
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -260152,7 +260152,7 @@
       {
        "titolo": "Mineralogia",
        "autori": "principale_ Klein",
-       "editore": "principale_ Klein - \"Mineralogia\" – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -261294,7 +261294,7 @@
       {
        "titolo": "Structural geology",
        "autori": "H. Fossen",
-       "editore": null,
+       "editore": "Cambridge University Press (ISBN 978 0 521 51664 8",
        "anno": null,
        "edizione": null,
        "isbn": "9780521516648",
@@ -263186,7 +263186,7 @@
       {
        "titolo": "Structural geology",
        "autori": "H. Fossen",
-       "editore": null,
+       "editore": "Cambridge University Press (ISBN 978 0 521 51664 8",
        "anno": null,
        "edizione": null,
        "isbn": "9780521516648",
@@ -264651,7 +264651,7 @@
       {
        "titolo": "Principi di Fisiologia",
        "autori": "Libri di testo consigliati",
-       "editore": null,
+       "editore": "Luciano Zocchi - Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -264663,7 +264663,7 @@
       {
        "titolo": "Fisiologia Umana",
        "autori": null,
-       "editore": "\"Fisiologia Umana\" - Silverthorn - Pearson",
+       "editore": "Silverthorn - Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -265149,7 +265149,7 @@
       {
        "titolo": "Valutazione dell’atleta – Analisi funzionale e biomeccanica della capacità di prestazione",
        "autori": "Antonio Dal Monte, Marcello Farina",
-       "editore": null,
+       "editore": "UTET 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -265369,7 +265369,7 @@
       {
        "titolo": "Valutazione dell’atleta – Analisi funzionale e biomeccanica della capacità di prestazione",
        "autori": "Antonio Dal Monte, Marcello Farina",
-       "editore": null,
+       "editore": "UTET 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -266993,7 +266993,7 @@
       {
        "titolo": "Valutazione dell’atleta – Analisi funzionale e biomeccanica della capacità di prestazione",
        "autori": "Antonio Dal Monte, Marcello Farina",
-       "editore": null,
+       "editore": "UTET 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -267117,7 +267117,7 @@
       {
        "titolo": "Valutazione dell’atleta – Analisi funzionale e biomeccanica della capacità di prestazione",
        "autori": "Antonio Dal Monte, Marcello Farina",
-       "editore": null,
+       "editore": "UTET 2003",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -267992,7 +267992,7 @@
       {
        "titolo": "Botanica Generale e diversità vegetale",
        "autori": "Pasqua, Abbate, Forni",
-       "editore": "Forni “Botanica Generale e diversità vegetale”. Piccin Ed",
+       "editore": "Piccin Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268004,7 +268004,7 @@
       {
        "titolo": "Biologia delle piante di Raven",
        "autori": "Evert, Eichhorn",
-       "editore": "Eichhorn \"Biologia delle piante di Raven\". Zanichelli Ed",
+       "editore": "Zanichelli Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268016,7 +268016,7 @@
       {
        "titolo": "Fondamenti di Botanica generale - teoria e pratica in laboratorio",
        "autori": "Pancaldi, Baldisserotto, Ferroni, Pantaleoni",
-       "editore": null,
+       "editore": "McGraw-Hill Ed. Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268028,7 +268028,7 @@
       {
        "titolo": "Struttura delle piante in immagini",
        "autori": "Speranza, Calzoni",
-       "editore": "Calzoni \"Struttura delle piante in immagini\". Zanichelli Ed",
+       "editore": "Zanichelli Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -271645,7 +271645,7 @@
       {
        "titolo": "Il comportamento animale",
        "autori": "Manning e M. Stamp Dawkins",
-       "editore": "Manning e M. Stamp Dawkins “ Il comportamento animale”",
+       "editore": "Manning e M. Stamp Dawkins",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -273515,7 +273515,7 @@
       {
        "titolo": "L’età della Restaurazione",
        "autori": "C. Capra, Storia moderna (1492-1848) (si consiglia la quarta e ultima ed.), Mondadori (fino al capitolo",
-       "editore": null,
+       "editore": "Mondadori (fino al capitolo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -276663,7 +276663,7 @@
       {
        "titolo": "Ascesa e declino dello sviluppo: una prospettiva globale",
        "autori": "Mc Michael., (2006)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -278775,7 +278775,7 @@
        "citazione": "J. W. Scott, Knowledge for the Common Good, in «Fall 2019: Academic Freedom around the World» (2019), disponibile sul: https://www.aaup.org/article/knowledge-common-good."
       },
       {
-       "titolo": "Libertà condizionata Le strategie dei precari della ricerca tra vincoli e spazi di agency,",
+       "titolo": "Libertà condizionata Le strategie dei precari della ricerca tra vincoli e spazi di agency",
        "autori": "S. Busso e P. Rivetti",
        "editore": null,
        "anno": 2012,
@@ -308459,7 +308459,7 @@
       {
        "titolo": "Il sapere del filosofo: epistemologia e metafisica",
        "autori": "Ferrari, F. La Repubblica di Platone, Bologna, Il Mulino 2022 (cap. VI",
-       "editore": null,
+       "editore": "Il Mulino 2022 (cap. VI",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -312205,7 +312205,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -312217,7 +312217,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -312841,7 +312841,7 @@
       {
        "titolo": "L'ombra dell'autismo",
        "autori": "Dell'Osso, Lorenzi",
-       "editore": "Lorenzi: \"L'ombra dell'autismo\" FrancoAngeli",
+       "editore": "FrancoAngeli",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -312853,7 +312853,7 @@
       {
        "titolo": "L'abisso negli occhi. Spettro autistico e violenza di genere nel mito e nell'arte",
        "autori": "Dell'Osso, Carpita",
-       "editore": null,
+       "editore": "Seconda edizione. ETS",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -314034,7 +314034,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -314046,7 +314046,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -314282,7 +314282,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -314294,7 +314294,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -314306,7 +314306,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -315589,7 +315589,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -315601,7 +315601,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -315837,7 +315837,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -315849,7 +315849,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -315861,7 +315861,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -317118,7 +317118,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -317130,7 +317130,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -317366,7 +317366,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -317378,7 +317378,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -317390,7 +317390,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -319235,7 +319235,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -319247,7 +319247,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -319435,7 +319435,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -319447,7 +319447,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -319459,7 +319459,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -320713,7 +320713,7 @@
       {
        "titolo": "Tossicologia forense",
        "autori": null,
-       "editore": null,
+       "editore": "R. Gagliano Candela - Giuffrè Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -321253,7 +321253,7 @@
       {
        "titolo": "Elementi di Genetica",
        "autori": "P. Russel, P.E. Hertz, B. McMillan",
-       "editore": "B. McMillan “Elementi di Genetica” Edises 2016",
+       "editore": "Edises 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -321265,7 +321265,7 @@
       {
        "titolo": "Animal Breeding - Uso delle nuove tecnologie",
        "autori": "Kinghorn et al",
-       "editore": null,
+       "editore": "Edizioni Plus",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -323609,7 +323609,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -323621,7 +323621,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -323857,7 +323857,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -323869,7 +323869,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -323881,7 +323881,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -325054,7 +325054,7 @@
       {
        "titolo": "Tossicologia forense",
        "autori": null,
-       "editore": null,
+       "editore": "R. Gagliano Candela - Giuffrè Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -325550,7 +325550,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -325562,7 +325562,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -325799,7 +325799,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -325811,7 +325811,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -325823,7 +325823,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -327032,7 +327032,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327044,7 +327044,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -327281,7 +327281,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -327293,7 +327293,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -327305,7 +327305,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -328540,7 +328540,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -328552,7 +328552,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -328788,7 +328788,7 @@
       {
        "titolo": "Patologia generale - l'essenziale",
        "autori": "Rubin-Reisner",
-       "editore": "Rubin-Reisner “Patologia generale - l'essenziale” Piccin",
+       "editore": "Piccin",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -328800,7 +328800,7 @@
       {
        "titolo": "Patologia Generale ed elementi di Fisiopatologia",
        "autori": "Parola M",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -328812,7 +328812,7 @@
       {
        "titolo": "Le basi cellulari e molecolari delle malattie",
        "autori": "Autori vari",
-       "editore": null,
+       "editore": "Edizioni Idelson Gnocchi 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -330619,7 +330619,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "David Sadava, et al",
-       "editore": "et al. \"Elementi di Biologia e Genetica\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -330631,7 +330631,7 @@
       {
        "titolo": "Elementi di Biologia",
        "autori": "E. P. Solomon, et al",
-       "editore": "et al. \"Elementi di Biologia\" EDISES",
+       "editore": "EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -331483,7 +331483,7 @@
       {
        "titolo": "Corpo e mente in psicomotricità",
        "autori": "E. Berti – F. Comunello, 2011",
-       "editore": "2011 \"Corpo e mente in psicomotricità\" Erickson",
+       "editore": "Erickson",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -331655,7 +331655,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -331667,7 +331667,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone - Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -331679,7 +331679,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -331691,7 +331691,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -333427,7 +333427,7 @@
       {
        "titolo": "Organic Chemistry",
        "autori": "Clayden, Greeves, Warren, Wothers",
-       "editore": "Wothers \"Organic Chemistry\" Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -344528,7 +344528,7 @@
       {
        "titolo": "The Cambridge Manual of Latin Epigraphy",
        "autori": "Alison Cooley",
-       "editore": "\"The Cambridge Manual of Latin Epigraphy\"",
+       "editore": null,
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -352066,7 +352066,7 @@
        "citazione": "Graziadio, G., The Aegean and Cyprus Interaction between Two Distinct Cultural Mediterranean Areas from the Third Millennium to Ca. 1200 BC, Venezia 2025, pp. 486-505, 510-517, 518-555. https://edizionicafoscari.unive.it/it/edizioni4/libri/978-88-6969-858-3/."
       },
       {
-       "titolo": "Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord,",
+       "titolo": "Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord",
        "autori": "Guilaine, J., Briois, F., Vigne, J. D. e Carrère, I",
        "editore": null,
        "anno": 2000,
@@ -352078,7 +352078,7 @@
        "citazione": "Guilaine, J., Briois, F., Vigne, J. D. e Carrère, I., “Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord,” Comptes Rendus de l’Académie des Sciences-Series IIA-Earth and Planetary Science 330:1, 2000, pp. 75-82. https://doi.org/10.1016/S1251-8050(00)00105-1."
       },
       {
-       "titolo": "Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean,",
+       "titolo": "Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean",
        "autori": "Le Brun, A., Daune-Le Brun, O. e Hourani, F",
        "editore": null,
        "anno": 2022,
@@ -352090,7 +352090,7 @@
        "citazione": "Le Brun, A., Daune-Le Brun, O. e Hourani, F., “Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean,” in 6000 BC: Transformation and Change in the Near East and Europe, P.F. Biehl e E. Rosenstockpp (a cura di), Padstow 2022, pp. 64 e segg. https://doi.org/10.1017/9781107337640.006"
       },
       {
-       "titolo": "The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity,",
+       "titolo": "The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity",
        "autori": "Vigne, J.D., Guilaine, J., Hadad, R., Astruc, L., Briois, F., Cucchi, T., ... e Rousou, M",
        "editore": null,
        "anno": 2023,
@@ -352102,7 +352102,7 @@
        "citazione": "Vigne, J.D., Guilaine, J., Hadad, R., Astruc, L., Briois, F., Cucchi, T., ... e Rousou, M., “The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity,” in Klimonas. An Early Pre-Pottery Neolithic Village in Cyprus, J.-D. Vigne, F. Briois e J. Guilaine (a cura di), Paris 2023, pp. 545-604. https://hal.science/hal-04240217/document."
       },
       {
-       "titolo": "Historical Dynamics of the Human-Environment Interactions in Cyprus during the 12th-10th Millennia cal. BP: The Last 30 Years Contributions of the Amathous Area (Limassol district),",
+       "titolo": "Historical Dynamics of the Human-Environment Interactions in Cyprus during the 12th-10th Millennia cal. BP: The Last 30 Years Contributions of the Amathous Area (Limassol district)",
        "autori": "Vigne, J.D., Cucchi, T., Rousou, M., Bailon, S., Carrère, I., Devillers, B., ... e Briois, F",
        "editore": null,
        "anno": 2023,
@@ -352593,7 +352593,7 @@
       {
        "titolo": "The Cambridge Manual of Latin Epigraphy",
        "autori": "Alison Cooley",
-       "editore": "\"The Cambridge Manual of Latin Epigraphy\"",
+       "editore": null,
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -354970,7 +354970,7 @@
       {
        "titolo": "Cloud Computing",
        "autori": null,
-       "editore": null,
+       "editore": "by Sandeep Bhowmik. Cambridge University Press",
        "anno": 2017,
        "edizione": null,
        "isbn": "9781316638101",
@@ -355473,7 +355473,7 @@
       {
        "titolo": "Distributed Algorithms",
        "autori": "Nancy Lynch",
-       "editore": "\"Distributed Algorithms\" Elsevier",
+       "editore": "Elsevier",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -356155,7 +356155,7 @@
       {
        "titolo": "Teoria di portafoglio e analisi degli investimenti",
        "autori": "E.J. Elton, M.J. Gruber, S.J. Brown, W.N. Goetzmann (2007)",
-       "editore": null,
+       "editore": "Maggioli Editore",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -356167,7 +356167,7 @@
       {
        "titolo": "Note di studio su Economia dei Mercati Finanziari",
        "autori": "Dispense D. Fiaschi e N. Meccheri (2019)",
-       "editore": null,
+       "editore": "Dispense D. Fiaschi e N. Meccheri (2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -359220,7 +359220,7 @@
       {
        "titolo": "Neuroscienze",
        "autori": "D. Purves, et al",
-       "editore": "et al. \"Neuroscienze\" (2000). Zanichelli",
+       "editore": "2000). Zanichelli",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -359441,7 +359441,7 @@
       {
        "titolo": "Chimica organica: un approggio biologico",
        "autori": "Per consolidare basi pregresse di chimica (necessarie per comprendere molti meccanismi descritti): McMurry",
-       "editore": "\"Chimica organica: un approggio biologico\" ed. Zanichelli",
+       "editore": "ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -359723,7 +359723,7 @@
       {
        "titolo": "Principi di Microbiologia medica",
        "autori": "Antonelli, Clementi, Pozzi, Rossolini",
-       "editore": "“Principi di Microbiologia medica” Casa Editrice ambrosiana",
+       "editore": "Casa Editrice ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -361610,7 +361610,7 @@
       {
        "titolo": "Experiments in ecology: their logical design and interpretation using analysis of variance",
        "autori": "Underwood, A. J. 1997",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -362898,7 +362898,7 @@
       {
        "titolo": "Biochimica",
        "autori": null,
-       "editore": "\"Biochimica\" Autori Voet and Voet Editore Zanichelli",
+       "editore": "Autori Voet and Voet Editore Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -368558,7 +368558,7 @@
       {
        "titolo": "Handbook of meat processing",
        "autori": "Toldrà F. (Ed.)",
-       "editore": null,
+       "editore": "Wiley-Blackwell (USA) (2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -369143,7 +369143,7 @@
       {
        "titolo": "Microbiologia degli alimenti",
        "autori": "James J.Jay, Martin J.Loessner, David A.Golden",
-       "editore": null,
+       "editore": "Editore Springer Verlag",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -378407,7 +378407,7 @@
       {
        "titolo": "Stereoselective Synthesis",
        "autori": "J. Wiley&Sons Houben-Weyl",
-       "editore": "J. Wiley&Sons Houben-Weyl «Stereoselective Synthesis»",
+       "editore": "J. Wiley&Sons Houben-Weyl",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -379816,7 +379816,7 @@
       {
        "titolo": "Modern inorganic synthetic chemistry",
        "autori": null,
-       "editore": "\"Modern inorganic synthetic chemistry\" (Elsevier)",
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -385317,7 +385317,7 @@
       {
        "titolo": "Cloud Computing",
        "autori": null,
-       "editore": null,
+       "editore": "by Sandeep Bhowmik. Cambridge University Press",
        "anno": 2017,
        "edizione": null,
        "isbn": "9781316638101",
@@ -387414,7 +387414,7 @@
       {
        "titolo": "Ottimizzazione Numerica",
        "autori": "J. Nocedal, S.J. Wright",
-       "editore": "S.J. Wright \"Ottimizzazione Numerica\" Springer",
+       "editore": "Springer",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -387426,7 +387426,7 @@
       {
        "titolo": "Programmazione Non Lineare: Teoria e Algoritmi",
        "autori": "M.S. Bazaraa, H.D. Sherali, C.M. Shetty",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 1993,
        "edizione": null,
        "isbn": null,
@@ -397860,7 +397860,7 @@
        "citazione": "A. Nysenholc, Adolphe (a cura di), Charlie Chaplin : His Reflection in Modern Times, De Gruyter 2014."
       },
       {
-       "titolo": "You Cannot Make the Revolution on Film:",
+       "titolo": "You Cannot Make the Revolution on Film",
        "autori": "M. R. Waller",
        "editore": null,
        "anno": 1993,
@@ -422841,7 +422841,7 @@
       {
        "titolo": "Analisi dei segnali per la fisica",
        "autori": "Isidoro Ferrante",
-       "editore": "\"Analisi dei segnali per la fisica\" Pisa University Press",
+       "editore": "Pisa University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -430775,7 +430775,7 @@
       {
        "titolo": "Il sapere del filosofo: epistemologia e metafisica",
        "autori": "Ferrari, F. La Repubblica di Platone, Bologna, Il Mulino 2022 (cap. VI",
-       "editore": null,
+       "editore": "Il Mulino 2022 (cap. VI",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -435013,7 +435013,7 @@
       {
        "titolo": "The Cambridge Manual of Latin Epigraphy",
        "autori": "Alison Cooley",
-       "editore": "\"The Cambridge Manual of Latin Epigraphy\"",
+       "editore": null,
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -442180,7 +442180,7 @@
       {
        "titolo": "Il I libro. Il fine della legislazione",
        "autori": "Centrone, B., La seconda polis. Introduzione alle Leggi di Platone, Roma, Carocci 2021 [cap. 1",
-       "editore": null,
+       "editore": "Carocci 2021 [cap. 1",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -444564,7 +444564,7 @@
        "citazione": "A. Nysenholc, Adolphe (a cura di), Charlie Chaplin : His Reflection in Modern Times, De Gruyter 2014."
       },
       {
-       "titolo": "You Cannot Make the Revolution on Film:",
+       "titolo": "You Cannot Make the Revolution on Film",
        "autori": "M. R. Waller",
        "editore": null,
        "anno": 1993,
@@ -452807,7 +452807,7 @@
       {
        "titolo": "Il sapere del filosofo: epistemologia e metafisica",
        "autori": "Ferrari, F. La Repubblica di Platone, Bologna, Il Mulino 2022 (cap. VI",
-       "editore": null,
+       "editore": "Il Mulino 2022 (cap. VI",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -453250,7 +453250,7 @@
        "citazione": "M. Capocci, “Contagio\", in Bassi, S. (a cura di) “Il lessico della modernità. Continuità e mutamenti dal XVI al XVIII secolo”, Carocci, 2023."
       },
       {
-       "titolo": "New Eugenics, Genomics and Human Big Data. A Perspective on the Marketing and the Use of Genes in Society,",
+       "titolo": "New Eugenics, Genomics and Human Big Data. A Perspective on the Marketing and the Use of Genes in Society",
        "autori": "M. Capocci",
        "editore": null,
        "anno": 2018,
@@ -462415,7 +462415,7 @@
       {
        "titolo": "Moia la carestia",
        "autori": "F. Vaquero Piñeiro, G. Ferrari (a cura di)",
-       "editore": null,
+       "editore": "La scarsità alimentare in età preindustriale (Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -465411,7 +465411,7 @@
       {
        "titolo": "The Quantum Theory of Light",
        "autori": "Rodney Loudon",
-       "editore": null,
+       "editore": "Oxford Science Publications 2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -465423,7 +465423,7 @@
       {
        "titolo": "Quantum Optics",
        "autori": "Marlan O. Scully & M. Suhail Zubairy",
-       "editore": "\"Quantum Optics\" - Cambridge University Press 1997",
+       "editore": "Cambridge University Press 1997",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -465435,7 +465435,7 @@
       {
        "titolo": "Optical coherence and quantum optics",
        "autori": "Leonard Mandel & Emil Wolf",
-       "editore": null,
+       "editore": "Cambridge University Press 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -467239,7 +467239,7 @@
       {
        "titolo": "Analisi dei segnali per la fisica",
        "autori": "Isidoro Ferrante",
-       "editore": "\"Analisi dei segnali per la fisica\" Pisa University Press",
+       "editore": "Pisa University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -468129,7 +468129,7 @@
      "url": "https://unipi.coursecatalogue.cineca.it/insegnamenti/2026/53834_700589_71628/2026/53834?coorte=2026",
      "libri": [
       {
-       "titolo": "Physics, Astrophysics and Cosmology with Gravitational Waves,",
+       "titolo": "Physics, Astrophysics and Cosmology with Gravitational Waves",
        "autori": "Sathyaprakash & Schutz",
        "editore": null,
        "anno": 2009,
@@ -468141,7 +468141,7 @@
        "citazione": "Sathyaprakash & Schutz: “Physics, Astrophysics and Cosmology with Gravitational Waves,” Living Reviews in Relativity 12, 2 (2009)"
       },
       {
-       "titolo": "Discovering gravitational waves with Advanced LIGO,",
+       "titolo": "Discovering gravitational waves with Advanced LIGO",
        "autori": "McIver & Shoemaker",
        "editore": null,
        "anno": 2020,
@@ -468491,7 +468491,7 @@
       {
        "titolo": "Quantum Theory of the Electron Liquid",
        "autori": "Chapter 8: G.F. Giuliani and G. Vignale",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -468527,7 +468527,7 @@
       {
        "titolo": "Quantum Transport",
        "autori": "Chapter 1: Y.V. Nazarov and Y.M. Blanter",
-       "editore": "“Quantum Transport” (Cambridge University Press",
+       "editore": "Cambridge University Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -468539,7 +468539,7 @@
       {
        "titolo": "Electronic Transport in Mesoscopic Systems",
        "autori": "Chapters 2 and 3: S. Datta",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -468551,7 +468551,7 @@
       {
        "titolo": "Principles of the Theory of Solids",
        "autori": "Chapter 7: J.M. Ziman",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1972,
        "edizione": null,
        "isbn": null,
@@ -468575,7 +468575,7 @@
       {
        "titolo": "Quantum Theory of the Electron Liquid",
        "autori": "Chapter 10: G.F. Giuliani and G. Vignale",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -469073,7 +469073,7 @@
       {
        "titolo": "Optics",
        "autori": "Eugene Hecht",
-       "editore": "Eugene Hecht \"Optics\" Addison Wesley",
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -469085,7 +469085,7 @@
       {
        "titolo": "Principles of Optics",
        "autori": "Max Born & Emil Wolf",
-       "editore": "Max Born & Emil Wolf “Principles of Optics” Pergamon Press",
+       "editore": "Pergamon Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -469109,7 +469109,7 @@
       {
        "titolo": "Introduction to optics",
        "autori": "Pedrotti's",
-       "editore": "Pedrotti's \"Introduction to optics\" Cambridge",
+       "editore": "Cambridge",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -469432,7 +469432,7 @@
       {
        "titolo": "Introduction to Plasma Physics and Controlled Fusion",
        "autori": "Francis F. Chen",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -469468,7 +469468,7 @@
       {
        "titolo": "Controlled Fusion and Plasma Physics",
        "autori": "Kenro Miyamoto",
-       "editore": null,
+       "editore": "CRC press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -471346,7 +471346,7 @@
       {
        "titolo": "Analisi dei segnali per la fisica",
        "autori": "Isidoro Ferrante",
-       "editore": "\"Analisi dei segnali per la fisica\" Pisa University Press",
+       "editore": "Pisa University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -472868,7 +472868,7 @@
       {
        "titolo": "The Quantum Theory of Light",
        "autori": "Rodney Loudon",
-       "editore": null,
+       "editore": "Oxford Science Publications 2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -472880,7 +472880,7 @@
       {
        "titolo": "Quantum Optics",
        "autori": "Marlan O. Scully & M. Suhail Zubairy",
-       "editore": "\"Quantum Optics\" - Cambridge University Press 1997",
+       "editore": "Cambridge University Press 1997",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -472892,7 +472892,7 @@
       {
        "titolo": "Optical coherence and quantum optics",
        "autori": "Leonard Mandel & Emil Wolf",
-       "editore": null,
+       "editore": "Cambridge University Press 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -473779,7 +473779,7 @@
       {
        "titolo": "Analisi dei segnali per la fisica",
        "autori": "Isidoro Ferrante",
-       "editore": "\"Analisi dei segnali per la fisica\" Pisa University Press",
+       "editore": "Pisa University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -474365,7 +474365,7 @@
      "url": "https://unipi.coursecatalogue.cineca.it/insegnamenti/2026/53192_700589_71628/2025/53192?coorte=2025",
      "libri": [
       {
-       "titolo": "Physics, Astrophysics and Cosmology with Gravitational Waves,",
+       "titolo": "Physics, Astrophysics and Cosmology with Gravitational Waves",
        "autori": "Sathyaprakash & Schutz",
        "editore": null,
        "anno": 2009,
@@ -474377,7 +474377,7 @@
        "citazione": "Sathyaprakash & Schutz: “Physics, Astrophysics and Cosmology with Gravitational Waves,” Living Reviews in Relativity 12, 2 (2009)"
       },
       {
-       "titolo": "Discovering gravitational waves with Advanced LIGO,",
+       "titolo": "Discovering gravitational waves with Advanced LIGO",
        "autori": "McIver & Shoemaker",
        "editore": null,
        "anno": 2020,
@@ -474727,7 +474727,7 @@
       {
        "titolo": "Quantum Theory of the Electron Liquid",
        "autori": "Chapter 8: G.F. Giuliani and G. Vignale",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -474763,7 +474763,7 @@
       {
        "titolo": "Quantum Transport",
        "autori": "Chapter 1: Y.V. Nazarov and Y.M. Blanter",
-       "editore": "“Quantum Transport” (Cambridge University Press",
+       "editore": "Cambridge University Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -474775,7 +474775,7 @@
       {
        "titolo": "Electronic Transport in Mesoscopic Systems",
        "autori": "Chapters 2 and 3: S. Datta",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -474787,7 +474787,7 @@
       {
        "titolo": "Principles of the Theory of Solids",
        "autori": "Chapter 7: J.M. Ziman",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1972,
        "edizione": null,
        "isbn": null,
@@ -474811,7 +474811,7 @@
       {
        "titolo": "Quantum Theory of the Electron Liquid",
        "autori": "Chapter 10: G.F. Giuliani and G. Vignale",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -475309,7 +475309,7 @@
       {
        "titolo": "Optics",
        "autori": "Eugene Hecht",
-       "editore": "Eugene Hecht \"Optics\" Addison Wesley",
+       "editore": "Addison Wesley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -475321,7 +475321,7 @@
       {
        "titolo": "Principles of Optics",
        "autori": "Max Born & Emil Wolf",
-       "editore": "Max Born & Emil Wolf “Principles of Optics” Pergamon Press",
+       "editore": "Pergamon Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -475345,7 +475345,7 @@
       {
        "titolo": "Introduction to optics",
        "autori": "Pedrotti's",
-       "editore": "Pedrotti's \"Introduction to optics\" Cambridge",
+       "editore": "Cambridge",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -475816,7 +475816,7 @@
       {
        "titolo": "Introduction to Plasma Physics and Controlled Fusion",
        "autori": "Francis F. Chen",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -475852,7 +475852,7 @@
       {
        "titolo": "Controlled Fusion and Plasma Physics",
        "autori": "Kenro Miyamoto",
-       "editore": null,
+       "editore": "CRC press",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -484811,7 +484811,7 @@
       {
        "titolo": "Representation Learning and NLP",
        "autori": "Capitoli scelti da Zhiyuan Liu, Yankai Lin & Maosong Su (2020), Representation Learning and NLP, Springer: capitolo 1",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -492212,7 +492212,7 @@
       {
        "titolo": "Aircraft Dynamics and Automatic Control",
        "autori": "D. Mc Ruer, I. Ashkenas, D.Graham",
-       "editore": null,
+       "editore": "Princeton University Press 1973",
        "anno": 1973,
        "edizione": null,
        "isbn": null,
@@ -492224,7 +492224,7 @@
       {
        "titolo": "Automatic Control of Aircraft and Missiles",
        "autori": "J.H.Blakelock",
-       "editore": null,
+       "editore": "J.Wiley & S",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -492236,7 +492236,7 @@
       {
        "titolo": "Aircraft Control and Simulation",
        "autori": "B. L. Stevens, F. L. Lewis",
-       "editore": "F. L. Lewis \"Aircraft Control and Simulation\" Wiley",
+       "editore": "Wiley",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -492248,7 +492248,7 @@
       {
        "titolo": "Elementi di Dinamica del Volo con Matlab",
        "autori": "G. Mengali",
-       "editore": null,
+       "editore": "Ed. ETS",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -492260,7 +492260,7 @@
       {
        "titolo": "Flight Dynamics Principles",
        "autori": "M.V. Cook",
-       "editore": "M.V. Cook \"Flight Dynamics Principles\" Elsevier Ltd 2007",
+       "editore": "Elsevier Ltd 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -493177,7 +493177,7 @@
       {
        "titolo": "Aircraft Dynamics and Automatic Control",
        "autori": "D. Mc Ruer, I. Ashkenas, D.Graham",
-       "editore": null,
+       "editore": "Princeton University Press 1973",
        "anno": 1973,
        "edizione": null,
        "isbn": null,
@@ -493189,7 +493189,7 @@
       {
        "titolo": "Automatic Control of Aircraft and Missiles",
        "autori": "J.H.Blakelock",
-       "editore": null,
+       "editore": "J.Wiley & S",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -493201,7 +493201,7 @@
       {
        "titolo": "Aircraft Control and Simulation",
        "autori": "B. L. Stevens, F. L. Lewis",
-       "editore": "F. L. Lewis \"Aircraft Control and Simulation\" Wiley",
+       "editore": "Wiley",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -493213,7 +493213,7 @@
       {
        "titolo": "Elementi di Dinamica del Volo con Matlab",
        "autori": "G. Mengali",
-       "editore": null,
+       "editore": "Ed. ETS",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -493225,7 +493225,7 @@
       {
        "titolo": "Flight Dynamics Principles",
        "autori": "M.V. Cook",
-       "editore": "M.V. Cook \"Flight Dynamics Principles\" Elsevier Ltd 2007",
+       "editore": "Elsevier Ltd 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -499474,7 +499474,7 @@
       {
        "titolo": "Internal Combustion Engines",
        "autori": "G. Ferrari, G. D'Errico, A. Onorati",
-       "editore": "\"Internal Combustion Engines\" Esculapio Editeore",
+       "editore": "Esculapio Editeore",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -501265,7 +501265,7 @@
       {
        "titolo": "Earthquake resistant concrete structures.",
        "autori": "Kappos, Andreas, and G. G. Penelis",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -501642,7 +501642,7 @@
       {
        "titolo": "Applied Hydrodynamics",
        "autori": null,
-       "editore": null,
+       "editore": "di H. R. Vallentine - second edition - Plenum Press",
        "anno": 1967,
        "edizione": null,
        "isbn": null,
@@ -501654,7 +501654,7 @@
       {
        "titolo": "Fluid Mechanics",
        "autori": null,
-       "editore": "\"Fluid Mechanics\" di F.M. White - McGraw Hill",
+       "editore": "di F.M. White - McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -504019,7 +504019,7 @@
      "url": "https://unipi.coursecatalogue.cineca.it/insegnamenti/2026/53121_701431_76697/2025/53121?coorte=2025",
      "libri": [
       {
-       "titolo": "Measurement and Characterization of Magnetic Materials,",
+       "titolo": "Measurement and Characterization of Magnetic Materials",
        "autori": "Fausto Fiorillo",
        "editore": "Elsevier Academic Press",
        "anno": 2004,
@@ -504278,7 +504278,7 @@
       {
        "titolo": "Il Campano",
        "autori": "G. Manara, A. Monorchio, P. Nepa, Appunti di Campi Elettromagnetici, Edizioni",
-       "editore": "Edizioni \"Il Campano\"",
+       "editore": "Edizioni",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -506835,7 +506835,7 @@
       {
        "titolo": "Energy Conversion and Management - Principles and Applications",
        "autori": "Giovanni Petrecca",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -506859,7 +506859,7 @@
       {
        "titolo": "Guide to Energy Management",
        "autori": "Barney L. Capehart, Wayne C. Turner, William J. Kennedy",
-       "editore": "\"Guide to Energy Management\" Fairmont Press",
+       "editore": "Fairmont Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -506871,7 +506871,7 @@
       {
        "titolo": "Plant Engineers and Managers Guide to Energy Conservation",
        "autori": "Albert Thumann",
-       "editore": null,
+       "editore": "Fairmont Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -512303,7 +512303,7 @@
       {
        "titolo": "Calcolo delle Probabilità",
        "autori": "Per la parte riguardante le catene di Markov è un ottimo riferimento anche il libro P. Baldi",
-       "editore": null,
+       "editore": "McGraw-Hill (2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -512594,7 +512594,7 @@
       {
        "titolo": "Distributed Algorithms",
        "autori": "Nancy Lynch",
-       "editore": "\"Distributed Algorithms\" Elsevier",
+       "editore": "Elsevier",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -512916,7 +512916,7 @@
       {
        "titolo": "Distributed Algorithms",
        "autori": "Nancy Lynch",
-       "editore": "\"Distributed Algorithms\" Elsevier",
+       "editore": "Elsevier",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -513641,7 +513641,7 @@
       {
        "titolo": "Distributed Algorithms",
        "autori": "Nancy Lynch",
-       "editore": "\"Distributed Algorithms\" Elsevier",
+       "editore": "Elsevier",
        "anno": 1996,
        "edizione": null,
        "isbn": null,
@@ -516726,7 +516726,7 @@
       {
        "titolo": "Edifici in muratura",
        "autori": "Ghersi, P. Lenza",
-       "editore": "\"Edifici in muratura\" Dario Flaccovio Editore",
+       "editore": "Dario Flaccovio Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -516762,7 +516762,7 @@
       {
        "titolo": "Meccanica delle murature",
        "autori": "T. Tassios",
-       "editore": "“Meccanica delle murature” Liguori",
+       "editore": "Liguori",
        "anno": 1988,
        "edizione": null,
        "isbn": null,
@@ -516774,7 +516774,7 @@
       {
        "titolo": "Dissesti statici delle strutture edilizie",
        "autori": "Mastrodicasa",
-       "editore": "“Dissesti statici delle strutture edilizie” Hoepli",
+       "editore": "Hoepli",
        "anno": 1993,
        "edizione": null,
        "isbn": null,
@@ -517677,7 +517677,7 @@
       {
        "titolo": "Earthquake resistant concrete structures.",
        "autori": "Kappos, Andreas, and G. G. Penelis",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -525936,7 +525936,7 @@
       {
        "titolo": "La donna di garbo",
        "autori": "C. GOLDONI",
-       "editore": "“La donna di garbo” (ed. consigliata Einaudi",
+       "editore": "ed. consigliata Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -529877,7 +529877,7 @@
       {
        "titolo": "Lord Byron e le maschere della scrittura",
        "autori": "Diego Saglia",
-       "editore": "\"Lord Byron e le maschere della scrittura\". Roma: Carocci",
+       "editore": "Roma: Carocci",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -534209,7 +534209,7 @@
       {
        "titolo": "La donna di garbo",
        "autori": "C. GOLDONI",
-       "editore": "“La donna di garbo” (ed. consigliata Einaudi",
+       "editore": "ed. consigliata Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -539502,7 +539502,7 @@
        "citazione": "I testi possono essere reperiti in una qualsiasi delle edizioni disponibili. Alcuni dei testi sono presenti in biblioteca, altri saranno condivisi tramite la piattaforma Teams."
       },
       {
-       "titolo": "Black Art,",
+       "titolo": "Black Art",
        "autori": "Amiri Baraka. 1965",
        "editore": "in SOS – Poems 1961-2013. Grove Press. [Online]",
        "anno": 2013,
@@ -539514,7 +539514,7 @@
        "citazione": "Amiri Baraka. 1965. “Black Art,” in SOS – Poems 1961-2013. Grove Press. [Online]."
       },
       {
-       "titolo": "The Lesson,",
+       "titolo": "The Lesson",
        "autori": "Toni Cade Bambara.1972",
        "editore": null,
        "anno": 1972,
@@ -539550,7 +539550,7 @@
        "citazione": "Robin D.G. Kelley. 2002. Freedom Dreams: The Black Radical Imagination. Beacon Press."
       },
       {
-       "titolo": "Critique, Dissent, Disciplinarity,",
+       "titolo": "Critique, Dissent, Disciplinarity",
        "autori": "Judith Butler. 2009",
        "editore": null,
        "anno": 2009,
@@ -540235,7 +540235,7 @@
        "citazione": "Friedrich Nietzsche, Der Fall Wagner (1888), tr. it. Il caso Wagner, in Scritti su Wagner, Adelphi, Milano 1979 o altra ed."
       },
       {
-       "titolo": ", in :",
+       "titolo": ", in",
        "autori": "Adorno, Th. W., Der Essay als Form",
        "editore": "Einaudi",
        "anno": 1979,
@@ -550759,7 +550759,7 @@
        "citazione": "I testi possono essere reperiti in una qualsiasi delle edizioni disponibili. Alcuni dei testi sono presenti in biblioteca, altri saranno condivisi tramite la piattaforma Teams."
       },
       {
-       "titolo": "Black Art,",
+       "titolo": "Black Art",
        "autori": "Amiri Baraka. 1965",
        "editore": "in SOS – Poems 1961-2013. Grove Press. [Online]",
        "anno": 2013,
@@ -550771,7 +550771,7 @@
        "citazione": "Amiri Baraka. 1965. “Black Art,” in SOS – Poems 1961-2013. Grove Press. [Online]."
       },
       {
-       "titolo": "The Lesson,",
+       "titolo": "The Lesson",
        "autori": "Toni Cade Bambara.1972",
        "editore": null,
        "anno": 1972,
@@ -550807,7 +550807,7 @@
        "citazione": "Robin D.G. Kelley. 2002. Freedom Dreams: The Black Radical Imagination. Beacon Press."
       },
       {
-       "titolo": "Critique, Dissent, Disciplinarity,",
+       "titolo": "Critique, Dissent, Disciplinarity",
        "autori": "Judith Butler. 2009",
        "editore": null,
        "anno": 2009,
@@ -551445,7 +551445,7 @@
        "citazione": "Friedrich Nietzsche, Der Fall Wagner (1888), tr. it. Il caso Wagner, in Scritti su Wagner, Adelphi, Milano 1979 o altra ed."
       },
       {
-       "titolo": ", in :",
+       "titolo": ", in",
        "autori": "Adorno, Th. W., Der Essay als Form",
        "editore": "Einaudi",
        "anno": 1979,
@@ -562047,7 +562047,7 @@
       {
        "titolo": "Moia la carestia",
        "autori": "F. Vaquero Piñeiro, G. Ferrari (a cura di)",
-       "editore": null,
+       "editore": "La scarsità alimentare in età preindustriale (Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -563785,7 +563785,7 @@
        "citazione": "I testi possono essere reperiti in una qualsiasi delle edizioni disponibili. Alcuni dei testi sono presenti in biblioteca, altri saranno condivisi tramite la piattaforma Teams."
       },
       {
-       "titolo": "Black Art,",
+       "titolo": "Black Art",
        "autori": "Amiri Baraka. 1965",
        "editore": "in SOS – Poems 1961-2013. Grove Press. [Online]",
        "anno": 2013,
@@ -563797,7 +563797,7 @@
        "citazione": "Amiri Baraka. 1965. “Black Art,” in SOS – Poems 1961-2013. Grove Press. [Online]."
       },
       {
-       "titolo": "The Lesson,",
+       "titolo": "The Lesson",
        "autori": "Toni Cade Bambara.1972",
        "editore": null,
        "anno": 1972,
@@ -563833,7 +563833,7 @@
        "citazione": "Robin D.G. Kelley. 2002. Freedom Dreams: The Black Radical Imagination. Beacon Press."
       },
       {
-       "titolo": "Critique, Dissent, Disciplinarity,",
+       "titolo": "Critique, Dissent, Disciplinarity",
        "autori": "Judith Butler. 2009",
        "editore": null,
        "anno": 2009,
@@ -582633,7 +582633,7 @@
       {
        "titolo": "Scienza delle Finanze",
        "autori": "Balestrino, A., Galli, E. e Spataro, L. (a cura di)",
-       "editore": null,
+       "editore": "Terza edizione. UTET",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -582707,7 +582707,7 @@
       {
        "titolo": "Fondamenti di Pianificazione dei Trasporti",
        "autori": "Paolo Ferrari",
-       "editore": null,
+       "editore": "Pitagora Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -582719,7 +582719,7 @@
       {
        "titolo": "Sistemi di trasporto merci. Approcci quantitativi per il supporto alle decisioni di pianificazione strategica tattica ed operativa a scala nazionale",
        "autori": "Russo F., 2005",
-       "editore": null,
+       "editore": "Casa ed. FrancoAngeli",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -586504,7 +586504,7 @@
       {
        "titolo": "Mathematics of quantum computing",
        "autori": "Scherer, Wolfgang",
-       "editore": null,
+       "editore": "Springer International Publishing",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -594594,7 +594594,7 @@
       {
        "titolo": "Mathematics of quantum computing",
        "autori": "Scherer, Wolfgang",
-       "editore": null,
+       "editore": "Springer International Publishing",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -607532,7 +607532,7 @@
       {
        "titolo": "Quantum Theory of the Electron Liquid",
        "autori": "Chapter 8: G.F. Giuliani and G. Vignale",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -607568,7 +607568,7 @@
       {
        "titolo": "Quantum Transport",
        "autori": "Chapter 1: Y.V. Nazarov and Y.M. Blanter",
-       "editore": "“Quantum Transport” (Cambridge University Press",
+       "editore": "Cambridge University Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -607580,7 +607580,7 @@
       {
        "titolo": "Electronic Transport in Mesoscopic Systems",
        "autori": "Chapters 2 and 3: S. Datta",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -607592,7 +607592,7 @@
       {
        "titolo": "Principles of the Theory of Solids",
        "autori": "Chapter 7: J.M. Ziman",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1972,
        "edizione": null,
        "isbn": null,
@@ -607616,7 +607616,7 @@
       {
        "titolo": "Quantum Theory of the Electron Liquid",
        "autori": "Chapter 10: G.F. Giuliani and G. Vignale",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -614041,7 +614041,7 @@
       {
        "titolo": "Ecologia del paesaggio",
        "autori": "2-Pignatti S., 1994",
-       "editore": "1994 \" Ecologia del paesaggio\" . UTET",
+       "editore": "UTET",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -614053,7 +614053,7 @@
       {
        "titolo": "Guida alle vegetazioni d'Europa",
        "autori": "3-Polunin O. & Walters M. , 1987",
-       "editore": "1987. \" Guida alle vegetazioni d'Europa\" . Zanichelli",
+       "editore": "Zanichelli",
        "anno": 1987,
        "edizione": null,
        "isbn": null,
@@ -620176,7 +620176,7 @@
       {
        "titolo": "Come studiare le politiche pubbliche.",
        "autori": "Howlett, Michael, and Michael Ramesh",
-       "editore": null,
+       "editore": "2003) Il Mulino",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -620582,7 +620582,7 @@
       {
        "titolo": "Experiments in ecology: their logical design and interpretation using analysis of variance",
        "autori": "Underwood, A. J. 1997",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -623838,7 +623838,7 @@
       {
        "titolo": "Biochimica Clinica e Medicina di Laboratorio",
        "autori": null,
-       "editore": null,
+       "editore": "Marcello Ciaccio e Giuseppe Lippi - II Ed. 2019 - Ed. EdiSES",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -626583,7 +626583,7 @@
       {
        "titolo": "Come studiare le politiche pubbliche.",
        "autori": "Howlett, Michael, and Michael Ramesh",
-       "editore": null,
+       "editore": "2003) Il Mulino",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -641018,7 +641018,7 @@
       {
        "titolo": "La Politica dell'Unione Europea",
        "autori": "Marco Brunazzo, Vincent Della Sala (2019)",
-       "editore": null,
+       "editore": "Mondadori - prima edizione) (solo un capitolo",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -644683,7 +644683,7 @@
       {
        "titolo": "Come studiare le politiche pubbliche.",
        "autori": "Howlett, Michael, and Michael Ramesh",
-       "editore": null,
+       "editore": "2003) Il Mulino",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -646531,7 +646531,7 @@
       {
        "titolo": "L’analisi strategica per le decisioni aziendali",
        "autori": null,
-       "editore": null,
+       "editore": "Robert M. Grant - Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -646543,7 +646543,7 @@
       {
        "titolo": "Manuale di analisi dei dati",
        "autori": null,
-       "editore": "“Manuale di analisi dei dati” – Luca Ricolfi - Laterza",
+       "editore": "Luca Ricolfi - Laterza",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -646567,7 +646567,7 @@
       {
        "titolo": "Imparare a lavorare con Excel - Nuova edizione aggiornata alla versione 2021 e 365",
        "autori": null,
-       "editore": null,
+       "editore": "Mike Davis - Apogeo",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -650807,7 +650807,7 @@
       {
        "titolo": "Come studiare le politiche pubbliche.",
        "autori": "Howlett, Michael, and Michael Ramesh",
-       "editore": null,
+       "editore": "2003) Il Mulino",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -655551,7 +655551,7 @@
       {
        "titolo": "Fondamenti di chimica del suolo",
        "autori": "P. Sequi, C. Ciavatta, T. Miano",
-       "editore": null,
+       "editore": "Patron Editore 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -655563,7 +655563,7 @@
       {
        "titolo": "Metodi di analisi biochimica del suolo",
        "autori": "A. Benedetti, L. Gianfreda",
-       "editore": null,
+       "editore": "Franco Angeli Editore 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -671198,7 +671198,7 @@
       {
        "titolo": "Lord Byron e le maschere della scrittura",
        "autori": "Diego Saglia",
-       "editore": "\"Lord Byron e le maschere della scrittura\". Roma: Carocci",
+       "editore": "Roma: Carocci",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -674258,7 +674258,7 @@
       {
        "titolo": "Moia la carestia",
        "autori": "F. Vaquero Piñeiro, G. Ferrari (a cura di)",
-       "editore": null,
+       "editore": "La scarsità alimentare in età preindustriale (Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -675274,7 +675274,7 @@
        "citazione": "P. Zimmerman, N. Thompson, See in a Glass not Dimly: Angela of Foligno with Glass as Mystic Incarnation, in T. Flanigan, T. Kennedy (a cura di), Artistic Encounters in Trecento Italy, Turnout, Brepols, 2026 (c.d.s.)."
       },
       {
-       "titolo": "Critica d’Arte,",
+       "titolo": "Critica d’Arte",
        "autori": "R. Barsotti, Nuovi studi sulla Madonna eburnea di Giovanni Pisano",
        "editore": null,
        "anno": 1957,
@@ -681797,7 +681797,7 @@
        "citazione": "P. Zimmerman, N. Thompson, See in a Glass not Dimly: Angela of Foligno with Glass as Mystic Incarnation, in T. Flanigan, T. Kennedy (a cura di), Artistic Encounters in Trecento Italy, Turnout, Brepols, 2026 (c.d.s.)."
       },
       {
-       "titolo": "Critica d’Arte,",
+       "titolo": "Critica d’Arte",
        "autori": "R. Barsotti, Nuovi studi sulla Madonna eburnea di Giovanni Pisano",
        "editore": null,
        "anno": 1957,
@@ -685922,7 +685922,7 @@
        "citazione": "R. Rabaka, “Amilcar Cabral, Cabralism, and pan-Africanism: The dialectic of revolutionary decolonization and revolutionary re-Africanization”, in R. Rabaka, eds, The Routledge Handbook of Pan-Africanism (New York: Routledge, 2020), pp. 302-316."
       },
       {
-       "titolo": "The Antiracism of Frantz Fanon,",
+       "titolo": "The Antiracism of Frantz Fanon",
        "autori": "C. J. Lee",
        "editore": null,
        "anno": 2026,
@@ -685934,7 +685934,7 @@
        "citazione": "C. J. Lee, “The Antiracism of Frantz Fanon,” in Alison Holland and Christopher J. Lee, eds., The Routledge Handbook on Antiracism in Global Historical Perspective, London-New York: Routledge, 2026, pp. 180–196, DOI: 10.4324/9781003489528-16."
       },
       {
-       "titolo": "Ideology and Praxis in Thomas Sankara’s Populist Revolution of 4 August 1983 in Burkina Faso,",
+       "titolo": "Ideology and Praxis in Thomas Sankara’s Populist Revolution of 4 August 1983 in Burkina Faso",
        "autori": "G. Martin",
        "editore": null,
        "anno": 1987,
@@ -708132,7 +708132,7 @@
        "citazione": "Graziadio, G., The Aegean and Cyprus Interaction between Two Distinct Cultural Mediterranean Areas from the Third Millennium to Ca. 1200 BC, Venezia 2025, pp. 486-505, 510-517, 518-555. https://edizionicafoscari.unive.it/it/edizioni4/libri/978-88-6969-858-3/."
       },
       {
-       "titolo": "Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord,",
+       "titolo": "Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord",
        "autori": "Guilaine, J., Briois, F., Vigne, J. D. e Carrère, I",
        "editore": null,
        "anno": 2000,
@@ -708144,7 +708144,7 @@
        "citazione": "Guilaine, J., Briois, F., Vigne, J. D. e Carrère, I., “Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord,” Comptes Rendus de l’Académie des Sciences-Series IIA-Earth and Planetary Science 330:1, 2000, pp. 75-82. https://doi.org/10.1016/S1251-8050(00)00105-1."
       },
       {
-       "titolo": "Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean,",
+       "titolo": "Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean",
        "autori": "Le Brun, A., Daune-Le Brun, O. e Hourani, F",
        "editore": null,
        "anno": 2022,
@@ -708156,7 +708156,7 @@
        "citazione": "Le Brun, A., Daune-Le Brun, O. e Hourani, F., “Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean,” in 6000 BC: Transformation and Change in the Near East and Europe, P.F. Biehl e E. Rosenstockpp (a cura di), Padstow 2022, pp. 64 e segg. https://doi.org/10.1017/9781107337640.006"
       },
       {
-       "titolo": "The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity,",
+       "titolo": "The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity",
        "autori": "Vigne, J.D., Guilaine, J., Hadad, R., Astruc, L., Briois, F., Cucchi, T., ... e Rousou, M",
        "editore": null,
        "anno": 2023,
@@ -708168,7 +708168,7 @@
        "citazione": "Vigne, J.D., Guilaine, J., Hadad, R., Astruc, L., Briois, F., Cucchi, T., ... e Rousou, M., “The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity,” in Klimonas. An Early Pre-Pottery Neolithic Village in Cyprus, J.-D. Vigne, F. Briois e J. Guilaine (a cura di), Paris 2023, pp. 545-604. https://hal.science/hal-04240217/document."
       },
       {
-       "titolo": "Historical Dynamics of the Human-Environment Interactions in Cyprus during the 12th-10th Millennia cal. BP: The Last 30 Years Contributions of the Amathous Area (Limassol district),",
+       "titolo": "Historical Dynamics of the Human-Environment Interactions in Cyprus during the 12th-10th Millennia cal. BP: The Last 30 Years Contributions of the Amathous Area (Limassol district)",
        "autori": "Vigne, J.D., Cucchi, T., Rousou, M., Bailon, S., Carrère, I., Devillers, B., ... e Briois, F",
        "editore": null,
        "anno": 2023,
@@ -717651,7 +717651,7 @@
        "citazione": "Graziadio, G., The Aegean and Cyprus Interaction between Two Distinct Cultural Mediterranean Areas from the Third Millennium to Ca. 1200 BC, Venezia 2025, pp. 486-505, 510-517, 518-555. https://edizionicafoscari.unive.it/it/edizioni4/libri/978-88-6969-858-3/."
       },
       {
-       "titolo": "Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord,",
+       "titolo": "Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord",
        "autori": "Guilaine, J., Briois, F., Vigne, J. D. e Carrère, I",
        "editore": null,
        "anno": 2000,
@@ -717663,7 +717663,7 @@
        "citazione": "Guilaine, J., Briois, F., Vigne, J. D. e Carrère, I., “Découverte d’un Néolithique précéramique ancien chypriote (fin 9e, début 8e millénaires cal. BC), apparenté au PPNB ancien/moyen du Levant nord,” Comptes Rendus de l’Académie des Sciences-Series IIA-Earth and Planetary Science 330:1, 2000, pp. 75-82. https://doi.org/10.1016/S1251-8050(00)00105-1."
       },
       {
-       "titolo": "Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean,",
+       "titolo": "Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean",
        "autori": "Le Brun, A., Daune-Le Brun, O. e Hourani, F",
        "editore": null,
        "anno": 2022,
@@ -717675,7 +717675,7 @@
        "citazione": "Le Brun, A., Daune-Le Brun, O. e Hourani, F., “Chapter 5 - Changing with the Years Khirokitia (Cyprus) at the Turn of the 7th to the 6th Millennium BC from Part I - Upper Mesopotamia and Eastern Mediterranean,” in 6000 BC: Transformation and Change in the Near East and Europe, P.F. Biehl e E. Rosenstockpp (a cura di), Padstow 2022, pp. 64 e segg. https://doi.org/10.1017/9781107337640.006"
       },
       {
-       "titolo": "The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity,",
+       "titolo": "The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity",
        "autori": "Vigne, J.D., Guilaine, J., Hadad, R., Astruc, L., Briois, F., Cucchi, T., ... e Rousou, M",
        "editore": null,
        "anno": 2023,
@@ -717687,7 +717687,7 @@
        "citazione": "Vigne, J.D., Guilaine, J., Hadad, R., Astruc, L., Briois, F., Cucchi, T., ... e Rousou, M., “The Neolithic Village of Klimonas: Technical, Social, and Symbolic Aspects; Insularity and Connectivity,” in Klimonas. An Early Pre-Pottery Neolithic Village in Cyprus, J.-D. Vigne, F. Briois e J. Guilaine (a cura di), Paris 2023, pp. 545-604. https://hal.science/hal-04240217/document."
       },
       {
-       "titolo": "Historical Dynamics of the Human-Environment Interactions in Cyprus during the 12th-10th Millennia cal. BP: The Last 30 Years Contributions of the Amathous Area (Limassol district),",
+       "titolo": "Historical Dynamics of the Human-Environment Interactions in Cyprus during the 12th-10th Millennia cal. BP: The Last 30 Years Contributions of the Amathous Area (Limassol district)",
        "autori": "Vigne, J.D., Cucchi, T., Rousou, M., Bailon, S., Carrère, I., Devillers, B., ... e Briois, F",
        "editore": null,
        "anno": 2023,
@@ -720493,7 +720493,7 @@
       {
        "titolo": "Organizzazione e funzioni degli Europartiti. Il caso di Sinistra Europea",
        "autori": "Calossi, Enrico (2011)",
-       "editore": null,
+       "editore": "Pisa: Edizioni PLUS",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -726386,7 +726386,7 @@
       {
        "titolo": "Principi di analisi farmaceutica",
        "autori": "Cavrini V., Andrisano V",
-       "editore": null,
+       "editore": "Società editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -726398,7 +726398,7 @@
       {
        "titolo": "Chimica Analitica e Analisi Quantitativa",
        "autori": "Hage D.S., Carr J.D",
-       "editore": null,
+       "editore": "Casa editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -726410,7 +726410,7 @@
       {
        "titolo": "Fondamenti di Chimica Analitica",
        "autori": "Skoog D.A., West D.M., Holler F.J., Crouch S.R",
-       "editore": null,
+       "editore": "Casa editrice EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -726434,7 +726434,7 @@
       {
        "titolo": "Chimica Analitica - trattazione algebriga e grafica degli equilibri chimici in soluzione acquosa",
        "autori": "V. Di Marco, P. Pastore, G. G. Bombi",
-       "editore": null,
+       "editore": "Casa editrice EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -726446,7 +726446,7 @@
       {
        "titolo": "Chimica Analitica",
        "autori": "L. Sabbatini, C. Malitesta, P. Pastore",
-       "editore": "P. Pastore \"Chimica Analitica\". Casa editrice EdiSES",
+       "editore": "Casa editrice EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -728141,7 +728141,7 @@
       {
        "titolo": "Fondamenti di Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "Prima Edizione. ed. Zanichelli (2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -728153,7 +728153,7 @@
       {
        "titolo": "Fondamenti di Biochimica",
        "autori": "D. Voet, J.G. Voet, C. W. Pratt",
-       "editore": null,
+       "editore": "Quarta Edizione. Ed. Zanichelli. (2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -728165,7 +728165,7 @@
       {
        "titolo": "Introduzione alla Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "Sesta Edizione. ed. Zanichelli (2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -728177,7 +728177,7 @@
       {
        "titolo": "I principi di Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "Ottava Edizione. ed. Zanichelli (2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -728189,7 +728189,7 @@
       {
        "titolo": "Biochimica con aspetti clinico farmaceutici",
        "autori": "T.M. Devlin",
-       "editore": null,
+       "editore": "Edises (2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -728213,7 +728213,7 @@
       {
        "titolo": "“Fondamenti di Biochimica di Lehninger",
        "autori": "Il materiale didattico consiste nel libro di testo",
-       "editore": null,
+       "editore": "Prima Edizione. ed. Zanichelli (2021)\"",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -734621,7 +734621,7 @@
        "citazione": "W.G. Solomons, C.B. Fryhle, R.G. Johnson \"La Chimica Organica attraverso gli Esercizi\", 2aEd., Zanichelli, Bologna, Edizione 2010; ISBN 9788808063274 (https://www.zanichelli.it/ricerca/prodotti/la-chimica-organica-attraverso-gli-esercizi)"
       },
       {
-       "titolo": "Guida alla soluzione dei problemi da Chimica Organica di Brown; Iverson; Anslyn; Foote,",
+       "titolo": "Guida alla soluzione dei problemi da Chimica Organica di Brown; Iverson; Anslyn; Foote",
        "autori": "L. Iverson",
        "editore": "EdiSES",
        "anno": 2016,
@@ -736104,7 +736104,7 @@
       {
        "titolo": "I principi di Biochimica di Lehninger",
        "autori": "D.L. Nelson, M.M. Cox",
-       "editore": null,
+       "editore": "Ottava Edizione. ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -738625,7 +738625,7 @@
       {
        "titolo": "Inquadramento clinico e gestione dei disturbi minori in farmacia",
        "autori": null,
-       "editore": null,
+       "editore": "Ed. EDRA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -749057,7 +749057,7 @@
       {
        "titolo": "La giustizia penale negoziata in Europa",
        "autori": "J. Della Torre",
-       "editore": "\"La giustizia penale negoziata in Europa\" (ed. Cedam)",
+       "editore": "ed. Cedam",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -752465,7 +752465,7 @@
       {
        "titolo": "Diritto penitenziario",
        "autori": "S. ARDITA - L. DEGL’INNOCENTI - F. FALDI",
-       "editore": "“Diritto penitenziario” (Laurus Robuﬀo editore)",
+       "editore": "Laurus Robuﬀo editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -752489,7 +752489,7 @@
       {
        "titolo": "Manuale di diritto penitenziario",
        "autori": "F.Fiorentin - C. Fiorio",
-       "editore": null,
+       "editore": "Il foro italiano - La tribuna editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -756213,7 +756213,7 @@
       {
        "titolo": "La giustizia penale negoziata in Europa",
        "autori": "J. Della Torre",
-       "editore": "\"La giustizia penale negoziata in Europa\" (ed. Cedam)",
+       "editore": "ed. Cedam",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -760293,7 +760293,7 @@
       {
        "titolo": "Diritto penitenziario",
        "autori": "S. ARDITA - L. DEGL’INNOCENTI - F. FALDI",
-       "editore": "“Diritto penitenziario” (Laurus Robuﬀo editore)",
+       "editore": "Laurus Robuﬀo editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -760317,7 +760317,7 @@
       {
        "titolo": "Manuale di diritto penitenziario",
        "autori": "F.Fiorentin - C. Fiorio",
-       "editore": null,
+       "editore": "Il foro italiano - La tribuna editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -766818,7 +766818,7 @@
       {
        "titolo": "Scienza delle Finanze",
        "autori": "Balestrino, A., Galli, E. e Spataro, L. (a cura di)",
-       "editore": null,
+       "editore": "Terza edizione. UTET",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -770955,7 +770955,7 @@
       {
        "titolo": "Edifici in muratura",
        "autori": "Ghersi, P. Lenza",
-       "editore": "\"Edifici in muratura\" Dario Flaccovio Editore",
+       "editore": "Dario Flaccovio Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -770991,7 +770991,7 @@
       {
        "titolo": "Meccanica delle murature",
        "autori": "T. Tassios",
-       "editore": "“Meccanica delle murature” Liguori",
+       "editore": "Liguori",
        "anno": 1988,
        "edizione": null,
        "isbn": null,
@@ -771003,7 +771003,7 @@
       {
        "titolo": "Dissesti statici delle strutture edilizie",
        "autori": "Mastrodicasa",
-       "editore": "“Dissesti statici delle strutture edilizie” Hoepli",
+       "editore": "Hoepli",
        "anno": 1993,
        "edizione": null,
        "isbn": null,
@@ -772466,7 +772466,7 @@
       {
        "titolo": "Embriologia Umana morfogenesi processi molecolari aspetti clinici",
        "autori": "De FELICI et al",
-       "editore": null,
+       "editore": "Editore Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -773105,7 +773105,7 @@
       {
        "titolo": "Biochimica",
        "autori": "Mathews C",
-       "editore": "“Biochimica” Piccin editore",
+       "editore": "Piccin editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -773189,7 +773189,7 @@
       {
        "titolo": "Biologia Molecolare",
        "autori": "Amaldi et al",
-       "editore": null,
+       "editore": "II edizione Casa Edidrice Ambrosiana 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -773213,7 +773213,7 @@
       {
        "titolo": "Biologia Molecolare. Principi di funzionamento del genoma.",
        "autori": "Craig NL et al",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -773409,7 +773409,7 @@
       {
        "titolo": "Genetica umana e medica",
        "autori": "NERI G, GENUARDI M",
-       "editore": "GENUARDI M \"Genetica umana e medica\" Ed. Elsevier Masson",
+       "editore": "Ed. Elsevier Masson",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -773421,7 +773421,7 @@
       {
        "titolo": "Thompson & Thompson Genetica in Medicina",
        "autori": "NUSSBAUM RL, MC INNES RR, WILLARD HF",
-       "editore": null,
+       "editore": "ED EdiSES",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -773433,7 +773433,7 @@
       {
        "titolo": "Genetica Clinica",
        "autori": "READ A DONNAI D",
-       "editore": "READ A DONNAI D \"Genetica Clinica\" Ed. Zanichelli 2014",
+       "editore": "Ed. Zanichelli 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -774773,7 +774773,7 @@
       {
        "titolo": "Macleod. Manuale di semeiotica e metodologia medica",
        "autori": "DOUGLAS G., NICOL F., ROBERTSON C",
-       "editore": null,
+       "editore": "13a Edizione - Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -774785,7 +774785,7 @@
       {
        "titolo": "Textbook of Physical Diagnosis: History and Examination With STUDENT CONSULT Online Access",
        "autori": "SWARTZ MARK H",
-       "editore": null,
+       "editore": "Eighth Edition - Publisher: Elsevier Saunders",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -774797,7 +774797,7 @@
       {
        "titolo": "Current diagnosis and treatment surgery",
        "autori": "DOHERTY Gerard M",
-       "editore": null,
+       "editore": "Fourteenth Edition - Publisher: McGraw-Hill Education",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -775870,7 +775870,7 @@
       {
        "titolo": "Manuale di urologia e Andrologia",
        "autori": "COLLEGIO PROFESSORI ORDINARI DI UROLOGIA",
-       "editore": null,
+       "editore": "Pacini Editore",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -776097,7 +776097,7 @@
       {
        "titolo": "Manuale di Pneumologia",
        "autori": "E.M. Clini e G. Pelaia",
-       "editore": "E.M. Clini e G. Pelaia:\"Manuale di Pneumologia\" EdiSES",
+       "editore": "EdiSES",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -777256,7 +777256,7 @@
       {
        "titolo": "Tossicologia forense",
        "autori": null,
-       "editore": null,
+       "editore": "R. Gagliano Candela - Giuffrè Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -777358,7 +777358,7 @@
       {
        "titolo": "Farmacologia. Principi di base e applicazioni terapeutiche",
        "autori": "ROSSI, CUOMO, RICCARDI",
-       "editore": null,
+       "editore": "Edizioni Minerva medica",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -777947,7 +777947,7 @@
       {
        "titolo": "Neurologia Clinica",
        "autori": "BARONE P., BONUCCELLI U",
-       "editore": null,
+       "editore": "Idelson Gnocchi ed. 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -779581,7 +779581,7 @@
       {
        "titolo": "Manuale di Pediatria",
        "autori": "Lissauer, Carroll",
-       "editore": "Carroll \"Manuale di Pediatria\" Edra Ed. 2018",
+       "editore": "Edra Ed. 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -779605,7 +779605,7 @@
       {
        "titolo": "Neurologia e psichiatria dello sviluppo",
        "autori": "M.Ruggieri, E.Franzoni",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -779981,7 +779981,7 @@
       {
        "titolo": "Manuale di pediatria",
        "autori": null,
-       "editore": null,
+       "editore": "di Lissauer T. Carroll W. - Ed Edra MAsson (5a edizione 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -779993,7 +779993,7 @@
       {
        "titolo": "Pediatria per le professioni sanitarie",
        "autori": null,
-       "editore": null,
+       "editore": "di L. Perrone Ed. Idelson-Gnocchi (2008",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -780005,7 +780005,7 @@
       {
        "titolo": "Pediatria di Nelson",
        "autori": null,
-       "editore": null,
+       "editore": "di R. M. Kliegman - Ed Elsevier (19a edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -780017,7 +780017,7 @@
       {
        "titolo": "Pediatria. Principi e pratica clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di G. Bartolozzi - Ed. Edra Masson (4a edizione 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -780612,7 +780612,7 @@
       {
        "titolo": "Anatomia dei mammiferi domestici",
        "autori": "Atlante: Konig - Liebich",
-       "editore": null,
+       "editore": "vol. 1 e 2 Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -780726,7 +780726,7 @@
       {
        "titolo": "Trattato di anatomia degli animali domestici",
        "autori": "NICKEL- SCHUMMER- SEIFERLE",
-       "editore": null,
+       "editore": "Ed Ambrosiana – Milano Vol II III IV",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -781260,7 +781260,7 @@
       {
        "titolo": "Selezione Genomica della Vacca da latte - Dove Siamo e Dove Andiamo",
        "autori": null,
-       "editore": null,
+       "editore": "Fabiola Canavesi Edizioni Le Point Veterinaire Italie",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -783420,7 +783420,7 @@
       {
        "titolo": "Appunti di Medicina Operatoria Veterinaria",
        "autori": "Spadari A. (2000)",
-       "editore": null,
+       "editore": "Cristiano Giraldi editore",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -783432,7 +783432,7 @@
       {
        "titolo": "Medicina operatoria Veterinaria",
        "autori": "Cheli R., Addis F. (1992)",
-       "editore": "Addis F. (1992): “Medicina operatoria Veterinaria”. UTET",
+       "editore": "UTET",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -783444,7 +783444,7 @@
       {
        "titolo": "Chirurgia dei piccoli animali",
        "autori": "Fossum T.W. (2014)",
-       "editore": null,
+       "editore": "Elsevier MASSON-Quarta edizione",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -783456,7 +783456,7 @@
       {
        "titolo": "Medicina operatoria veterinaria",
        "autori": "Muttini A., Berardinelli P. (2010)",
-       "editore": null,
+       "editore": "Antonio Delfino editore",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -783468,7 +783468,7 @@
       {
        "titolo": "Equine Surgery",
        "autori": "Auer J.A., Stick J.A. (2018)",
-       "editore": "Stick J.A. (2018) “Equine Surgery”. Elsevier",
+       "editore": "Elsevier",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -783480,7 +783480,7 @@
       {
        "titolo": "Colic Surgery in the horse",
        "autori": "Freeman D.E. (2026)",
-       "editore": "Freeman D.E. (2026) “Colic Surgery in the horse”. Wiley",
+       "editore": "Wiley",
        "anno": 2026,
        "edizione": null,
        "isbn": null,
@@ -784535,7 +784535,7 @@
       {
        "titolo": "Sunto delle lezioni di zoognostica canina",
        "autori": "Libro: G, Solaro",
-       "editore": null,
+       "editore": "edizioni ENCI Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -789213,7 +789213,7 @@
       {
        "titolo": "Cambridge Grammar of English: a comprehensive guide: spoken and written grammar usage",
        "autori": "Carter & McCarthy",
-       "editore": null,
+       "editore": "Cambridge",
        "anno": 2006,
        "edizione": null,
        "isbn": null,

@@ -131079,7 +131079,7 @@
         {
          "titolo": "Materials Science and Engineering An Introduction",
          "autori": "W. D. Callister",
-         "editore": null,
+         "editore": "John Wiley & Sons",
          "anno": null,
          "edizione": null,
          "isbn": null,
@@ -230790,7 +230790,7 @@
         {
          "titolo": "Materials Science and Engineering An Introduction",
          "autori": "W. D. Callister",
-         "editore": null,
+         "editore": "John Wiley & Sons",
          "anno": null,
          "edizione": null,
          "isbn": null,
@@ -262596,7 +262596,7 @@
       {
        "titolo": "Una passeggiata tra i Sistemi Dinamici",
        "autori": "G. Benettin",
-       "editore": null,
+       "editore": "https://www.math.unipd.it/~benettin/Galileiana/dispense.pdf",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -298327,7 +298327,7 @@
          "citazione": "Till J., Architecture after Architecture, 2020."
         },
         {
-         "titolo": "The Hinterland, Urbanized?,",
+         "titolo": "The Hinterland, Urbanized?",
          "autori": "Brenner N",
          "editore": null,
          "anno": 2016,
@@ -407057,7 +407057,7 @@
       {
        "titolo": "Elettronica di potenza. Dispositivi e circuiti vol.1",
        "autori": "Rashid, M. H",
-       "editore": null,
+       "editore": "Pearson Education",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -407069,7 +407069,7 @@
       {
        "titolo": "Elettronica di potenza. Applicazioni vol.2",
        "autori": "Rashid, M. H",
-       "editore": null,
+       "editore": "Pearson Education",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -439628,7 +439628,7 @@
         {
          "titolo": "Termodinamica",
          "autori": "M. Calì, P. Gregorio",
-         "editore": "\"Termodinamica\" Esculapio",
+         "editore": "Esculapio",
          "anno": 1997,
          "edizione": null,
          "isbn": null,
@@ -439640,7 +439640,7 @@
         {
          "titolo": "Advanced Engineering Thermodynamic",
          "autori": "A. Bejan",
-         "editore": "\"Advanced Engineering Thermodynamic\" John Wiley & Sons 1997",
+         "editore": "John Wiley & Sons 1997",
          "anno": 1997,
          "edizione": null,
          "isbn": null,

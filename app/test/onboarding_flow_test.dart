@@ -891,6 +891,15 @@ void main() {
         // fino in fondo al passo (si scorre): nessun overflow, «Continua»
         // raggiungibile
         await _tap(tester, find.byKey(const Key('onboarding-appearance-next')));
+        // il passo dopo arriva in modo asincrono (elenco degli atenei): con
+        // tutta la suite in corso può tardare
+        for (
+          var i = 0;
+          i < 300 && find.text('Che università frequenti?').evaluate().isEmpty;
+          i++
+        ) {
+          await _settle(tester, 1);
+        }
         expect(find.text('Che università frequenti?'), findsOneWidget);
         expect(tester.takeException(), isNull);
       });

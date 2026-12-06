@@ -301,7 +301,28 @@ class _SectionSlot extends StatelessWidget {
                           scale: scale,
                           // la sezione si disegna una volta e durante il
                           // passaggio si compone soltanto
-                          child: RepaintBoundary(child: child),
+                          child: RepaintBoundary(
+                            // un'Overlay per sezione: i figli degli
+                            // OverlayPortal della sezione (indicatore del
+                            // valore degli Slider, sempre aperto;
+                            // suggerimenti, menu, completamenti) stanno qui
+                            // dentro e si nascondono con lei,
+                            // anche all'albero semantico. Nell'Overlay
+                            // dell'app restavano visibili al lettore di
+                            // schermo senza un genitore (quello dello Slider
+                            // è tolto da ExcludeSemantics/Offstage) e su
+                            // Windows il ponte di accessibilità rifiutava
+                            // l'aggiornamento e restava rotto fino alla
+                            // chiusura (errori «will not be in the tree»
+                            // dalla prima uscita da Impostazioni: Slider di
+                            // Aspetto nella sezione nascosta; vedi
+                            // docs/avvio_ed_errori.md). Senza ritaglio: un
+                            // suggerimento vicino al bordo può sporgere.
+                            child: Overlay.wrap(
+                              clipBehavior: Clip.none,
+                              child: child,
+                            ),
+                          ),
                         ),
                       ),
                     ),

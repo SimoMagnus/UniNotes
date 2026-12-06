@@ -5263,7 +5263,7 @@
       {
        "titolo": "Biologia dei Microrganismi",
        "autori": "Il testo di riferimento è",
-       "editore": null,
+       "editore": "Gianni Dehò e Enrica Galli – Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -5898,7 +5898,7 @@
       {
        "titolo": "Farmacologia generale e molecolare",
        "autori": "Paoletti, Nicosia, Clementi, Fumagalli",
-       "editore": null,
+       "editore": "UTET e H.P. Rang & M.M. Dale FARMACOLOGIA EDRA Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -6089,7 +6089,7 @@
       {
        "titolo": "Le basi molecolari della Nutrizione",
        "autori": "G. Arienti",
-       "editore": "G. Arienti. \"Le basi molecolari della Nutrizione\". Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -6101,7 +6101,7 @@
       {
        "titolo": "Biochimica della nutrizione",
        "autori": "Ugo Leuzzi, Ersilia Bellocco, Davide Barreca",
-       "editore": "Davide Barreca \"Biochimica della nutrizione\". Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -6160,7 +6160,7 @@
       {
        "titolo": "G. Pagnacco",
        "autori": "Genetica Animale, Applicazioni Zootecniche e Veterinarie",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7880,7 +7880,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "W. H. Brown, B. L. Iverson, E. V. Anslyn, C. S. Foote",
-       "editore": "C. S. Foote – “Chimica Organica” – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7892,7 +7892,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "J. McMurry",
-       "editore": "J. McMurry – “Chimica Organica”- Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7904,7 +7904,7 @@
       {
        "titolo": "Chimica Organica",
        "autori": "P. Y. Bruice",
-       "editore": "P. Y. Bruice- “Chimica Organica” – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8284,7 +8284,7 @@
       {
        "titolo": "Ideas of quantum chemistry",
        "autori": "L. Piela",
-       "editore": "L. Piela \"Ideas of quantum chemistry\" Elsevier",
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8296,7 +8296,7 @@
       {
        "titolo": "Quantum chemistry",
        "autori": "I.N. Levine",
-       "editore": "I.N. Levine \"Quantum chemistry\" Pearson Eds",
+       "editore": "Pearson Eds",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8308,7 +8308,7 @@
       {
        "titolo": "Molecular quantum mechanics",
        "autori": "P. Atkins, R. Friedman",
-       "editore": null,
+       "editore": "Oxford University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8685,7 +8685,7 @@
       {
        "titolo": "Atmospheric Chemistry and Physics",
        "autori": null,
-       "editore": null,
+       "editore": "di J. H. Seinfeld & S. N. Pandis- Wiley- Interscience",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9431,7 +9431,7 @@
       {
        "titolo": "Matematica e Statistica. Le basi per le scienze della vita",
        "autori": null,
-       "editore": null,
+       "editore": "Marco Abate. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10457,7 +10457,7 @@
       {
        "titolo": "SCIENZA E TECNOLOGIA DEI MATERIALI",
        "autori": "William F. Smith",
-       "editore": null,
+       "editore": "Ed. McGraw Hill",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -33108,7 +33108,7 @@
       {
        "titolo": "Complex Analysis",
        "autori": null,
-       "editore": "\"Complex Analysis\" S. Lang Springer Verlag",
+       "editore": "S. Lang Springer Verlag",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33120,7 +33120,7 @@
       {
        "titolo": "Complex Analysis",
        "autori": null,
-       "editore": "\"Complex Analysis\" L.V. Ahlfors McGraw Hill",
+       "editore": "L.V. Ahlfors McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33132,7 +33132,7 @@
       {
        "titolo": "Metodi Matematici per la Fisica",
        "autori": null,
-       "editore": null,
+       "editore": "C. Rossetti Levrotto e Bella editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33144,7 +33144,7 @@
       {
        "titolo": "Introduction to Hilbert Spaces with Applications",
        "autori": null,
-       "editore": null,
+       "editore": "L. Debnath and P. Mikusinski Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34192,7 +34192,7 @@
       {
        "titolo": "Fisica biomedica",
        "autori": "D. Scannicchio",
-       "editore": "D. Scannicchio. \"Fisica biomedica\". Edises (2013)",
+       "editore": "Edises (2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -35542,7 +35542,7 @@
       {
        "titolo": "Elementi di Fisica biomedica",
        "autori": "D. Scannicchio, E. Giroletti",
-       "editore": "E. Giroletti. \"Elementi di Fisica biomedica\". Edises (2023)",
+       "editore": "Edises (2023",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -35793,7 +35793,7 @@
       {
        "titolo": "Principi fondamentali dell’assistenza infermieristica",
        "autori": null,
-       "editore": null,
+       "editore": "Casa Editice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -36163,7 +36163,7 @@
       {
        "titolo": "Principi fondamentali dell'assistenza infermieristica",
        "autori": "Ruth F. Craven – Costance J. Hinrle",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -36187,7 +36187,7 @@
       {
        "titolo": "Diagnisi infermieristiche",
        "autori": "L.J. Carpenito",
-       "editore": null,
+       "editore": "II edizione Casa Editrice Ambrosiana",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -36259,7 +36259,7 @@
       {
        "titolo": "Farmacologia generale e speciale",
        "autori": "Cella. Di Giulio, Gorio, Scaglione",
-       "editore": "Scaglione “Farmacologia generale e speciale” Piccin 2010",
+       "editore": "Piccin 2010",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -36481,7 +36481,7 @@
       {
        "titolo": "Compendio di medicina del lavoro e medicina preventiva degli operatori sanitari",
        "autori": null,
-       "editore": null,
+       "editore": "Autore: Giuliano Franco Editore: Piccin-Nuova Libraria",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -37018,7 +37018,7 @@
       {
        "titolo": "Procedure Infermieristiche",
        "autori": "P. Badon, M. Canesi, A. Monterosso, F. Pellegatta",
-       "editore": "\"Procedure Infermieristiche\" - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -37293,7 +37293,7 @@
       {
        "titolo": "Testo di Chirurgia Specialistica",
        "autori": null,
-       "editore": null,
+       "editore": "Capitoli di Urologia Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38269,7 +38269,7 @@
       {
        "titolo": "Modelli organizzativi e performance dell’assistenza infermieristica",
        "autori": "P. Ripa, P. Bergomi, E. Frisone, D. Loi. Maggioli editore- 2013",
-       "editore": null,
+       "editore": "D. Loi. Maggioli editore- 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -38508,7 +38508,7 @@
       {
        "titolo": "Assistenza infermieristica in salute mentale",
        "autori": "Badon, Palumbo, Saluzzi",
-       "editore": null,
+       "editore": "Casa editrice ambrosiana 2023",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -38567,7 +38567,7 @@
       {
        "titolo": "Manuale di Chirurgia Generale per Scienze Infermieristiche",
        "autori": "GiuliettiP., Marrano N",
-       "editore": null,
+       "editore": "Monduzzi Editore Bologna2005",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -40249,7 +40249,7 @@
       {
        "titolo": "Procedure Infermieristiche",
        "autori": "P. Badon, M. Canesi, A. Monterosso, F. Pellegatta",
-       "editore": "\"Procedure Infermieristiche\" - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -40561,7 +40561,7 @@
       {
        "titolo": "Testo di Chirurgia Specialistica",
        "autori": null,
-       "editore": null,
+       "editore": "Capitoli di Urologia Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43216,7 +43216,7 @@
       {
        "titolo": "Statistica per le Professioni Sanitarie",
        "autori": "Flowler J., Jarvis P., Chevannes M",
-       "editore": null,
+       "editore": "Edizioni EdiSES",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -43538,7 +43538,7 @@
       {
        "titolo": "Testo di Chirurgia Specialistica",
        "autori": null,
-       "editore": null,
+       "editore": "Capitoli di Urologia Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44406,7 +44406,7 @@
       {
        "titolo": "II edizione",
        "autori": "Manuale di programmazione ed organizzazione sanitaria",
-       "editore": null,
+       "editore": "di Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44628,7 +44628,7 @@
       {
        "titolo": "Assistenza infermieristica in salute mentale",
        "autori": "Badon, Palumbo, Saluzzi",
-       "editore": null,
+       "editore": "Casa editrice ambrosiana 2023",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -46295,7 +46295,7 @@
       {
        "titolo": "Algebra Lineare",
        "autori": "M. Abate",
-       "editore": "M. Abate \"Algebra Lineare\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46307,7 +46307,7 @@
       {
        "titolo": "Esercizi di Geometria",
        "autori": "M. Abate, C. de Fabritiis",
-       "editore": "C. de Fabritiis \"Esercizi di Geometria\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46319,7 +46319,7 @@
       {
        "titolo": "Algebra lineare e geometria",
        "autori": "E. Schlesinger",
-       "editore": "E. Schlesinger \"Algebra lineare e geometria\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46331,7 +46331,7 @@
       {
        "titolo": "Esercizi di algebra lineare e geometria",
        "autori": "L. Mauri E. Schlesinger",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46355,7 +46355,7 @@
       {
        "titolo": "Esercizi svolti di geometria e algebra lineare",
        "autori": "G. Catino, S. Mongodi",
-       "editore": null,
+       "editore": "Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46403,7 +46403,7 @@
       {
        "titolo": "Algebra e Matematica Discreta",
        "autori": "A. Facchini",
-       "editore": null,
+       "editore": "Decibel - Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -52291,7 +52291,7 @@
       {
        "titolo": "Strutture in cemento armato - Basi della progettazione - Terza Edizione",
        "autori": "E.Cosenza, G.Manfredi, M.Pecce",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -53289,7 +53289,7 @@
       {
        "titolo": "SCIENZA E TECNOLOGIA DEI MATERIALI",
        "autori": "William F. Smith",
-       "editore": null,
+       "editore": "Ed. McGraw Hill",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -54530,7 +54530,7 @@
       {
        "titolo": "Fondamenti di Informatica in Java",
        "autori": "E. Di Giacomo, W. Didimo",
-       "editore": null,
+       "editore": "Maggioli Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -56360,7 +56360,7 @@
      "url": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=196&annoregolamento=2024&tab=INS&idins=353592",
      "libri": [
       {
-       "titolo": "Reti logiche,",
+       "titolo": "Reti logiche",
        "autori": "M. Morris Mano, Charles R. Kime, Tom Martin",
        "editore": "Pearson",
        "anno": null,
@@ -56372,7 +56372,7 @@
        "citazione": "M. Morris Mano, Charles R. Kime, Tom Martin, “Reti logiche,” 5° Edizione, Pearson, ISBN 889190581X"
       },
       {
-       "titolo": "Progettazione digitale,",
+       "titolo": "Progettazione digitale",
        "autori": "F. Fummi, M.G. Sami, C. Silvano",
        "editore": "McGraw-Hill Education",
        "anno": null,
@@ -71526,7 +71526,7 @@
       {
        "titolo": "Storia della Logopedia",
        "autori": null,
-       "editore": null,
+       "editore": "di Vernero I. e Scindler O. Ed. Springer-Verlag Italia",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -71538,7 +71538,7 @@
       {
        "titolo": "Il Core Competence e il Core Curriculum del logopedista",
        "autori": null,
-       "editore": null,
+       "editore": "di Autori vari Ed. Springer-Verlag Italia",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -71669,7 +71669,7 @@
       {
        "titolo": "Trattato di Cure Infermieristiche",
        "autori": "L. Saiani, A. Brugnolli",
-       "editore": null,
+       "editore": "I-II Vol. III° Edizione Idelson-Gnocchi 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -71780,7 +71780,7 @@
       {
        "titolo": "Il primo vocabolario del bambino",
        "autori": "M.C.Caselli",
-       "editore": null,
+       "editore": "ed. Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -71816,7 +71816,7 @@
       {
        "titolo": "Lo svoluppo del linguaggio nella prima infanzia",
        "autori": "M.Majorano;B.Bertelli;R:Ferrari",
-       "editore": null,
+       "editore": "Carocci Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72495,7 +72495,7 @@
       {
        "titolo": "Manuale di neuropsicologia",
        "autori": "G. Denes et al",
-       "editore": "G. Denes et al. “Manuale di neuropsicologia” Zanichelli 2019",
+       "editore": "Zanichelli 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -72507,7 +72507,7 @@
       {
        "titolo": "Conoscere e rieducare l’afasia",
        "autori": "A. Basso",
-       "editore": null,
+       "editore": "Il Pensiero Scientifico Editore 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -72531,7 +72531,7 @@
       {
        "titolo": "La valutazione della persona con afasia",
        "autori": null,
-       "editore": "“La valutazione della persona con afasia” Carocci Ed. 2021",
+       "editore": "Carocci Ed. 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -74242,7 +74242,7 @@
       {
        "titolo": "Geometria",
        "autori": "Marco Abate",
-       "editore": "Marco Abate \"Geometria\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -74254,7 +74254,7 @@
       {
        "titolo": "Esercizi di Geometria",
        "autori": "Marco Abate, Chiara de Fabritiis",
-       "editore": "Chiara de Fabritiis \"Esercizi di Geometria\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -74266,7 +74266,7 @@
       {
        "titolo": "Minitopologia",
        "autori": "Marco Manetti",
-       "editore": "Marco Manetti “Minitopologia” (dispense online)",
+       "editore": "dispense online",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -74278,7 +74278,7 @@
       {
        "titolo": "Note di Topologia Generale e primi elementi di Topologia Algebrica",
        "autori": "Gianluca Occhetta",
-       "editore": null,
+       "editore": "dispense online",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -74290,7 +74290,7 @@
       {
        "titolo": "Corso di geometria per matematici",
        "autori": "Marius Stoka",
-       "editore": "Marius Stoka “Corso di geometria per matematici” CEDAM",
+       "editore": "CEDAM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78067,7 +78067,7 @@
       {
        "titolo": "Trattando di Scienza ed Arte della Professionalità Ostetrica",
        "autori": "W.Costantini",
-       "editore": null,
+       "editore": "Piccin Nuova Libraria",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -78187,7 +78187,7 @@
       {
        "titolo": "Il periodo espulsivo e dintorni",
        "autori": "L.Danti",
-       "editore": null,
+       "editore": "Piccin Nuova Libraria",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -78211,7 +78211,7 @@
       {
        "titolo": "Pro-muovere il parto. La postura come procedura nel travaglio e nel parto",
        "autori": "A.Regalia et al",
-       "editore": null,
+       "editore": "Carocci editore",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -78281,7 +78281,7 @@
       {
        "titolo": "Trattando di scienza ed arte della professionalità ostetrica. Dall'arte alla scienza. Contributi disciplinari specifici per la formazione delle conoscenze organiche alla base della professione",
        "autori": "W. Costantini",
-       "editore": null,
+       "editore": "Piccin-Nuova libreria",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -78568,7 +78568,7 @@
       {
        "titolo": "Principi di Malattie Infettive",
        "autori": "Leonardo Calza",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -79736,7 +79736,7 @@
       {
        "titolo": "Il periodo espulsivo e dintorni",
        "autori": "Danti L",
-       "editore": "Danti L. \"Il periodo espulsivo e dintorni\" Ed. Piccin 2017",
+       "editore": "Ed. Piccin 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -81171,7 +81171,7 @@
       {
        "titolo": "Saunders. Anatomia veterinaria da colorare",
        "autori": "Baljit Singh",
-       "editore": null,
+       "editore": "Piccin-Nuova Libraria",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -82123,7 +82123,7 @@
       {
        "titolo": "Genetica animale. Applicazioni zootecniche e veterinarie",
        "autori": "G. Pagnacco",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83640,7 +83640,7 @@
       {
        "titolo": "Manuale di Parassitologia Veterinaria",
        "autori": "Guida alle malattie parassitarie degli animali domestici. Puccini, Giangaspero, Traversa. Edagricole Genchi et al",
-       "editore": null,
+       "editore": "Casa Ed. Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -86685,7 +86685,7 @@
       {
        "titolo": "Chimica Organica-Un approccio biologico",
        "autori": "John McMurry",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -104163,7 +104163,7 @@
       {
        "titolo": "Le forme del rilievo. Atlante illustrato di geomorfologia",
        "autori": "Ciccacci S. (2019)",
-       "editore": null,
+       "editore": "Mondadori università Ed",
        "anno": 2019,
        "edizione": null,
        "isbn": "9788861847347",
@@ -104875,7 +104875,7 @@
       {
        "titolo": "Rilevamento geologico",
        "autori": "Cremonini G",
-       "editore": "Cremonini G. \"Rilevamento geologico\" Pitagora editrice",
+       "editore": "Pitagora editrice",
        "anno": 1973,
        "edizione": null,
        "isbn": null,
@@ -104899,7 +104899,7 @@
       {
        "titolo": "Lettura e interpretazione delle carte geologiche",
        "autori": "Butler B.C.M., Bell J.D",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -104911,7 +104911,7 @@
       {
        "titolo": "Structural geology of rocks and regions",
        "autori": "Davis G.H., Reynolds S.J",
-       "editore": null,
+       "editore": "Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109392,7 +109392,7 @@
       {
        "titolo": "Fisica biomedica",
        "autori": "D. Scannicchio",
-       "editore": "D. Scannicchio. \"Fisica biomedica\". Edises (2013)",
+       "editore": "Edises (2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -109654,7 +109654,7 @@
       {
        "titolo": "Biochimica per le scienze motorie",
        "autori": "Di Giulio, Fiorilli, Stefanelli",
-       "editore": null,
+       "editore": "Casa editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109666,7 +109666,7 @@
       {
        "titolo": "Introduzione alla biochimica di Lehninger",
        "autori": "David L Nelson, Michael M Cox",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109678,7 +109678,7 @@
       {
        "titolo": "Biochimica Umana",
        "autori": "Franco Salvatore",
-       "editore": "Franco Salvatore \"Biochimica Umana\" Idelson Gnocchi",
+       "editore": "Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -111666,7 +111666,7 @@
       {
        "titolo": "Elementi di ginnastica artistica",
        "autori": "Antonella Piccotti",
-       "editore": null,
+       "editore": "Calzetti & Mariucci Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -111702,7 +111702,7 @@
       {
        "titolo": "Corso di Ginnastica Attrezzistica – Attività Motoria e disciplina Sportiva",
        "autori": "C. Scotton",
-       "editore": null,
+       "editore": "Maschile) Ed. Libreria Cortina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -120937,7 +120937,7 @@
        "citazione": "Point Vétérinaire Italie.-) Testo: Igiene e tecnologie degli alimenti di origine animale. 2008. G. Colavita. Point Vétérinaire Italie.-) Testo: Ispezione degli alimenti. 2018. B. Cenci Goga. Point Vétérinaire Italie.-) Testo: Sanità pubblica veterinaria e igiene degli alimenti. 2014"
       },
       {
-       "titolo": "di Pomei C. (Ed. Edagricole);",
+       "titolo": "di Pomei C. (Ed. Edagricole)",
        "autori": "La Trasformazione Industriale di Frutta ed Ortaggi",
        "editore": null,
        "anno": null,
@@ -122225,7 +122225,7 @@
       {
        "titolo": "Principi di Microbiologia Medica",
        "autori": "Edra Masson La Placa M",
-       "editore": "Edra Masson La Placa M. \"Principi di Microbiologia Medica\"",
+       "editore": "Edra Masson La Placa M",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -122332,7 +122332,7 @@
       {
        "titolo": "Statistica per le Professioni Sanitarie",
        "autori": "Flowler J., Jarvis P., Chevannes M",
-       "editore": null,
+       "editore": "Edizioni EdiSES",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -122510,7 +122510,7 @@
       {
        "titolo": "Leonardo Calza",
        "autori": "Libro di testo consigliato per approfondimento",
-       "editore": null,
+       "editore": "Principi di Malattie Infettive Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -123000,7 +123000,7 @@
       {
        "titolo": "TRATTATO SULLA CONOSCENZA DELL'ISTOCHIMICA E IMMUNOISTOCHIMICA MEDICA CON CENNI STORICI",
        "autori": "P. Minutillo",
-       "editore": null,
+       "editore": "Edizioni Univers",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -123522,7 +123522,7 @@
       {
        "titolo": "fondamentali",
        "autori": "Sarà fornito dalla docente materiale didattico specifico, organizzato in dispense auto-prodotte ed indicate come",
-       "editore": null,
+       "editore": "organizzato in dispense auto-prodotte ed indicate come",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -125217,7 +125217,7 @@
       {
        "titolo": "Testo di Chirurgia Specialistica",
        "autori": null,
-       "editore": null,
+       "editore": "Capitoli di Urologia Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -135297,7 +135297,7 @@
       {
        "titolo": "Etologia",
        "autori": "Raymond Campman, Felicita Scapini",
-       "editore": "Felicita Scapini \"Etologia\" Ed Zanichelli",
+       "editore": "Ed Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137725,7 +137725,7 @@
       {
        "titolo": "Biologia molecolare della cellula",
        "autori": "Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, Peter Walter",
-       "editore": "Peter Walter \"Biologia molecolare della cellula\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -137879,7 +137879,7 @@
       {
        "titolo": "Introduction to Enzyme and Coenzyme Chemistry",
        "autori": "T.D. Bugg",
-       "editore": null,
+       "editore": "3° Edition John Wiley & Sons",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -140286,7 +140286,7 @@
       {
        "titolo": "Strutture in cemento armato - Basi della progettazione - Terza Edizione",
        "autori": "E.Cosenza, G.Manfredi, M.Pecce",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -140705,7 +140705,7 @@
       {
        "titolo": "Costruzioni in zona sismica",
        "autori": "Castellani A., Faccioli E",
-       "editore": "Faccioli E. \"Costruzioni in zona sismica\". Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -140729,7 +140729,7 @@
       {
        "titolo": "Dynamic of structures: theory and application to earthquake engineering",
        "autori": "Chopra A",
-       "editore": null,
+       "editore": "Prentice Hall. 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -140741,7 +140741,7 @@
       {
        "titolo": "Earthquake Engineering",
        "autori": "Bozorgnia Y., Bertero V.V",
-       "editore": "Bertero V.V. \"Earthquake Engineering\". CRC Press",
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -140753,7 +140753,7 @@
       {
        "titolo": "Introduction to Operational Modal Analysis",
        "autori": "Brincker R., Ventura C",
-       "editore": null,
+       "editore": "Wiley",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -158269,7 +158269,7 @@
       {
        "titolo": "Magnetic Resonace Imaging - the basic",
        "autori": "C Costantinides",
-       "editore": null,
+       "editore": "CRC Press (2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -159448,7 +159448,7 @@
       {
        "titolo": "Quantum theory of many particle systems",
        "autori": "A. L. Fetter, J.D. Walecka",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": 1971,
        "edizione": null,
        "isbn": null,
@@ -159751,7 +159751,7 @@
       {
        "titolo": "Magnetic Resonace Imaging - the basic",
        "autori": "C Costantinides",
-       "editore": null,
+       "editore": "CRC Press (2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -170321,7 +170321,7 @@
       {
        "titolo": "Chemical Process Technology",
        "autori": "Jacob A. Moulijn, Michiel Makkee, Annelies E. van Diepen",
-       "editore": "\"Chemical Process Technology\" Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -170999,7 +170999,7 @@
       {
        "titolo": "Chemical Process Technology",
        "autori": "Jacob A. Moulijn, Michiel Makkee, Annelies E. van Diepen",
-       "editore": "\"Chemical Process Technology\" Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -172100,7 +172100,7 @@
        "citazione": "Feng Zhao, Leonidas J. Guibas, Wireless Sensor Networks: an Information Processing Approach, Elsevier, ISBN: 978-1-55860-914-3, 2004"
       },
       {
-       "titolo": "Sustainable Wireless Sensor Networks,",
+       "titolo": "Sustainable Wireless Sensor Networks",
        "autori": "Winston Seah, Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -172112,7 +172112,7 @@
        "citazione": "Winston Seah, Yen Kheng Tan, “Sustainable Wireless Sensor Networks,”"
       },
       {
-       "titolo": "Smart Wireless Sensor Networks,",
+       "titolo": "Smart Wireless Sensor Networks",
        "autori": "Hoang Duc Chinh and Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -172124,7 +172124,7 @@
        "citazione": "Hoang Duc Chinh and Yen Kheng Tan, “Smart Wireless Sensor Networks,”"
       },
       {
-       "titolo": "Wireless Sensor Networks: Application-Centric Design,",
+       "titolo": "Wireless Sensor Networks: Application-Centric Design",
        "autori": "Dr. Geoff V Merret and Dr. Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -172737,7 +172737,7 @@
        "citazione": "Feng Zhao, Leonidas J. Guibas, Wireless Sensor Networks: an Information Processing Approach, Elsevier, ISBN: 978-1-55860-914-3, 2004"
       },
       {
-       "titolo": "Sustainable Wireless Sensor Networks,",
+       "titolo": "Sustainable Wireless Sensor Networks",
        "autori": "Winston Seah, Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -172749,7 +172749,7 @@
        "citazione": "Winston Seah, Yen Kheng Tan, “Sustainable Wireless Sensor Networks,”"
       },
       {
-       "titolo": "Smart Wireless Sensor Networks,",
+       "titolo": "Smart Wireless Sensor Networks",
        "autori": "Hoang Duc Chinh and Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -172761,7 +172761,7 @@
        "citazione": "Hoang Duc Chinh and Yen Kheng Tan, “Smart Wireless Sensor Networks,”"
       },
       {
-       "titolo": "Wireless Sensor Networks: Application-Centric Design,",
+       "titolo": "Wireless Sensor Networks: Application-Centric Design",
        "autori": "Dr. Geoff V Merret and Dr. Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -173206,7 +173206,7 @@
        "citazione": "Feng Zhao, Leonidas J. Guibas, Wireless Sensor Networks: an Information Processing Approach, Elsevier, ISBN: 978-1-55860-914-3, 2004"
       },
       {
-       "titolo": "Sustainable Wireless Sensor Networks,",
+       "titolo": "Sustainable Wireless Sensor Networks",
        "autori": "Winston Seah, Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -173218,7 +173218,7 @@
        "citazione": "Winston Seah, Yen Kheng Tan, “Sustainable Wireless Sensor Networks,” Hoang Duc Chinh and Yen Kheng Tan, “Smart Wireless Sensor Networks,”"
       },
       {
-       "titolo": "Wireless Sensor Networks: Application-Centric Design,",
+       "titolo": "Wireless Sensor Networks: Application-Centric Design",
        "autori": "Dr. Geoff V Merret and Dr. Yen Kheng Tan",
        "editore": null,
        "anno": null,
@@ -174359,7 +174359,7 @@
       {
        "titolo": "Introduction to Electromagnetic compatibility",
        "autori": "Clayton R. Paul",
-       "editore": null,
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -174371,7 +174371,7 @@
       {
        "titolo": "Electromagnetic compatibilità engineering",
        "autori": "H.W. OTT",
-       "editore": "H.W. OTT “Electromagnetic compatibilità engineering” Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -174541,7 +174541,7 @@
      "url": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8642&annoregolamento=2025&tab=INS&idins=436200",
      "libri": [
       {
-       "titolo": "High-Frequency Integrated Circuits,",
+       "titolo": "High-Frequency Integrated Circuits",
        "autori": "S. Voinigescu",
        "editore": "Cambridge University Press",
        "anno": null,
@@ -174553,7 +174553,7 @@
        "citazione": "S. Voinigescu, \"High-Frequency Integrated Circuits,\" Cambridge University Press, ISBN 978-0-521-87302-4"
       },
       {
-       "titolo": "The Design of CMOS Radio-Frequency Integrated Circuits,",
+       "titolo": "The Design of CMOS Radio-Frequency Integrated Circuits",
        "autori": "T.H. Lee",
        "editore": "Cambridge University Press",
        "anno": null,
@@ -175637,7 +175637,7 @@
       {
        "titolo": "Controllo statistico della qualità",
        "autori": "D. Montgomery",
-       "editore": null,
+       "editore": "McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -178039,7 +178039,7 @@
       {
        "titolo": "Una introduzione alla progettazione e costruzione di macchine",
        "autori": null,
-       "editore": null,
+       "editore": "Enrico Manfredi – Edizioni PLUS- Pisa (2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -178075,7 +178075,7 @@
       {
        "titolo": "Engineering of Creativity",
        "autori": null,
-       "editore": null,
+       "editore": "Semyon D. Savrasky – CRC Press (2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -178087,7 +178087,7 @@
       {
        "titolo": "Inventive thinking through TRIZ",
        "autori": null,
-       "editore": null,
+       "editore": "Michael A. Orloff – Springer – (2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -178099,7 +178099,7 @@
       {
        "titolo": "Axiomatic Design",
        "autori": null,
-       "editore": null,
+       "editore": "Nam Pyo Suh – Oxford University Press – (2001",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -178266,7 +178266,7 @@
       {
        "titolo": "Una introduzione alla progettazione e costruzione di macchine",
        "autori": null,
-       "editore": null,
+       "editore": "Enrico Manfredi – Edizioni PLUS- Pisa (2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -178302,7 +178302,7 @@
       {
        "titolo": "Engineering of Creativity",
        "autori": null,
-       "editore": null,
+       "editore": "Semyon D. Savrasky – CRC Press (2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -178314,7 +178314,7 @@
       {
        "titolo": "Inventive thinking through TRIZ",
        "autori": null,
-       "editore": null,
+       "editore": "Michael A. Orloff – Springer – (2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -178326,7 +178326,7 @@
       {
        "titolo": "Axiomatic Design",
        "autori": null,
-       "editore": null,
+       "editore": "Nam Pyo Suh – Oxford University Press – (2001",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -178819,7 +178819,7 @@
       {
        "titolo": "Theory of plates and shells",
        "autori": "S.P. TIMOSHENKO",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -179113,7 +179113,7 @@
       {
        "titolo": "Controllo statistico della qualità",
        "autori": "D. Montgomery",
-       "editore": null,
+       "editore": "McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -179582,7 +179582,7 @@
       {
        "titolo": "Progettazione e Costruzione di Macchine",
        "autori": "Dispense del corso di",
-       "editore": null,
+       "editore": "Dispense del corso di",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -190194,7 +190194,7 @@
       {
        "titolo": "Complex analysis",
        "autori": "Theodore Gamelin",
-       "editore": null,
+       "editore": "Springer Science Business Media",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -201018,7 +201018,7 @@
       {
        "titolo": "The Bottom Billion",
        "autori": "Letture complementari Collier, Paul, 2007",
-       "editore": "2007 \"The Bottom Billion\" Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -204146,7 +204146,7 @@
       {
        "titolo": "G. Pagnacco",
        "autori": "Genetica Animale, Applicazioni Zootecniche e Veterinarie",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -206177,7 +206177,7 @@
       {
        "titolo": "Bioinorganic chemistry - A short course",
        "autori": "R.M. Roat-Malone",
-       "editore": null,
+       "editore": "Wiley-Interscience",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -206572,7 +206572,7 @@
       {
        "titolo": "Introduzione ai Meccanismi della Chimica Organica",
        "autori": "P. Sykes",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -206596,7 +206596,7 @@
       {
        "titolo": "Elementi di Chimica organica fisica",
        "autori": "G. Molteni",
-       "editore": "G. Molteni \"Elementi di Chimica organica fisica\" Aracne",
+       "editore": "Aracne",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -206608,7 +206608,7 @@
       {
        "titolo": "An Introduction to Chemical Kinetics",
        "autori": "M. R. Wrightn",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -210736,7 +210736,7 @@
       {
        "titolo": "Che cos'è la Pet Therapy",
        "autori": null,
-       "editore": null,
+       "editore": "F.Cirulli-M.Borgi - Carocci Editore -Bussole Roma 2018",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -215430,7 +215430,7 @@
       {
        "titolo": "The Bottom Billion",
        "autori": "Letture complementari Collier, Paul, 2007",
-       "editore": "2007 \"The Bottom Billion\" Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -216116,7 +216116,7 @@
       {
        "titolo": "Tra politica e Società",
        "autori": "L. Ceccarini, I. Diamanti",
-       "editore": "“Tra politica e Società” Il Mulino",
+       "editore": "Il Mulino",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -218172,7 +218172,7 @@
       {
        "titolo": "Valutazione del benessere animale",
        "autori": "DISPENSE di",
-       "editore": null,
+       "editore": "DISPENSE di",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -227004,7 +227004,7 @@
       {
        "titolo": "Igiene degli Alimenti e Nutrizione Umana – La sicurezza alimentare",
        "autori": "Roggi C. e Turconi G",
-       "editore": null,
+       "editore": "Edizioni Mediche Scientifiche Internazionali – Roma",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -230914,7 +230914,7 @@
       {
        "titolo": "Campbell – Biologia e genetica",
        "autori": null,
-       "editore": "\"Campbell – Biologia e genetica\" - Ed. Pearson",
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -230926,7 +230926,7 @@
       {
        "titolo": "Campbell. La forma e la funzione nelle piante",
        "autori": null,
-       "editore": null,
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -234027,7 +234027,7 @@
       {
        "titolo": "Campbell – Biologia e genetica",
        "autori": null,
-       "editore": "\"Campbell – Biologia e genetica\" - Ed. Pearson",
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -234039,7 +234039,7 @@
       {
        "titolo": "Campbell. La forma e la funzione nelle piante",
        "autori": null,
-       "editore": null,
+       "editore": "Ed. Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -250329,7 +250329,7 @@
       {
        "titolo": "Costruzioni in zona sismica",
        "autori": "Castellani A., Faccioli E",
-       "editore": "Faccioli E. \"Costruzioni in zona sismica\". Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -250341,7 +250341,7 @@
       {
        "titolo": "Dynamic of structures: theory and application to earthquake engineering",
        "autori": "Chopra A",
-       "editore": null,
+       "editore": "Prentice Hall. 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -250353,7 +250353,7 @@
       {
        "titolo": "Earthquake Engineering",
        "autori": "Bozorgnia Y., Bertero V.V",
-       "editore": "Bertero V.V. \"Earthquake Engineering\". CRC Press",
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -250897,7 +250897,7 @@
       {
        "titolo": "Costruzioni in zona sismica",
        "autori": "Castellani A., Faccioli E",
-       "editore": "Faccioli E. \"Costruzioni in zona sismica\". Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -250909,7 +250909,7 @@
       {
        "titolo": "Dynamic of structures: theory and application to earthquake engineering",
        "autori": "Chopra A",
-       "editore": null,
+       "editore": "Prentice Hall. 1995",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -250921,7 +250921,7 @@
       {
        "titolo": "Earthquake Engineering",
        "autori": "Bozorgnia Y., Bertero V.V",
-       "editore": "Bertero V.V. \"Earthquake Engineering\". CRC Press",
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -254004,7 +254004,7 @@
       {
        "titolo": "Anatomia Patologia. La sistematica",
        "autori": "P. Gallo, G. D’Amati",
-       "editore": null,
+       "editore": "I-II volume. Edizioni EDRA",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -255714,7 +255714,7 @@
       {
        "titolo": "Principi di Malattie Infettive",
        "autori": "Leonardo Calza",
-       "editore": null,
+       "editore": "Società Editrice Esculapio. -GOLDMAN-CECIL MEDICINE",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -255726,7 +255726,7 @@
       {
        "titolo": "Principi di Malattie Infettive",
        "autori": "Leonardo Calza",
-       "editore": null,
+       "editore": "Società editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -256414,7 +256414,7 @@
       {
        "titolo": "Testo di Chirurgia Specialistica",
        "autori": null,
-       "editore": null,
+       "editore": "Capitoli di Urologia Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -261325,7 +261325,7 @@
       {
        "titolo": "Robbins e Cotran: Le basi patologiche delle malattie",
        "autori": "Kumar, Abbas, Aster",
-       "editore": null,
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -261337,7 +261337,7 @@
       {
        "titolo": "Patologia generale e Fisiopatologia Generale",
        "autori": "Pontieri, Russo, Frati",
-       "editore": "Frati \"Patologia generale e Fisiopatologia Generale\" Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -261975,7 +261975,7 @@
       {
        "titolo": "Anatomia Patologia. La sistematica",
        "autori": "P. Gallo, G. D’Amati",
-       "editore": null,
+       "editore": "I-II volume. Edizioni EDRA",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -267180,7 +267180,7 @@
       {
        "titolo": "testo di Anatomia veterinaria",
        "autori": "K.M. Dyce, W.O. Sack, C.J.G. Wensing",
-       "editore": null,
+       "editore": "Vol. I e II Antonio Delfino Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -267323,7 +267323,7 @@
       {
        "titolo": "Principi di Biochimica di Lehninger",
        "autori": "M.L. Nelson, M.M. Cox",
-       "editore": "M.M. Cox \"Principi di Biochimica di Lehninger\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -267335,7 +267335,7 @@
       {
        "titolo": "Biochimica e biologia molecolare. Principi e tecniche",
        "autori": "K. Wilson, J. Walker",
-       "editore": null,
+       "editore": "Cortina Raffaello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268819,7 +268819,7 @@
       {
        "titolo": "T.A. Brown",
        "autori": "Genomi 4",
-       "editore": "Genomi 4 \"T.A. Brown\" Edises",
+       "editore": "Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268831,7 +268831,7 @@
       {
        "titolo": "Arhur M.Lesk",
        "autori": "Introduzione alla Bioinformatica",
-       "editore": "Introduzione alla Bioinformatica \"Arhur M.Lesk\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -268855,7 +268855,7 @@
       {
        "titolo": "Statistica per le scienze economiche e sociali",
        "autori": "Borra, S. e Di Ciaccio, A",
-       "editore": null,
+       "editore": "III edizione McGraw-Hill Education Triola",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273838,7 +273838,7 @@
       {
        "titolo": "Manuale di pronto soccorso nel cane e nel gatto",
        "autori": "Viganò F",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -273850,7 +273850,7 @@
       {
        "titolo": "Terapia intensiva nel cane e nel gatto",
        "autori": "Vigano F",
-       "editore": "Vigano F. \"Terapia intensiva nel cane e nel gatto\" Elsevier",
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -275525,7 +275525,7 @@
       {
        "titolo": "Principi di Microbiologia Medica",
        "autori": "Edra Masson La Placa M",
-       "editore": "Edra Masson La Placa M . \"Principi di Microbiologia Medica\"",
+       "editore": "Edra Masson La Placa M",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -276034,7 +276034,7 @@
       {
        "titolo": "Robbins e Cotran: Le basi patologiche delle malattie",
        "autori": "Kumar, Abbas, Aster",
-       "editore": null,
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -276046,7 +276046,7 @@
       {
        "titolo": "Patologia generale e Fisiopatologia Generale",
        "autori": "Pontieri, Russo, Frati",
-       "editore": "Frati \"Patologia generale e Fisiopatologia Generale\" Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -277132,7 +277132,7 @@
       {
        "titolo": "Disordini craniomandibolari",
        "autori": "Sandro Prati",
-       "editore": "Sandro Prati \"Disordini craniomandibolari\" Edizioni Martina",
+       "editore": "Edizioni Martina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -277144,7 +277144,7 @@
       {
        "titolo": "Il trattamento delle disfunzioni e dei disordini temporomandibolari",
        "autori": "Jeffrey P.Okeson",
-       "editore": null,
+       "editore": "edizioni Martina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -277773,7 +277773,7 @@
       {
        "titolo": "disordini craniomandiblari",
        "autori": "Sandro Prati",
-       "editore": "Sandro Prati \" disordini craniomandiblari\" Edizioni Martina",
+       "editore": "Edizioni Martina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -280247,7 +280247,7 @@
       {
        "titolo": "Fondamenti di Fisica",
        "autori": "Un possibile testo di livello universitario è: D. Halliday, R. Resnik, K.S. Krane",
-       "editore": "“Fondamenti di Fisica” - Casa Editrice Ambrosiana",
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -280259,7 +280259,7 @@
       {
        "titolo": "Insegnare ed apprendere Fisica nella scuola dell'infanzia e primaria",
        "autori": "Matteo Leone",
-       "editore": null,
+       "editore": "Mondadori Education",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -282672,7 +282672,7 @@
       {
        "titolo": "Biopolymers from Renewable Resources",
        "autori": "Edizioni Nuova Cultura - Material from",
-       "editore": null,
+       "editore": "Edizioni Nuova Cultura - Material from",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -282754,7 +282754,7 @@
       {
        "titolo": "Chemical Process Technology",
        "autori": "Jacob A. Moulijn, Michiel Makkee, Annelies E. van Diepen",
-       "editore": "\"Chemical Process Technology\" Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -283209,7 +283209,7 @@
       {
        "titolo": "Chemical Process Technology",
        "autori": "Jacob A. Moulijn, Michiel Makkee, Annelies E. van Diepen",
-       "editore": "\"Chemical Process Technology\" Wiley",
+       "editore": "Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -287679,7 +287679,7 @@
        "citazione": "Pozzati, P. : \"Teoria e tecnica delle strutture\", Vol. 2°, Parte 2a, UTET"
       },
       {
-       "titolo": "Corso di Tecnica delle Costruzioni, Parte C, Levrotto e Bella. Doebelin, E. O.:",
+       "titolo": "Corso di Tecnica delle Costruzioni, Parte C, Levrotto e Bella. Doebelin, E. O.",
        "autori": "Oberti, G",
        "editore": "Levrotto e Bella. Doebelin",
        "anno": null,

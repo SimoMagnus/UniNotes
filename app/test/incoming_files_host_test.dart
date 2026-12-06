@@ -100,6 +100,10 @@ void main() {
     await _settle(tester, 10);
     await tester.tap(find.text('Salva'));
     await _settle(tester);
+    // copia dei file asincrona: con tutta la suite in corso può tardare
+    for (var i = 0; i < 40 && saved == null; i++) {
+      await _settle(tester, 10);
+    }
     expect(saved, isTrue);
     final out = File(p.join(tmp.path, 'materiali', 'Fisica I', 'slide.pdf'));
     await tester.runAsync(() async {

@@ -5644,7 +5644,7 @@
       {
        "titolo": "Chimica Ambientale",
        "autori": "Sono consigliati: 1) C. Baird",
-       "editore": null,
+       "editore": "3°Ed Zanichelli",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -7133,7 +7133,7 @@
       {
        "titolo": "Basi di dati: modelli e linguaggi di interrogazione",
        "autori": "P. Atzeni, S. Ceri, S. Paraboschi, R. Torlone",
-       "editore": null,
+       "editore": "6a edizione. McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -11648,7 +11648,7 @@
       {
        "titolo": "Psychiatry",
        "autori": "N.Burton",
-       "editore": "N.Burton. “Psychiatry”. Acreron Press",
+       "editore": "Acreron Press",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -13723,7 +13723,7 @@
       {
        "titolo": "Principi di neuroscienze",
        "autori": "Kandel E.R., Schwartz J-H., Jessell T.M. et al",
-       "editore": null,
+       "editore": "Quarta edizione. Casa Editrice Ambrosiana2015",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15579,7 +15579,7 @@
       {
        "titolo": "Aggregazioni giovanili devianti",
        "autori": "N. Malizia",
-       "editore": null,
+       "editore": "Edizioni Libreria Universitaria",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -21913,7 +21913,7 @@
       {
        "titolo": "Stormwater Collection Systems Design Handbook",
        "autori": "L. Mays",
-       "editore": null,
+       "editore": "Ed. McGraw – Hill",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -21925,7 +21925,7 @@
       {
        "titolo": "Water Distribution System Handbook",
        "autori": "L. Mays",
-       "editore": null,
+       "editore": "Ed. McGraw – Hill",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -23135,7 +23135,7 @@
       {
        "titolo": "Sicurezza dei computer e delle reti",
        "autori": "William Stallings",
-       "editore": "\"Sicurezza dei computer e delle reti\" - Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": "9788891915290",
@@ -24414,7 +24414,7 @@
       {
        "titolo": "Non solo farmaci - Pillole e parole in terapia",
        "autori": "Francesco Rovetto",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -24426,7 +24426,7 @@
       {
        "titolo": "Disturbi psicologici e terapia cognitivo- comportamentale. Modelli e interventi clinici di terza generazione",
        "autori": "Douglas W. Woods, Jonathan W. Kanter",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -24438,7 +24438,7 @@
       {
        "titolo": "Oltre il DSM",
        "autori": "Steven C. Hayes, Stefan G. Hofmann",
-       "editore": "Stefan G. Hofmann “Oltre il DSM” Franco Angeli",
+       "editore": "Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31259,7 +31259,7 @@
       {
        "titolo": "Fisica per le scienze della vita",
        "autori": "Andrea Alessandrini",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana (cea",
        "anno": 2023,
        "edizione": null,
        "isbn": "9788808920454",
@@ -31507,7 +31507,7 @@
       {
        "titolo": "Testo Atlante di Biochimica",
        "autori": "Koolman J., Rohm K",
-       "editore": "Rohm K. “Testo Atlante di Biochimica” (Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788808820266",
@@ -33776,7 +33776,7 @@
       {
        "titolo": "Introduction to Medical Physics",
        "autori": "A. Bacchetta, D. Scannicchio",
-       "editore": null,
+       "editore": "Casa Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -34036,7 +34036,7 @@
       {
        "titolo": "Testo Atlante di Biochimica",
        "autori": "Koolman J., Rohm K",
-       "editore": "Rohm K. “Testo Atlante di Biochimica” (Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788808820266",
@@ -35020,7 +35020,7 @@
       {
        "titolo": "Fisica per le scienze della vita",
        "autori": "Andrea Alessandrini",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana (cea",
        "anno": 2023,
        "edizione": null,
        "isbn": "9788808920454",
@@ -35254,7 +35254,7 @@
       {
        "titolo": "Testo Atlante di Biochimica",
        "autori": "Koolman J., Rohm K",
-       "editore": "Rohm K. “Testo Atlante di Biochimica” (Zanichelli",
+       "editore": "Zanichelli",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788808820266",

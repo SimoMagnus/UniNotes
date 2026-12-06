@@ -102,6 +102,15 @@ void main() {
     expect(find.text('Accedi con Google'), findsOneWidget);
     // Tabella dei modelli: chiusa (a tendina), si apre con un tocco.
     expect(find.text('large-v3-turbo-q5_0'), findsNothing);
+    // la card di Whisper legge i modelli in modo asincrono: con tutta la
+    // suite in corso la tabella può arrivare dopo
+    for (
+      var i = 0;
+      i < 200 && find.byKey(const Key('whisper-models')).evaluate().isEmpty;
+      i++
+    ) {
+      await _settle(tester, 1);
+    }
     await tester.tap(find.byKey(const Key('whisper-models')));
     for (var i = 0; i < 5; i++) {
       await tester.pump(const Duration(milliseconds: 100));

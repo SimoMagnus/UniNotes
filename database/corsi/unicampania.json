@@ -1872,7 +1872,7 @@
       {
        "titolo": "I principi di biochimica di Lehninger",
        "autori": "David L Nelson Michael M Cox",
-       "editore": null,
+       "editore": "Ed Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1884,7 +1884,7 @@
       {
        "titolo": "Biochimica",
        "autori": "Jeremy M. Berg, John L. Tymoczko e Lubert Stryer",
-       "editore": "John L. Tymoczko e Lubert Stryer \"Biochimica\" Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9926,7 +9926,7 @@
       {
        "titolo": "La Statistica applicata al Turismo",
        "autori": "Vaccaro G., (2007)",
-       "editore": "“ La Statistica applicata al Turismo”.Hoepli",
+       "editore": "Hoepli",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -11681,7 +11681,7 @@
       {
        "titolo": "An Introduction to Statistical Learning",
        "autori": "James, G., Witten, D., Hastie, T., & Tibshirani, R",
-       "editore": "R. \"An Introduction to Statistical Learning\". Springer",
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -11693,7 +11693,7 @@
       {
        "titolo": "Introduzione all'apprendimento statistico",
        "autori": "James, G., Witten, D., Hastie, T., & Tibshirani, R",
-       "editore": "R. \"Introduzione all'apprendimento statistico\". PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12377,7 +12377,7 @@
       {
        "titolo": "An Introduction to Statistical Learning",
        "autori": "James, G., Witten, D., Hastie, T., & Tibshirani, R",
-       "editore": "R. \"An Introduction to Statistical Learning\". Springer",
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12389,7 +12389,7 @@
       {
        "titolo": "Introduzione all'apprendimento statistico",
        "autori": "James, G., Witten, D., Hastie, T., & Tibshirani, R",
-       "editore": "R. \"Introduzione all'apprendimento statistico\". PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15541,7 +15541,7 @@
       {
        "titolo": "Termodinamica e trasmissione del calore",
        "autori": "Y. Cengel",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15975,7 +15975,7 @@
       {
        "titolo": "La storia dell’architettura attraverso i sensi",
        "autori": "Barbara Anna",
-       "editore": null,
+       "editore": "Postmedia Books Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -15987,7 +15987,7 @@
       {
        "titolo": "Teorica di arredamento e design",
        "autori": "De Fusco Renato",
-       "editore": null,
+       "editore": "Edizioni Liguori Napoli 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -15999,7 +15999,7 @@
       {
        "titolo": "Una semiotica per il design",
        "autori": "De Fusco Renato",
-       "editore": null,
+       "editore": "Edizioni FrancoAngeli Milano 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -16011,7 +16011,7 @@
       {
        "titolo": "Architettura degli interni",
        "autori": "Cornoldi Adriano",
-       "editore": "“Architettura degli interni” Edizioni IL POLIGRAFO 2005",
+       "editore": "Edizioni IL POLIGRAFO 2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -16071,7 +16071,7 @@
       {
        "titolo": "Breve trattato sulla decrescita serena",
        "autori": "Latouche Serge",
-       "editore": null,
+       "editore": "Edizioni Bollati Boringhieri Torino 2008 Viale Guido",
        "anno": 2010,
        "edizione": null,
        "isbn": null,
@@ -31179,7 +31179,7 @@
       {
        "titolo": "Environmental Physics",
        "autori": "C. Smith",
-       "editore": null,
+       "editore": "Routledge (Taylor & Francis",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31191,7 +31191,7 @@
       {
        "titolo": "Tomorrow's Energy",
        "autori": "P. Hoffman",
-       "editore": "P. Hoffman: \"Tomorrow's Energy\" - The MIT press",
+       "editore": "The MIT press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31241,7 +31241,7 @@
       {
        "titolo": "Environmental Physics",
        "autori": "C. Smith",
-       "editore": null,
+       "editore": "Routledge (Taylor & Francis",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31253,7 +31253,7 @@
       {
        "titolo": "Tomorrow's Energy",
        "autori": "P. Hoffman",
-       "editore": "P. Hoffman: \"Tomorrow's Energy\" - The MIT press",
+       "editore": "The MIT press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -36049,7 +36049,7 @@
       {
        "titolo": "ATLANTE DI ISTOLOGIA",
        "autori": "G. Papaccio- V Tirino",
-       "editore": null,
+       "editore": "III Edizione Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -37793,7 +37793,7 @@
       {
        "titolo": "Chimica e Biochimica",
        "autori": "Bertoldi, Colombo, Magni, Marin, Palestini",
-       "editore": "Palestini: \"Chimica e Biochimica\"- EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -37805,7 +37805,7 @@
       {
        "titolo": "Chimica & Biochimica",
        "autori": "Stefani Taddei",
-       "editore": "Stefani Taddei: \"Chimica & Biochimica\" - Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58772,7 +58772,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G.Carpinelli",
-       "editore": null,
+       "editore": "pubblicato da Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -74216,7 +74216,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G.Carpinelli",
-       "editore": null,
+       "editore": "pubblicato da Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -80204,7 +80204,7 @@
       {
        "titolo": "I mille anni del medioevo",
        "autori": "G. Piccinni",
-       "editore": "\"I mille anni del medioevo\" edizioni Mylab",
+       "editore": "edizioni Mylab",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -93881,7 +93881,7 @@
       {
        "titolo": "Appunti di Zoologia adattativa",
        "autori": "D’ANIELLO",
-       "editore": "D’ANIELLO – “Appunti di Zoologia adattativa” – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -93893,7 +93893,7 @@
       {
        "titolo": "Zoologia",
        "autori": "DE BERNARDI e altri",
-       "editore": null,
+       "editore": "Parte sistematica e generale) – Idelson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95741,7 +95741,7 @@
       {
        "titolo": "Atlante di diversità e morfologia degli invertebrati",
        "autori": "SABELLI B",
-       "editore": null,
+       "editore": "Piccin-Nuova Libraria",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95753,7 +95753,7 @@
       {
        "titolo": "Zoologia",
        "autori": "DE BERNARDI e altri",
-       "editore": null,
+       "editore": "Parte sistematica e generale) – Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95824,7 +95824,7 @@
       {
        "titolo": "Zoologia",
        "autori": "DE BERNARDI e altri",
-       "editore": null,
+       "editore": "Parte sistematica e Generale) – Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95836,7 +95836,7 @@
       {
        "titolo": "Zoologia",
        "autori": "CASIRAGHI e altri",
-       "editore": "CASIRAGHI e altri – “Zoologia” – UTET",
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95848,7 +95848,7 @@
       {
        "titolo": "Diversità Animale",
        "autori": "HICKMAN e altri",
-       "editore": null,
+       "editore": "XVI edizione – McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95860,7 +95860,7 @@
       {
        "titolo": "Appunti di Zoologia adattativa",
        "autori": "D’ANIELLO",
-       "editore": "D’ANIELLO – “Appunti di Zoologia adattativa” – EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -105901,7 +105901,7 @@
       {
        "titolo": "Informatica arte e mestiere",
        "autori": "Dino Mandrioli, Stefano Ceri, Licia Sbattella, Paolo Cremonesi, Gianpaolo Cugola",
-       "editore": "“Informatica arte e mestiere” McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -107054,7 +107054,7 @@
       {
        "titolo": "Fondamenti Anatomofisiologici e Neuroscienze del Comportamento",
        "autori": "Maravita A., Bolognini N. (a cura di)",
-       "editore": null,
+       "editore": "Poletto Editore",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -115947,7 +115947,7 @@
       {
        "titolo": "Oh - Manuale di terapia intensiva",
        "autori": "Andrew D. Bersten, Neil Soni",
-       "editore": "Neil Soni “Oh - Manuale di terapia intensiva” edit. Elsevier",
+       "editore": "edit. Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -117912,7 +117912,7 @@
       {
        "titolo": "Elementi di Fisica Biomedica",
        "autori": "D. Scannicchio, E. Giroletti",
-       "editore": "E. Giroletti “Elementi di Fisica Biomedica” EDISES Editrice",
+       "editore": "EDISES Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118127,7 +118127,7 @@
       {
        "titolo": "Atlante di Istologia",
        "autori": "G. Papaccio – V. Tirino",
-       "editore": null,
+       "editore": "Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118151,7 +118151,7 @@
       {
        "titolo": "ATLANTE DI ISTOLOGIA",
        "autori": "G. Papaccio- V Tirino",
-       "editore": null,
+       "editore": "III Edizione Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118371,7 +118371,7 @@
       {
        "titolo": "Genetica umana molecolare",
        "autori": "T. Strachan A.P. Read",
-       "editore": "T. Strachan A.P. Read. “Genetica umana molecolare” UTET",
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118852,7 +118852,7 @@
       {
        "titolo": "Tossicologia Forense",
        "autori": null,
-       "editore": null,
+       "editore": "Roberto Gagliano Candela - Giuffrè Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -118979,7 +118979,7 @@
       {
        "titolo": "Farmacologia generale e speciale",
        "autori": "Di Giulio, Gorio",
-       "editore": null,
+       "editore": "II Edizione. Casa Editrice Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -121663,7 +121663,7 @@
       {
        "titolo": "Elementi di Fisica Biomedica",
        "autori": "D. Scannicchio, E. Giroletti",
-       "editore": "E. Giroletti “Elementi di Fisica Biomedica” EDISES Editrice",
+       "editore": "EDISES Editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -129070,7 +129070,7 @@
       {
        "titolo": "Oh - Manuale di terapia intensiva",
        "autori": "Andrew D. Bersten, Neil Soni",
-       "editore": "Neil Soni “Oh - Manuale di terapia intensiva” edit. Elsevier",
+       "editore": "edit. Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -135186,7 +135186,7 @@
       {
        "titolo": "Fisiologia",
        "autori": "Stanfield",
-       "editore": "Stanfield “Fisiologia” IV edizione- Edises editore",
+       "editore": "IV edizione- Edises editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -142615,7 +142615,7 @@
       {
        "titolo": "Lo Stato Innovatore",
        "autori": null,
-       "editore": "“Lo Stato Innovatore” Mariana Mazzucato. Laterza 2014",
+       "editore": "Mariana Mazzucato. Laterza 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -151339,7 +151339,7 @@
       {
        "titolo": "Pillole",
        "autori": null,
-       "editore": "«Pillole» di cultura religiosa medievale (dispense sul sito)",
+       "editore": "di cultura religiosa medievale (dispense sul sito",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -152906,7 +152906,7 @@
       {
        "titolo": "Theory of plates and Shells",
        "autori": "S.P. Timoshenko,– S.Woinowsky – Krieger",
-       "editore": null,
+       "editore": "McGRAW-HILL INTERNATIONAL EDITIONSS.P. Timoshenko",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -162144,7 +162144,7 @@
       {
        "titolo": "Digital integrated circuits – a design perspective",
        "autori": "Jan M. Rabaey, Anantha Chandrakasan, Borivoje Nikolic",
-       "editore": null,
+       "editore": "Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -162873,7 +162873,7 @@
       {
        "titolo": "Foundations for Microwave Engineering",
        "autori": "Robert E. Collin",
-       "editore": null,
+       "editore": "Mcgraw Hill Higher Education",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -163258,7 +163258,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -163509,7 +163509,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -165186,7 +165186,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -166719,7 +166719,7 @@
       {
        "titolo": "Springer handbook of robotics",
        "autori": "B. Siciliano, O. Khatib (Eds.)",
-       "editore": "O. Khatib (Eds.) “Springer handbook of robotics”",
+       "editore": null,
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -167045,7 +167045,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -169282,7 +169282,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -170603,7 +170603,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -171059,7 +171059,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -172145,7 +172145,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l’energia",
        "autori": "G. Carpinelli",
-       "editore": null,
+       "editore": "published by Edizioni dell’Università di Cassino",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -173873,7 +173873,7 @@
       {
        "titolo": "Introduzione alla meccanica quantistica",
        "autori": "David J. Griffiths",
-       "editore": null,
+       "editore": "Ed. Casa editrice Ambrosiana (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -173897,7 +173897,7 @@
       {
        "titolo": "Elementi di Fisica moderma per l’informazione quantistica",
        "autori": "V. Corato, C. Granata, B. Ruggiero, P. Silvestrini",
-       "editore": null,
+       "editore": "Ed. Aracne (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -176043,7 +176043,7 @@
       {
        "titolo": "Introduzione alla meccanica quantistica",
        "autori": "David J. Griffiths",
-       "editore": null,
+       "editore": "Ed. Casa editrice Ambrosiana (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -176067,7 +176067,7 @@
       {
        "titolo": "Elementi di Fisica moderma per l’informazione quantistica",
        "autori": "V. Corato, C. Granata, B. Ruggiero, P. Silvestrini",
-       "editore": null,
+       "editore": "Ed. Aracne (2005",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -178348,7 +178348,7 @@
       {
        "titolo": "Introduction to Biophotonics",
        "autori": "P. N. Prasad",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -178360,7 +178360,7 @@
       {
        "titolo": "Methods in Molecular Biophysics",
        "autori": "I. N. Serdyuk, N. R. Zaccai, J. Zaccai",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -188594,7 +188594,7 @@
       {
        "titolo": "Manuale di riabilitazione neuropsicologica",
        "autori": "Vallar G., Papagno C. (a cura di)",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -189264,7 +189264,7 @@
       {
        "titolo": "Fondamenti Anatomofisiologici e Neuroscienze del Comportamento",
        "autori": "Maravita A., Bolognini N. (a cura di)",
-       "editore": null,
+       "editore": "Poletto Editore",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -199697,7 +199697,7 @@
       {
        "titolo": "Farmacologia per le Professioni Sanitarie",
        "autori": "Rossi F. Cuomo V. Riccardi C",
-       "editore": null,
+       "editore": "2014 Edizioni Minerva Medica",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -203910,7 +203910,7 @@
        "citazione": "Ricerche storiche, Reggio Emilia, Diabasis, 2009 H.-W. Kruft, Le città utopiche. La città ideale dal XV al XVIII secolo fra utopia e realtà, Laterza, Roma-Bari 1990"
       },
       {
-       "titolo": ", Bari 1991 I. Insolera,",
+       "titolo": ", Bari 1991 I. Insolera",
        "autori": "Una Cronologia",
        "editore": null,
        "anno": 1993,
@@ -204917,7 +204917,7 @@
       {
        "titolo": "La storia dell’architettura attraverso i sensi",
        "autori": "Barbara Anna",
-       "editore": null,
+       "editore": "Postmedia Books Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -212303,7 +212303,7 @@
       {
        "titolo": "Atlante di Istologia",
        "autori": "G. Papaccio",
-       "editore": "G. Papaccio “Atlante di Istologia”. Idelson Gnocchi Editore",
+       "editore": "Idelson Gnocchi Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -212327,7 +212327,7 @@
       {
        "titolo": "Istologia di V. Monesi",
        "autori": "A. Vari",
-       "editore": "A. Vari “Istologia di V. Monesi” Piccin Editore",
+       "editore": "Piccin Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,

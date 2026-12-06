@@ -942,7 +942,7 @@
       {
        "titolo": "Stechiometria e laboratorio di chimica generale",
        "autori": null,
-       "editore": "\"Stechiometria e laboratorio di chimica generale\" Pearson",
+       "editore": "Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1598,7 +1598,7 @@
       {
        "titolo": "Eserciziario di Genetica",
        "autori": "D. Ghisotti e L. Ferrari",
-       "editore": null,
+       "editore": "PICCIN 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -2222,7 +2222,7 @@
       {
        "titolo": "Dai Geni ai Genomi",
        "autori": "Dale J.W. & von Schantz M",
-       "editore": "Dale J.W. & von Schantz M. “Dai Geni ai Genomi”. EdiSEs",
+       "editore": "EdiSEs",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2234,7 +2234,7 @@
       {
        "titolo": "Biotecnologie Molecolari",
        "autori": "Brown T.A",
-       "editore": "Brown T.A. “Biotecnologie Molecolari”. Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3035,7 +3035,7 @@
       {
        "titolo": "Biotecnologie molecolari",
        "autori": "T.A. Brown",
-       "editore": "T.A. Brown “Biotecnologie molecolari” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3047,7 +3047,7 @@
       {
        "titolo": "Metodologie biochimiche e biomolecolari",
        "autori": "M. Maccarrone",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3059,7 +3059,7 @@
       {
        "titolo": "Analisi dei geni e genomi",
        "autori": "R.J. Reece",
-       "editore": "R.J. Reece “Analisi dei geni e genomi” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3071,7 +3071,7 @@
       {
        "titolo": "Dai geni ai genomi",
        "autori": "J.W. Dale and M. von Schantz",
-       "editore": "J.W. Dale and M. von Schantz “Dai geni ai genomi” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10025,7 +10025,7 @@
       {
        "titolo": "Manuale di Matematica - Metodi e applicazioni",
        "autori": "Scaglianti, L., Torriero, A., Scovenna, M",
-       "editore": null,
+       "editore": "Edizioni CEDAM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10037,7 +10037,7 @@
       {
        "titolo": "Matematica - Esercizi e temi d’esame",
        "autori": "Scovenna, M., Grassi, R",
-       "editore": "R. \"Matematica - Esercizi e temi d’esame\". Edizioni CEDAM",
+       "editore": "Edizioni CEDAM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18849,7 +18849,7 @@
       {
        "titolo": "LA CONTABILITA’ GENERALE TRA TRADIZIONE E INNOVAZIONE.I processi amministrativi e il Sistema Amministrativo Integrato",
        "autori": "P. Saracino",
-       "editore": null,
+       "editore": "Giappichelli",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -26739,7 +26739,7 @@
       {
        "titolo": "MALATTIE DELL'APPARATO RESPIRATORIO",
        "autori": "Bonsignore G., Bellia V",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -26751,7 +26751,7 @@
       {
        "titolo": "Fisiologia polmonare",
        "autori": "Levitzky M. G",
-       "editore": "Levitzky M. G. «Fisiologia polmonare» Editore: McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -29336,7 +29336,7 @@
       {
        "titolo": "MALATTIE DELL'APPARATO RESPIRATORIO",
        "autori": "Bonsignore G., Bellia V",
-       "editore": null,
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -29348,7 +29348,7 @@
       {
        "titolo": "Fisiologia polmonare",
        "autori": "Levitzky M. G",
-       "editore": "Levitzky M. G. «Fisiologia polmonare» Editore: McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -30452,7 +30452,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -30464,7 +30464,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38383,7 +38383,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38395,7 +38395,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43922,7 +43922,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43934,7 +43934,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -49448,7 +49448,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -49460,7 +49460,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -55766,7 +55766,7 @@
       {
        "titolo": "A concrete introduction to higher algebra. Second edition",
        "autori": "Childs, Lindsay N",
-       "editore": null,
+       "editore": "Undergraduate Texts in Mathematics. Springer-Verlag",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -59915,7 +59915,7 @@
       {
        "titolo": "Esercizi di stile",
        "autori": "Raymond Queneau",
-       "editore": "Raymond Queneau - \"Esercizi di stile\" - Einaudi",
+       "editore": "Einaudi",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -66222,7 +66222,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66234,7 +66234,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69351,7 +69351,7 @@
       {
        "titolo": "Medicina legale orientata per problemi",
        "autori": "Zagra M., Argo A",
-       "editore": "Argo A. “Medicina legale orientata per problemi”. Edra 2^ Ed",
+       "editore": "Edra 2^ Ed",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -69363,7 +69363,7 @@
       {
        "titolo": "Medicina Legale",
        "autori": "Cicognani A., Fallani M., Pelotti S",
-       "editore": "Pelotti S. “Medicina Legale”. Soc. Ed. Esculapio",
+       "editore": "Soc. Ed. Esculapio",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -70314,7 +70314,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -70326,7 +70326,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73206,7 +73206,7 @@
       {
        "titolo": "Medicina legale orientata per problemi",
        "autori": "Zagra M., Argo A",
-       "editore": "Argo A. “Medicina legale orientata per problemi”. Edra 2^ Ed",
+       "editore": "Edra 2^ Ed",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -73218,7 +73218,7 @@
       {
        "titolo": "Medicina Legale",
        "autori": "Cicognani A., Fallani M., Pelotti S",
-       "editore": "Pelotti S. “Medicina Legale”. Soc. Ed. Esculapio",
+       "editore": "Soc. Ed. Esculapio",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -73858,7 +73858,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": null,
-       "editore": "“Anatomia Umana” di Martini - Timmons – Tallitsch EdiSES",
+       "editore": "di Martini - Timmons – Tallitsch EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73870,7 +73870,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": null,
-       "editore": "“Anatomia Umana” di Saladin PICCIN",
+       "editore": "di Saladin PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73906,7 +73906,7 @@
       {
        "titolo": "Netter Anatomia da colorare",
        "autori": null,
-       "editore": "“Netter Anatomia da colorare” di Hansen Ed PICCIN",
+       "editore": "di Hansen Ed PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73930,7 +73930,7 @@
       {
        "titolo": "Junqueira Istologia",
        "autori": null,
-       "editore": "«Junqueira Istologia\" di Mescher and Junquiera. Ed PICCIN",
+       "editore": "di Mescher and Junquiera. Ed PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78301,7 +78301,7 @@
       {
        "titolo": "Elementi di Fisica vol. 1 - Meccanica e Termodinamica",
        "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -80112,7 +80112,7 @@
       {
        "titolo": "Concepts in Thermal Physics",
        "autori": "S.J. Blundell and C. Blundell",
-       "editore": "“Concepts in Thermal Physics” (Oxford University Press",
+       "editore": "Oxford University Press",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -82375,7 +82375,7 @@
       {
        "titolo": "Metodologie Biochimiche",
        "autori": "M. C. Bonaccorsi di Patti, R. Contestabile, M. L. Di Salvo",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -83430,7 +83430,7 @@
       {
        "titolo": "Botanica. Fondamenti di biologia delle piante",
        "autori": "Mauseth J.D",
-       "editore": null,
+       "editore": "Idelson-Gnocchi",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -105295,7 +105295,7 @@
       {
        "titolo": "Analisi Matematica",
        "autori": "M. Bertsch, R. Dal Passo, L. Giacomelli",
-       "editore": "L. Giacomelli “Analisi Matematica” Editore McGraw-Hill",
+       "editore": "Editore McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -106238,7 +106238,7 @@
       {
        "titolo": "Chimica Analitica Strumentale",
        "autori": "D.A. Skoog, F.J. Holler, S.R. Crouch",
-       "editore": "“Chimica Analitica Strumentale” (EdiSES)",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -106250,7 +106250,7 @@
       {
        "titolo": "Chimica Analitica Quantitativa",
        "autori": "D.C. Harris",
-       "editore": "“Chimica Analitica Quantitativa” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -108918,7 +108918,7 @@
       {
        "titolo": "GIS Open Source per geologia e ambiente-Analisi e gestione di dati territoriali e ambientali con QGIS.",
        "autori": "Noti, Valerio",
-       "editore": null,
+       "editore": "Dario Flaccovio Editore",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -124618,7 +124618,7 @@
       {
        "titolo": "Il servizio sociale: le competenze chiave",
        "autori": "Bertotti T., Fazzi L., Rosignoli A., (2021)",
-       "editore": null,
+       "editore": "Carocci Faber",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -126484,7 +126484,7 @@
       {
        "titolo": "Imprevedibilità e prevedibilità nei destini individuali e sociali",
        "autori": "Da S. Sarti, Il Caso e la Società. Il ruolo del caso nei fenomeni umani e sociali, Torino – UTET Università: capitolo 4",
-       "editore": null,
+       "editore": "Torino – UTET Università",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -133495,7 +133495,7 @@
       {
        "titolo": "Econometric analysis of panel data.",
        "autori": "Baltagi, B (2008)",
-       "editore": "B (2008). \"Econometric analysis of panel data.\" Rohn Wiley",
+       "editore": "Rohn Wiley",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -133779,7 +133779,7 @@
       {
        "titolo": "Compendio di Statistica Economica",
        "autori": "Per la teoria sui macro-temi 1, 2 e 4",
-       "editore": null,
+       "editore": "Edizioni Simone). I capitoli coperti dal corso sono 1",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -136425,7 +136425,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "Selley, Vanputten et al",
-       "editore": "Vanputten et al “Anatomia Umana” Idelson Gnocchi-Sorbona",
+       "editore": "Idelson Gnocchi-Sorbona",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -136437,7 +136437,7 @@
       {
        "titolo": "Anatomia Umana",
        "autori": "McKinley, O’Loughin",
-       "editore": "O’Loughin “Anatomia Umana” Ed Piccin",
+       "editore": "Ed Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -138662,7 +138662,7 @@
       {
        "titolo": "Anatomia Radiologica. Tecniche e Metodologie in Radiodiagnostica",
        "autori": "F.MAZZUCATO",
-       "editore": null,
+       "editore": "Ed.Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -140608,7 +140608,7 @@
       {
        "titolo": "Anatomia Radiologica. Tecniche e Metodologie in Radiodiagnostica",
        "autori": "F.MAZZUCATO",
-       "editore": null,
+       "editore": "Ed.Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -159210,7 +159210,7 @@
       {
        "titolo": "Fondamenti di Bioinformatica",
        "autori": "M.H. Citterich et al",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160825,7 +160825,7 @@
       {
        "titolo": "Nutrizione e dietologia",
        "autori": "Liguri, Stefani",
-       "editore": "Stefani \"Nutrizione e dietologia\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160861,7 +160861,7 @@
       {
        "titolo": "Biochimica degli alimenti e della nutrizione",
        "autori": "Cozzani, Dainese",
-       "editore": null,
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160873,7 +160873,7 @@
       {
        "titolo": "Biochimica della nutrizione",
        "autori": "Leuzzi, Bellocco, Barreca",
-       "editore": "Barreca “Biochimica della nutrizione” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160897,7 +160897,7 @@
       {
        "titolo": "medicina culinaria",
        "autori": "Rubbini, Manzi",
-       "editore": "Manzi \"medicina culinaria\" Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -160992,7 +160992,7 @@
       {
        "titolo": "Biochimica della nutrizione",
        "autori": "Leuzzi, Bellocco, Barreca",
-       "editore": "Barreca “Biochimica della nutrizione” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -161584,7 +161584,7 @@
       {
        "titolo": "Fondamenti di Bioinformatica",
        "autori": "M.H. Citterich et al",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167571,7 +167571,7 @@
       {
        "titolo": "Biologia molecolare del gene",
        "autori": "J.D. Watson et al",
-       "editore": "J.D. Watson et al. “Biologia molecolare del gene” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167583,7 +167583,7 @@
       {
        "titolo": "Biologia Molecolare",
        "autori": "G. Capranico et al",
-       "editore": "G. Capranico et al. “Biologia Molecolare” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167595,7 +167595,7 @@
       {
        "titolo": "Biotecnologie molecolari",
        "autori": "T.A. Brown",
-       "editore": "T.A. Brown “Biotecnologie molecolari” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167607,7 +167607,7 @@
       {
        "titolo": "Epigenetica",
        "autori": "M. Romani",
-       "editore": "M. Romani “Epigenetica” Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167619,7 +167619,7 @@
       {
        "titolo": "Fondamenti di Bioinformatica",
        "autori": "M.H. Citterich et al",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -177234,7 +177234,7 @@
       {
        "titolo": "The Theory and Practice of Revenue Management",
        "autori": "Talluri, K.T. and Van Ryzin, G.J",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -177246,7 +177246,7 @@
       {
        "titolo": "Pricing and Revenue Optimization",
        "autori": "Phillips, R.L",
-       "editore": null,
+       "editore": "Stanford University Press",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -178365,7 +178365,7 @@
       {
        "titolo": "Statistical Methods for the Social Sciences",
        "autori": "Agresti A., Finlay B",
-       "editore": null,
+       "editore": "Pearson International Edition (fourth Edition",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -180456,7 +180456,7 @@
       {
        "titolo": "Mathematical Finance: Theory Review and Exercises",
        "autori": "Rosazza Gianin, Sgarra (2023)",
-       "editore": null,
+       "editore": "Springer https://unimib.on.worldcat.org/oclc/1377219593",
        "anno": 2023,
        "edizione": null,
        "isbn": "1377219593",
@@ -187250,7 +187250,7 @@
       {
        "titolo": "Molecular Modeling and Simulation: An Interdisciplinary Guide (Interdisciplinary Applied Mathematics)",
        "autori": "T. Schlick",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -191120,7 +191120,7 @@
       {
        "titolo": "Big data: Una rivoluzione che trasformerà il nostro modo di vivere e già minaccia la nostra libertà",
        "autori": "Viktor Mayer-Schönberger, Kenneth Cukier",
-       "editore": null,
+       "editore": "Garzanti",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -193323,7 +193323,7 @@
       {
        "titolo": "Circuit Design with VHDL",
        "autori": null,
-       "editore": "“Circuit Design with VHDL” Volnei A. Pedroni MIT Press",
+       "editore": "Volnei A. Pedroni MIT Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -207753,7 +207753,7 @@
       {
        "titolo": "Statistica per le decisioni.",
        "autori": null,
-       "editore": "\"Statistica per le decisioni.\" Domenico Piccolo. Il Mulino",
+       "editore": "Domenico Piccolo. Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -223471,7 +223471,7 @@
       {
        "titolo": "La progettazione sociale",
        "autori": "D’Angella F., Orsenigo A., (1999) a cura di",
-       "editore": null,
+       "editore": "Quaderni di Animazione sociale Edizioni Gruppo Abele",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -223483,7 +223483,7 @@
       {
        "titolo": "La progettazione sociale",
        "autori": "Amirian J.K, ( 2012)",
-       "editore": "( 2012) “La progettazione sociale” Franco Angeli editore",
+       "editore": "Franco Angeli editore",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -223495,7 +223495,7 @@
       {
        "titolo": "Progettare in contesti difficili . Una nuova lettura del quadro logico",
        "autori": "Stroppiana A., ( 2009)",
-       "editore": null,
+       "editore": "Franco Angeli editore",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -224153,7 +224153,7 @@
        "citazione": "Escobar, Arturo (1997) “Anthropology and development”. In International Social Science Journal, Volume 49, Issue 154, pages 497–515."
       },
       {
-       "titolo": "Development,",
+       "titolo": "Development",
        "autori": "Ferguson, James (1990). The Anti-Politics Machine",
        "editore": null,
        "anno": 1990,
@@ -224883,7 +224883,7 @@
       {
        "titolo": "Il prodotto del lavoro sociale",
        "autori": "Barberis D, a cura di",
-       "editore": null,
+       "editore": "Franco Angeli ed. Milano 2009",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -224931,7 +224931,7 @@
       {
        "titolo": "Innovazione e produttività",
        "autori": "Rullani E. Cantù C. e AA.VV",
-       "editore": null,
+       "editore": "Ed Franco Angeli",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -228896,7 +228896,7 @@
       {
        "titolo": "Arte di ascoltare e mondi possibili",
        "autori": "Sclavi M. (2003)",
-       "editore": null,
+       "editore": "Bruno Mondadori",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -228908,7 +228908,7 @@
       {
        "titolo": "Le parole sono finestre (oppure muri)",
        "autori": "Rosenberg M.B. (2003)",
-       "editore": null,
+       "editore": "Esserci edizioni",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -228920,7 +228920,7 @@
       {
        "titolo": "Il linguaggio del cambiamento. Elementi di comunicazione terapeutica",
        "autori": "Watzlawick P. (2021)",
-       "editore": null,
+       "editore": "Feltrinelli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -228968,7 +228968,7 @@
       {
        "titolo": "Il potere gentile dell'ascolto",
        "autori": "Tomasi E. Bonini L (2022)",
-       "editore": null,
+       "editore": "Erickson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -229658,7 +229658,7 @@
       {
        "titolo": "Psicopatologia evolutiva. Le teorie psicoanalitiche",
        "autori": "Fonagy P., Target M. (2005)",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -229670,7 +229670,7 @@
       {
        "titolo": "I disturbi di personalità nei bambini e negli adolescenti",
        "autori": "Kernberg P.F, Weiner A.S., Bardenstein K.K, (2000)",
-       "editore": null,
+       "editore": "Tr. It. Giovanni Fioriti Editore",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -229682,7 +229682,7 @@
       {
        "titolo": "PDM-2. Manuale diagnostico psicodinamico",
        "autori": "Lingiardi V., McWiliamns N. (2018)",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -229694,7 +229694,7 @@
       {
        "titolo": "Trattamento basato sulla mentalizzazione per bambini (MBT-C). Un approccio time-limited",
        "autori": "Parolin L. , Locati. F (2020)",
-       "editore": null,
+       "editore": "Raffaello Cortina Editore",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -230126,7 +230126,7 @@
       {
        "titolo": "Ecologia dello sviluppo e individualità",
        "autori": "Varin D.(2005)",
-       "editore": null,
+       "editore": "Milano: Raffaello Cortina Editore",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -230138,7 +230138,7 @@
       {
        "titolo": "Genetica del comportamento",
        "autori": "Plomin, R., DeFries, J.C., Knopik, V.S., Neiderhiser, J.M. (2014)",
-       "editore": null,
+       "editore": "Milano: Raffaello Cortina Editore",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -231965,7 +231965,7 @@
       {
        "titolo": "Psicologia ambientale e architettonica",
        "autori": "M. Costa",
-       "editore": null,
+       "editore": "Ed Franco Angeli. Capitoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -232863,7 +232863,7 @@
       {
        "titolo": "5 cose da sapere sull’immigrazione",
        "autori": "Allievi, S. (2018)",
-       "editore": null,
+       "editore": "Laterza Editori",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -243738,7 +243738,7 @@
       {
        "titolo": "ANTITRUST Economia e Politica della Concorrenza",
        "autori": "M. Motta e M. Polo",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -244347,7 +244347,7 @@
       {
        "titolo": "Continuità e sistemi di governo economico nelle aziende di produzione a proprietà familiare",
        "autori": "A. Nobolo",
-       "editore": null,
+       "editore": "Egea 2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -244371,7 +244371,7 @@
       {
        "titolo": "Il sistema delle deleghe di funzioni gestorie",
        "autori": "A.Negri-Clementi",
-       "editore": null,
+       "editore": "Egea 2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -247146,7 +247146,7 @@
       {
        "titolo": "Medicina Legale",
        "autori": "Cicognani A., Fallani M., Pelotti S",
-       "editore": "Pelotti S. “Medicina Legale”. Soc. Ed. Esculapio 2019",
+       "editore": "Soc. Ed. Esculapio 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -249184,7 +249184,7 @@
       {
        "titolo": "Medicina Legale",
        "autori": "Cicognani A., Fallani M., Pelotti S",
-       "editore": "Pelotti S. “Medicina Legale”. Soc. Ed. Esculapio 2019",
+       "editore": "Soc. Ed. Esculapio 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -257846,7 +257846,7 @@
       {
        "titolo": "A beginner's guide to statistics for criminology and criminal justice using R",
        "autori": "A. Wooditch, N.J. Johnson, R. Solymosi, J. Medina Ariza, S. Langton",
-       "editore": null,
+       "editore": "Springer International Publishing",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -257858,7 +257858,7 @@
       {
        "titolo": "Advanced statistics in criminology and criminal justice",
        "autori": "D. Weisburd, D.B. Wilson, A. Wooditch, C. Britt",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -258094,7 +258094,7 @@
       {
        "titolo": "A beginner's guide to statistics for criminology and criminal justice using R",
        "autori": "A. Wooditch, N.J. Johnson, R. Solymosi, J. Medina Ariza, S. Langton",
-       "editore": null,
+       "editore": "Springer International Publishing",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -258106,7 +258106,7 @@
       {
        "titolo": "Advanced statistics in criminology and criminal justice",
        "autori": "D. Weisburd, D.B. Wilson, A. Wooditch, C. Britt",
-       "editore": null,
+       "editore": "Springer",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -286897,7 +286897,7 @@
       {
        "titolo": "Manuale di Diagnostica per Immagini: per il corso di laurea in Medicina e Chirurgia",
        "autori": "P. Torricelli e M. Zompatori",
-       "editore": null,
+       "editore": "Ed. Esculapio 2016",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -286909,7 +286909,7 @@
       {
        "titolo": "Diagnostica per immagini e Radioterapia",
        "autori": "G. Cittadini",
-       "editore": null,
+       "editore": "Ed. Edra 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -294818,7 +294818,7 @@
       {
        "titolo": "Odontologia Forense parte 1 e parte 2",
        "autori": "Norelli GA, Pinchi W",
-       "editore": null,
+       "editore": "Piccin Editore",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -294842,7 +294842,7 @@
       {
        "titolo": "Medicina legale orientata per problemi",
        "autori": "Zagra M., Argo A",
-       "editore": null,
+       "editore": "Edra Edizioni",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -294866,7 +294866,7 @@
       {
        "titolo": "Medicina Legale",
        "autori": "Cicognani A., Fallani M., Pelotti S",
-       "editore": "Pelotti S. \"Medicina Legale\". Soc. Ed. Esculapio",
+       "editore": "Soc. Ed. Esculapio",
        "anno": 2019,
        "edizione": null,
        "isbn": null,

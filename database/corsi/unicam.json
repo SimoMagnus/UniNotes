@@ -11565,7 +11565,7 @@
       {
        "titolo": "The Oxford Handbook of intellectual property",
        "autori": null,
-       "editore": "\"The Oxford Handbook of intellectual property\"",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -13538,7 +13538,7 @@
       {
        "titolo": "Medical microbiology",
        "autori": "Patrick R. Murray & Ken S. Rosenthal & Michael A. Pfaller",
-       "editore": null,
+       "editore": "Elsevier",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22111,7 +22111,7 @@
       {
        "titolo": "CHIMICA GENERALE",
        "autori": "Petrucci, Herring, Madura, Bissonette",
-       "editore": null,
+       "editore": "Piccin 12/Ed. 2025. ISBN",
        "anno": 2025,
        "edizione": null,
        "isbn": "9788829935833",
@@ -22123,7 +22123,7 @@
       {
        "titolo": "PRINCIPI DI CHIMICA",
        "autori": "Atkins Jones",
-       "editore": null,
+       "editore": "Zanichelli 5/Ed. 2025. ISBN",
        "anno": 2025,
        "edizione": null,
        "isbn": "9788808899514",
@@ -22135,7 +22135,7 @@
       {
        "titolo": "CHIMICA",
        "autori": "Silberberg, Amateis, Licoccia",
-       "editore": null,
+       "editore": "McGraw-Hill 5/Ed. 2023. ISBN",
        "anno": 2023,
        "edizione": null,
        "isbn": "9788838656484",
@@ -22171,7 +22171,7 @@
       {
        "titolo": "FONDAMENTI DI CHIMICA GENERALE",
        "autori": "Chang, Overby, Costanzo, Galeazzi, Turano",
-       "editore": null,
+       "editore": "McGraw-Hill 3/Ed. 2020. ISBN",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788838696299",
@@ -22183,7 +22183,7 @@
       {
        "titolo": "CHEMISTRY. THE MOLECULAR NATURE OF MATTER AND CHANGE",
        "autori": "Silberberg, Amateis",
-       "editore": null,
+       "editore": "McGraw-Hill Education",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -22195,7 +22195,7 @@
       {
        "titolo": "Stechiometria. Chimica generale attraverso gli esercizi",
        "autori": "Aschi et al",
-       "editore": null,
+       "editore": "Edizioni A.L.E",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -29484,7 +29484,7 @@
       {
        "titolo": "Introduzione alla biochimica di Lehninger",
        "autori": null,
-       "editore": null,
+       "editore": "David L. Nelson • Michael M. Cox. Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -30116,7 +30116,7 @@
       {
        "titolo": "Introduzione alla biochimica di Lehninger",
        "autori": "Modulo 1 BIOCHIMICA",
-       "editore": null,
+       "editore": "David L. Nelson • Michael M. Cox. Ed. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46656,7 +46656,7 @@
       {
        "titolo": "CHIMICA GENERALE",
        "autori": "Petrucci, Herring, Madura, Bissonette",
-       "editore": null,
+       "editore": "Piccin 12/Ed. 2025. ISBN",
        "anno": 2025,
        "edizione": null,
        "isbn": "9788829935833",
@@ -46668,7 +46668,7 @@
       {
        "titolo": "PRINCIPI DI CHIMICA",
        "autori": "Atkins Jones",
-       "editore": null,
+       "editore": "Zanichelli 5/Ed. 2025. ISBN",
        "anno": 2025,
        "edizione": null,
        "isbn": "9788808899514",
@@ -46680,7 +46680,7 @@
       {
        "titolo": "CHIMICA",
        "autori": "Silberberg, Amateis, Licoccia",
-       "editore": null,
+       "editore": "McGraw-Hill 5/Ed. 2023. ISBN",
        "anno": 2023,
        "edizione": null,
        "isbn": "9788838656484",
@@ -46716,7 +46716,7 @@
       {
        "titolo": "FONDAMENTI DI CHIMICA GENERALE",
        "autori": "Chang, Overby, Costanzo, Galeazzi, Turano",
-       "editore": null,
+       "editore": "McGraw-Hill 3/Ed. 2020. ISBN",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788838696299",
@@ -46728,7 +46728,7 @@
       {
        "titolo": "CHEMISTRY. THE MOLECULAR NATURE OF MATTER AND CHANGE",
        "autori": "Silberberg, Amateis",
-       "editore": null,
+       "editore": "McGraw-Hill Education",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -46740,7 +46740,7 @@
       {
        "titolo": "Stechiometria. Chimica generale attraverso gli esercizi",
        "autori": "Aschi et al",
-       "editore": null,
+       "editore": "Edizioni A.L.E",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -56552,7 +56552,7 @@
       {
        "titolo": "Minerali e rocce",
        "autori": "Mottana, Crespi, Liborio",
-       "editore": "Liborio \"Minerali e rocce\". Mondadori o Orsa Maggiore ed",
+       "editore": "Mondadori o Orsa Maggiore ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -64449,7 +64449,7 @@
       {
        "titolo": "An introduction to Molecular Ecology",
        "autori": "Beebee T, Rowe G",
-       "editore": null,
+       "editore": "2nd edition. Oxford University press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66961,7 +66961,7 @@
       {
        "titolo": "Vogel - Analisi Chimica Quantitativa",
        "autori": null,
-       "editore": null,
+       "editore": "Ed. Ambrosiana G. Amandola",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68469,7 +68469,7 @@
       {
        "titolo": "Vogel - Analisi Chimica Quantitativa",
        "autori": null,
-       "editore": null,
+       "editore": "Ed. Ambrosiana G. Amandola",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69139,7 +69139,7 @@
       {
        "titolo": "Interaction Design",
        "autori": "H.Sharp, Y.Rogers, J.Preece",
-       "editore": null,
+       "editore": "Oltre l'interazione uomo-macchina ed.Apogeo (2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -71454,7 +71454,7 @@
       {
        "titolo": "Quantum Information: An Introduction",
        "autori": "M. Hayashi",
-       "editore": "“Quantum Information: An Introduction” Springer (2006)",
+       "editore": "Springer (2006",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -71490,7 +71490,7 @@
       {
        "titolo": "Quantum Computation and Quantum Information",
        "autori": "M. A. Nielsen and I. L. Chuang",
-       "editore": null,
+       "editore": "Cambridge University Press (2000",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -71502,7 +71502,7 @@
       {
        "titolo": "From Classical to Quantum Shannon Theory",
        "autori": "M. Wilde",
-       "editore": null,
+       "editore": "Cambridge University Press (2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -71847,7 +71847,7 @@
       {
        "titolo": "Practical Raman Spectroscopy: an Introduction",
        "autori": "P. Vandenabeele",
-       "editore": null,
+       "editore": "Wiley (2013",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -96704,7 +96704,7 @@
       {
        "titolo": "Advanced Organic Chemistry: part B: Reactions and Synthesis",
        "autori": "Carey F.A., R.J. Sundberg",
-       "editore": null,
+       "editore": "Plenum press – New York and London (modulo 1",
        "anno": null,
        "edizione": null,
        "isbn": null,

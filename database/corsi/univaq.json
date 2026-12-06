@@ -482,7 +482,7 @@
       {
        "titolo": "Fisica – Principi ed Applicazioni",
        "autori": "D.C. Giancoli",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": 2017,
        "edizione": null,
        "isbn": "9788808880000",
@@ -2256,7 +2256,7 @@
       {
        "titolo": "Probabilità e statistica per l'ingegneria e le scienze",
        "autori": "S.M.Ross",
-       "editore": null,
+       "editore": "Maggioli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -4311,7 +4311,7 @@
       {
        "titolo": "Statistica",
        "autori": "Cicchitelli G., D'Urso P., Minozzo M. (2022)",
-       "editore": "Minozzo M. (2022). \"Statistica\" (quarta edizione). Pearson",
+       "editore": "quarta edizione). Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -7131,7 +7131,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Anton Čechov, Il giardino dei ciliegi, traduzione e introduzione di Angelo Maria Ripellino, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7143,7 +7143,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Natalia Ginzburg, Ti ho sposato per allegria, prefazione di Ferdinando Taviani, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9948,7 +9948,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Anton Čechov, Il giardino dei ciliegi, traduzione e introduzione di Angelo Maria Ripellino, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9960,7 +9960,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Natalia Ginzburg, Ti ho sposato per allegria, prefazione di Ferdinando Taviani, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10721,7 +10721,7 @@
       {
        "titolo": "Fisica. Meccanica e Termodinamica.",
        "autori": "C. Mencuccini e V. Silvestrini",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12090,7 +12090,7 @@
       {
        "titolo": "The Art of Electronics",
        "autori": "P. Horowitz, W. Hill",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12102,7 +12102,7 @@
       {
        "titolo": "Student Manual for the Art of Electronics",
        "autori": "P. Horowitz, T. Hayes",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -12126,7 +12126,7 @@
       {
        "titolo": "Microelectronics",
        "autori": "J. Millmann, A. Grabel",
-       "editore": "A. Grabel: “Microelectronics” (McGraw-Hill)",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -14107,7 +14107,7 @@
       {
        "titolo": "Metodologia della Riabilitazione",
        "autori": "M. Bartolo – G. Sandrini – N. Smania",
-       "editore": null,
+       "editore": "Verducci Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15603,7 +15603,7 @@
       {
        "titolo": "Elementi di biologia",
        "autori": "Solomon, Berg, Martin",
-       "editore": "Martin. “Elementi di biologia”. VI edizione. EDISES",
+       "editore": "VI edizione. EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15615,7 +15615,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "Raven, Johnson, Mason, Losos, Singer",
-       "editore": "Singer “Elementi di Biologia e Genetica” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -16871,7 +16871,7 @@
       {
        "titolo": "Introduzione alla Odontoiatria restaurativa",
        "autori": "Bianchi/Poggio",
-       "editore": null,
+       "editore": "Aracne 2004 (Didattico",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -16977,7 +16977,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -16989,7 +16989,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -17113,7 +17113,7 @@
       {
        "titolo": "La Radioprotezione in Radiologia",
        "autori": "Di Cesare, Gallicchi, Midiri",
-       "editore": null,
+       "editore": "Casa Editrice Idelson-Gnocchi 2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -17125,7 +17125,7 @@
       {
        "titolo": "Elementi di radiobiologia e radioprotezione",
        "autori": "G. Guglielmi",
-       "editore": null,
+       "editore": "Piccin Nuova Libraria 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -17214,7 +17214,7 @@
       {
        "titolo": "Elementi di biologia",
        "autori": "Solomon, Berg, Martin",
-       "editore": "Martin. “Elementi di biologia”. VI edizione. EDISES",
+       "editore": "VI edizione. EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -17226,7 +17226,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "Raven, Johnson, Mason, Losos, Singer",
-       "editore": "Singer “Elementi di Biologia e Genetica” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19524,7 +19524,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19536,7 +19536,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19660,7 +19660,7 @@
       {
        "titolo": "La Radioprotezione in Radiologia",
        "autori": "Di Cesare, Gallicchi, Midiri",
-       "editore": null,
+       "editore": "Casa Editrice Idelson-Gnocchi 2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -19672,7 +19672,7 @@
       {
        "titolo": "Elementi di radiobiologia e radioprotezione",
        "autori": "G. Guglielmi",
-       "editore": null,
+       "editore": "Piccin Nuova Libraria 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -19761,7 +19761,7 @@
       {
        "titolo": "Elementi di biologia",
        "autori": "Solomon, Berg, Martin",
-       "editore": "Martin. “Elementi di biologia”. VI edizione. EDISES",
+       "editore": "VI edizione. EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -19773,7 +19773,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "Raven, Johnson, Mason, Losos, Singer",
-       "editore": "Singer “Elementi di Biologia e Genetica” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22886,7 +22886,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015. - Atzeni",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -24626,7 +24626,7 @@
       {
        "titolo": "Fondamenti di Chimica",
        "autori": "M. Schiavello, L. Palmisano",
-       "editore": "L. Palmisano \"Fondamenti di Chimica\" V Ed - EdiSES 2017",
+       "editore": "V Ed - EdiSES 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -24650,7 +24650,7 @@
       {
        "titolo": "Fondamenti di Chimica Generale",
        "autori": "P. W. Atkins, L.Jones",
-       "editore": "L.Jones “Fondamenti di Chimica Generale” Zanichelli 2014",
+       "editore": "Zanichelli 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -28767,7 +28767,7 @@
       {
        "titolo": "Fondamenti di Chimica",
        "autori": "M. Schiavello, L. Palmisano",
-       "editore": "L. Palmisano \"Fondamenti di Chimica\" V Ed - EdiSES 2017",
+       "editore": "V Ed - EdiSES 2017",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -28791,7 +28791,7 @@
       {
        "titolo": "Fondamenti di Chimica Generale",
        "autori": "P. W. Atkins, L.Jones",
-       "editore": "L.Jones “Fondamenti di Chimica Generale” Zanichelli 2014",
+       "editore": "Zanichelli 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -37018,7 +37018,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Anton Čechov, Il giardino dei ciliegi, traduzione e introduzione di Angelo Maria Ripellino, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -37030,7 +37030,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Natalia Ginzburg, Ti ho sposato per allegria, prefazione di Ferdinando Taviani, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38256,7 +38256,7 @@
        "citazione": "James, Percival Everett (2025)"
       },
       {
-       "titolo": "La slave narrative e l’abolizionismo atlantico,",
+       "titolo": "La slave narrative e l’abolizionismo atlantico",
        "autori": "Sonia Di Loreto",
        "editore": "Carocci editore (2017)",
        "anno": 2017,
@@ -44878,7 +44878,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Anton Čechov, Il giardino dei ciliegi, traduzione e introduzione di Angelo Maria Ripellino, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44890,7 +44890,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Natalia Ginzburg, Ti ho sposato per allegria, prefazione di Ferdinando Taviani, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45024,7 +45024,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Anton Čechov, Il giardino dei ciliegi, traduzione e introduzione di Angelo Maria Ripellino, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45036,7 +45036,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Natalia Ginzburg, Ti ho sposato per allegria, prefazione di Ferdinando Taviani, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45663,7 +45663,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45675,7 +45675,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -47487,7 +47487,7 @@
       {
        "titolo": "Fisica. Meccanica e Termodinamica.",
        "autori": "C. Mencuccini e V. Silvestrini",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -48222,7 +48222,7 @@
       {
        "titolo": "Sistemi di basi di dati ed applicazioni",
        "autori": "Chianese, Moscato, Picariello, Sansone",
-       "editore": null,
+       "editore": "Apogeo Education-Maggioli Editore. Settembre 2015. - Atzeni",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -51856,7 +51856,7 @@
        "citazione": "James, Percival Everett (2025)"
       },
       {
-       "titolo": "La slave narrative e l’abolizionismo atlantico,",
+       "titolo": "La slave narrative e l’abolizionismo atlantico",
        "autori": "Sonia Di Loreto",
        "editore": "Carocci editore (2017)",
        "anno": 2017,
@@ -57801,7 +57801,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -57813,7 +57813,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58531,7 +58531,7 @@
       {
        "titolo": "Metodologia della Riabilitazione",
        "autori": "M. Bartolo – G. Sandrini – N. Smania",
-       "editore": null,
+       "editore": "Verducci Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59687,7 +59687,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59699,7 +59699,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59723,7 +59723,7 @@
       {
        "titolo": "Elementi di biologia",
        "autori": "SOLOMON, BERG, MARTIN",
-       "editore": "MARTIN “Elementi di biologia” VI Edizione EDISES MORRIS",
+       "editore": "VI Edizione EDISES MORRIS",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60000,7 +60000,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60012,7 +60012,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62359,7 +62359,7 @@
       {
        "titolo": "Elementi di Ecologia",
        "autori": null,
-       "editore": "b. “Elementi di Ecologia” – Smith & Smith – Pearson",
+       "editore": "Smith & Smith – Pearson",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -64723,7 +64723,7 @@
       {
        "titolo": "Dizionario di Servizio Sociale",
        "autori": "Maria Dal Pra Ponticelli (a cura di)",
-       "editore": null,
+       "editore": "Carocci",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66328,7 +66328,7 @@
       {
        "titolo": "Index",
        "autori": "F. Dovigo (2017): Pedagogia e didattica per realizzare l'inclusione. Guida all'",
-       "editore": null,
+       "editore": "Carocci Editore",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -68661,7 +68661,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Anton Čechov, Il giardino dei ciliegi, traduzione e introduzione di Angelo Maria Ripellino, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -68673,7 +68673,7 @@
       {
        "titolo": "Collezione di teatro",
        "autori": "Natalia Ginzburg, Ti ho sposato per allegria, prefazione di Ferdinando Taviani, Torino, Einaudi (",
-       "editore": "Einaudi (\"Collezione di teatro\")",
+       "editore": "Einaudi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69222,7 +69222,7 @@
       {
        "titolo": "Introduzione alla fisica",
        "autori": "G. Miele, O. Pisanti",
-       "editore": "O. Pisanti \"Introduzione alla fisica\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -69460,7 +69460,7 @@
       {
        "titolo": "Index",
        "autori": "F. Dovigo (2017): Pedagogia e didattica per realizzare l'inclusione. Guida all'",
-       "editore": null,
+       "editore": "Carocci Editore",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -78943,7 +78943,7 @@
       {
        "titolo": "Henry’s Diagnosi Clinica e Metodi di Laboratorio",
        "autori": "McPherson RA, Pincus MR",
-       "editore": null,
+       "editore": "Antonio Delfino Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78967,7 +78967,7 @@
       {
        "titolo": "Medicina di Laboratorio – Logica & Patologia Clinica",
        "autori": "Antonozzi I, Gulletta E",
-       "editore": null,
+       "editore": "Piccin Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -78979,7 +78979,7 @@
       {
        "titolo": "Medicina di Laboratorio – La diagnosi di malattia nel laboratorio clinico",
        "autori": "Laposata M",
-       "editore": null,
+       "editore": "Piccin Ed",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81278,7 +81278,7 @@
       {
        "titolo": "Genetica humana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica humana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81290,7 +81290,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83626,7 +83626,7 @@
       {
        "titolo": "Economia e Gestione Sostenibile delle Imprese",
        "autori": "Matteo Caroli",
-       "editore": null,
+       "editore": "I° Edizione. McGraw-Hill 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -83662,7 +83662,7 @@
       {
        "titolo": "Exploring Strategy",
        "autori": "Richard Whittington, Duncan Angwin, Patrick Regnér, Gerry Johnson, Kevan Scholes, Andrea Paci",
-       "editore": "“Exploring Strategy” 13/ed: Pearson 2024",
+       "editore": "13/ed: Pearson 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -86099,7 +86099,7 @@
       {
        "titolo": "Economia e Gestione Sostenibile delle Imprese",
        "autori": "Matteo Caroli",
-       "editore": null,
+       "editore": "I° Edizione. McGraw-Hill 2021",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -86135,7 +86135,7 @@
       {
        "titolo": "Exploring Strategy",
        "autori": "Richard Whittington, Duncan Angwin, Patrick Regnér, Gerry Johnson, Kevan Scholes, Andrea Paci",
-       "editore": "“Exploring Strategy” 13/ed: Pearson 2024",
+       "editore": "13/ed: Pearson 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -94594,7 +94594,7 @@
       {
        "titolo": "Probabilità in Fisica",
        "autori": "G. Boffetta e A. Vulpiani",
-       "editore": null,
+       "editore": "Springer- Verlag Italia",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -94606,7 +94606,7 @@
       {
        "titolo": "Meccanica Statistica",
        "autori": "Kerson Huang",
-       "editore": "Kerson Huang: \"Meccanica Statistica\" (Zanichelli",
+       "editore": "Zanichelli",
        "anno": 1987,
        "edizione": null,
        "isbn": null,
@@ -94630,7 +94630,7 @@
       {
        "titolo": "Turbulence: The Legacy of A. N. Kolmogorov",
        "autori": "U. Frisch",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 1995,
        "edizione": null,
        "isbn": null,
@@ -94642,7 +94642,7 @@
       {
        "titolo": "Chaos in dynamical systems",
        "autori": "E. Ott",
-       "editore": "E. Ott “Chaos in dynamical systems” (Cambridge Univ. Press",
+       "editore": "Cambridge Univ. Press",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -101920,7 +101920,7 @@
       {
        "titolo": "Dieci A1",
        "autori": null,
-       "editore": "\"Dieci A1\" - Alma edizioni",
+       "editore": "Alma edizioni",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -104616,7 +104616,7 @@
       {
        "titolo": "Graph Theory",
        "autori": "R. Diestel",
-       "editore": "R. Diestel. \"Graph Theory\" (5th edition). Springer",
+       "editore": "5th edition). Springer",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -104628,7 +104628,7 @@
       {
        "titolo": "Handbook of Graph Theory",
        "autori": "J. L. Gross, J. Yellen, P. Zhang",
-       "editore": null,
+       "editore": "2nd edition). CRC Press",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -104640,7 +104640,7 @@
       {
        "titolo": "Network Science",
        "autori": "A.-L. Barabási",
-       "editore": null,
+       "editore": "Cambridge University Press",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -104967,7 +104967,7 @@
       {
        "titolo": "Dieci A1",
        "autori": null,
-       "editore": "\"Dieci A1\" - Alma edizioni",
+       "editore": "Alma edizioni",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -110269,7 +110269,7 @@
       {
        "titolo": "A modern course in statistical physics",
        "autori": "A. Reichl",
-       "editore": null,
+       "editore": "2nd edition Wiley (1998) ISBN",
        "anno": 1998,
        "edizione": null,
        "isbn": "9783527413492",
@@ -110281,7 +110281,7 @@
       {
        "titolo": "introduction to modern statistical mechanics",
        "autori": "D. Chandler",
-       "editore": null,
+       "editore": "Oxford (1987",
        "anno": 1987,
        "edizione": null,
        "isbn": null,
@@ -110293,7 +110293,7 @@
       {
        "titolo": "Statistical Mechanics in a Nutshell",
        "autori": "L. Peliti",
-       "editore": null,
+       "editore": "Princeton University Press (2011",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -110305,7 +110305,7 @@
       {
        "titolo": "Problems on statistical mechanics",
        "autori": "D.A.R. Dalvit et al",
-       "editore": null,
+       "editore": "CRC Press (1999",
        "anno": 1999,
        "edizione": null,
        "isbn": null,
@@ -110317,7 +110317,7 @@
       {
        "titolo": "Basic Notions of Condensed Matter Physics",
        "autori": "P.W. Anderson",
-       "editore": null,
+       "editore": "CRC Press (1997",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -116350,7 +116350,7 @@
       {
        "titolo": "Biochemical engineering fundamentals",
        "autori": "James E. Bailey, David F. Ollis",
-       "editore": "“Biochemical engineering fundamentals”. 2nd ed. McGraw-Hill",
+       "editore": "2nd ed. McGraw-Hill",
        "anno": 1986,
        "edizione": null,
        "isbn": "0070032122",
@@ -116398,7 +116398,7 @@
       {
        "titolo": "Biotecnologie e chimica delle fermentazioni",
        "autori": "Tagliaferri A., Grande C",
-       "editore": null,
+       "editore": "Zanichelli editore spa",
        "anno": 2002,
        "edizione": null,
        "isbn": "8808088138",
@@ -117486,7 +117486,7 @@
       {
        "titolo": "Green Chemistry and Engineering: A Practical Design Approach",
        "autori": "Concepcion Jimenez-gonzalez, David J. C. Constable",
-       "editore": null,
+       "editore": "1st ed. John Wiley & Sons Inc. ISBN",
        "anno": null,
        "edizione": null,
        "isbn": "9780470170878",
@@ -123571,7 +123571,7 @@
       {
        "titolo": "Dieci A1",
        "autori": null,
-       "editore": "\"Dieci A1\" - Alma edizioni",
+       "editore": "Alma edizioni",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -124504,7 +124504,7 @@
       {
        "titolo": "Principles of Electric Machines and Power Electronics",
        "autori": "P.C. Sen",
-       "editore": null,
+       "editore": "2a ed. John Wiley",
        "anno": 1997,
        "edizione": null,
        "isbn": null,
@@ -124516,7 +124516,7 @@
       {
        "titolo": "Electric Machinery and Transformers",
        "autori": "B.Sguru, H.R.Hiziroglu",
-       "editore": null,
+       "editore": "3a ed. Oxoford University Press",
        "anno": 2001,
        "edizione": null,
        "isbn": null,
@@ -124528,7 +124528,7 @@
       {
        "titolo": "Macchine elettriche",
        "autori": "A.E.Fitzgerald, C.Kingsley Jr., A.Kusko",
-       "editore": "A.Kusko “Macchine elettriche” 7a ed. Franco Angeli",
+       "editore": "7a ed. Franco Angeli",
        "anno": 2006,
        "edizione": null,
        "isbn": null,
@@ -130836,7 +130836,7 @@
       {
        "titolo": "Feedback Systems: An Introduction for Scientists and Engineers",
        "autori": "K. J. Astrom, R. M. Murray",
-       "editore": null,
+       "editore": "Princeton Univ. Pr",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -130860,7 +130860,7 @@
       {
        "titolo": "Modern Control Systems",
        "autori": "R. C. Dorf, R. H. Bishop",
-       "editore": "R. H. Bishop. \"Modern Control Systems\". Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -131386,7 +131386,7 @@
       {
        "titolo": "Dieci A1",
        "autori": null,
-       "editore": "\"Dieci A1\" - Alma edizioni",
+       "editore": "Alma edizioni",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -133276,7 +133276,7 @@
       {
        "titolo": "Feedback Systems: An Introduction for Scientists and Engineers",
        "autori": "K. J. Astrom, R. M. Murray",
-       "editore": null,
+       "editore": "Princeton Univ. Pr",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -133300,7 +133300,7 @@
       {
        "titolo": "Modern Control Systems",
        "autori": "R. C. Dorf, R. H. Bishop",
-       "editore": "R. H. Bishop. \"Modern Control Systems\". Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -139108,7 +139108,7 @@
        "citazione": "Aish, Fiona, Jan Bell, Jo Tomlinson. Expert IELTS 7.5, Pearson."
       },
       {
-       "titolo": "Making Bengali Brick Lane: claiming and contesting space in East London,",
+       "titolo": "Making Bengali Brick Lane: claiming and contesting space in East London",
        "autori": "Claire Alexander",
        "editore": null,
        "anno": 2011,
@@ -141606,7 +141606,7 @@
        "citazione": "Aish, Fiona, Jan Bell, Jo Tomlinson. Expert IELTS 7.5, Pearson."
       },
       {
-       "titolo": "Making Bengali Brick Lane: claiming and contesting space in East London,",
+       "titolo": "Making Bengali Brick Lane: claiming and contesting space in East London",
        "autori": "Claire Alexander",
        "editore": null,
        "anno": 2011,
@@ -146170,7 +146170,7 @@
       {
        "titolo": "Feedback Systems: An Introduction for Scientists and Engineers",
        "autori": "K. J. Astrom, R. M. Murray",
-       "editore": null,
+       "editore": "Princeton Univ. Pr",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -146194,7 +146194,7 @@
       {
        "titolo": "Modern Control Systems",
        "autori": "R. C. Dorf, R. H. Bishop",
-       "editore": "R. H. Bishop. \"Modern Control Systems\". Prentice Hall",
+       "editore": "Prentice Hall",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -149823,7 +149823,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -149835,7 +149835,7 @@
       {
        "titolo": "Genetica e Genomica nelle scienze mediche",
        "autori": "Strachan – Lucassen",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -153921,7 +153921,7 @@
       {
        "titolo": "Introduzione alla chemiometria",
        "autori": "Roberto Todeschini",
-       "editore": "Roberto Todeschini: “Introduzione alla chemiometria” EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -154122,7 +154122,7 @@
       {
        "titolo": "Identificazione spettroscopica di composti organici",
        "autori": "R. M. Silverstein",
-       "editore": null,
+       "editore": "Ambrosiana editrice. - D.H. Williams",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -154134,7 +154134,7 @@
       {
        "titolo": "Identificazione spettroscopica di composti organici",
        "autori": "R. M. Silverstein",
-       "editore": null,
+       "editore": "Ambrosiana editrice",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -154146,7 +154146,7 @@
       {
        "titolo": "Spectroscopic Methods in Organic Chemistry",
        "autori": "D.H. Williams, I Fleming",
-       "editore": "“Spectroscopic Methods in Organic Chemistry”. McGraw-Hill Co",
+       "editore": "McGraw-Hill Co",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -155910,7 +155910,7 @@
       {
        "titolo": "CARDIOLOGIA per Scienze Motorie e Scienze Infermieristiche",
        "autori": "Calabrò - D'Andrea – Sarubbi",
-       "editore": null,
+       "editore": "edizioni Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -156681,7 +156681,7 @@
       {
        "titolo": "Medicina di Laboratorio - La diagnosi di malattia nel laboratorio clinico",
        "autori": "Michael Laposata",
-       "editore": null,
+       "editore": "2021) Ed. Piccin",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -157821,7 +157821,7 @@
       {
        "titolo": "Genetica umana e medica",
        "autori": "Neri – Genuardi",
-       "editore": "Neri – Genuardi “Genetica umana e medica” (Edra)",
+       "editore": "Edra",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -157833,7 +157833,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": "Strachan – Read",
-       "editore": "Strachan – Read “Genetica molecolare umana” (Zanichelli)",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -157857,7 +157857,7 @@
       {
        "titolo": "CARDIOLOGIA per Scienze Motorie e Scienze Infermieristiche",
        "autori": "Calabrò - D'Andrea – Sarubbi",
-       "editore": null,
+       "editore": "edizioni Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -158811,7 +158811,7 @@
       {
        "titolo": "CARDIOLOGIA per Scienze Motorie e Scienze Infermieristiche",
        "autori": "Cesi Edizioni Calabrò - D'Andrea – Sarubbi",
-       "editore": null,
+       "editore": "edizioni Idelson-Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -168829,7 +168829,7 @@
       {
        "titolo": "Dieci A1",
        "autori": null,
-       "editore": "\"Dieci A1\" - Alma edizioni",
+       "editore": "Alma edizioni",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -171139,7 +171139,7 @@
       {
        "titolo": "Saper leggere l'architettura",
        "autori": "CHIAVONI E., DOCCI M",
-       "editore": "“Saper leggere l'architettura” Laterza",
+       "editore": "Laterza",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -180378,7 +180378,7 @@
       {
        "titolo": "Patologia orale dalla diagnosi alla terapia",
        "autori": null,
-       "editore": null,
+       "editore": "REGEZI J. A. – SCIUBBA J. J. (Antonio Delfino Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -182506,7 +182506,7 @@
       {
        "titolo": "Introduzione alla Fisica",
        "autori": "G. Miele, O. Pisanti",
-       "editore": "O. Pisanti. “Introduzione alla Fisica”. EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -183152,7 +183152,7 @@
       {
        "titolo": "Tutti a scuola! L’istruzione nell’Italia del Novecento",
        "autori": "Galfré M. (2017)",
-       "editore": null,
+       "editore": "Roma. Carocci",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -183423,7 +183423,7 @@
       {
        "titolo": "Storia contemporanea. Dalla Grande Guerra a oggi",
        "autori": "Sabbatucci G., Vidotto V. (2019)",
-       "editore": null,
+       "editore": "Bari-Roma. Laterza",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -183435,7 +183435,7 @@
       {
        "titolo": "L’Italia repubblicana. Un profilo storico dal 1946 a oggi",
        "autori": "Mura S., Vittoria A. (2025)",
-       "editore": null,
+       "editore": "Roma. Carocci",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -185107,7 +185107,7 @@
       {
        "titolo": "Introduzione alla Fisica",
        "autori": "G. Miele, O. Pisanti",
-       "editore": "O. Pisanti. “Introduzione alla Fisica”. EdiSES Allasia",
+       "editore": "EdiSES Allasia",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -185119,7 +185119,7 @@
       {
        "titolo": "Introduzione alla Fisica",
        "autori": "G. Miele, O. Pisanti",
-       "editore": "O. Pisanti. “Introduzione alla Fisica”. EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,

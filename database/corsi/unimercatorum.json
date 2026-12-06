@@ -1379,7 +1379,7 @@
       {
        "titolo": "Le parole del design",
        "autori": "Edizioni",
-       "editore": "Edizioni “Le parole del design”",
+       "editore": "Edizioni",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -3196,7 +3196,7 @@
       {
        "titolo": "Il cibo come cultura",
        "autori": "leggi della semplicità”, Milano - Bruno Mondadori 2006. M. Montanari",
-       "editore": null,
+       "editore": "Milano - Bruno Mondadori 2006. M. Montanari",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -15581,7 +15581,7 @@
       {
        "titolo": "Storia Sociale dell'emigrazione italiana. Dall'Unità a oggi",
        "autori": "Pugliese, Mattia Vitiello",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2025,
        "edizione": null,
        "isbn": null,

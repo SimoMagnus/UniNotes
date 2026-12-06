@@ -1900,7 +1900,7 @@
       {
        "titolo": "SECRETS",
        "autori": "Signorelli C.Igiene - Epidemiologia - Sanità Pubblica",
-       "editore": null,
+       "editore": "Casa Editrice SEU",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2138,7 +2138,7 @@
       {
        "titolo": "Compendio di biotecnologie farmaceutiche",
        "autori": "Calabrò ML",
-       "editore": null,
+       "editore": "2008. Ed. Edises",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -2221,7 +2221,7 @@
       {
        "titolo": "Genetica e Genomica",
        "autori": "Tom Strachan, Judith Goodship, Patrick Chinnery",
-       "editore": "Patrick Chinnery. \"Genetica e Genomica\". Zanichelli editore",
+       "editore": "Zanichelli editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2233,7 +2233,7 @@
       {
        "titolo": "Genetica molecolare Umana",
        "autori": "Tom Strachan, Andrew Read",
-       "editore": "Andrew Read. \"Genetica molecolare Umana\" Zanichelli editore",
+       "editore": "Zanichelli editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -10613,7 +10613,7 @@
       {
        "titolo": "famiglie",
        "autori": null,
-       "editore": null,
+       "editore": "Carocci (capitolo introduttivo",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -19413,7 +19413,7 @@
       {
        "titolo": "Prescott microbiologia generale",
        "autori": null,
-       "editore": "2-\"Prescott microbiologia generale\" Joanne M. Wiley",
+       "editore": "Joanne M. Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -21554,7 +21554,7 @@
       {
        "titolo": "Biologia e Genetica",
        "autori": "Campbell N.A., Reece J.B. et al",
-       "editore": null,
+       "editore": "Pearson Education editore 1° edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -22675,7 +22675,7 @@
       {
        "titolo": "Biologia e Genetica",
        "autori": "Campbell N.A., Reece J.B. et al",
-       "editore": null,
+       "editore": "Pearson Education editore 1° edizione 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -29407,7 +29407,7 @@
       {
        "titolo": "PSICOLOGIA GENERALE",
        "autori": "A scelta tra Ciccarelli S.K., White, J.N. (2022) (a cura di Ricciardelli e Iani)",
-       "editore": null,
+       "editore": "Pearson",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -32983,7 +32983,7 @@
       {
        "titolo": "Educazione acquatica: tutti i colori di una fantastica avventura per l'infanzia -multilateralità la via maestra-",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32995,7 +32995,7 @@
       {
        "titolo": "Fanciulli in gioco. Quale attività acquatica per l'infanzia?",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33354,7 +33354,7 @@
       {
        "titolo": "Educazione acquatica: tutti i colori di una fantastica avventura per l'infanzia -multilateralità la via maestra-",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia.Claudio Garozzo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33366,7 +33366,7 @@
       {
        "titolo": "Fanciulli in gioco. Quale attività acquatica per l'infanzia?",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33378,7 +33378,7 @@
       {
        "titolo": "Educazione acquatica: tutti i colori di una fantastica avventura per l'infanzia -",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -33390,7 +33390,7 @@
       {
        "titolo": "Fanciulli in gioco. Quale attività acquatica per l'infanzia?",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -36122,7 +36122,7 @@
       {
        "titolo": "Educazione acquatica: tutti i colori di una fantastica avventura per l'infanzia -",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia 2014",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -36134,7 +36134,7 @@
       {
        "titolo": "Fanciulli in gioco. Quale attività acquatica per l'infanzia?",
        "autori": "Bovi G., Bovi F",
-       "editore": null,
+       "editore": "Calzetti Mariucci Editore Perugia 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -38239,7 +38239,7 @@
       {
        "titolo": "World War Aid. Interventionist Aid and War in Ukraine",
        "autori": "I.PELLICCIARI",
-       "editore": null,
+       "editore": "Routledge",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -47617,7 +47617,7 @@
       {
        "titolo": "PROCREARE",
        "autori": "J. Chapoutot, La legge del sangue. Pensare e agire da nazisti, Einaudi. Solo prima parte",
-       "editore": null,
+       "editore": "Einaudi. Solo prima parte",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -53112,7 +53112,7 @@
        "citazione": "and Dissemination. Berlin, De Gruyter, 2011, 161–172."
       },
       {
-       "titolo": "Visual Imagery in Parthenaic Song,",
+       "titolo": "Visual Imagery in Parthenaic Song",
        "autori": "L. A. Swift",
        "editore": null,
        "anno": 2016,
@@ -62440,7 +62440,7 @@
       {
        "titolo": "Introduzione all’Economia Finanziaria",
        "autori": "E. Saltari e M. Di Pietro",
-       "editore": null,
+       "editore": "ed. Esculapio",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -64727,7 +64727,7 @@
       {
        "titolo": "Regional Economics",
        "autori": "Roberta Capello (2016)",
-       "editore": "Roberta Capello (2016) “Regional Economics”. Routledge",
+       "editore": "Routledge",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -64810,7 +64810,7 @@
       {
        "titolo": "Regional Economics",
        "autori": "Roberta Capello (2016)",
-       "editore": "Roberta Capello (2016) “Regional Economics”. Routledge",
+       "editore": "Routledge",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -68421,7 +68421,7 @@
       {
        "titolo": "Il restauro della pietra",
        "autori": "Lorenzo Lazzarini, Marisa Laurenzi Tabasso",
-       "editore": "Marisa Laurenzi Tabasso \"Il restauro della pietra\" CEDAM",
+       "editore": "CEDAM",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72619,7 +72619,7 @@
        "citazione": "and Dissemination. Berlin, De Gruyter, 2011, 161–172."
       },
       {
-       "titolo": "Visual Imagery in Parthenaic Song,",
+       "titolo": "Visual Imagery in Parthenaic Song",
        "autori": "L. A. Swift",
        "editore": null,
        "anno": 2016,
@@ -85147,7 +85147,7 @@
      "url": "https://www.uniurb.it/insegnamenti-e-programmi/270822",
      "libri": [
       {
-       "titolo": "Wem gehört die Geschichte? Fakten und Fiktionen in der neueren deutschen Erinnerungsliteratur,",
+       "titolo": "Wem gehört die Geschichte? Fakten und Fiktionen in der neueren deutschen Erinnerungsliteratur",
        "autori": "Assmann, Aleida",
        "editore": null,
        "anno": 2011,
@@ -95106,7 +95106,7 @@
       {
        "titolo": "BIOLOGIA MOLECOLARE – Principi di funzionamento del genoma",
        "autori": "Nancy L. Craig, Orna Cohen-Fix, Rachel Green, Carol W. Greider, Gisela Storz, Cynthia Wolberger",
-       "editore": null,
+       "editore": "Pearson (Capitoli 1",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95118,7 +95118,7 @@
       {
        "titolo": "BIOLOGIA MOLECOLARE",
        "autori": "Francesco Amaldi, Piero Benedetti, Graziano Pesole, Paolo Plevani",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana (Capitoli 1",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -95130,7 +95130,7 @@
       {
        "titolo": "Il gene X",
        "autori": "Benjamin Lewin, Jocelyn E. Krebs, Elliott S. Goldstein, Stephen T. Kilpatrick",
-       "editore": "Stephen T. Kilpatrick «Il gene X». Zanichelli. (Capitoli 1",
+       "editore": "Zanichelli. (Capitoli 1",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -101535,7 +101535,7 @@
       {
        "titolo": "I PRINCIPI DI BIOCHIMICA DI LEHININGER",
        "autori": "NELSON, COX",
-       "editore": null,
+       "editore": "VIII ED) ZANICHELLI 2022 oppure",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -101547,7 +101547,7 @@
       {
        "titolo": "FONDAMENTI DI BIOCHIMICA DI LEHININGER",
        "autori": "NELSON, COX",
-       "editore": null,
+       "editore": "I ED) ZANICHELLI 2021 oppure",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -101571,7 +101571,7 @@
       {
        "titolo": "PRINCIPI DI BIOCHIMICA",
        "autori": "TYMOCZKO, BERG, STRYER",
-       "editore": "STRYER \"PRINCIPI DI BIOCHIMICA\" ZANICHELLI",
+       "editore": "ZANICHELLI",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -102471,7 +102471,7 @@
       {
        "titolo": "Farmacologia - Principi di base e applicazioni terapeutiche",
        "autori": "F. Rossi, V. Cuomo, C. Riccardi",
-       "editore": null,
+       "editore": "V edizione- edizioni Minerva Medica",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -102483,7 +102483,7 @@
       {
        "titolo": "Farmacologia Generale e Clinica",
        "autori": "B.G. Katzung, S.B. Masters, A.J. Trevor",
-       "editore": null,
+       "editore": "XII edizione - Piccin editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -106883,7 +106883,7 @@
        "citazione": "Adhesives and Consolidants in Painting Conservation (Eds. A. Barros D’sa, L. Bone, R. Clarricoates, A. Gent). Archetype Publications, London 2012. LETTURA DEI CONTRIBUTI DI SEGUITO ELENCATI:"
       },
       {
-       "titolo": "Il mito del Vinavil,",
+       "titolo": "Il mito del Vinavil",
        "autori": "P. Gottschaller",
        "editore": "Mondadori Electa",
        "anno": 2010,
@@ -109406,7 +109406,7 @@
       {
        "titolo": "Farmacognosia",
        "autori": "F. Capasso",
-       "editore": "F. Capasso. \"Farmacognosia\" Seconda edizione. SPRINGER",
+       "editore": "Seconda edizione. SPRINGER",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -109592,7 +109592,7 @@
       {
        "titolo": "Introduzione alla chimica farmaceutica",
        "autori": "G.L. Patrick",
-       "editore": null,
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -109604,7 +109604,7 @@
       {
        "titolo": "Chimica farmaceutica",
        "autori": "A. Gasco, F. Gualtieri, C. Melchiorre",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -110579,7 +110579,7 @@
       {
        "titolo": "Pharmacoepidemiology",
        "autori": "Testo di consultazione: BL Strom, SE Kimmel, S Hennessy",
-       "editore": "\"Pharmacoepidemiology\" Wiley Blackwell",
+       "editore": "Wiley Blackwell",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788821438011",
@@ -114855,7 +114855,7 @@
       {
        "titolo": "Lallievo con 'autismo a scuola. Percorsi per l'inclusione",
        "autori": "Cottini L. (2022)",
-       "editore": null,
+       "editore": "Carocci",
        "anno": 2022,
        "edizione": null,
        "isbn": null,

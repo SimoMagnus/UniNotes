@@ -4137,7 +4137,7 @@
       {
        "titolo": "Elementi di Biologia e Genetica",
        "autori": "● Raven P H, Johnson G B, Mason K A",
-       "editore": "Mason K A “Elementi di Biologia e Genetica” Piccin",
+       "editore": "Piccin",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -4690,7 +4690,7 @@
       {
        "titolo": "Oxford English Grammar Course",
        "autori": null,
-       "editore": "“Oxford English Grammar Course” (M.Swann",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -5197,7 +5197,7 @@
       {
        "titolo": "Oxford English Grammar Course",
        "autori": null,
-       "editore": "“Oxford English Grammar Course” (M.Swann",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -5715,7 +5715,7 @@
       {
        "titolo": "Essential Cell Biology (Fifth Edition)",
        "autori": "Bruce Alberts, Karen Hopkin, Alexander D. Johnson, David Morgan, Martin Raff, Keith Roberts, Peter Walter",
-       "editore": null,
+       "editore": "W. W. Norton & Company. 2019",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -5727,7 +5727,7 @@
       {
        "titolo": "Biology",
        "autori": null,
-       "editore": "“Biology”. Casa editrice",
+       "editore": "McGraw-Hill Education",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -5943,7 +5943,7 @@
       {
        "titolo": "Digital mammography. A holistic approach",
        "autori": "● Hogg, Kelly, Mercer (Eds.)",
-       "editore": null,
+       "editore": "Springer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -6081,7 +6081,7 @@
       {
        "titolo": "Netter’s Orthopaedics",
        "autori": "● Greene Walter",
-       "editore": null,
+       "editore": "Elsevier - Health Sciences Division",
        "anno": 2006,
        "edizione": null,
        "isbn": "1929007027",
@@ -7531,7 +7531,7 @@
       {
        "titolo": "Principles of Biochemistry (international student version)",
        "autori": "Voet D, Voet JG, Pratt CW",
-       "editore": null,
+       "editore": "IV edition – John Wiley and Sons Inc",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -7543,7 +7543,7 @@
       {
        "titolo": "Biochemistry",
        "autori": "Christopher K. Mathews , Van Holde, K. E",
-       "editore": "K. E. “Biochemistry” IV edition –2012. Pearson",
+       "editore": "IV edition –2012. Pearson",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -8074,7 +8074,7 @@
       {
        "titolo": "Tietz Textbook of Laboratory Medicine.",
        "autori": "Nader Rifai, Rossa W.K. Chiu. Ian Young, Carey-Ann D.Burnham, Carl T. Wittwer",
-       "editore": null,
+       "editore": "7th Edition). Elsevier Health Sciences (US",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8086,7 +8086,7 @@
       {
        "titolo": "Infectious diseases and microbiology",
        "autori": "Oxford handbook",
-       "editore": null,
+       "editore": "Oxford handbook",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -8098,7 +8098,7 @@
       {
        "titolo": "Color atlas and textbook of Diagnostic Microbiology",
        "autori": "Wolters Kluwer",
-       "editore": null,
+       "editore": "Wolters Kluwer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -13201,7 +13201,7 @@
       {
        "titolo": "Compendio di Farmacologia generale e speciale",
        "autori": null,
-       "editore": null,
+       "editore": "Matilde Amico Roxas - UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -13265,7 +13265,7 @@
       {
        "titolo": "Scienza dei Materiali Dentali",
        "autori": null,
-       "editore": null,
+       "editore": "2018 Autore: Francesco Simionato. Casa editrice: Piccin",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -13617,7 +13617,7 @@
       {
        "titolo": "Il trattamento delle disfunzioni e dei disordini temporomandibolari",
        "autori": " Okeson Jeﬀrey P",
-       "editore": null,
+       "editore": "Martina Edizioni",
        "anno": 2015,
        "edizione": null,
        "isbn": null,

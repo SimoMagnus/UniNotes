@@ -306,7 +306,7 @@
       {
        "titolo": "L'essenziale di biologia molecolare della cellula",
        "autori": "Alberts B",
-       "editore": null,
+       "editore": "Edizione Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -318,7 +318,7 @@
       {
        "titolo": "Mondo della cellula",
        "autori": "Becker W.M",
-       "editore": "Becker W.M. \"Mondo della cellula\". Edizione Pearson",
+       "editore": "Edizione Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -392,7 +392,7 @@
       {
        "titolo": "Botanica generale e diversità vegetale",
        "autori": "PASQUA G., ABBATE G., FORNI C., 2025",
-       "editore": null,
+       "editore": "Ed. Piccin-Nuova Libraria",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -416,7 +416,7 @@
       {
        "titolo": "Biologia delle Piante",
        "autori": "RAVEN P. H., EVERT R. F. , EICHHORN S. E., 2013",
-       "editore": "2013 – “Biologia delle Piante” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -428,7 +428,7 @@
       {
        "titolo": "Biologia delle Piante: forme e funzioni elementari",
        "autori": "LONGO C., MARZIANI G., 2005",
-       "editore": null,
+       "editore": "Ed. UTET",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -1339,7 +1339,7 @@
       {
        "titolo": "il Brock",
        "autori": "Madigan, Martinko. Biologia dei Microrganismi. (",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana . Vol.1 Microbiologia generale",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -1523,7 +1523,7 @@
       {
        "titolo": "Atlante di Istologìa",
        "autori": "G. Papaccio - V. Tirino",
-       "editore": null,
+       "editore": "III edizione Idelson-Gnocchi Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -2624,7 +2624,7 @@
       {
        "titolo": "Chimica analitica – Trattazione algebrica e grafica degli equilibri chimici in soluzione acquosa",
        "autori": "V. Di Marco, P. Pastore, G.G. Bombi",
-       "editore": null,
+       "editore": "Edises srl – Napoli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -3552,7 +3552,7 @@
       {
        "titolo": "Organic Synthesis: The Disconnection Approach",
        "autori": "S. Warren, P. Wyatt",
-       "editore": null,
+       "editore": "ed. Wiley",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -22004,7 +22004,7 @@
       {
        "titolo": "Geotecnica",
        "autori": "Lancellotta R. (1991)",
-       "editore": "Lancellotta R. (1991) - “Geotecnica” ed. Zanichelli",
+       "editore": "ed. Zanichelli",
        "anno": 1991,
        "edizione": null,
        "isbn": null,
@@ -23519,7 +23519,7 @@
       {
        "titolo": "Biologia delle Piante",
        "autori": "RAVEN P. H., EVERT R. F. , EICHHORN S. E., 2002",
-       "editore": "2002 – “Biologia delle Piante” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -23531,7 +23531,7 @@
       {
        "titolo": "BOTANICA SISTEMATICA un approccio filogenetico",
        "autori": "JUDD, CAMPBELL, KELLOGG, STEVENS, 2019",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -30535,7 +30535,7 @@
       {
        "titolo": "Biologia delle Piante",
        "autori": "RAVEN P. H., EVERT R. F. , EICHHORN S. E., 2002",
-       "editore": "2002 – “Biologia delle Piante” Ed. Zanichelli",
+       "editore": "Ed. Zanichelli",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -30547,7 +30547,7 @@
       {
        "titolo": "BOTANICA SISTEMATICA un approccio filogenetico",
        "autori": "JUDD, CAMPBELL, KELLOGG, STEVENS, 2019",
-       "editore": null,
+       "editore": "Ed. Piccin",
        "anno": 2019,
        "edizione": null,
        "isbn": null,
@@ -30621,7 +30621,7 @@
       {
        "titolo": "Anatomia e fisiologia degli animali domestici",
        "autori": "A. Gobetto, S. Pellegrini",
-       "editore": "“Anatomia e fisiologia degli animali domestici” UTET",
+       "editore": "UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -30633,7 +30633,7 @@
       {
        "titolo": "Istologia di Monesi",
        "autori": "A. Filippini, F. Alviano, N. Bernardini et al",
-       "editore": "N. Bernardini et al. \"Istologia di Monesi\" 8 edizione PICCIN",
+       "editore": "8 edizione PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33849,7 +33849,7 @@
       {
        "titolo": "Compendio di Diritto Alimentare",
        "autori": "L. Costato, P. Borghi, S. Rizzioli, V. Panigazza, L. Salvi",
-       "editore": null,
+       "editore": "CEDAM SCIENZE GIURIDICHE Wolters Kluwer",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38586,7 +38586,7 @@
       {
        "titolo": "Physiology of Reproduction",
        "autori": "Knobil and Neill",
-       "editore": "Knobil and Neill “Physiology of Reproduction” Academic Press",
+       "editore": "Academic Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -41496,7 +41496,7 @@
       {
        "titolo": "Per verba",
        "autori": null,
-       "editore": "SISMEL - Edizioni del Galluzzo (“Per verba”)",
+       "editore": "SISMEL - Edizioni del Galluzzo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44191,7 +44191,7 @@
       {
        "titolo": "Per verba",
        "autori": null,
-       "editore": "SISMEL - Edizioni del Galluzzo (“Per verba”)",
+       "editore": "SISMEL - Edizioni del Galluzzo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -51495,7 +51495,7 @@
       {
        "titolo": "Fundamentals of Radar Signal Processing",
        "autori": "M. A. Richards",
-       "editore": null,
+       "editore": "Tata McGraw-Hill Education",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -53038,7 +53038,7 @@
       {
        "titolo": "Quantum Field Theory",
        "autori": "L. H. Ryder",
-       "editore": "“Quantum Field Theory” (Cambridge University Press",
+       "editore": "Cambridge University Press",
        "anno": 1985,
        "edizione": null,
        "isbn": null,
@@ -53254,7 +53254,7 @@
       {
        "titolo": "Quantum Field Theory",
        "autori": "C. Itzykson, J.-B. Zuber",
-       "editore": "“Quantum Field Theory” (McGraw-Hill Book",
+       "editore": "McGraw-Hill Book",
        "anno": 1980,
        "edizione": null,
        "isbn": null,
@@ -53266,7 +53266,7 @@
       {
        "titolo": "Gauge Theory of Elementary Particle Physics",
        "autori": "T-P. Cheng, L-F. Li",
-       "editore": null,
+       "editore": "Oxford Univ. Press",
        "anno": 1984,
        "edizione": null,
        "isbn": null,
@@ -60111,7 +60111,7 @@
       {
        "titolo": "Greener Synthesis of Organic Compounds",
        "autori": "​​​​​​​Ahindra Nag",
-       "editore": null,
+       "editore": "1st Edition CRC Press 2024",
        "anno": 2024,
        "edizione": null,
        "isbn": null,
@@ -60123,7 +60123,7 @@
       {
        "titolo": "Organic Chemistry – Breakthroughs and Perspectives",
        "autori": "Kuiling Ding, Li-Xin Dai",
-       "editore": null,
+       "editore": "Wiley‐VCH Verlag & Co. KGaA 2012",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -60135,7 +60135,7 @@
       {
        "titolo": "Physics of Organic Semiconductors",
        "autori": "Wolfgang Brütting",
-       "editore": null,
+       "editore": "WILEY-VCH Verlag GmbH & Co. KGaA",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -60147,7 +60147,7 @@
       {
        "titolo": "Electronic Processes in Organic Semiconductors - An Introduction",
        "autori": "Anna Köhler and Heinz Bässler",
-       "editore": null,
+       "editore": "Wiley-VCH Verlag GmbH & Co. KGaA 2015",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -60159,7 +60159,7 @@
       {
        "titolo": "Introduction to Organic Electronic Devices",
        "autori": "Guangye Zhang, Chen Xie, Peng You, Shunpu Li",
-       "editore": null,
+       "editore": "Springer 2022​​​​​​​",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -60594,7 +60594,7 @@
       {
        "titolo": "Electronic structure of materials",
        "autori": null,
-       "editore": null,
+       "editore": "A.P. Sutton (oxford science publications",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -60606,7 +60606,7 @@
       {
        "titolo": "The Oxford Solid State Basics",
        "autori": null,
-       "editore": "\"The Oxford Solid State Basics\" Steven H. Simon",
+       "editore": null,
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -62618,7 +62618,7 @@
       {
        "titolo": "La Chimica e gli Alimenti",
        "autori": "Luisa Mannina, Maria Daglia & Alberto Ritieni",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana (CEA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63481,7 +63481,7 @@
       {
        "titolo": "La cartografia e i sistemi informativi per il governo del territorio",
        "autori": "A. Biasini, R. Galetto, P. Mussio, P. Rigamonti",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -63493,7 +63493,7 @@
       {
        "titolo": "Cartografia numerica - Manuale pratico per l'utilizzo dei GIS",
        "autori": "N. Dainelli, F. Bonechi, M. Spagnolo, A. Canessa",
-       "editore": null,
+       "editore": "Dario Flaccovio Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -66771,7 +66771,7 @@
       {
        "titolo": "Per verba",
        "autori": null,
-       "editore": "SISMEL - Edizioni del Galluzzo (“Per verba”)",
+       "editore": "SISMEL - Edizioni del Galluzzo",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73389,7 +73389,7 @@
       {
        "titolo": "L'essenziale di biologia molecolare della cellula",
        "autori": "Alberts B",
-       "editore": null,
+       "editore": "Edizione Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -73401,7 +73401,7 @@
       {
        "titolo": "Mondo della cellula",
        "autori": "Becker W.M",
-       "editore": "Becker W.M. \"Mondo della cellula\". Edizione Pearson",
+       "editore": "Edizione Pearson",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -74854,7 +74854,7 @@
       {
        "titolo": "il Brock",
        "autori": "Madigan, Martinko. Biologia dei Microrganismi. (",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana . Vol.1 Microbiologia generale",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -75464,7 +75464,7 @@
       {
        "titolo": "Le basi chimico-fisiche della Tecnologia farmaceutica",
        "autori": "Florence A. T., Attwood D",
-       "editore": null,
+       "editore": "Ed. Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -75476,7 +75476,7 @@
       {
        "titolo": "Galenica pratica",
        "autori": "E. Ragazzi",
-       "editore": "E. Ragazzi: “Galenica pratica” Ed.CortinaP. Brusa",
+       "editore": "Ed.CortinaP. Brusa",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -75488,7 +75488,7 @@
       {
        "titolo": "Legislazione farmaceutica",
        "autori": "Paola Minghetti, Marcello Marchetti",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana – Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -75500,7 +75500,7 @@
       {
        "titolo": "Legislazione farmaceutica nella pratica professionale",
        "autori": "G. Barberini, L. Casettari",
-       "editore": null,
+       "editore": "PICCIN – Padova",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -76112,7 +76112,7 @@
       {
        "titolo": "Atlante di Istologìa",
        "autori": "G. Papaccio - V. Tirino",
-       "editore": null,
+       "editore": "III edizione Idelson-Gnocchi Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77223,7 +77223,7 @@
       {
        "titolo": "ROBBINS E COTRAN: LE BASI PATOLOGICHE DELLE MALATTIE",
        "autori": "KUMAR, ABBAS, ASTER",
-       "editore": null,
+       "editore": "EDRA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77235,7 +77235,7 @@
       {
        "titolo": "PATOLOGIA GENERALE E FISIOPATOLOGIA GENERALE",
        "autori": "PONTIERI, RUSSO, FRATI",
-       "editore": "FRATI “PATOLOGIA GENERALE E FISIOPATOLOGIA GENERALE” PICCIN",
+       "editore": "PICCIN",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77909,7 +77909,7 @@
       {
        "titolo": "Legislazione farmaceutica",
        "autori": "Paola Minghetti, Marcello Marchetti",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana – Milano",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -81444,7 +81444,7 @@
       {
        "titolo": "Manuale di neuropsichiatria infantile",
        "autori": "Franco Fabbro",
-       "editore": null,
+       "editore": "Nuova edizione. Carocci Editore 2022",
        "anno": 2022,
        "edizione": null,
        "isbn": null,

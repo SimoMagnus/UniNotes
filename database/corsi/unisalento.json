@@ -7110,7 +7110,7 @@
       {
        "titolo": "Chimica di Base",
        "autori": "G. Bandoli, A. Dolmella, G. Natile",
-       "editore": "G. Natile “Chimica di Base” Casa Editrice Edises",
+       "editore": "Casa Editrice Edises",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9892,7 +9892,7 @@
       {
        "titolo": "Chimica analitica: equilibri ionici e fondamenti di analisi chimica quantitativa",
        "autori": "E. Desimoni",
-       "editore": null,
+       "editore": "CLUEB – Bologna (1996) ISBN 88-8091-385-9",
        "anno": 1996,
        "edizione": null,
        "isbn": "8880913859",
@@ -9904,7 +9904,7 @@
       {
        "titolo": "Chimica Analitica",
        "autori": "L. Sabbatini, C. Malitesta, P. Pastore",
-       "editore": "\"Chimica Analitica\" EdiSES (Napoli) 2025",
+       "editore": "EdiSES (Napoli) 2025",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -9916,7 +9916,7 @@
       {
        "titolo": "Chimica analitica quantitativa",
        "autori": "D.C. Harris",
-       "editore": null,
+       "editore": "terza edizione italiana – Zanichelli (Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9928,7 +9928,7 @@
       {
        "titolo": "Ionic equilibrium: a mathematical approach",
        "autori": "J.N. Butler",
-       "editore": null,
+       "editore": "Addison-Wesley Publishing Company",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -18363,7 +18363,7 @@
       {
        "titolo": "Matematica finanziaria",
        "autori": "F. MORICONI",
-       "editore": "F. MORICONI “Matematica finanziaria” Il Mulino",
+       "editore": "Il Mulino",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -19666,7 +19666,7 @@
       {
        "titolo": "Nuova ECDL Base+Full Standard Extension",
        "autori": "F. Lughezzani, D. Princivalle",
-       "editore": "“Nuova ECDL Base+Full Standard Extension” - Hoepli",
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -20370,7 +20370,7 @@
       {
        "titolo": "Matematica per le Scienze Economiche e Sociali. Volume 1: Funzioni di una variabile",
        "autori": "Claudio Mattalia, Fabio Privileggi",
-       "editore": null,
+       "editore": "Maggioli",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -21082,7 +21082,7 @@
       {
        "titolo": "Matematica finanziaria",
        "autori": "F. MORICONI",
-       "editore": "F. MORICONI “Matematica finanziaria” Il Mulino",
+       "editore": "Il Mulino",
        "anno": 1994,
        "edizione": null,
        "isbn": null,
@@ -42594,7 +42594,7 @@
       {
        "titolo": "Principi di fisiologia",
        "autori": "Zocchi L",
-       "editore": "Zocchi L. “Principi di fisiologia” - II Edizione EDISES",
+       "editore": "II Edizione EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -44137,7 +44137,7 @@
       {
        "titolo": "Urgenze ed emergenze - Istituzioni",
        "autori": null,
-       "editore": null,
+       "editore": "Piccin Editore. Chiaranda M",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -45096,7 +45096,7 @@
       {
        "titolo": "Principi di fisiologia",
        "autori": "Zocchi L",
-       "editore": "Zocchi L. “Principi di fisiologia” - II Edizione EDISES",
+       "editore": "II Edizione EDISES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -46639,7 +46639,7 @@
       {
        "titolo": "Urgenze ed emergenze - Istituzioni",
        "autori": null,
-       "editore": null,
+       "editore": "Piccin Editore. Chiaranda M",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -51652,7 +51652,7 @@
       {
        "titolo": "Trattamento delle osservazioni topografiche",
        "autori": "Cina, A",
-       "editore": "A.: “Trattamento delle osservazioni topografiche”. Celid",
+       "editore": "Celid",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -53943,7 +53943,7 @@
       {
        "titolo": "Fisica Generale",
        "autori": "L. Lovitch, S. Rosati",
-       "editore": "S. Rosati \"Fisica Generale\" vol. 2 Ed. Ambrosiana",
+       "editore": "vol. 2 Ed. Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -56371,7 +56371,7 @@
       {
        "titolo": "Fisica Generale",
        "autori": "L. Lovitch, S. Rosati",
-       "editore": "S. Rosati \"Fisica Generale\" vol. 2 Ed. Ambrosiana",
+       "editore": "vol. 2 Ed. Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -58089,7 +58089,7 @@
       {
        "titolo": "Fisica Generale",
        "autori": "L. Lovitch, S. Rosati",
-       "editore": "S. Rosati \"Fisica Generale\" vol. 2 Ed. Ambrosiana",
+       "editore": "vol. 2 Ed. Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85866,7 +85866,7 @@
       {
        "titolo": "Fisica Generale - Elettromagnetismo",
        "autori": "S. Focardi, I. Massa, A. Uguzzoni",
-       "editore": null,
+       "editore": "Casa Editrice Ambrosiana",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85902,7 +85902,7 @@
       {
        "titolo": "Problemi di Fisica Generale - Elettromagnetismo. Ottica",
        "autori": "M. Nigro, C. Voci",
-       "editore": null,
+       "editore": "Edizioni Libreria Cortina",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85926,7 +85926,7 @@
       {
        "titolo": "Problemi di Fisica Generale - Elettromagnetismo. Ottica",
        "autori": "P. Zotto, M. Nigro",
-       "editore": null,
+       "editore": "Edizioni LaDotta",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -85938,7 +85938,7 @@
       {
        "titolo": "Fisica Generale - Esercizi risolti e guida allo svolgimento con richiami di teoria",
        "autori": "A. Alippi, A. Bettucci, M. Germano",
-       "editore": null,
+       "editore": "Società Editrice Esculapio",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -96935,7 +96935,7 @@
       {
        "titolo": "Manuale dell'Agronomo",
        "autori": "AA.VV",
-       "editore": "AA.VV. \"Manuale dell'Agronomo\". Ed. Hoepli. 2002",
+       "editore": "Ed. Hoepli. 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -97005,7 +97005,7 @@
       {
        "titolo": "Manuale dell'Agronomo",
        "autori": "AA.VV",
-       "editore": "AA.VV. \"Manuale dell'Agronomo\". Ed. Hoepli. 2002",
+       "editore": "Ed. Hoepli. 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -110056,7 +110056,7 @@
       {
        "titolo": "Non saranno ammesse edizioni precedenti a quella del 2023",
        "autori": null,
-       "editore": "\"Non saranno ammesse edizioni precedenti a quella del 2023\"",
+       "editore": null,
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -111854,7 +111854,7 @@
       {
        "titolo": "Gli essere umani sostituiranno i robot?",
        "autori": "Casilli (2020) Schiavi del clic. Milano: Feltrinelli. Cap. 1",
-       "editore": null,
+       "editore": "Casilli (2020) Schiavi del clic. Milano: Feltrinelli. Cap. 1",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -141642,7 +141642,7 @@
       {
        "titolo": "il BIM Guida completa al Building Information Modelling",
        "autori": "Chuck Eastman, Paul Teicholz, Rafael Sacks, Kathleen Liston",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -141893,7 +141893,7 @@
       {
        "titolo": "il BIM Guida completa al Building Information Modelling",
        "autori": "Chuck Eastman, Paul Teicholz, Rafael Sacks, Kathleen Liston",
-       "editore": null,
+       "editore": "Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -144056,7 +144056,7 @@
        "citazione": "J. G. Proakis, “Digital Communications”, McGraw Hill, 4th Ed., 2004."
       },
       {
-       "titolo": "Principles of Communication Engineering,",
+       "titolo": "Principles of Communication Engineering",
        "autori": "J. M. Wozencraft, I. M. Jacobs",
        "editore": "Waveland Press (reprint 1990)",
        "anno": 1990,
@@ -144068,7 +144068,7 @@
        "citazione": "J. M. Wozencraft, I. M. Jacobs, “Principles of Communication Engineering,” Waveland Press (reprint 1990)."
       },
       {
-       "titolo": "Digital Communications,",
+       "titolo": "Digital Communications",
        "autori": "J. G. Proakis M. Salehi",
        "editore": "McGraw Hill",
        "anno": 2008,
@@ -144080,7 +144080,7 @@
        "citazione": "J. G. Proakis M. Salehi, “Digital Communications,” McGraw Hill, 5th Ed., 2008."
       },
       {
-       "titolo": "Elements of Information Theory,",
+       "titolo": "Elements of Information Theory",
        "autori": "T. M. Cover, J. A. Thomas",
        "editore": "Wiley",
        "anno": 1991,
@@ -144092,7 +144092,7 @@
        "citazione": "T. M. Cover, J. A. Thomas, “Elements of Information Theory,” Wiley, 1991."
       },
       {
-       "titolo": "Fundamentals of Adaptive Filtering,",
+       "titolo": "Fundamentals of Adaptive Filtering",
        "autori": "A. H. Sayed",
        "editore": "John Wiley and Sons",
        "anno": 2003,
@@ -144104,7 +144104,7 @@
        "citazione": "A. H. Sayed, “Fundamentals of Adaptive Filtering,” John Wiley and Sons, 2003."
       },
       {
-       "titolo": "Introduction to the Theory of Error-Correcting Codes,",
+       "titolo": "Introduction to the Theory of Error-Correcting Codes",
        "autori": "V. Pless",
        "editore": "Wiley",
        "anno": 1998,
@@ -144474,7 +144474,7 @@
      "url": "https://www.unisalento.it/offerta-formativa-a.a.-2025/2026/-/dettaglio/insegnamento/212050/laboratory-of-wireless-communications-and-radar",
      "libri": [
       {
-       "titolo": "Simulation of Communication Systems,",
+       "titolo": "Simulation of Communication Systems",
        "autori": "M. C. Jeruchim, P. Balaban, K. S. Shanmugan",
        "editore": "Plenum Press",
        "anno": 1992,
@@ -144486,7 +144486,7 @@
        "citazione": "M. C. Jeruchim, P. Balaban, K. S. Shanmugan, \"Simulation of Communication Systems,\" Plenum Press, 1992."
       },
       {
-       "titolo": "Goodness of Fit Techniques,",
+       "titolo": "Goodness of Fit Techniques",
        "autori": "R. B. D'Agostino and M. A. Stephens",
        "editore": null,
        "anno": 1986,
@@ -145770,7 +145770,7 @@
       {
        "titolo": "Strategic Management of Technological Innovation",
        "autori": "Melissa A. Schilling (2023)",
-       "editore": null,
+       "editore": "Ed. McGraw-Hill",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -148817,7 +148817,7 @@
       {
        "titolo": "Elementi di macchine e meccatronica",
        "autori": "Nordman,Birkhofer",
-       "editore": "Birkhofer \"Elementi di macchine e meccatronica\" McGraw-Hill",
+       "editore": "McGraw-Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -148899,7 +148899,7 @@
       {
        "titolo": "Meccanica sperimentale",
        "autori": null,
-       "editore": "\"Meccanica sperimentale\" Bray Vicentini - Levrotto & bella",
+       "editore": "Bray Vicentini - Levrotto & bella",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -167261,7 +167261,7 @@
       {
        "titolo": "Elementi di Fisica - Elettromagnetismo",
        "autori": "Mazzoldi P., Nigro M.,Voci C",
-       "editore": "Voci C.: \"Elementi di Fisica - Elettromagnetismo\" EdiSES",
+       "editore": "EdiSES",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -181008,7 +181008,7 @@
       {
        "titolo": "Urgenze ed emergenze - Istituzioni",
        "autori": null,
-       "editore": null,
+       "editore": "Piccin Editore. Chiaranda M",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -209031,7 +209031,7 @@
       {
        "titolo": "Argomenti di Igiene",
        "autori": null,
-       "editore": null,
+       "editore": "di Gabriele Devoti. Casa Editrice Pensa MultiMedia",
        "anno": 2023,
        "edizione": null,
        "isbn": null,
@@ -209079,7 +209079,7 @@
       {
        "titolo": "Argomenti di Igiene",
        "autori": null,
-       "editore": null,
+       "editore": "di Gabriele Devoti. Casa Editrice Pensa MultiMedia",
        "anno": 2023,
        "edizione": null,
        "isbn": null,

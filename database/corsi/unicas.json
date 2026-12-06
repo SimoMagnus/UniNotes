@@ -26355,7 +26355,7 @@
      ],
      "libri": [
       {
-       "titolo": "Fundamentals of Communication Systems,",
+       "titolo": "Fundamentals of Communication Systems",
        "autori": "J. G. Proakis, M. Salehi",
        "editore": "Prentice",
        "anno": 2014,
@@ -26367,7 +26367,7 @@
        "citazione": "J. G. Proakis, M. Salehi, \"Fundamentals of Communication Systems,\" 2nd ed., Prentice, 2014"
       },
       {
-       "titolo": "Introduzione alle telecomunicazioni analogiche e digitali,",
+       "titolo": "Introduzione alle telecomunicazioni analogiche e digitali",
        "autori": "S. Haykin, M. Moher",
        "editore": null,
        "anno": 2007,
@@ -27652,7 +27652,7 @@
       {
        "titolo": "Market Leader",
        "autori": "Dispense fornite dal docente e il testo consigliato",
-       "editore": null,
+       "editore": "Dispense fornite dal docente e il testo consigliato",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -28339,7 +28339,7 @@
       {
        "titolo": "Elementi di impianti elettrici di media e bassa tensione",
        "autori": "V. Mangoni, G. Carpinelli, P. Varilone",
-       "editore": null,
+       "editore": "Edizioni dell'Università di Cassino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -28471,7 +28471,7 @@
       {
        "titolo": "Tecnologia Meccanica",
        "autori": "S. Kalpakjian and S.R. Schmid",
-       "editore": "“Tecnologia Meccanica” Ed. Pearson Paravia Mondadori",
+       "editore": "Ed. Pearson Paravia Mondadori",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -28641,7 +28641,7 @@
       {
        "titolo": "Progettazione e gestione degli impianti industriali",
        "autori": "D.Falcone; F.De Felice",
-       "editore": null,
+       "editore": "Ed.Hoepli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -31765,7 +31765,7 @@
       {
        "titolo": "Tecnologia Meccanica",
        "autori": "S. Kalpakjian and S.R. Schmid",
-       "editore": "\"Tecnologia Meccanica\" Ed. Pearson Paravia Mondadori",
+       "editore": "Ed. Pearson Paravia Mondadori",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -32208,7 +32208,7 @@
       {
        "titolo": "Organizzazione e gestione della produzione industriale",
        "autori": "Elio Masturzi",
-       "editore": null,
+       "editore": "Volumi 1-2-3 Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32220,7 +32220,7 @@
       {
        "titolo": "Impianti Industriali",
        "autori": "Arrigo Pareschi",
-       "editore": null,
+       "editore": "Progetto Leonardo - Bologna",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -32232,7 +32232,7 @@
       {
        "titolo": "Corso di impianti Meccanici",
        "autori": "Ferdinando de' Rossi",
-       "editore": null,
+       "editore": "Volumi 1-2 - Liguori Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33608,7 +33608,7 @@
       {
        "titolo": "Note integrative",
        "autori": "da integrare necessariamente con i capp. III, IV, V, di D. Musti, Storia greca, Laterza Editore (escluse le",
-       "editore": "Laterza Editore (escluse le “Note integrative” del cap. III)",
+       "editore": "Laterza Editore (escluse le",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33749,7 +33749,7 @@
       {
        "titolo": "Storia di Roma",
        "autori": null,
-       "editore": null,
+       "editore": "Einaudi da concordare con il docente",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33761,7 +33761,7 @@
       {
        "titolo": "Storia di Roma",
        "autori": null,
-       "editore": null,
+       "editore": "Einaudi da concordare con il docente",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38627,7 +38627,7 @@
       {
        "titolo": "Storia di Roma",
        "autori": null,
-       "editore": null,
+       "editore": "Einaudi da concordare con il docente",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -38639,7 +38639,7 @@
       {
        "titolo": "Storia di Roma",
        "autori": null,
-       "editore": null,
+       "editore": "Einaudi da concordare con il docente",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -43747,7 +43747,7 @@
       {
        "titolo": "Intelligenza emotiva e apprendimento cooperativo",
        "autori": "Raffaele Focaroli",
-       "editore": null,
+       "editore": "Edizioni Themis”",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -59061,7 +59061,7 @@
       {
        "titolo": "La rete dei servizi alla persona Dalla normativa all’organizzazione",
        "autori": " -F,Franzoni, M.Anconelli",
-       "editore": null,
+       "editore": "Carocci Faber terza edizione",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -67085,7 +67085,7 @@
       {
        "titolo": "Business Administration and Accounting",
        "autori": null,
-       "editore": null,
+       "editore": "Pier Luigi Marchini – Ed. Giappichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -72675,7 +72675,7 @@
       {
        "titolo": "Le cave: recupero e pianificazione ambientale",
        "autori": "Gisotti G. (2008)",
-       "editore": null,
+       "editore": "Dario Flaccovio Editore- Palermo",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -73827,7 +73827,7 @@
       {
        "titolo": "Le cave: recupero e pianificazione ambientale",
        "autori": "Gisotti G. (2008)",
-       "editore": null,
+       "editore": "Dario Flaccovio Editore- Palermo",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -75681,7 +75681,7 @@
       {
        "titolo": "Dispense del Corso di Misure Elettriche",
        "autori": "D. Petri",
-       "editore": "“Dispense del Corso di Misure Elettriche”",
+       "editore": null,
        "anno": 1993,
        "edizione": null,
        "isbn": null,
@@ -76084,7 +76084,7 @@
       {
        "titolo": "Introduzione ai sistemi elettrici per l'energia",
        "autori": "G. Carpinelli, V. Mangoni",
-       "editore": null,
+       "editore": "Edizioni dell'Università degli studi di Cassino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -76096,7 +76096,7 @@
       {
        "titolo": "Impianti di produzione dell’energia elettrica",
        "autori": "V. Mangoni, M. Russo",
-       "editore": null,
+       "editore": "Edizioni dell’Università degli Studi di Cassino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -76108,7 +76108,7 @@
       {
        "titolo": "Sistemi elettrici per l'energia",
        "autori": "F. Saccomanno",
-       "editore": null,
+       "editore": "Analisi e controllo) – UTET",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -76192,7 +76192,7 @@
       {
        "titolo": "Design of Rotating Electrical Machines",
        "autori": "J. Pyrhönen, T. Jokinen, V. Hrabocová",
-       "editore": "\"Design of Rotating Electrical Machines\" John Wiley & Sons",
+       "editore": "John Wiley & Sons",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -77505,7 +77505,7 @@
       {
        "titolo": "Impianti di produzione dell’energia elettrica",
        "autori": "V. Mangoni, M. Russo",
-       "editore": null,
+       "editore": "Edizioni dell’Università degli Studi di Cassino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77974,7 +77974,7 @@
       {
        "titolo": "Controllo Statistico della qualità",
        "autori": "D.Montgomery",
-       "editore": null,
+       "editore": "Ed. McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77986,7 +77986,7 @@
       {
        "titolo": "Total Quality Control",
        "autori": "A.V.Feigenbaum",
-       "editore": "A.V.Feigenbaum: “Total Quality Control” - Ed. McGraw Hill",
+       "editore": "Ed. McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -83497,7 +83497,7 @@
       {
        "titolo": "I Meridiani",
        "autori": "Francesco Petrarca, Canzoniere, a cura di Marco Santagata, Milano, Mondadori (",
-       "editore": "Mondadori (“I Meridiani”)",
+       "editore": "Mondadori",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -83509,7 +83509,7 @@
       {
        "titolo": "I Meridiani",
        "autori": null,
-       "editore": "Mondadori (“I Meridiani”)",
+       "editore": "Mondadori",
        "anno": 2003,
        "edizione": null,
        "isbn": null,
@@ -90358,7 +90358,7 @@
       {
        "titolo": "Modelli per la finanza quantitativa",
        "autori": "Canestrelli, Nardelli C. (2005)",
-       "editore": null,
+       "editore": "Ed. Giappichelli",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -90394,7 +90394,7 @@
       {
        "titolo": "Brownian motion and stochastic calculus",
        "autori": "Karatzas I., Shreve S. E. (2000)",
-       "editore": null,
+       "editore": "2.nd Ed. - Springer",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -90430,7 +90430,7 @@
       {
        "titolo": "Misbehaving. La nascita dell’economia comportamentale",
        "autori": "Thaler, H., T. (2018)",
-       "editore": null,
+       "editore": "Einaudi",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -92335,7 +92335,7 @@
       {
        "titolo": "Modelli per la finanza quantitativa",
        "autori": "Canestrelli, Nardelli C. (2005)",
-       "editore": null,
+       "editore": "Ed. Giappichelli",
        "anno": 2005,
        "edizione": null,
        "isbn": null,
@@ -92371,7 +92371,7 @@
       {
        "titolo": "Brownian motion and stochastic calculus",
        "autori": "Karatzas I., Shreve S. E. (2000)",
-       "editore": null,
+       "editore": "2.nd Ed. - Springer",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -92407,7 +92407,7 @@
       {
        "titolo": "Misbehaving. La nascita dell’economia comportamentale",
        "autori": "Thaler, H., T. (2018)",
-       "editore": null,
+       "editore": "Einaudi",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -100284,7 +100284,7 @@
       {
        "titolo": "L’Integrazione Scolastica e Sociale",
        "autori": "Erickson – rivista",
-       "editore": "Erickson – rivista “L’Integrazione Scolastica e Sociale”",
+       "editore": "Erickson – rivista",
        "anno": null,
        "edizione": null,
        "isbn": null,

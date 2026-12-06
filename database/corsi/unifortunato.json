@@ -822,7 +822,7 @@
       {
        "titolo": "Editoriale Scientifica",
        "autori": null,
-       "editore": "casa editrice “Editoriale Scientifica”",
+       "editore": "casa editrice",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -6793,7 +6793,7 @@
       {
        "titolo": "Manuale di diritto sanitario",
        "autori": "Renato Balduzzi, Guido Carpani",
-       "editore": null,
+       "editore": "Edizioni Il Mulino",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -6805,7 +6805,7 @@
       {
        "titolo": "Le relazioni e il sistema dell’informazione nelle strutture sanitarie italiane",
        "autori": "Francesco Santocono",
-       "editore": null,
+       "editore": "Edizioni Ateneo Associazione Culturale",
        "anno": 2013,
        "edizione": null,
        "isbn": null,
@@ -6851,7 +6851,7 @@
       {
        "titolo": "Sport e Nutrizione",
        "autori": null,
-       "editore": "\"Sport e Nutrizione\" (P. Buono - Idelson Gnocchi)",
+       "editore": "P. Buono - Idelson Gnocchi",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -9300,7 +9300,7 @@
       {
        "titolo": "Editoriale Scientifica",
        "autori": null,
-       "editore": "casa editrice “Editoriale Scientifica”",
+       "editore": "casa editrice",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -9517,7 +9517,7 @@
       {
        "titolo": "Semplificare la pianificazione",
        "autori": "Oliva F. - Urbanistica 2012",
-       "editore": "\"Semplificare la pianificazione\" - INU Edizioni - N. 149",
+       "editore": "INU Edizioni - N. 149",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -9830,7 +9830,7 @@
       {
        "titolo": "Tecnica ed economia dei trasporti. Manuale introduttivo all’ingegneria dei trasporti",
        "autori": "Vincenzo Torrieri",
-       "editore": null,
+       "editore": "Edizioni Scientifiche italiane. Napoli 2007",
        "anno": 2007,
        "edizione": null,
        "isbn": null,
@@ -10417,7 +10417,7 @@
       {
        "titolo": "Design and Construction of Marine Propulsion Systems",
        "autori": null,
-       "editore": null,
+       "editore": "Mario Terenzi (UTET",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -10465,7 +10465,7 @@
       {
        "titolo": "Sistemi Idraulici e Pneumatici",
        "autori": null,
-       "editore": null,
+       "editore": "Gabriele Della Pelle (McGraw-Hill",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -13409,7 +13409,7 @@
       {
        "titolo": "Psicologia del lavoro e delle organizzazioni",
        "autori": "Avallone F. (2021)",
-       "editore": null,
+       "editore": "Carrocci Editore",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -13421,7 +13421,7 @@
       {
        "titolo": "Psicologia del lavoro: dalla teoria alla pratica. Vol. 1: individuo al lavoro",
        "autori": "Alessandri G, Borgogni L. (2018)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -13433,7 +13433,7 @@
       {
        "titolo": "Stress e rischi psicosociali nelle organizzazioni",
        "autori": "Fraccaroli F., Balducci C., (2011)",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -13457,7 +13457,7 @@
       {
        "titolo": "Il lavoro della psicologia del lavoro. Aspetti storici e metodologici",
        "autori": "Somma G. (2021)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -14131,7 +14131,7 @@
       {
        "titolo": "Psicologia del lavoro e delle organizzazioni",
        "autori": "Avallone F. (2021)",
-       "editore": null,
+       "editore": "Carrocci Editore",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -14143,7 +14143,7 @@
       {
        "titolo": "Psicologia del lavoro: dalla teoria alla pratica. Vol. 1: individuo al lavoro",
        "autori": "Alessandri G, Borgogni L. (2018)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -14155,7 +14155,7 @@
       {
        "titolo": "Stress e rischi psicosociali nelle organizzazioni",
        "autori": "Fraccaroli F., Balducci C., (2011)",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -14179,7 +14179,7 @@
       {
        "titolo": "Il lavoro della psicologia del lavoro. Aspetti storici e metodologici",
        "autori": "Somma G. (2021)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -15150,7 +15150,7 @@
       {
        "titolo": "Psicologia sociale",
        "autori": "Palmonari A., Cavazza N., Rubini M",
-       "editore": "“Psicologia sociale” Il Mulino",
+       "editore": "Il Mulino",
        "anno": 2012,
        "edizione": null,
        "isbn": null,
@@ -15174,7 +15174,7 @@
       {
        "titolo": "Il lutto",
        "autori": "Onofri, La Rosa",
-       "editore": "La Rosa \"Il lutto\" Giovanni Fioriti Editore",
+       "editore": "Giovanni Fioriti Editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15186,7 +15186,7 @@
       {
        "titolo": "Psicologia sociale",
        "autori": "Palmonari, Cavazza N., Rubini M",
-       "editore": "Rubini M. \"Psicologia sociale\". Il Mulino",
+       "editore": "Il Mulino",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -15354,7 +15354,7 @@
       {
        "titolo": "Psicologia del lavoro e delle organizzazioni",
        "autori": "Avallone F. (2021)",
-       "editore": null,
+       "editore": "Carrocci Editore",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -15366,7 +15366,7 @@
       {
        "titolo": "Psicologia del lavoro: dalla teoria alla pratica. Vol. 1: individuo al lavoro",
        "autori": "Alessandri G, Borgogni L. (2018)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2018,
        "edizione": null,
        "isbn": null,
@@ -15378,7 +15378,7 @@
       {
        "titolo": "Stress e rischi psicosociali nelle organizzazioni",
        "autori": "Fraccaroli F., Balducci C., (2011)",
-       "editore": null,
+       "editore": "Il Mulino",
        "anno": 2011,
        "edizione": null,
        "isbn": null,
@@ -15402,7 +15402,7 @@
       {
        "titolo": "Il lavoro della psicologia del lavoro. Aspetti storici e metodologici",
        "autori": "Somma G. (2021)",
-       "editore": null,
+       "editore": "Franco Angeli",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -17708,7 +17708,7 @@
       {
        "titolo": "Editoriale Scientifica",
        "autori": null,
-       "editore": "casa editrice “Editoriale Scientifica”",
+       "editore": "casa editrice",
        "anno": 2021,
        "edizione": null,
        "isbn": null,

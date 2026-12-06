@@ -6841,7 +6841,7 @@
       {
        "titolo": "Biologia",
        "autori": "N.A. Campbell, J.B. Reece, L.A. Urry, M.L. Cain, S.A. Wasserman, Peter V. Minorsky, R.B. Jackson",
-       "editore": null,
+       "editore": "VIII/Ed. 2009 Pearson Education (X/Ed. 2015 in più volumi",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -33201,7 +33201,7 @@
       {
        "titolo": "Biologia molecolare del gene",
        "autori": "Watson, Baker, Bell, Gann, Levine, Losick",
-       "editore": "Losick “Biologia molecolare del gene” – Zanichelli",
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -33213,7 +33213,7 @@
       {
        "titolo": "Metodologie biochimiche e biomolecolari",
        "autori": "Maccarone",
-       "editore": null,
+       "editore": "Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -77263,7 +77263,7 @@
       {
        "titolo": "+ Digitale - Corruzione +Democrazia",
        "autori": "Paolo Coppola",
-       "editore": null,
+       "editore": "Maggioli Ed. 2022. ISBN 8891657558",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -77583,7 +77583,7 @@
       {
        "titolo": "Introduzione al calcolo scientifico",
        "autori": "A. Quarteroni, F. Saleri",
-       "editore": null,
+       "editore": "Springer Verlag 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -84994,7 +84994,7 @@
      "url": "https://uniud.coursecatalogue.cineca.it/insegnamenti/2026/20536/2017/2?coorte=2024",
      "libri": [
       {
-       "titolo": "Appunti di elettrotecnica,",
+       "titolo": "Appunti di elettrotecnica",
        "autori": "F. Bellina",
        "editore": null,
        "anno": 2019,
@@ -89256,7 +89256,7 @@
       {
        "titolo": "Microelectronic circuits",
        "autori": "A. S. Sedra, K. C. Smith",
-       "editore": "\"Microelectronic circuits\" - Oxford University Press - 2004",
+       "editore": "Oxford University Press - 2004",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -89403,7 +89403,7 @@
       {
        "titolo": "Macchine Idrauliche",
        "autori": "G. Cornetti F. Millo",
-       "editore": null,
+       "editore": "Edizioni il Capitello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -89415,7 +89415,7 @@
       {
        "titolo": "Scienze Termiche e Macchine a Vapore",
        "autori": "G. Cornetti F. Millo",
-       "editore": null,
+       "editore": "Edizioni il Capitello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -89427,7 +89427,7 @@
       {
        "titolo": "Macchine a Gas",
        "autori": "G. Cornetti F. Millo",
-       "editore": "G. Cornetti F. Millo “Macchine a Gas” Edizioni il Capitello",
+       "editore": "Edizioni il Capitello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -89574,7 +89574,7 @@
      "url": "https://uniud.coursecatalogue.cineca.it/insegnamenti/2025/17887/2022/1?coorte=2024",
      "libri": [
       {
-       "titolo": "Elementi di Comunicazioni Elettriche,",
+       "titolo": "Elementi di Comunicazioni Elettriche",
        "autori": "G. Calvagno, G. Pierobon, R. Rinaldo",
        "editore": null,
        "anno": null,
@@ -91169,7 +91169,7 @@
       {
        "titolo": "Fisica 2",
        "autori": "Testi suggeriti: D. Halliday, R. Resnick, Krane",
-       "editore": "“Fisica 2” AMBROSIANA",
+       "editore": "AMBROSIANA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91181,7 +91181,7 @@
       {
        "titolo": "Fisica",
        "autori": "D. Halliday, R. Resnick, Krane",
-       "editore": "“Fisica” - vol. 1. AMBROSIANA",
+       "editore": "vol. 1. AMBROSIANA",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91584,7 +91584,7 @@
       {
        "titolo": "Macchine Idrauliche",
        "autori": "G. Cornetti F. Millo",
-       "editore": null,
+       "editore": "Edizioni il Capitello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91596,7 +91596,7 @@
       {
        "titolo": "Scienze Termiche e Macchine a Vapore",
        "autori": "G. Cornetti F. Millo",
-       "editore": null,
+       "editore": "Edizioni il Capitello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91608,7 +91608,7 @@
       {
        "titolo": "Macchine a Gas",
        "autori": "G. Cornetti F. Millo",
-       "editore": "G. Cornetti F. Millo “Macchine a Gas” Edizioni il Capitello",
+       "editore": "Edizioni il Capitello",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91707,7 +91707,7 @@
       {
        "titolo": "Principles of Chemical Engineering Processes",
        "autori": "N. Ghasem and R. Henda",
-       "editore": null,
+       "editore": "2nd ed. CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -91719,7 +91719,7 @@
       {
        "titolo": "Separation Process Principles",
        "autori": "J.D. Seader, E.J. Henley, D.K. Roper",
-       "editore": "D.K. Roper \"Separation Process Principles\" John Wiley & Sons",
+       "editore": "John Wiley & Sons",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -92230,7 +92230,7 @@
       {
        "titolo": "Environmental Engineering",
        "autori": "H. S. Peavy, D. R. Rowe e G. Tchobanoglous",
-       "editore": null,
+       "editore": "Ed. McGraw Hill",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -92242,7 +92242,7 @@
       {
        "titolo": "Intoduction to Catalysis and Industrial Catalytic Processes",
        "autori": "R. J. Farrauto, L. Dorazio, C. H. Bartholomew",
-       "editore": null,
+       "editore": "John Wiley & Sons",
        "anno": 2016,
        "edizione": null,
        "isbn": null,
@@ -92353,7 +92353,7 @@
       {
        "titolo": "Chemical Process Safety -Fundamentals with Applications",
        "autori": "D.A. Crowl, J.F. Louvar",
-       "editore": null,
+       "editore": "2nd ed. Prentice Hall",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -92365,7 +92365,7 @@
       {
        "titolo": "Process Safety – Key Concepts and Practical Approaches",
        "autori": "J.A. Klein, B.K. Vaughen",
-       "editore": null,
+       "editore": "CRC Press",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -98697,7 +98697,7 @@
       {
        "titolo": "+ Digitale - Corruzione +Democrazia",
        "autori": "Paolo Coppola",
-       "editore": null,
+       "editore": "Maggioli Ed. 2022. ISBN 8891657558",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -99065,7 +99065,7 @@
       {
        "titolo": "Introduzione al calcolo scientifico",
        "autori": "A. Quarteroni, F. Saleri",
-       "editore": null,
+       "editore": "Springer Verlag 2002",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
@@ -143654,7 +143654,7 @@
        "citazione": "Emily Dickinson, Tutte le poesie (bilingual edition), ed. Marisa Bulgheroni. Meridiano Mondadori, 1997."
       },
       {
-       "titolo": "Pastoral Ideology,",
+       "titolo": "Pastoral Ideology",
        "autori": "Lawrence Buell",
        "editore": null,
        "anno": 1995,
@@ -153443,7 +153443,7 @@
        "citazione": "Emily Dickinson, Tutte le poesie (bilingual edition), ed. Marisa Bulgheroni. Meridiano Mondadori, 1997."
       },
       {
-       "titolo": "Pastoral Ideology,",
+       "titolo": "Pastoral Ideology",
        "autori": "Lawrence Buell",
        "editore": null,
        "anno": 1995,
@@ -167733,7 +167733,7 @@
        "citazione": "Emily Dickinson, Tutte le poesie (bilingual edition), ed. Marisa Bulgheroni. Meridiano Mondadori, 1997."
       },
       {
-       "titolo": "Pastoral Ideology,",
+       "titolo": "Pastoral Ideology",
        "autori": "Lawrence Buell",
        "editore": null,
        "anno": 1995,
@@ -177488,7 +177488,7 @@
        "citazione": "Mishkin, F. S., Eakins, S. G., & Beccalli, E. (2025). Istituzioni e mercati finanziari, 10th edition. Pearson Italia."
       },
       {
-       "titolo": "Financing Operations,",
+       "titolo": "Financing Operations",
        "autori": "Polato, M. (2021)",
        "editore": "6th edition. Turin: Giappichelli Editore",
        "anno": 2021,
@@ -178202,7 +178202,7 @@
       {
        "titolo": "C Corso Completo di Programmazione",
        "autori": "[oppure le precedenti edizioni",
-       "editore": null,
+       "editore": "[oppure le precedenti edizioni",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -222288,7 +222288,7 @@
        "citazione": "prevenzione e delega al Governo per l'istituzione dei relativi erdini professionali\" • DuLgs, n°206 del 06.11.2007 \"Attuazione della direttiva 2005/36/CE (Zappalà) relativa al riconoscimento delle qualifiche professionali, nonché"
       },
       {
-       "titolo": "• Dutos, n°15 del 28.01.2016,",
+       "titolo": "• Dutos, n°15 del 28.01.2016",
        "autori": "Romania",
        "editore": null,
        "anno": 2012,
@@ -233317,7 +233317,7 @@
       {
        "titolo": "Scienza del disegno",
        "autori": "Docci, M., Gaiani, M., Maestri, D. (2021)",
-       "editore": null,
+       "editore": "Novara: Città Studi Edizioni. ISBN: 978-8825174410",
        "anno": 2021,
        "edizione": null,
        "isbn": "9788825174410",
@@ -233329,7 +233329,7 @@
       {
        "titolo": "Enciclopedia pratica per progettare e costruire",
        "autori": "Neufert, E. (2024)",
-       "editore": null,
+       "editore": "10ª ed.). Milano: Hoepli. ISBN: 978-8836014699",
        "anno": 2024,
        "edizione": null,
        "isbn": "9788836014699",
@@ -233377,7 +233377,7 @@
       {
        "titolo": "Il rilievo dello spazio architettonico. Principi geometrici e grafici",
        "autori": "Carpiceci, M. (2000)",
-       "editore": null,
+       "editore": "Roma: Edizioni Kappa. ISBN: 9788878903623",
        "anno": 2000,
        "edizione": null,
        "isbn": "9788878903623",
@@ -233413,7 +233413,7 @@
       {
        "titolo": "Strumenti didattici per il rilievo. Corso di strumenti e metodi per il rilevamento dell'architettura",
        "autori": "Docci, M. (a cura di). (2000)",
-       "editore": null,
+       "editore": "Roma: Gangemi Editore. ISBN: 978-8849200720",
        "anno": 2000,
        "edizione": null,
        "isbn": "9788849200720",
@@ -233425,7 +233425,7 @@
       {
        "titolo": "Manuale di rilevamento architettonico e urbano",
        "autori": "Docci, M., Maestri, D. (2020)",
-       "editore": null,
+       "editore": "Roma-Bari: GLF Editori Laterza. ISBN: 978-8858141854",
        "anno": 2020,
        "edizione": null,
        "isbn": "9788858141854",
@@ -236028,7 +236028,7 @@
       {
        "titolo": "Il manuale del graphic design. Progettazione e produzione",
        "autori": "Ambrose, G., Harris, P. (2017)",
-       "editore": null,
+       "editore": "2ª ed.). Bologna: Zanichelli",
        "anno": 2017,
        "edizione": null,
        "isbn": null,
@@ -236112,7 +236112,7 @@
       {
        "titolo": "Manuale di rilevamento architettonico e urbano",
        "autori": "Docci, M., Maestri, D. (2020)",
-       "editore": null,
+       "editore": "Bari: Editori Laterza",
        "anno": 2020,
        "edizione": null,
        "isbn": null,
@@ -236148,7 +236148,7 @@
       {
        "titolo": "Critica portatile al visual design. Da Gutenberg ai social network",
        "autori": "Falcinelli, R. (2014)",
-       "editore": null,
+       "editore": "Torino: Einaudi",
        "anno": 2014,
        "edizione": null,
        "isbn": null,
@@ -236160,7 +236160,7 @@
       {
        "titolo": "Fondamenti della Rappresentazione Geometrica e Informatica dell'Architettura",
        "autori": "Migliari, M. (2000)",
-       "editore": null,
+       "editore": "Roma: Edizioni Kappa",
        "anno": 2000,
        "edizione": null,
        "isbn": null,
@@ -236172,7 +236172,7 @@
       {
        "titolo": "Disegno come modello",
        "autori": "Migliari, R. (a cura di). (2009)",
-       "editore": null,
+       "editore": "Roma: Edizioni Kappa",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -236184,7 +236184,7 @@
       {
        "titolo": "Disegno per l’architettura: appunti per la didattica",
        "autori": "Puma, P. (2004)",
-       "editore": null,
+       "editore": "Firenze: Firenze University Press",
        "anno": 2004,
        "edizione": null,
        "isbn": null,
@@ -238020,7 +238020,7 @@
       {
        "titolo": "Lineamenti di neuropsicologia clinica",
        "autori": null,
-       "editore": null,
+       "editore": "di Grossi e Trojano. Carocci editore",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -240052,7 +240052,7 @@
       {
        "titolo": "Progettare la ricerca empirica in educazione",
        "autori": "COGGI C., RICCHIARDI P",
-       "editore": "“Progettare la ricerca empirica in educazione”. Carocci",
+       "editore": "Carocci",
        "anno": 2025,
        "edizione": null,
        "isbn": null,
@@ -240210,7 +240210,7 @@
       {
        "titolo": "Genesi e natura dell’antropologia culturale",
        "autori": "Fabietti, U. 2015 Elementi di antropologia culturale, Mondadori. Solo prima parte",
-       "editore": null,
+       "editore": "Mondadori. Solo prima parte",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -260462,7 +260462,7 @@
       {
        "titolo": "Biologia",
        "autori": "N.A. Campbell, J.B. Reece, L.A. Urry, M.L. Cain, S.A. Wasserman, Peter V. Minorsky, R.B. Jackson",
-       "editore": null,
+       "editore": "VIII/Ed. 2009 Pearson Education (X/Ed. 2015 in più volumi",
        "anno": 2015,
        "edizione": null,
        "isbn": null,
@@ -285682,7 +285682,7 @@
       {
        "titolo": "Recommender Systems Handbook",
        "autori": null,
-       "editore": null,
+       "editore": "https://link.springer.com/book/10.1007/978-0-387-85820-3",
        "anno": null,
        "edizione": null,
        "isbn": "9780387858203",
@@ -285694,7 +285694,7 @@
       {
        "titolo": "Practical Recommender Systems",
        "autori": null,
-       "editore": null,
+       "editore": "https://www.manning.com/books/practical-recommender-systems",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -287025,7 +287025,7 @@
       {
        "titolo": "Recommender Systems Handbook",
        "autori": null,
-       "editore": null,
+       "editore": "https://link.springer.com/book/10.1007/978-0-387-85820-3",
        "anno": null,
        "edizione": null,
        "isbn": "9780387858203",
@@ -287037,7 +287037,7 @@
       {
        "titolo": "Practical Recommender Systems",
        "autori": null,
-       "editore": null,
+       "editore": "https://www.manning.com/books/practical-recommender-systems",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -289524,7 +289524,7 @@
       {
        "titolo": "Genetica molecolare umana",
        "autori": null,
-       "editore": null,
+       "editore": "di Tom Strachan e Andrew Read. Zanichelli",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -295316,7 +295316,7 @@
       {
        "titolo": "Recommender Systems Handbook",
        "autori": null,
-       "editore": null,
+       "editore": "https://link.springer.com/book/10.1007/978-0-387-85820-3",
        "anno": null,
        "edizione": null,
        "isbn": "9780387858203",
@@ -295328,7 +295328,7 @@
       {
        "titolo": "Practical Recommender Systems",
        "autori": null,
-       "editore": null,
+       "editore": "https://www.manning.com/books/practical-recommender-systems",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -296255,7 +296255,7 @@
       {
        "titolo": "Recommender Systems Handbook",
        "autori": null,
-       "editore": null,
+       "editore": "https://link.springer.com/book/10.1007/978-0-387-85820-3",
        "anno": null,
        "edizione": null,
        "isbn": "9780387858203",
@@ -296267,7 +296267,7 @@
       {
        "titolo": "Practical Recommender Systems",
        "autori": null,
-       "editore": null,
+       "editore": "https://www.manning.com/books/practical-recommender-systems",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -297015,7 +297015,7 @@
       {
        "titolo": "+ Digitale - Corruzione +Democrazia",
        "autori": "Paolo Coppola",
-       "editore": null,
+       "editore": "Maggioli Ed. 2022. ISBN 8891657558",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -301144,7 +301144,7 @@
       {
        "titolo": "Game Theory for Applied Economist",
        "autori": "The game Theory part is based on Gibbons, Robert",
-       "editore": null,
+       "editore": "Princeton University Press 1992",
        "anno": 1992,
        "edizione": null,
        "isbn": null,
@@ -305382,7 +305382,7 @@
       {
        "titolo": "+ Digitale - Corruzione +Democrazia",
        "autori": "Paolo Coppola",
-       "editore": null,
+       "editore": "Maggioli Ed. 2022. ISBN 8891657558",
        "anno": 2022,
        "edizione": null,
        "isbn": null,
@@ -306562,7 +306562,7 @@
       {
        "titolo": "Recommender Systems Handbook",
        "autori": null,
-       "editore": null,
+       "editore": "https://link.springer.com/book/10.1007/978-0-387-85820-3",
        "anno": null,
        "edizione": null,
        "isbn": "9780387858203",
@@ -306574,7 +306574,7 @@
       {
        "titolo": "Practical Recommender Systems",
        "autori": null,
-       "editore": null,
+       "editore": "https://www.manning.com/books/practical-recommender-systems",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -312116,7 +312116,7 @@
        "citazione": "M. Fauri, F. Gnesotto, G. Marchesi and A. Maschio, “Lezioni di elettrotecnica – Applicazioni elettriche”, ed. Progetto Leonardo, Esculapio, Bologna."
       },
       {
-       "titolo": "Trasmissione e distribuzione dell'energia elettrica,",
+       "titolo": "Trasmissione e distribuzione dell'energia elettrica",
        "autori": "N. Faletti, P. Chizzolini",
        "editore": "ed. Pàtron",
        "anno": 2005,
@@ -312128,7 +312128,7 @@
        "citazione": "N. Faletti, P. Chizzolini, “Trasmissione e distribuzione dell'energia elettrica,” vol. I and II, ed. Pàtron, Bologna, 2005."
       },
       {
-       "titolo": "Impianti elettrici,",
+       "titolo": "Impianti elettrici",
        "autori": "R. Benato, L. Fellin",
        "editore": "ed. UTET scienze tecniche",
        "anno": 2011,
@@ -312140,7 +312140,7 @@
        "citazione": "R. Benato, L. Fellin, “Impianti elettrici,” ed. UTET scienze tecniche, Torino, 2011."
       },
       {
-       "titolo": "Manuale di appplicazione delle norme CEI,",
+       "titolo": "Manuale di appplicazione delle norme CEI",
        "autori": "G. Figini, U. Torelli",
        "editore": "ed. Hoepli",
        "anno": 2000,
@@ -312152,7 +312152,7 @@
        "citazione": "G. Figini, U. Torelli, “Manuale di appplicazione delle norme CEI,” ed. Hoepli, Milano, 2000."
       },
       {
-       "titolo": "Lezioni di trasmissione dell'energia elettrica,",
+       "titolo": "Lezioni di trasmissione dell'energia elettrica",
        "autori": "A. Paolucci",
        "editore": null,
        "anno": 2005,
@@ -313382,7 +313382,7 @@
        "citazione": "Steve Furber, \"ARM system-on-chip architecture\", Addison Wesley."
       },
       {
-       "titolo": "Deep Learning,",
+       "titolo": "Deep Learning",
        "autori": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
        "editore": "MIT Press",
        "anno": 2017,
@@ -313612,7 +313612,7 @@
        "citazione": "Steve Furber, \"ARM system-on-chip architecture\", Addison Wesley."
       },
       {
-       "titolo": "Deep Learning,",
+       "titolo": "Deep Learning",
        "autori": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
        "editore": "MIT Press",
        "anno": 2017,
@@ -318407,7 +318407,7 @@
        "citazione": "M. Fauri, F. Gnesotto, G. Marchesi and A. Maschio, “Lezioni di elettrotecnica – Applicazioni elettriche”, ed. Progetto Leonardo, Esculapio, Bologna."
       },
       {
-       "titolo": "Trasmissione e distribuzione dell'energia elettrica,",
+       "titolo": "Trasmissione e distribuzione dell'energia elettrica",
        "autori": "N. Faletti, P. Chizzolini",
        "editore": "ed. Pàtron",
        "anno": 2005,
@@ -318419,7 +318419,7 @@
        "citazione": "N. Faletti, P. Chizzolini, “Trasmissione e distribuzione dell'energia elettrica,” vol. I and II, ed. Pàtron, Bologna, 2005."
       },
       {
-       "titolo": "Impianti elettrici,",
+       "titolo": "Impianti elettrici",
        "autori": "R. Benato, L. Fellin",
        "editore": "ed. UTET scienze tecniche",
        "anno": 2011,
@@ -318431,7 +318431,7 @@
        "citazione": "R. Benato, L. Fellin, “Impianti elettrici,” ed. UTET scienze tecniche, Torino, 2011."
       },
       {
-       "titolo": "Manuale di appplicazione delle norme CEI,",
+       "titolo": "Manuale di appplicazione delle norme CEI",
        "autori": "G. Figini, U. Torelli",
        "editore": "ed. Hoepli",
        "anno": 2000,
@@ -318443,7 +318443,7 @@
        "citazione": "G. Figini, U. Torelli, “Manuale di appplicazione delle norme CEI,” ed. Hoepli, Milano, 2000."
       },
       {
-       "titolo": "Lezioni di trasmissione dell'energia elettrica,",
+       "titolo": "Lezioni di trasmissione dell'energia elettrica",
        "autori": "A. Paolucci",
        "editore": null,
        "anno": 2005,
@@ -342482,7 +342482,7 @@
       {
        "titolo": "I Millenni",
        "autori": "L. TOLSTOJ, Ermak, in Id., I quattro libri di lettura, traduzione di Agostino Villa, Torino, Einaudi (",
-       "editore": "Einaudi (\"I Millenni\")",
+       "editore": "Einaudi",
        "anno": 1964,
        "edizione": null,
        "isbn": null,
@@ -342542,7 +342542,7 @@
       {
        "titolo": "ET Scrittori",
        "autori": null,
-       "editore": "Einaudi (collana \"ET Scrittori\")",
+       "editore": "Einaudi (collana",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -357113,7 +357113,7 @@
       {
        "titolo": "Ricerche di marketing. Metodologie e tecniche per le decisioni strategiche e operative di marketing",
        "autori": "Luca Molteni, Gabriele Troilo",
-       "editore": null,
+       "editore": "Egea",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -357755,7 +357755,7 @@
        "citazione": "S. Zielinski, “Why and How Archaeology and Variantology of Arts and Media Can Enrich Thinking about Film and Cinema. Nine Miniatures” in A. Beltrame, A. Mariani, G. Fidotta (a cura di) At the borders of (film) History, Forum (Udine 2014): 21 – 32."
       },
       {
-       "titolo": "Media Archaeology as the Poetics of Obsolescence,",
+       "titolo": "Media Archaeology as the Poetics of Obsolescence",
        "autori": "T. Elsaesser",
        "editore": null,
        "anno": 2014,
@@ -357767,7 +357767,7 @@
        "citazione": "T. Elsaesser, “Media Archaeology as the Poetics of Obsolescence,” in A. Beltrame, A. Mariani, G. Fidotta (a cura di) At the borders of (film) History, Forum (Udine 2014): 103 – 116."
       },
       {
-       "titolo": "New Materialism as Media Theory: Medianatures and Dirty Matter,",
+       "titolo": "New Materialism as Media Theory: Medianatures and Dirty Matter",
        "autori": "J. Parikka",
        "editore": null,
        "anno": 2012,
@@ -357803,7 +357803,7 @@
        "citazione": "F. Kittler, “There is no Software” in Id., The Truth of the Technological World, Stanford University (Redwood City 2014): pp. 219 – 230."
       },
       {
-       "titolo": "Spreading the Spirit Word: Print Media, Storytelling, and Popular Culture in Nineteenth-Century Spiritualism,",
+       "titolo": "Spreading the Spirit Word: Print Media, Storytelling, and Popular Culture in Nineteenth-Century Spiritualism",
        "autori": "S. Natale",
        "editore": null,
        "anno": 2015,
@@ -357815,7 +357815,7 @@
        "citazione": "S. Natale, \"Spreading the Spirit Word: Print Media, Storytelling, and Popular Culture in Nineteenth-Century Spiritualism,\" communication +1 4 (12), 2015, pp. 1 – 18."
       },
       {
-       "titolo": "Early cinema’s touch(able) screens From Uncle Josh to Ali Barbouyou,",
+       "titolo": "Early cinema’s touch(able) screens From Uncle Josh to Ali Barbouyou",
        "autori": "W. Strauven",
        "editore": null,
        "anno": 2012,
@@ -357827,7 +357827,7 @@
        "citazione": "W. Strauven, “Early cinema’s touch(able) screens From Uncle Josh to Ali Barbouyou,” NECSUS, (2), 2012, pp. 155 – 176."
       },
       {
-       "titolo": "Interactive media and imperial subjects: Excavating the cinematic shooting gallery,",
+       "titolo": "Interactive media and imperial subjects: Excavating the cinematic shooting gallery",
        "autori": null,
        "editore": null,
        "anno": 2018,
@@ -357839,7 +357839,7 @@
        "citazione": "“Interactive media and imperial subjects: Excavating the cinematic shooting gallery,” NECSUS, (1), 2018, pp. : 17–44."
       },
       {
-       "titolo": "Elephans Photographicus. Media Archaeology and the History of Photography,",
+       "titolo": "Elephans Photographicus. Media Archaeology and the History of Photography",
        "autori": "E. Huhtamo",
        "editore": null,
        "anno": 2021,
@@ -369784,7 +369784,7 @@
       {
        "titolo": "Ricerche di marketing. Metodologie e tecniche per le decisioni strategiche e operative di marketing",
        "autori": "Luca Molteni, Gabriele Troilo",
-       "editore": null,
+       "editore": "Egea",
        "anno": null,
        "edizione": null,
        "isbn": null,
@@ -378428,7 +378428,7 @@
        "citazione": "Tullio Pericoli, Pensieri della mano, Adelphi, Milano 2014, pp. 11-74."
       },
       {
-       "titolo": ". I disegni di Gaetano Previati per i Racconti di Edgar Allan Poe: genesi e fonti,",
+       "titolo": ". I disegni di Gaetano Previati per i Racconti di Edgar Allan Poe: genesi e fonti",
        "autori": "c. Alessandro Botta, ;Il fantasma sorge immediato e potente",
        "editore": null,
        "anno": 2017,
@@ -381609,7 +381609,7 @@
        "citazione": "Tullio Pericoli, Pensieri della mano, Adelphi, Milano 2014, pp. 11-74."
       },
       {
-       "titolo": ". I disegni di Gaetano Previati per i Racconti di Edgar Allan Poe: genesi e fonti,",
+       "titolo": ". I disegni di Gaetano Previati per i Racconti di Edgar Allan Poe: genesi e fonti",
        "autori": "c. Alessandro Botta, ;Il fantasma sorge immediato e potente",
        "editore": null,
        "anno": 2017,
@@ -385684,7 +385684,7 @@
       {
        "titolo": "I Millenni",
        "autori": "L. TOLSTOJ, Ermak, in Id., I quattro libri di lettura, traduzione di Agostino Villa, Torino, Einaudi (",
-       "editore": "Einaudi (\"I Millenni\")",
+       "editore": "Einaudi",
        "anno": 1964,
        "edizione": null,
        "isbn": null,
@@ -385744,7 +385744,7 @@
       {
        "titolo": "ET Scrittori",
        "autori": null,
-       "editore": "Einaudi (collana \"ET Scrittori\")",
+       "editore": "Einaudi (collana",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -398644,7 +398644,7 @@
       {
        "titolo": "I Millenni",
        "autori": "L. TOLSTOJ, Ermak, in Id., I quattro libri di lettura, traduzione di Agostino Villa, Torino, Einaudi (",
-       "editore": "Einaudi (\"I Millenni\")",
+       "editore": "Einaudi",
        "anno": 1964,
        "edizione": null,
        "isbn": null,
@@ -398704,7 +398704,7 @@
       {
        "titolo": "ET Scrittori",
        "autori": null,
-       "editore": "Einaudi (collana \"ET Scrittori\")",
+       "editore": "Einaudi (collana",
        "anno": 2021,
        "edizione": null,
        "isbn": null,
@@ -422200,7 +422200,7 @@
       {
        "titolo": "Rappresentazione vettoriale e disegno di architettura – Orrendering e labirinti digitali",
        "autori": "Florian, C., Pez, E., Ersetig, D. (2008)",
-       "editore": null,
+       "editore": "Napoli: Liguori",
        "anno": 2008,
        "edizione": null,
        "isbn": null,
@@ -422212,7 +422212,7 @@
       {
        "titolo": "Disegno come modello",
        "autori": "Migliari, R. (a cura di) (2009)",
-       "editore": null,
+       "editore": "Roma: Edizioni Kappa",
        "anno": 2009,
        "edizione": null,
        "isbn": null,
@@ -422236,7 +422236,7 @@
       {
        "titolo": "Architettura e rappresentazione digitale",
        "autori": "Sdegno, A. (2002)",
-       "editore": null,
+       "editore": "Venezia: Libreria Editrice Cafoscarina",
        "anno": 2002,
        "edizione": null,
        "isbn": null,
