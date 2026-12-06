@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unica",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-03",
+ "aggiornato_il": "2026-12-06",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_50.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -2864,7 +2864,7 @@
    "url": "https://web.unica.it/unica/it/crs_20_64.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0074",
@@ -8633,18 +8633,6 @@
        "citazione": "Bernardino Palumbo, Giovanni Pizza, Pino Schirripa, Antropologia culturale e sociale. Concetti – Storia – Prospettive, Editore Ulrico Hoepli, Milano, 2023 (Parte I e II, e un capitolo a scelta della III Parte fra i seguenti: capp. 2-6, 9-10, 13, 15)."
       },
       {
-       "titolo": "Fare",
-       "autori": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A",
-       "editore": null,
-       "anno": 2011,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A – “Fare”, pp. 13-62)."
-      },
-      {
        "titolo": "Marcel Mauss, Le tecniche del corpo, a cura di M. Fusaschi, Pisa ETS, 2017, pp. 96.",
        "autori": null,
        "editore": "Pisa ETS",
@@ -8667,18 +8655,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Jean-Pierre Warnier, La cultura materiale, Roma, Meltemi, 2005: Introduzione. “Fatti ‘vari’ corporali” (pp. 13-26), cap. 1. “Ritorno a Marcel Mauss. Fare corpo con l’oggetto” (pp. 27-50), cap. 3. “L’etnografia dell’oggettivazione” (pp. 83-114)."
-      },
-      {
-       "titolo": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta).",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta)."
       },
       {
        "titolo": "Victor Turner, Dal rito al teatro, Il Mulino, 2014 (Introduzione e due capitoli a scelta)",
@@ -17172,30 +17148,6 @@
        "citazione": "d Francesco Marano, «Leviathan. Enaction and Ontological Unconscious in an Ethnographic Film that Challenges Anthropology», Visual Ethnography, 10(1) 2021: 23–36."
       },
       {
-       "titolo": "Les maîtres fous, di Jean Rouch (FRA 1955), 36’.",
-       "autori": null,
-       "editore": null,
-       "anno": 1955,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2026/27: la scheda 2027/28 non riporta la bibliografia",
-       "citazione": "Les maîtres fous, di Jean Rouch (FRA 1955), 36’."
-      },
-      {
-       "titolo": "Doon School Chronicles, di David MacDougall (AUS 2000), 140’.",
-       "autori": null,
-       "editore": null,
-       "anno": 2000,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2026/27: la scheda 2027/28 non riporta la bibliografia",
-       "citazione": "Doon School Chronicles, di David MacDougall (AUS 2000), 140’."
-      },
-      {
        "titolo": "Oltre le parole: etnografia e ricerca visuale",
        "autori": "a.2: Scardozzi, Chiara. 2024",
        "editore": null,
@@ -18624,54 +18576,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2026/27: la scheda 2027/28 non riporta la bibliografia",
        "citazione": "R. Schechner, “Introduzione ai Performance Studies”, Cue Press [PERFORMANCE]"
-      },
-      {
-       "titolo": "La danza e l’agit-prop. Teatri non teatrali nella cultura tedesca del primo Novecento",
-       "autori": "E. Casini Ropa",
-       "editore": "Cue Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2027/28 non riporta la bibliografia",
-       "citazione": "E. Casini Ropa, “La danza e l’agit-prop. Teatri non teatrali nella cultura tedesca del primo Novecento”, Cue Press"
-      },
-      {
-       "titolo": "Estetica del performativo. Una teoria del teatro e dell’arte",
-       "autori": "E. Fischer-Lichte",
-       "editore": "Carocci",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2027/28 non riporta la bibliografia",
-       "citazione": "E. Fischer-Lichte, “Estetica del performativo. Una teoria del teatro e dell’arte”, Carocci"
-      },
-      {
-       "titolo": "La danza. Storia, teoria, estetica nel Novecento",
-       "autori": "A. Pontremoli",
-       "editore": "Laterza",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2027/28 non riporta la bibliografia",
-       "citazione": "A. Pontremoli, “La danza. Storia, teoria, estetica nel Novecento”, Laterza"
-      },
-      {
-       "titolo": "Introduzione ai Performance Studies",
-       "autori": "R. Schechner",
-       "editore": "Cue Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2027/28 non riporta la bibliografia",
-       "citazione": "R. Schechner, “Introduzione ai Performance Studies”, Cue Press"
       },
       {
        "titolo": "Il teatro e il suo doppio",
@@ -20910,7 +20814,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_57.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "60/57/256",
@@ -21520,18 +21424,6 @@
        "citazione": "FONDAMENTI DI CHIMICA: principi generali con esercizi, II edizione - V. Fusi, L. Giorgi, V. Lippolis, C. Caltagirone - Edizioni Edelson Gnocchi"
       },
       {
-       "titolo": "CHIMICA, VII edizione - J. C. Kotz, P. M. Treichel, J. R. Townsend, D. A. Treichel - EdiSES Universitaria ISBN 9788879477857",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788879477857",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "CHIMICA, VII edizione - J. C. Kotz, P. M. Treichel, J. R. Townsend, D. A. Treichel - EdiSES Universitaria ISBN 9788879477857"
-      },
-      {
        "titolo": "CHIMICA, VII edizione - J. C. Kotz, P. M. Treichel, J. R. Townsend, D. A. Treichel - EdiSES Universitaria",
        "autori": null,
        "editore": "D. A. Treichel - EdiSES Universitaria",
@@ -21908,18 +21800,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Matematica e Statistica. Le basi per le Scienze della vita, M. Abate - McGraw-Hill"
-      },
-      {
-       "titolo": "Matematica per le Scienze della vita, D. Benedetto, M. Degli Esposti C. Maffei - Casa Editrice Ambrosiana",
-       "autori": null,
-       "editore": "M. Degli Esposti C. Maffei - Casa Editrice Ambrosiana",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Matematica per le Scienze della vita, D. Benedetto, M. Degli Esposti C. Maffei - Casa Editrice Ambrosiana"
       },
       {
        "titolo": "Matematica per le scienze. Bramanti, Confortola, Salsa - Zanichelli",
@@ -27381,7 +27261,7 @@
    "url": "https://web.unica.it/unica/it/crs_60_97.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "FA/0221",
@@ -31035,7 +30915,7 @@
    "url": "https://web.unica.it/unica/it/crs_60_98.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "BF/0131",
@@ -33588,7 +33468,7 @@
    "url": "https://unica.it/unica/it/crs_60_58.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "60/58/155",
@@ -37197,7 +37077,7 @@
    "url": "https://web.unica.it/unica/it/crs_20_62.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0074",
@@ -38221,6 +38101,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-05-24",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-04-18",
+       "iscrizioni_al": "2027-05-18",
+       "docenti": "CAVALLOTTI DIEGO FERRARESI ROBERTA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-09",
        "ora": "09:00",
        "luogo": "Aula 3, Campus Aresu",
@@ -38230,6 +38122,18 @@
        "docenti": "CAVALLOTTI DIEGO",
        "note": null,
        "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-06",
+       "iscrizioni_al": "2027-06-05",
+       "docenti": "CAVALLOTTI DIEGO FERRARESI ROBERTA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -38245,6 +38149,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-26",
+       "iscrizioni_al": "2027-06-25",
+       "docenti": "CAVALLOTTI DIEGO FERRARESI ROBERTA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-08-08",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "CAVALLOTTI DIEGO FERRARESI ROBERTA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-16",
        "ora": "09:00",
        "luogo": "Aula 8, Campus Aresu",
@@ -38254,6 +38182,30 @@
        "docenti": "CAVALLOTTI DIEGO",
        "note": null,
        "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-10-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-09-05",
+       "iscrizioni_al": "2027-10-05",
+       "docenti": "CAVALLOTTI DIEGO FERRARESI ROBERTA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-12-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-11-09",
+       "iscrizioni_al": "2027-12-09",
+       "docenti": "CAVALLOTTI DIEGO FERRARESI ROBERTA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unica.coursecatalogue.cineca.it",
@@ -42997,7 +42949,7 @@
    "url": "https://web.unica.it/unica/it/crs_11_94.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "EC/0003",
@@ -44751,7 +44703,7 @@
    "url": "https://www.unica.it/unica/it/crs_11_77.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0375",
@@ -46605,18 +46557,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Mura, G. Roberto, Introduzione al bilancio d’esercizio e di sostenibilità, Giapplichelli, Torino, 2026 (IN CORSO DI PUBBLICAZIONE)."
-      },
-      {
-       "titolo": "A. Mura, G. Roberto, Introduzione al bilancio d’esercizio e di sostenibilità, Giapplichelli, Torino, 2026.",
-       "autori": null,
-       "editore": null,
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Mura, G. Roberto, Introduzione al bilancio d’esercizio e di sostenibilità, Giapplichelli, Torino, 2026."
       }
      ],
      "esami": [
@@ -49456,7 +49396,7 @@
    "url": "https://www.unica.it/unica/it/crs_11_75.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "EC/0004",
@@ -52419,18 +52359,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Mura, G. Roberto, Introduzione al bilancio d’esercizio e di sostenibilità, Giapplichelli, Torino, 2026 (IN CORSO DI PUBBLICAZIONE)."
-      },
-      {
-       "titolo": "A. Mura, G. Roberto, Introduzione al bilancio d’esercizio e di sostenibilità, Giapplichelli, Torino, 2026.",
-       "autori": null,
-       "editore": null,
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Mura, G. Roberto, Introduzione al bilancio d’esercizio e di sostenibilità, Giapplichelli, Torino, 2026."
       }
      ],
      "esami": [
@@ -56633,7 +56561,7 @@
    "url": "http://people.unica.it/filosofia/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "LF/0065",
@@ -56664,18 +56592,6 @@
        "citazione": "Bernardino Palumbo, Giovanni Pizza, Pino Schirripa, Antropologia culturale e sociale. Concetti – Storia – Prospettive, Editore Ulrico Hoepli, Milano, 2023 (Parte I e II, e un capitolo a scelta della III Parte fra i seguenti: capp. 2-6, 9-10, 13, 15)."
       },
       {
-       "titolo": "Fare",
-       "autori": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A",
-       "editore": null,
-       "anno": 2011,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A – “Fare”, pp. 13-62)."
-      },
-      {
        "titolo": "Marcel Mauss, Le tecniche del corpo, a cura di M. Fusaschi, Pisa ETS, 2017, pp. 96.",
        "autori": null,
        "editore": "Pisa ETS",
@@ -56698,18 +56614,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Jean-Pierre Warnier, La cultura materiale, Roma, Meltemi, 2005: Introduzione. “Fatti ‘vari’ corporali” (pp. 13-26), cap. 1. “Ritorno a Marcel Mauss. Fare corpo con l’oggetto” (pp. 27-50), cap. 3. “L’etnografia dell’oggettivazione” (pp. 83-114)."
-      },
-      {
-       "titolo": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta).",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta)."
       },
       {
        "titolo": "Victor Turner, Dal rito al teatro, Il Mulino, 2014 (Introduzione e due capitoli a scelta)",
@@ -57542,30 +57446,6 @@
        "tipo": null,
        "note": null,
        "citazione": "d Francesco Marano, «Leviathan. Enaction and Ontological Unconscious in an Ethnographic Film that Challenges Anthropology», Visual Ethnography, 10(1) 2021: 23–36."
-      },
-      {
-       "titolo": "Les maîtres fous, di Jean Rouch (FRA 1955), 36’.",
-       "autori": null,
-       "editore": null,
-       "anno": 1955,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Les maîtres fous, di Jean Rouch (FRA 1955), 36’."
-      },
-      {
-       "titolo": "Doon School Chronicles, di David MacDougall (AUS 2000), 140’.",
-       "autori": null,
-       "editore": null,
-       "anno": 2000,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Doon School Chronicles, di David MacDougall (AUS 2000), 140’."
       },
       {
        "titolo": "Oltre le parole: etnografia e ricerca visuale",
@@ -65787,18 +65667,6 @@
        "citazione": "Bernardino Palumbo, Giovanni Pizza, Pino Schirripa, Antropologia culturale e sociale. Concetti – Storia – Prospettive, Editore Ulrico Hoepli, Milano, 2023 (Parte I e II, e un capitolo a scelta della III Parte fra i seguenti: capp. 2-6, 9-10, 13, 15)."
       },
       {
-       "titolo": "Fare",
-       "autori": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A",
-       "editore": null,
-       "anno": 2011,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A – “Fare”, pp. 13-62)."
-      },
-      {
        "titolo": "Marcel Mauss, Le tecniche del corpo, a cura di M. Fusaschi, Pisa ETS, 2017, pp. 96.",
        "autori": null,
        "editore": "Pisa ETS",
@@ -65821,18 +65689,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Jean-Pierre Warnier, La cultura materiale, Roma, Meltemi, 2005: Introduzione. “Fatti ‘vari’ corporali” (pp. 13-26), cap. 1. “Ritorno a Marcel Mauss. Fare corpo con l’oggetto” (pp. 27-50), cap. 3. “L’etnografia dell’oggettivazione” (pp. 83-114)."
-      },
-      {
-       "titolo": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta).",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta)."
       },
       {
        "titolo": "Victor Turner, Dal rito al teatro, Il Mulino, 2014 (Introduzione e due capitoli a scelta)",
@@ -73303,7 +73159,7 @@
    "url": "https://unica.it/unica/it/crs_60_60.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SM/0142",
@@ -76251,7 +76107,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_44.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -79149,7 +79005,7 @@
    "url": "https://unica.it/unica/it/crs_60_78.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SM/0142",
@@ -82856,7 +82712,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_42.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -85839,18 +85695,6 @@
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/18827/2020/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "R.F.Graven Principi fondamentali dell’assistenza infermieristica – v 1 -2 casa editrice Ambrosiana",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "R.F.Graven Principi fondamentali dell’assistenza infermieristica – v 1 -2 casa editrice Ambrosiana"
-      },
-      {
        "titolo": "Lynn Manuale e tecniche di procedure infermieristiche di Taylor – edizione Italiana a cura di Ausilia M L PulimenoII ed. Piccin (1-2-3 anno)",
        "autori": null,
        "editore": null,
@@ -87711,7 +87555,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_42.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/0809",
@@ -92807,7 +92651,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_61.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SM/0142",
@@ -93601,18 +93445,6 @@
        "tipo": null,
        "note": null,
        "citazione": "ISBN-13: 978-8808182982"
-      },
-      {
-       "titolo": "James S.Walker, Fondamenti di Fisica, ed.Pearson ISBN-10: 8808182983",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "8808182983",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "James S.Walker, Fondamenti di Fisica, ed.Pearson ISBN-10: 8808182983"
       },
       {
        "titolo": "James S.Walker, Fondamenti di Fisica, ed.Pearson",
@@ -95609,7 +95441,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_79.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SC/0069",
@@ -97532,18 +97364,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Mankiw, G. e Taylor M., Principi di Economia, Zanichelli, Settima Edizione italiana. 2018."
-      },
-      {
-       "titolo": "Principi di Economia",
-       "autori": "Mankiw, G. e Taylor M.",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mankiw, G. e Taylor M., Principi di Economia, Zanichelli."
       }
      ],
      "esami": [
@@ -98215,7 +98035,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_75.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -101534,7 +101354,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_77.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -104449,7 +104269,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_72.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -107590,7 +107410,7 @@
    "url": "https://unica.it/unica/it/crs_70_92.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -110609,7 +110429,7 @@
    "url": "https://unica.it/unica/it/crs_70_94.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -114210,7 +114030,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_78.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -117181,18 +117001,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Giorgio Cau, “Impianti motori a vapore e a gas - Con cenni sugli impianti combinati e sugli impianti idroelettrici”, UnicaPress - Cagliari"
-      },
-      {
-       "titolo": "Giorgio Cau, “Impianti motori a vapore e a gas",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giorgio Cau, “Impianti motori a vapore e a gas"
       }
      ],
      "esami": [
@@ -117335,7 +117143,7 @@
    "url": "https://web.unica.it/unica/it/crs_71_01.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -120136,18 +119944,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Giorgio Cau, “Impianti motori a vapore e a gas - Con cenni sugli impianti combinati e sugli impianti idroelettrici”, UnicaPress - Cagliari"
-      },
-      {
-       "titolo": "Giorgio Cau, “Impianti motori a vapore e a gas",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giorgio Cau, “Impianti motori a vapore e a gas"
       }
      ],
      "esami": [
@@ -120200,7 +119996,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_73.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -123166,7 +122962,7 @@
    "url": "https://web.unica.it/unica/it/crs_20_40.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0074",
@@ -133313,18 +133109,6 @@
        "citazione": "Bernardino Palumbo, Giovanni Pizza, Pino Schirripa, Antropologia culturale e sociale. Concetti – Storia – Prospettive, Editore Ulrico Hoepli, Milano, 2023 (Parte I e II, e un capitolo a scelta della III Parte fra i seguenti: capp. 2-6, 9-10, 13, 15)."
       },
       {
-       "titolo": "Fare",
-       "autori": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A",
-       "editore": null,
-       "anno": 2011,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giulio Angioni, Fare, dire sentire. L’identico e il diverso nelle culture, Il Maestrale, Nuoro, 2011 (Parte A – “Fare”, pp. 13-62)."
-      },
-      {
        "titolo": "Marcel Mauss, Le tecniche del corpo, a cura di M. Fusaschi, Pisa ETS, 2017, pp. 96.",
        "autori": null,
        "editore": "Pisa ETS",
@@ -133347,18 +133131,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Jean-Pierre Warnier, La cultura materiale, Roma, Meltemi, 2005: Introduzione. “Fatti ‘vari’ corporali” (pp. 13-26), cap. 1. “Ritorno a Marcel Mauss. Fare corpo con l’oggetto” (pp. 27-50), cap. 3. “L’etnografia dell’oggettivazione” (pp. 83-114)."
-      },
-      {
-       "titolo": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta).",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Michela Fusaschi, Corpo non si nasce, si diventa. Antropologiche di genere nella globalizzazione, Roma, CISU, 2018 (Introduzione e due capitoli a scelta)."
       },
       {
        "titolo": "Victor Turner, Dal rito al teatro, Il Mulino, 2014 (Introduzione e due capitoli a scelta)",
@@ -134588,30 +134360,6 @@
        "tipo": null,
        "note": null,
        "citazione": "d Francesco Marano, «Leviathan. Enaction and Ontological Unconscious in an Ethnographic Film that Challenges Anthropology», Visual Ethnography, 10(1) 2021: 23–36."
-      },
-      {
-       "titolo": "Les maîtres fous, di Jean Rouch (FRA 1955), 36’.",
-       "autori": null,
-       "editore": null,
-       "anno": 1955,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Les maîtres fous, di Jean Rouch (FRA 1955), 36’."
-      },
-      {
-       "titolo": "Doon School Chronicles, di David MacDougall (AUS 2000), 140’.",
-       "autori": null,
-       "editore": null,
-       "anno": 2000,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Doon School Chronicles, di David MacDougall (AUS 2000), 140’."
       },
       {
        "titolo": "Oltre le parole: etnografia e ricerca visuale",
@@ -146342,7 +146090,7 @@
    "url": "https://web.unica.it/unica/it/crs_32_17.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "LS/0010",
@@ -148294,18 +148042,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli Asociación de"
-      },
-      {
-       "titolo": "Academias de la lengua española, Diccionario de americanismos, Penguin Random House, 2015 ISBN 9788496942028",
-       "autori": null,
-       "editore": null,
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "9788496942028",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Academias de la lengua española, Diccionario de americanismos, Penguin Random House, 2015 ISBN 9788496942028"
       },
       {
        "titolo": "Academias de la lengua española, Diccionario de americanismos, Penguin Random House, 2015",
@@ -151698,18 +151434,6 @@
        "citazione": "Pierozzi, Laura, Una vuelta por la cultura hispana, ed. Zanichelli, 2022 (3ª edición)"
       },
       {
-       "titolo": "Per la seconda edizione (2015), pp. 8-29, 71-80, 131-133, 134-144, 145-163.",
-       "autori": null,
-       "editore": null,
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Per la seconda edizione (2015), pp. 8-29, 71-80, 131-133, 134-144, 145-163."
-      },
-      {
        "titolo": "italófonos – niveles A1-C2, segunda edición, UTET, 2021",
        "autori": null,
        "editore": "UTET",
@@ -151746,30 +151470,6 @@
        "citazione": "Arqués Rossend e Padoa Adriana (2019), Il grande dizionario di spagnolo, Zanichelli"
       },
       {
-       "titolo": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli ISBN 9788484437260 ISBN 9788496942028 ISBN 9788484437260 ISBN 9788496942028",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788484437260",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli ISBN 9788484437260 ISBN 9788496942028 ISBN 9788484437260 ISBN 9788496942028"
-      },
-      {
-       "titolo": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli ISBN 9788484437260 ISBN 9788496942028",
-       "autori": null,
-       "editore": "Hoepli",
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788484437260",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli ISBN 9788484437260 ISBN 9788496942028"
-      },
-      {
        "titolo": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli",
        "autori": null,
        "editore": "Hoepli",
@@ -151780,6 +151480,18 @@
        "tipo": null,
        "note": null,
        "citazione": "Bosque Ignacio, REDES Diccionario combinatorio del español contemporáneo, Hoepli"
+      },
+      {
+       "titolo": "Per la seconda edizione (2015), pp. 8-29, 71-80, 131-133, 134-144, 145-163. ISBN 9788484437260",
+       "autori": null,
+       "editore": null,
+       "anno": 2015,
+       "edizione": null,
+       "isbn": "9788484437260",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Per la seconda edizione (2015), pp. 8-29, 71-80, 131-133, 134-144, 145-163. ISBN 9788484437260"
       }
      ],
      "esami": [
@@ -155182,18 +154894,6 @@
        "citazione": "«Social Media e tendenze digitali nel mondo e in Italia, 2023 – Report a cura di Blacklemon»"
       },
       {
-       "titolo": "Un anno di Web e Social Network, 2023 – Report a cura di Social Data",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "«Un anno di Web e Social Network, 2023 – Report a cura di Social Data»*."
-      },
-      {
        "titolo": "Internet ci rende stupidi? Come la rete sta cambiando il nostro cervello",
        "autori": "Carr, N.",
        "editore": "Raffaello Cortina Editore",
@@ -156154,7 +155854,7 @@
    "url": "https://unica.it/unica/it/crs_32_19.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "LS/0071",
@@ -156437,18 +156137,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Al di là delle dispense, durante le lezioni si farà riferimento a testi e film riportati in apposito file nella sezione materiale didattico relativa al corso 2026/27, ma non è prevista nel programma d’esame la conoscenza sistematica di tali testi"
-      },
-      {
-       "titolo": "Le dispense saranno disponibili presso la ditta Cresci Print Services in via Molise 72, 09127 Cagliari. Tel: 070276027. Mail: [indirizzo nella pagina dell'ateneo]. Sulla dispensa saranno indicati, oltre al titolo del corso succitato, il nome del docente, l’anno accademico e il Corso di Laurea cui si riferisce.",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Le dispense saranno disponibili presso la ditta Cresci Print Services in via Molise 72, 09127 Cagliari. Tel: 070276027. Mail: [indirizzo nella pagina dell'ateneo]. Sulla dispensa saranno indicati, oltre al titolo del corso succitato, il nome del docente, l’anno accademico e il Corso di Laurea cui si riferisce."
       }
      ],
      "esami": [
@@ -156643,18 +156331,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Al di là delle dispense, durante le lezioni si farà riferimento a testi e film riportati in apposito file nella sezione materiale didattico relativa al corso 2026/27, ma non è prevista nel programma d’esame la conoscenza sistematica di tali testi"
-      },
-      {
-       "titolo": "Le dispense saranno disponibili presso la ditta Cresci Print Services in via Molise 72, 09127 Cagliari. Tel: 070276027. Mail: [indirizzo nella pagina dell'ateneo]. Sulla dispensa saranno indicati, oltre al titolo del corso succitato, il nome del docente, l’anno accademico e il Corso di Laurea cui si riferisce.",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Le dispense saranno disponibili presso la ditta Cresci Print Services in via Molise 72, 09127 Cagliari. Tel: 070276027. Mail: [indirizzo nella pagina dell'ateneo]. Sulla dispensa saranno indicati, oltre al titolo del corso succitato, il nome del docente, l’anno accademico e il Corso di Laurea cui si riferisce."
       }
      ],
      "esami": [
@@ -166246,18 +165922,6 @@
        "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. (Guida alla lettura)."
       },
       {
-       "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022"
-      },
-      {
        "titolo": "Fox, M. The Italianate Englishman: ‖ The Italian Influence in Elizabethan Literature. International Research and Review: Journal of Phi Beta Delta Honor Society of International Scholars, Volume 1, Issue 1, Fall 2011 (URL: https://files.eric.ed.gov/fulltext/EJ1150070.pdf)",
        "autori": null,
        "editore": null,
@@ -166280,18 +165944,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Cristiano Ragni, “Prospero, or the Demiurge. Platonic Resonances in Shakespeare's Mediterranean,” in Shakespeare and the Mediterranean • 2: The Tempest (Skenè: Journal of Theatre and Drama Studies, supplemento Texts and Studies, Università di Verona, 2023), pp. 75-93 (https://textsandstudies.skeneproject.it/index.php/TS/catalog/download/80/26/666?inline=1)"
-      },
-      {
-       "titolo": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. .",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. ."
       },
       {
        "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022 (Guide alla lettura)",
@@ -166500,18 +166152,6 @@
        "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. (Guida alla lettura)."
       },
       {
-       "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022"
-      },
-      {
        "titolo": "Fox, M. The Italianate Englishman: ‖ The Italian Influence in Elizabethan Literature. International Research and Review: Journal of Phi Beta Delta Honor Society of International Scholars, Volume 1, Issue 1, Fall 2011 (URL: https://files.eric.ed.gov/fulltext/EJ1150070.pdf)",
        "autori": null,
        "editore": null,
@@ -166534,18 +166174,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Cristiano Ragni, “Prospero, or the Demiurge. Platonic Resonances in Shakespeare's Mediterranean,” in Shakespeare and the Mediterranean • 2: The Tempest (Skenè: Journal of Theatre and Drama Studies, supplemento Texts and Studies, Università di Verona, 2023), pp. 75-93 (https://textsandstudies.skeneproject.it/index.php/TS/catalog/download/80/26/666?inline=1)"
-      },
-      {
-       "titolo": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. .",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. ."
       },
       {
        "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022 (Guide alla lettura)",
@@ -166754,18 +166382,6 @@
        "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. (Guida alla lettura)."
       },
       {
-       "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022"
-      },
-      {
        "titolo": "Fox, M. The Italianate Englishman: ‖ The Italian Influence in Elizabethan Literature. International Research and Review: Journal of Phi Beta Delta Honor Society of International Scholars, Volume 1, Issue 1, Fall 2011 (URL: https://files.eric.ed.gov/fulltext/EJ1150070.pdf)",
        "autori": null,
        "editore": null,
@@ -166788,18 +166404,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Cristiano Ragni, “Prospero, or the Demiurge. Platonic Resonances in Shakespeare's Mediterranean,” in Shakespeare and the Mediterranean • 2: The Tempest (Skenè: Journal of Theatre and Drama Studies, supplemento Texts and Studies, Università di Verona, 2023), pp. 75-93 (https://textsandstudies.skeneproject.it/index.php/TS/catalog/download/80/26/666?inline=1)"
-      },
-      {
-       "titolo": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. .",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. ."
       },
       {
        "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022 (Guide alla lettura)",
@@ -173363,18 +172967,6 @@
        "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. (Guida alla lettura)."
       },
       {
-       "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022"
-      },
-      {
        "titolo": "Fox, M. The Italianate Englishman: ‖ The Italian Influence in Elizabethan Literature. International Research and Review: Journal of Phi Beta Delta Honor Society of International Scholars, Volume 1, Issue 1, Fall 2011 (URL: https://files.eric.ed.gov/fulltext/EJ1150070.pdf)",
        "autori": null,
        "editore": null,
@@ -173397,18 +172989,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Cristiano Ragni, “Prospero, or the Demiurge. Platonic Resonances in Shakespeare's Mediterranean,” in Shakespeare and the Mediterranean • 2: The Tempest (Skenè: Journal of Theatre and Drama Studies, supplemento Texts and Studies, Università di Verona, 2023), pp. 75-93 (https://textsandstudies.skeneproject.it/index.php/TS/catalog/download/80/26/666?inline=1)"
-      },
-      {
-       "titolo": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. .",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. ."
       },
       {
        "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022 (Guide alla lettura)",
@@ -173617,18 +173197,6 @@
        "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. (Guida alla lettura)."
       },
       {
-       "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022"
-      },
-      {
        "titolo": "Fox, M. The Italianate Englishman: ‖ The Italian Influence in Elizabethan Literature. International Research and Review: Journal of Phi Beta Delta Honor Society of International Scholars, Volume 1, Issue 1, Fall 2011 (URL: https://files.eric.ed.gov/fulltext/EJ1150070.pdf)",
        "autori": null,
        "editore": null,
@@ -173651,18 +173219,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Cristiano Ragni, “Prospero, or the Demiurge. Platonic Resonances in Shakespeare's Mediterranean,” in Shakespeare and the Mediterranean • 2: The Tempest (Skenè: Journal of Theatre and Drama Studies, supplemento Texts and Studies, Università di Verona, 2023), pp. 75-93 (https://textsandstudies.skeneproject.it/index.php/TS/catalog/download/80/26/666?inline=1)"
-      },
-      {
-       "titolo": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. .",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mandel, Susannah et alii, The Tempest, SparkNotes, 2002. ."
       },
       {
        "titolo": "Rocco Coronato, Shakespeare: Guida alla Tempesta, Carocci, 2022 (Guide alla lettura)",
@@ -178098,7 +177654,7 @@
    "url": "https://web.unica.it/unica/it/crs_40_60.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/1108",
@@ -180531,7 +180087,7 @@
    "url": "https://web.unica.it/unica/it/crs_11_93.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0155",
@@ -180671,30 +180227,6 @@
      ],
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/23218/2026/2?coorte=2026",
      "libri": [
-      {
-       "titolo": "Diritto del turismo",
-       "autori": "R. Santagata",
-       "editore": "UTET",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "R. Santagata, Diritto del turismo, 6a edizione, UTET, 2025"
-      },
-      {
-       "titolo": "Manuale di diritto commerciale",
-       "autori": "G.F. Campobasso",
-       "editore": "UTET",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G.F. Campobasso, Manuale di diritto commerciale, 8a edizione, UTET, 2022."
-      },
       {
        "titolo": "Diritto del turismo",
        "autori": "R. Santagata",
@@ -183146,7 +182678,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_64.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SM/0158",
@@ -186922,7 +186454,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_43.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -189459,7 +188991,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_75.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "60/62/207",
@@ -194618,7 +194150,7 @@
    "url": "https://www.unica.it/unica/it/crs_1_32.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "203M",
@@ -195567,18 +195099,6 @@
        "tipo": null,
        "note": null,
        "citazione": "E. Casetta, Manuale di diritto amministrativo, Giuffrè, ult. ed., capitoli II, III (escluso il paragrafo 18 e seguenti), V, VI, VII, VIII (limitatamente al paragrafo 2 compresi i sottoparagrafi 2.1, 2.2, 2.3, 2.4, 2.5), X (limitatamente al paragrafo 1 compreso il sottoparagrafo 1.1), XI (limitatamente al paragrafo 4 compreso il sottoparagrafo 4.1)"
-      },
-      {
-       "titolo": "Manuale di diritto amministrativo",
-       "autori": "E. Casetta",
-       "editore": "Giuffrè",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Casetta, Manuale di diritto amministrativo, Giuffrè, ult. ed"
       }
      ],
      "esami": [
@@ -198635,18 +198155,6 @@
        "citazione": "AA. VV. Lineamenti di diritto industriale. Concorrenza e proprietà intellettuale, Wolters Kluwer-CEDAM, Milano, 2024"
       },
       {
-       "titolo": "VANZETTI- DI CATALDO - SPOLIDORO, Manuale di diritto industriale, Giuffré, Milano 2024, X edizione,",
-       "autori": null,
-       "editore": "Giuffré",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "VANZETTI- DI CATALDO - SPOLIDORO, Manuale di diritto industriale, Giuffré, Milano 2024, X edizione,"
-      },
-      {
        "titolo": "VANZETTI- DI CATALDO - SPOLIDORO, Manuale di diritto industriale, Giuffré, Milano 2024, X edizione, pp. 147-327; 377-527",
        "autori": null,
        "editore": "Giuffré",
@@ -200631,7 +200139,7 @@
    "url": "https://www.unica.it/unica/it/crs_2_67.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SP/0025/E",
@@ -204527,7 +204035,7 @@
    "url": "https://www.unica.it/unica/it/crs_80_71.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -206601,18 +206109,6 @@
        "tipo": null,
        "note": null,
        "citazione": "G.C. Romby, Atlante storico dell'Architettura. Il Gotico, Bologna 1994"
-      },
-      {
-       "titolo": "R. Bonelli, C. Bozzoni, V. Franchetti Pardo, Storia dell'Architettura Medievale, Bari 1997",
-       "autori": null,
-       "editore": null,
-       "anno": 1997,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "R. Bonelli, C. Bozzoni, V. Franchetti Pardo, Storia dell'Architettura Medievale, Bari 1997"
       },
       {
        "titolo": "Leonardo Benevolo, Storia dell’architettura del Rinascimento, Roma Bari 1960, n. e. 1992",
@@ -209249,7 +208745,7 @@
    "url": "http://people.unica.it/scienzedelleducazioneedellaformazione/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0074",
@@ -212523,7 +212019,7 @@
    "url": "https://www.unica.it/unica/it/crs_30_35.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0072",
@@ -217949,7 +217445,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_35.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/0735",
@@ -221471,7 +220967,7 @@
    "url": "http://people.unica.it/scienzeetecnichepsicologiche/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0074",
@@ -226413,7 +225909,7 @@
    "url": "https://www.unica.it/unica/it/crs_2_59.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0077",
@@ -227507,18 +227003,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Begg D., Vernasca G., Fischer S. e Dornbusch R. Economia, McGraw-Hill, VI edizione 2018."
-      },
-      {
-       "titolo": "David Begg, Gianluigi Vernasca, Stanley Fischer, Rudiger Dornbusch e Angela Besana, Economia, McGraw-Hill",
-       "autori": null,
-       "editore": "McGraw-Hill",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "David Begg, Gianluigi Vernasca, Stanley Fischer, Rudiger Dornbusch e Angela Besana, Economia, McGraw-Hill"
       }
      ],
      "esami": [
@@ -230392,18 +229876,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
        "citazione": "Ulteriori dispense, parte del programma, verrano consegnate durante il corso."
-      },
-      {
-       "titolo": "Metodi Qualitativi. Pratiche di ricerca in presenza, a distanza e ibride",
-       "autori": "Mario Cardano e Luigi Gariglio",
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "Mario Cardano e Luigi Gariglio, \"Metodi Qualitativi. Pratiche di ricerca in presenza, a distanza e ibride\", Carocci, Roma, 2022."
       }
      ],
      "esami": [
@@ -232703,7 +232175,7 @@
    "url": "https://www.unica.it/unica/it/crs_50_24.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "6495",
@@ -237430,7 +236902,7 @@
    "url": "https://web.unica.it/unica/it/crs_2_75.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0232",
@@ -238426,30 +237898,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Caterina Satta, Bambini e adulti: la nuova sociologia dell’infanzia, Carocci, 2012. Capitoli: Introduzione, cap. 1, 2, 3."
-      },
-      {
-       "titolo": "Valeria Cappellato, Ripensare la non autosufficienza, Carocci, 2022.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Valeria Cappellato, Ripensare la non autosufficienza, Carocci, 2022."
-      },
-      {
-       "titolo": "Caterina Satta, Bambini e adulti: la nuova sociologia dell’infanzia, Carocci, 2012.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Caterina Satta, Bambini e adulti: la nuova sociologia dell’infanzia, Carocci, 2012."
       }
      ],
      "esami": [
@@ -240107,7 +239555,7 @@
    "url": "https://web.unica.it/unica/it/crs_40_70.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -242505,7 +241953,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_59.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -245128,7 +244576,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_65.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/0875",
@@ -247826,7 +247274,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_49.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1704",
@@ -250421,7 +249869,7 @@
    "url": "https://web.unica.it/unica/it/crs_60_80.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "BF/0082/EN",
@@ -252180,7 +251628,7 @@
    "url": "https://unica.it/unica/it/crs_20_50.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0062",
@@ -256579,18 +256027,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Mastino, La Sardegna nel mondo romano fino a Costantino: Tomo I, Cagliari: UNICApress, 2024, pp. 37-407. Download: https://doi.org/10.13125/unicapress.978-88-3312-142-0"
-      },
-      {
-       "titolo": "A. Mastino, La Sardegna nel mondo romano fino a Costantino: Tomo I, Cagliari: UNICApress, 2024, pp. 37-407.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "A. Mastino, La Sardegna nel mondo romano fino a Costantino: Tomo I, Cagliari: UNICApress, 2024, pp. 37-407."
       }
      ],
      "esami": [
@@ -257691,7 +257127,7 @@
    "url": "https://www.unica.it/unica/it/crs_80_72.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -264182,7 +263618,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_63.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "40/56",
@@ -265008,18 +264444,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2024/25: la scheda 2026/27 non riporta la bibliografia",
        "citazione": "ACSM - Linee guida per la valutazione funzionale e la prescrizione dell'esercizio fisico American College of Sport Medicine ANNO EDIZIONE: 2021 GENERE: Libro CATEGORIE: Allenamento sportivo, Riabilitazione e prevenzione ISBN: 9788860286420 PAGINE: 488"
-      },
-      {
-       "titolo": "L. Bertini – Attività sportive adattate – Calzetti e Mariucci Editori, 2005.",
-       "autori": null,
-       "editore": null,
-       "anno": 2005,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2024/25: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "L. Bertini – Attività sportive adattate – Calzetti e Mariucci Editori, 2005."
       },
       {
        "titolo": "J.L. Dustine and G.E Moore - ACSM's Exercise management for persons with Chronic diseases and disabilities –- Human Kinetics, 2003.",
@@ -266275,7 +265699,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_70.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "BF/0072",
@@ -268686,7 +268110,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_71.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -272390,7 +271814,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_90.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0205/EN",
@@ -274019,7 +273443,7 @@
    "url": "https://unica.it/unica/it/crs_60_74.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -278329,7 +277753,7 @@
    "url": "https://web.unica.it/unica/it/crs_11_95.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0305",
@@ -279612,6 +279036,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-23",
+       "iscrizioni_al": "2026-11-06",
+       "docenti": "CONVERSANO CLAUDIO FRIGAU LUCA MOLA FRANCESCO",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-04-14",
        "ora": "09:00",
        "luogo": "Aula S·B, Sant'Ignazio - Edificio A",
@@ -280356,7 +279792,7 @@
    "url": "https://web.unica.it/unica/it/crs_1_35.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0317",
@@ -281523,7 +280959,7 @@
    "url": "https://www.unica.it/unica/it/crs_11_86.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0110/EN",
@@ -284795,7 +284231,7 @@
    "url": "https://www.unica.it/unica/it/crs_11_80.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0384",
@@ -288500,7 +287936,7 @@
    "url": "https://web.unica.it/unica/it/crs_20_42.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0508",
@@ -295557,18 +294993,6 @@
        "citazione": "G. Adamo, V. Della Valle, Le parole del lessico italiano, Roma, Carocci, 2018 (nuova edizione)"
       },
       {
-       "titolo": "L’ordine delle parole. Storia di vocabolari italiani",
-       "autori": "C. Marazzini",
-       "editore": "il Mulino",
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "C. Marazzini, L’ordine delle parole. Storia di vocabolari italiani, Bologna, il Mulino, 2009"
-      },
-      {
        "titolo": "La vita delle parole. Il lessico dell’italiano tra storia e società",
        "autori": "G. Antonelli",
        "editore": "il Mulino",
@@ -302406,7 +301830,7 @@
    "url": "https://unica.it/unica/it/crs_20_52.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0260",
@@ -304744,30 +304168,6 @@
      ],
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/22078/2025/9999?coorte=2025",
      "libri": [
-      {
-       "titolo": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012"
-      },
-      {
-       "titolo": "Giuseppe Lorini, Il senso e la norma. Torino, Giappichelli, 2016.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giuseppe Lorini, Il senso e la norma. Torino, Giappichelli, 2016."
-      },
       {
        "titolo": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012 (sono da studiare le seguenti pagine: pp. XIII-XVIII e pp. 1-136)",
        "autori": null,
@@ -307821,18 +307221,6 @@
        "citazione": "Confalonieri E, Olivari, M.G. (2022). Elementi di Psicologia dell'Educazione. Milano: Vita e Pensiero (due capitoli a scelta da comunicare alla docente alcuni giorni prima della prova)."
       },
       {
-       "titolo": "Lo psicologo scolastico. Competenze e aree di intervento",
-       "autori": "Cornoldi, C., Molinari, L.",
-       "editore": "Il Mulino",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Cornoldi, C., Molinari, L. (2019). Lo psicologo scolastico. Competenze e aree di intervento. Bologna: Il Mulino."
-      },
-      {
        "titolo": "Confalonieri E, Olivari, M.G. (2022). Elementi di Psicologia della Educazione. Milano: Vita e Pensiero.",
        "autori": null,
        "editore": null,
@@ -309713,7 +309101,7 @@
    "url": "https://unica.it/unica/it/crs_60_68.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SC/0033",
@@ -311520,30 +310908,6 @@
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/21886/2026/3?coorte=2026",
      "libri": [
       {
-       "titolo": "Cambridge University Press 2013",
-       "autori": null,
-       "editore": "Cambridge University Press 2013",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Cambridge University Press 2013"
-      },
-      {
-       "titolo": "ISBN 978-3-031-14367-0 ISBN 978-3-031-14368-7 (eBook) ISBN: 9781107034266",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9783031143670",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN 978-3-031-14367-0 ISBN 978-3-031-14368-7 (eBook) ISBN: 9781107034266"
-      },
-      {
        "titolo": "ISBN 978-3-031-14367-0 ISBN 978-3-031-14368-7 (eBook)",
        "autori": null,
        "editore": null,
@@ -311554,6 +310918,18 @@
        "tipo": null,
        "note": null,
        "citazione": "ISBN 978-3-031-14367-0 ISBN 978-3-031-14368-7 (eBook)"
+      },
+      {
+       "titolo": "Cambridge University Press 2013 ISBN: 9781107034266",
+       "autori": null,
+       "editore": "Cambridge University Press 2013",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": "9781107034266",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Cambridge University Press 2013 ISBN: 9781107034266"
       }
      ],
      "esami": [
@@ -316184,7 +315560,7 @@
    "url": "https://unica.it/unica/it/crs_20_51.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0555/E",
@@ -321364,7 +320740,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_73.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SM/0141",
@@ -324282,7 +323658,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_86.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -327738,7 +327114,7 @@
    "url": "https://web.unica.it/unica/it/crs_70_99.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0477",
@@ -329361,7 +328737,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_88.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IN/0158",
@@ -331919,7 +331295,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_80.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -336382,7 +335758,7 @@
    "url": "http://ingegneriainternet.unica.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -338301,7 +337677,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_82.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "70/LM-0064",
@@ -339514,7 +338890,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_83.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -341234,7 +340610,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_84.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -343336,18 +342712,6 @@
        "tipo": null,
        "note": null,
        "citazione": "G. Cau, “Impianti combinati gas-vapore e cogenerazione - Con cenni sugli impianti integrati di gassificazione a ciclo combinato”, Dispensa del docente in corso di pubblicazione su UnicaPress – Cagliari"
-      },
-      {
-       "titolo": "G. Cau, “Impianti combinati gas-vapore e cogenerazione",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Cau, “Impianti combinati gas-vapore e cogenerazione"
       }
      ],
      "esami": [
@@ -343805,7 +343169,7 @@
    "url": "https://web.unica.it/unica/it/crs_71_18.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0578",
@@ -344844,7 +344208,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_85.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0535",
@@ -347564,7 +346928,7 @@
    "url": "https://www.unica.it/unica/it/crs_2_69.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0258",
@@ -347740,18 +347104,6 @@
      ],
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/23213/2026/9999?coorte=2026",
      "libri": [
-      {
-       "titolo": "Metodi statistici di base e avanzati per le scienze sociali",
-       "autori": "A. Agresti",
-       "editore": "Pearson",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Agresti, Metodi statistici di base e avanzati per le scienze sociali, Pearson, ultima ed."
-      },
       {
        "titolo": "Metodi statistici di base e avanzati per le scienze sociali",
        "autori": "A. Agresti",
@@ -350306,30 +349658,6 @@
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/23265/2025/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "Giorgi A., Pizzolati M., VACCHELLI E. (2021). Metodi creativi per la ricerca sociale. Contesto, pratiche e strumenti. Il Mulino (CAPITOLI: 1,2,3)",
-       "autori": null,
-       "editore": "pratiche e strumenti. Il Mulino (CAPITOLI: 1",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giorgi A., Pizzolati M., VACCHELLI E. (2021). Metodi creativi per la ricerca sociale. Contesto, pratiche e strumenti. Il Mulino (CAPITOLI: 1,2,3)"
-      },
-      {
-       "titolo": "I metodi digitali nella ricerca sociale",
-       "autori": "Caliandro, A. e Gandini, A.",
-       "editore": "Carocci Editore",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Caliandro, A. e Gandini, A. (2021). I metodi digitali nella ricerca sociale. Carocci Editore (CAPITOLI 1-2-3)"
-      },
-      {
        "titolo": "Giorgi A., Pizzolati M., VACCHELLI E. (2021). Metodi creativi per la ricerca sociale. Contesto, pratiche e strumenti. Il Mulino (CAPITOLI: 1,2,3, 7)",
        "autori": null,
        "editore": "pratiche e strumenti. Il Mulino (CAPITOLI: 1",
@@ -350578,7 +349906,7 @@
    "url": "https://web.unica.it/unica/it/crs_11_84.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0345/EN",
@@ -352116,7 +351444,7 @@
    "url": "https://web.unica.it/unica/it/crs_32_15.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0063",
@@ -372977,18 +372305,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Steve Oakes and Frances Eales, Speakout Advanced Plus 2nd Edition Students' Book and DVD-ROM Pack, Pearson Education 2018, ISBN 9781292241500."
-      },
-      {
-       "titolo": "P. Eckert & S. McConnell-Ginet (eds), 2013, Language and Gender, 2nd edition, Cambridge: Cambridge University Press (all chapters)",
-       "autori": null,
-       "editore": "Cambridge",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "P. Eckert & S. McConnell-Ginet (eds), 2013, Language and Gender, 2nd edition, Cambridge: Cambridge University Press (all chapters)"
       }
      ],
      "esami": [
@@ -374852,7 +374168,7 @@
    "url": "https://www.unica.it/unica/it/crs_11_81.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "EC/0045",
@@ -376796,7 +376112,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_65.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SC/0033",
@@ -381577,7 +380893,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_72.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -384621,7 +383937,7 @@
    "url": "https://www.unica.it/unica/it/crs_20_47.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "LF/0168",
@@ -389627,7 +388943,7 @@
    "url": "https://www.unica.it/unica/it/crs_30_49.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SF/0163",
@@ -393839,18 +393155,6 @@
        "citazione": "Neuropsicologia Ladavas E., Berti A. 2020, Quarta Ed. Il Mulino."
       },
       {
-       "titolo": "Manuale di neuropsicologia, 2018, GIUSEPPE VALLAR, COSTANZA PAPAGNO",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "Manuale di neuropsicologia, 2018, GIUSEPPE VALLAR, COSTANZA PAPAGNO"
-      },
-      {
        "titolo": "Manuale di neuropsicologia, 2018, Giuseppe Vallar, Costanza Papagno, Ed. Il Mulino.",
        "autori": null,
        "editore": "Ed. Il Mulino",
@@ -395991,18 +395295,6 @@
        "citazione": "Confalonieri E, Olivari, M.G. (2022). Elementi di Psicologia dell'Educazione. Milano: Vita e Pensiero (due capitoli a scelta da comunicare alla docente alcuni giorni prima della prova)."
       },
       {
-       "titolo": "Lo psicologo scolastico. Competenze e aree di intervento",
-       "autori": "Cornoldi, C., Molinari, L.",
-       "editore": "Il Mulino",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Cornoldi, C., Molinari, L. (2019). Lo psicologo scolastico. Competenze e aree di intervento. Bologna: Il Mulino."
-      },
-      {
        "titolo": "Confalonieri E, Olivari, M.G. (2022). Elementi di Psicologia della Educazione. Milano: Vita e Pensiero.",
        "autori": null,
        "editore": null,
@@ -396482,7 +395774,7 @@
    "url": "https://www.unica.it/unica/it/crs_2_66.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0385",
@@ -398413,18 +397705,6 @@
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/17755/2026/9999?coorte=2026",
      "libri": [
       {
-       "titolo": "● Autores: Rosales, F. (2017), Barcelona, Ed. Difusión",
-       "autori": null,
-       "editore": null,
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "● Autores: Rosales, F. (2017), Barcelona, Ed. Difusión"
-      },
-      {
        "titolo": "● Una vuelta por la cultura hispana, Bologna, Zanichelli (secciones relativas a Hispanoamérica). ISBN 9788808157553.n",
        "autori": null,
        "editore": null,
@@ -398437,7 +397717,19 @@
        "citazione": "● Una vuelta por la cultura hispana, Bologna, Zanichelli (secciones relativas a Hispanoamérica). ISBN 9788808157553.n"
       },
       {
-       "titolo": "● Autores: Rosario Alonso, Alejandro Castañeda, Pablo Martínez, Lourdes Miquel, Jenaro Ortega, José Plácido Ruiz Campillo. Gramática básica del estudiante de español (A1-B1) ISBN: 9788484437260 Editorial Difusión ISBN: 9788416347797",
+       "titolo": "● Autores: Rosales, F. (2017), Barcelona, Ed. Difusión ISBN: 9788416347797",
+       "autori": null,
+       "editore": null,
+       "anno": 2017,
+       "edizione": null,
+       "isbn": "9788416347797",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
+       "citazione": "● Autores: Rosales, F. (2017), Barcelona, Ed. Difusión ISBN: 9788416347797"
+      },
+      {
+       "titolo": "● Autores: Rosario Alonso, Alejandro Castañeda, Pablo Martínez, Lourdes Miquel, Jenaro Ortega, José Plácido Ruiz Campillo. Gramática básica del estudiante de español (A1-B1) ISBN: 9788484437260 Editorial Difusión",
        "autori": null,
        "editore": null,
        "anno": null,
@@ -398446,7 +397738,7 @@
        "lingua": null,
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "● Autores: Rosario Alonso, Alejandro Castañeda, Pablo Martínez, Lourdes Miquel, Jenaro Ortega, José Plácido Ruiz Campillo. Gramática básica del estudiante de español (A1-B1) ISBN: 9788484437260 Editorial Difusión ISBN: 9788416347797"
+       "citazione": "● Autores: Rosario Alonso, Alejandro Castañeda, Pablo Martínez, Lourdes Miquel, Jenaro Ortega, José Plácido Ruiz Campillo. Gramática básica del estudiante de español (A1-B1) ISBN: 9788484437260 Editorial Difusión"
       }
      ],
      "esami": [
@@ -401511,7 +400803,7 @@
    "url": "https://www.unica.it/unica/it/crs_60_69.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SC/0033",
@@ -404149,7 +403441,7 @@
    "url": "https://www.unica.it/unica/it/crs_50_23.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -407374,7 +406666,7 @@
    "url": "https://www.unica.it/unica/it/crs_2_68.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SE/0081",
@@ -410432,7 +409724,7 @@
    "url": "https://unica.it/unica/it/crs_60_67.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SC/0033",
@@ -414248,7 +413540,7 @@
    "url": "https://www.unica.it/unica/it/crs_30_54.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "30/44/117",
@@ -418869,7 +418161,7 @@
    "url": "https://unica.it/unica/it/crs_20_49.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0034",
@@ -425503,7 +424795,7 @@
    "url": "https://web.unica.it/unica/it/crs_20_44.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0205",
@@ -433638,18 +432930,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Mastino, La Sardegna nel mondo romano fino a Costantino: Tomo I, Cagliari: UNICApress, 2024, pp. 37-407. Download: https://doi.org/10.13125/unicapress.978-88-3312-142-0"
-      },
-      {
-       "titolo": "A. Mastino, La Sardegna nel mondo romano fino a Costantino: Tomo I, Cagliari: UNICApress, 2024, pp. 37-407.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia",
-       "citazione": "A. Mastino, La Sardegna nel mondo romano fino a Costantino: Tomo I, Cagliari: UNICApress, 2024, pp. 37-407."
       }
      ],
      "esami": [
@@ -438758,7 +438038,7 @@
    "url": "https://web.unica.it/unica/it/crs_50_31.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "BF/0149",
@@ -439871,7 +439151,7 @@
    "url": "https://web.unica.it/unica/it/crs_32_23.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "32/12/6",
@@ -448148,7 +447428,7 @@
    "url": "https://www.unica.it/unica/it/crs_50_21.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "8649/1",
@@ -454203,7 +453483,7 @@
    "url": "https://web.unica.it/unica/it/crs_20_53.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0532",
@@ -460548,7 +459828,7 @@
    "url": "https://www.unica.it/unica/it/crs_50_22.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "8649/1",
@@ -466246,7 +465526,7 @@
    "url": "https://www.unica.it/unica/it/crs_1_31.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "GI/0049",
@@ -466287,18 +465567,6 @@
      ],
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/13567/2026/9999?coorte=2026",
      "libri": [
-      {
-       "titolo": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012"
-      },
       {
        "titolo": "Amedeo Giovanni Conte / Paolo Di Lucia / Luigi Ferrajoli / Mario Jori, Filosofia del diritto. A cura di Paolo Di Lucia. Seconda edizione ampliata. Milano, Raffaello Cortina, 2013",
        "autori": null,
@@ -469546,18 +468814,6 @@
        "citazione": "AA. VV. Lineamenti di diritto industriale. Concorrenza e proprietà intellettuale, Wolters Kluwer-CEDAM, Milano, 2024"
       },
       {
-       "titolo": "VANZETTI- DI CATALDO - SPOLIDORO, Manuale di diritto industriale, Giuffré, Milano 2024, X edizione,",
-       "autori": null,
-       "editore": "Giuffré",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "VANZETTI- DI CATALDO - SPOLIDORO, Manuale di diritto industriale, Giuffré, Milano 2024, X edizione,"
-      },
-      {
        "titolo": "VANZETTI- DI CATALDO - SPOLIDORO, Manuale di diritto industriale, Giuffré, Milano 2024, X edizione, pp. 147-327; 377-527",
        "autori": null,
        "editore": "Giuffré",
@@ -471259,30 +470515,6 @@
      ],
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/13633/2025/9999?coorte=2025",
      "libri": [
-      {
-       "titolo": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012"
-      },
-      {
-       "titolo": "Giuseppe Lorini, Il senso e la norma. Torino, Giappichelli, 2016.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giuseppe Lorini, Il senso e la norma. Torino, Giappichelli, 2016."
-      },
       {
        "titolo": "Giuseppe Lorini / Lorenzo Passerini Glazel (eds.), Filosofie della norma. Torino, Giappichelli, 2012 (sono da studiare le seguenti pagine: pp. XIII-XVIII e pp. 1-136)",
        "autori": null,
@@ -477729,7 +476961,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_39.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/0798",
@@ -478366,18 +477598,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Standring S - ANATOMIA DEL GRAY - Edra"
-      },
-      {
-       "titolo": "Gilroy AM et al. - PROMETHEUS. ATLANTE DI ANATOMIA - EdiSES",
-       "autori": null,
-       "editore": "Gilroy AM et al. - PROMETHEUS. ATLANTE DI ANATOMIA - EdiSES",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Gilroy AM et al. - PROMETHEUS. ATLANTE DI ANATOMIA - EdiSES"
       },
       {
        "titolo": "Netter FH - ATLANTE DI ANATOMIA UMANA - Edra",
@@ -479315,18 +478535,6 @@
        "citazione": "M De Felici et al., Embriologia Umana Piccin"
       },
       {
-       "titolo": "Barbieri - Carinci, Embriologia - Terza edizione Casa Editrice Ambrosiana",
-       "autori": null,
-       "editore": "Embriologia - Terza edizione Casa Editrice Ambrosiana",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Barbieri - Carinci, Embriologia - Terza edizione Casa Editrice Ambrosiana"
-      },
-      {
        "titolo": "Autori vari, Embriologia Umana (Idelson Gnocchi)",
        "autori": null,
        "editore": "Embriologia Umana (Idelson Gnocchi)",
@@ -479373,18 +478581,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Pawlina, Istologia. Testo e Atlante (Casa Editrice Ambrosiana) - quarta edizione italiana"
-      },
-      {
-       "titolo": "Mattioli Belmonte et al., Istologia Umana (Idelson-Gnocchi)",
-       "autori": null,
-       "editore": "Istologia Umana (Idelson-Gnocchi)",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mattioli Belmonte et al., Istologia Umana (Idelson-Gnocchi)"
       },
       {
        "titolo": "Barbieri – Carinci Embriologia - Terza edizione Casa Editrice Ambrosiana Sadler: Embriologia Medica di Langman (Edra).",
@@ -479786,6 +478982,30 @@
        "docenti": "ZAVATTARI PATRIZIA, CARIA PAOLA",
        "note": null,
        "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-10",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2026-12-07",
+       "docenti": "ZAVATTARI PATRIZIA CARIA PAOLA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "ZAVATTARI PATRIZIA CARIA PAOLA SOGOS VALERIA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unica.coursecatalogue.cineca.it",
@@ -479925,42 +479145,6 @@
        "citazione": "E. Santaniello et al; . Chimica propedeutica alle scienze biomediche, Piccin."
       },
       {
-       "titolo": "Bandoli et al. Chimica di base – Edises",
-       "autori": null,
-       "editore": "Bandoli et al. Chimica di base – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bandoli et al. Chimica di base – Edises"
-      },
-      {
-       "titolo": "Bellini. Chimica medica e propedeutica biochimica – Zanichelli",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bellini. Chimica medica e propedeutica biochimica – Zanichelli"
-      },
-      {
-       "titolo": "Bettelheim et al. Chimica e propedeutica biochimica – Edises",
-       "autori": null,
-       "editore": "Bettelheim et al. Chimica e propedeutica biochimica – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bettelheim et al. Chimica e propedeutica biochimica – Edises"
-      },
-      {
        "titolo": "Binaglia et al. Chimica e propedeutica biochimica – McGraw-Hill",
        "autori": null,
        "editore": null,
@@ -479971,18 +479155,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Binaglia et al. Chimica e propedeutica biochimica – McGraw-Hill"
-      },
-      {
-       "titolo": "Brown et al. Introduzione alla chimica organica – Edises",
-       "autori": null,
-       "editore": "Brown et al. Introduzione alla chimica organica – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Brown et al. Introduzione alla chimica organica – Edises"
       },
       {
        "titolo": "Denniston et al. Chimica generale, chimica organica, propedeutica biochimica – McGraw-Hill",
@@ -479997,18 +479169,6 @@
        "citazione": "Denniston et al. Chimica generale, chimica organica, propedeutica biochimica – McGraw-Hill"
       },
       {
-       "titolo": "Kelter et al. Chimica. La scienza della vita – Edises",
-       "autori": null,
-       "editore": "Kelter et al. Chimica. La scienza della vita – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Kelter et al. Chimica. La scienza della vita – Edises"
-      },
-      {
        "titolo": "Kotz et al. Chimica – Edises",
        "autori": null,
        "editore": "Kotz et al. Chimica – Edises",
@@ -480019,18 +479179,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Kotz et al. Chimica – Edises"
-      },
-      {
-       "titolo": "Santaniello et al. Chimica propedeutica alle scienze biomediche – Piccin",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Santaniello et al. Chimica propedeutica alle scienze biomediche – Piccin"
       },
       {
        "titolo": "Schiavello et al. Fondamenti di chimica – Edises",
@@ -484160,18 +483308,6 @@
      ],
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/17349/2020/9999?coorte=2023",
      "libri": [
-      {
-       "titolo": "Clinica Odontoiatrica e Stomatologica",
-       "autori": "Odontoiatria: F. Gombos – R. Serpico",
-       "editore": "Piccin Editor",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Odontoiatria: F. Gombos – R. Serpico “Clinica Odontoiatrica e Stomatologica”. Piccin Editor"
-      },
       {
        "titolo": "Oftalmologia:Manuale di oftalmologia generale, Querques - Gelormini - Edizioni Minerva Medica",
        "autori": null,
@@ -490310,18 +489446,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Clemente Puccini. Istituzioni di Medicina Legale, Casa Editrice Ambrosiana, 2007"
-      },
-      {
-       "titolo": "Scansetti G., Piolatto P.G., Perrelli G.: Medicina del lavoro (Minerva Ed. 2000)",
-       "autori": null,
-       "editore": null,
-       "anno": 2000,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Scansetti G., Piolatto P.G., Perrelli G.: Medicina del lavoro (Minerva Ed. 2000)"
       }
      ],
      "esami": [
@@ -490518,7 +489642,7 @@
    "url": "https://web.unica.it/unica/en/crs_40_71.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/0996/EN",
@@ -494318,7 +493442,7 @@
    "url": "https://www.unica.it/unica/it/crs_40_40.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "MC/0798",
@@ -495825,6 +494949,30 @@
        "docenti": "ZAVATTARI PATRIZIA, CARIA PAOLA",
        "note": null,
        "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-10",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2026-12-07",
+       "docenti": "ZAVATTARI PATRIZIA CARIA PAOLA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "ZAVATTARI PATRIZIA CARIA PAOLA SOGOS VALERIA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unica.coursecatalogue.cineca.it",
@@ -495964,42 +495112,6 @@
        "citazione": "E. Santaniello et al; . Chimica propedeutica alle scienze biomediche, Piccin."
       },
       {
-       "titolo": "Bandoli et al. Chimica di base – Edises",
-       "autori": null,
-       "editore": "Bandoli et al. Chimica di base – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bandoli et al. Chimica di base – Edises"
-      },
-      {
-       "titolo": "Bellini. Chimica medica e propedeutica biochimica – Zanichelli",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bellini. Chimica medica e propedeutica biochimica – Zanichelli"
-      },
-      {
-       "titolo": "Bettelheim et al. Chimica e propedeutica biochimica – Edises",
-       "autori": null,
-       "editore": "Bettelheim et al. Chimica e propedeutica biochimica – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bettelheim et al. Chimica e propedeutica biochimica – Edises"
-      },
-      {
        "titolo": "Binaglia et al. Chimica e propedeutica biochimica – McGraw-Hill",
        "autori": null,
        "editore": null,
@@ -496010,18 +495122,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Binaglia et al. Chimica e propedeutica biochimica – McGraw-Hill"
-      },
-      {
-       "titolo": "Brown et al. Introduzione alla chimica organica – Edises",
-       "autori": null,
-       "editore": "Brown et al. Introduzione alla chimica organica – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Brown et al. Introduzione alla chimica organica – Edises"
       },
       {
        "titolo": "Denniston et al. Chimica generale, chimica organica, propedeutica biochimica – McGraw-Hill",
@@ -496036,18 +495136,6 @@
        "citazione": "Denniston et al. Chimica generale, chimica organica, propedeutica biochimica – McGraw-Hill"
       },
       {
-       "titolo": "Kelter et al. Chimica. La scienza della vita – Edises",
-       "autori": null,
-       "editore": "Kelter et al. Chimica. La scienza della vita – Edises",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Kelter et al. Chimica. La scienza della vita – Edises"
-      },
-      {
        "titolo": "Kotz et al. Chimica – Edises",
        "autori": null,
        "editore": "Kotz et al. Chimica – Edises",
@@ -496058,18 +495146,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Kotz et al. Chimica – Edises"
-      },
-      {
-       "titolo": "Santaniello et al. Chimica propedeutica alle scienze biomediche – Piccin",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Santaniello et al. Chimica propedeutica alle scienze biomediche – Piccin"
       },
       {
        "titolo": "Schiavello et al. Fondamenti di chimica – Edises",
@@ -499657,7 +498733,7 @@
    "url": "https://www.unica.it/unica/it/crs_30_46.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "SU/0147",
@@ -506294,7 +505370,7 @@
    "url": "https://unica.it/unica/it/crs_70_93.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",
@@ -507756,7 +506832,7 @@
    "url": "https://www.unica.it/unica/it/crs_70_96.page",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-03",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "IA/0534",

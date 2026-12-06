@@ -480,7 +480,7 @@ NON_LIBRO_MATERIALI = re.compile(
     r"nel corso delle lezioni|durante le lezioni|dispense?|slides?|appunti|presentazioni|lucidi)\b")
 CODA_DI_CITAZIONE = re.compile(r"(?i)^(?:ed|edn|vol|voll|volume|pp|cap|capp)[.,]")
 PROSA_OBIETTIVO = re.compile(
-    r"(?i)^\W*(?:per le lezioni|per l'esame|per la preparazione|si consiglia|si rimanda|verranno|saranno|sar[àa] |"
+    r"(?i)^\W*(?:per le lezioni|per l'esame|per la preparazione|si consiglia|si rimanda|verranno|saranno|sar[àa] |verr[àa] |"
     r"il docente|la docente|utilizzare|comprendere|conoscere|saper[ei]?|essere in grado|acquisire|riconoscere|"
     r"capacit[àa] di|lo studente|gli studenti|il corso|l'insegnamento|al termine)\b")
 NEGAZIONE_OBBLIGO = re.compile(
@@ -593,11 +593,28 @@ def _chiusura_orfana(cit: str) -> bool:
     return False
 
 
+def _nuclei_isbn(t: str) -> set[str]:
+    """Gli ISBN nel testo, ridotti alle 9 cifre comuni all'ISBN-10 e all'ISBN-13 dello stesso
+    libro («0321714113» e «978-0321714114» danno lo stesso nucleo)."""
+    out = set()
+    for m in re.finditer(r"[\dXx][\dXx\- ]{8,16}[\dXx]", t or ""):
+        d = re.sub(r"[^\dXx]", "", m.group()).upper()
+        if len(d) == 13 and d[:3] in ("978", "979"):
+            out.add(d[3:12])
+        elif len(d) == 10:
+            out.add(d[:9])
+    return out
+
+
 ISBN_RIPETUTO = re.compile(r"((?:\s|^)(?:ISBN|EAN)(?:-1[03])?[\s:]*[\dXx][\dXx -]{8,16}[\dXx])(?:\1)+")
 
 
-def rifinisci_libri(lst: list[dict]) -> list[dict]:
-    """Spezza i libri incollati, unisce le citazioni spezzate, toglie cio' che non e' un libro."""
+def rifinisci_libri(lst: list[dict], unisci_righe: bool = True) -> list[dict]:
+    """Spezza i libri incollati, unisce le citazioni spezzate, toglie cio' che non e' un libro.
+    `unisci_righe`: unisce una riga a quella che la precede (ISBN da solo, seguito di una citazione).
+    Ha senso solo nell'ordine della fonte (`unisci_libri`): su una lista già ripulita e unita ad
+    altre (pulisci_corsi) la riga precedente può essere di un'altra fonte, e da una build
+    all'altra lo stesso ISBN finiva su libri diversi."""
     pezzi: list[dict] = []
     for lb in lst or []:
         if any(isinstance(lb.get(k), str) and CONTROLLO.search(lb[k]) for k in ("titolo", "citazione", "note")):
@@ -631,6 +648,9 @@ def rifinisci_libri(lst: list[dict]) -> list[dict]:
             pezzi.append(lb)
     out: list[dict] = []
     for lb in pezzi:
+        if not unisci_righe:
+            out.append(lb)
+            continue
         cit = _cit(lb)
         prec = out[-1] if out else None
         unisci = False
@@ -639,6 +659,12 @@ def rifinisci_libri(lst: list[dict]) -> list[dict]:
             nuovo = dict(prec)
             pc = _cit(prec)
             if cit in pc:  # già unita in una ricostruzione precedente (il contributo la ripropone a ogni giro)
+                continue
+            propri = _nuclei_isbn(pc) | _nuclei_isbn(prec.get("isbn") or "")
+            if propri and not _nuclei_isbn(cit) & propri:
+                # il libro precedente ha già un ISBN e questo è un altro: è di un altro libro, di cui la
+                # posizione non dice quale («Alonso Raya … ISBN 9788484437260» poi «ISBN 9788496942028»)
+                out.append(lb)
                 continue
             nuovo["citazione"] = pc + " " + cit
             if nuovo.get("titolo") == pc:
@@ -667,9 +693,8 @@ def rifinisci_libri(lst: list[dict]) -> list[dict]:
             out[-1] = nuovo
         else:
             out.append(lb)
-    norm = [re.sub(r"\W+", "", _cit(x).lower()) for x in out]
-    risultato = []
-    for k, lb in enumerate(out):
+    singoli = []  # prima i controlli sul singolo libro
+    for lb in out:
         cit = _cit(lb)
         lettere = [ch for ch in _senza_url(cit) if ch.isalpha()]
         ha_isbn = bool(re.search(r"\b(?:97[89][- ]?\d|ISBN|EAN)", cit, re.I))
@@ -680,23 +705,142 @@ def rifinisci_libri(lst: list[dict]) -> list[dict]:
         if (not _struttura(lb) and not ha_isbn and PROSA_OBIETTIVO.match(cit) and not re.search(r"\d{4}", cit)
                 and not _ha_editore(cit) and not re.search(r"[“«\"]|\b[A-Z]\.\s?[A-ZÀ-Ý][a-zà-ÿ]+", cit)):
             continue  # frase di obiettivi o istruzioni, senza alcun riferimento bibliografico
+        if lb.get("tipo") == "obbligatorio" and NEGAZIONE_OBBLIGO.search(cit + " " + (lb.get("note") or "")):
+            lb = dict(lb)
+            lb["tipo"] = "consigliato"
+        singoli.append(lb)
+    # poi i pezzi di un'altra citazione, confrontati solo con i libri rimasti: mai un libro
+    # tolto perché sta dentro una riga di prosa o di simboli appena scartata
+    norm = [re.sub(r"\W+", "", _cit(x).lower()) for x in singoli]
+    risultato = []
+    for k, lb in enumerate(singoli):
+        cit = _cit(lb)
         if cit[:1].islower() and len(cit) >= 25:  # frammento gia' contenuto in un'altra citazione dello stesso insegnamento
             corpo = re.sub(r"\W+", "", re.sub(r"\([^)]*\)\W*$", "", cit).lower())[:40]
             if len(corpo) >= 20 and any(corpo in n and len(n) > len(norm[k]) for j, n in enumerate(norm) if j != k):
                 continue
         if len(norm[k]) >= 25 and any(len(n) >= len(norm[k]) + 4 and n.endswith(norm[k]) for j, n in enumerate(norm) if j != k):
             continue  # coda ripetuta di un'altra citazione (es. «WG1 (2021), WG2 (2022)» dentro «IPCC - AR6 - WG1 (2021), …»)
-        if lb.get("tipo") == "obbligatorio" and NEGAZIONE_OBBLIGO.search(cit + " " + (lb.get("note") or "")):
-            lb = dict(lb)
-            lb["tipo"] = "consigliato"
         risultato.append(lb)
     return risultato
 
 
+def _parole(lb: dict) -> str:
+    """Le parole della citazione, minuscole e separate da uno spazio (anche ai due capi)."""
+    return " " + " ".join(re.findall(r"\w+", (testo(_cit(lb)) or "").lower())) + " "
 
-def libri(lst, anno_max: int):
+
+def _incompleta(cit: str) -> bool:
+    """Un pezzo di citazione, non un libro intero: solo l'ISBN, aperta in fondo («Psicologia
+    dello», «C. Luchinat -»), il seguito di un'altra («Carocci, Roma, 2016.») o cortissima."""
+    from adapters.testi import _CITTA, _EDITORI_CIT
+
+    cit = cit.strip()
+    if len(cit) < 20 or FRAMMENTO_EDITORIALE.match(cit) or APERTA_IN_FONDO.search(cit):
+        return True
+    if cit[:1].islower() or cit[:1] in "”’»)]–—-,;:.":
+        return True
+    # editore o città all'inizio, non l'iniziale di un autore («P. Kundu» non è «p.», pagina)
+    return bool(_EDITORI_CIT.match(cit)) or re.split(r"[,.;:]", cit, 1)[0].strip().lower() in _CITTA
+
+
+def _contenuto(a: dict, pa: str, b: dict, pb: str) -> bool:
+    """La citazione di `a` è tutta dentro quella di `b`, parola per parola e senza tagliare
+    parole («Fisica Volume I» non sta dentro «Fisica Volume II»), con almeno due parole e
+    dieci lettere o cifre, e `a` non ha un ISBN che `b` non abbia. Un libro intero conta come
+    contenuto solo all'inizio di `b` (lo stesso libro con una nota, l'ISBN, i capitoli; prima al
+    più tre numeri o iniziali: «4.», «(i)», «B)», «J.»): dentro una riga con più libri o con della
+    prosa («Strumenti facoltativi di consultazione: Enciclopedia filosofica, Bompiani, …»,
+    «Altri Testi: - P. Mazzoldi … - S. Vaughan …») resta un libro a sé. Un pezzo
+    (`_incompleta`) conta come contenuto ovunque sia."""
+    if len(pa) >= len(pb) or pa.count(" ") < 3 or len(pa.replace(" ", "")) < 10 or pa not in pb:
+        return False
+    prima = pb[:pb.find(pa) + 1].split()
+    if (len(prima) > 3 or any(len(x) > 2 for x in prima)) and not _incompleta(_cit(a)):
+        return False
+    isbn = a.get("isbn")
+    return not isbn or isbn == b.get("isbn") or isbn in re.sub(r"[^\dXx]", "", _cit(b)).upper()
+
+
+def senza_contenuti(lst: list[dict]) -> list[dict]:
+    """Toglie i doppioni (stesse parole: resta il primo) e i libri già tutti dentro un'altra
+    citazione della stessa lista: lo stesso libro senza l'ISBN o senza la coda, un pezzo
+    rimasto da solo («I. Bertini, F. Mani, C. Luchinat -» accanto alla citazione intera).
+    Si decide dal più lungo: un libro si toglie solo per uno che resta (mai per un pezzo a sua
+    volta tolto). Il risultato non dipende dall'ordine se non per quale doppione esatto resta
+    (il primo) e mantiene l'ordine della lista."""
+    parole = [_parole(x) for x in lst]
+    tenuti: list[int] = []
+    for k in sorted(range(len(lst)), key=lambda k: (-len(parole[k]), k)):
+        if any(parole[j] == parole[k] or _contenuto(lst[k], parole[k], lst[j], parole[j]) for j in tenuti):
+            continue
+        tenuti.append(k)
+    return [lst[k] for k in sorted(tenuti)]
+
+
+def _chiave_piena(lb: dict) -> str:
+    return re.sub(r"\W+", "", (testo(_cit(lb)) or "").lower())
+
+
+def _fatta_di(s: str, righe: set[str]) -> bool:
+    """`s` è una o più righe di `righe` una dopo l'altra (in qualunque ordine)."""
+    if not s or not righe:
+        return False
+    lunghezze = sorted({len(r) for r in righe})
+    ok = [True] + [False] * len(s)
+    for i in range(len(s)):
+        if ok[i]:
+            for n in lunghezze:
+                if i + n <= len(s) and s[i:i + n] in righe:
+                    ok[i + n] = True
+    return ok[len(s)]
+
+
+def unisci_libri(vecchi: list[dict], liste: list[list[dict]]) -> list[dict]:
+    """Libri di un insegnamento: quelli già nel database (`vecchi`, ripuliti dalla build
+    precedente) e le liste dei contributi di questa build (`liste`, così come le dà la fonte,
+    una per contributo).
+
+    Ogni lista si ripulisce da sola, nel suo ordine: l'ISBN su una riga a sé e il seguito di
+    una citazione vanno alla riga che li precede nella fonte. Prima le righe nuove finivano in
+    coda ai libri vecchi e si attaccavano all'ultimo libro vecchio, diverso da una build
+    all'altra: una build creava un doppione («Chimica Analitica … 2024.» accanto a «… 2024.
+    ISBN: …»), la successiva lo riassorbiva, e l'ISBN di un libro finiva su un altro.
+
+    Un libro vecchio fatto solo di righe dei contributi di adesso, ma non di righe una dopo
+    l'altra nella stessa fonte (es. «Chimica Analitica … 2024.» + l'ISBN che nella fonte sta
+    tre righe prima), e che ora non si ottiene più, è un resto di quelle unioni sbagliate e si
+    toglie: tutto il suo testo è nelle righe di adesso. Le unioni di righe vicine e in ordine
+    restano anche se le regole di adesso non le rifarebbero («… McGraw-Hill» + «[ISBN: …]»).
+    Gli altri libri vecchi restano al loro posto (possono
+    venire da fonti che questa build non ha) e i nuovi vanno in fondo, come prima; tra due
+    citazioni con le stesse parole resta quella di prima, con i suoi campi (note, editore).
+    Doppioni e pezzi contenuti in un altro libro si tolgono (`senza_contenuti`).
+    Ricostruire due volte dà lo stesso risultato."""
+    # come saranno scritte (build_db toglie email personali, percorsi e parametri di accesso solo
+    # quando scrive il file): altrimenti la riga con l'email non è uguale a quella già ripulita;
+    # senza il segno iniziale isolato, come nel passaggio finale (`libri`)
+    liste = [[senza_segno_iniziale(lb) for lb in senza_dati_personali(lst)] for lst in liste]
+    correnti = [lb for lst in liste for lb in rifinisci_libri(lst)]
+    righe = {k for lst in liste for lb in lst for k in [_chiave_piena(lb)] if k}
+    # righe vicine e in ordine della stessa fonte (fino a 8): una o più unite, come le unisce la pulizia
+    vicine = set(righe)
+    for lst in liste:
+        chiavi_lst = [_chiave_piena(lb) for lb in lst]
+        for i in range(len(chiavi_lst)):
+            for j in range(i + 2, min(i + 8, len(chiavi_lst)) + 1):
+                vicine.add("".join(chiavi_lst[i:j]))
+    chiavi = {_chiave_piena(x) for x in correnti} | vicine
+    tenuti = [v for v in vecchi if _chiave_piena(v) in chiavi or not _fatta_di(_chiave_piena(v), righe)]
+    return senza_contenuti(tenuti + correnti)
+
+
+
+def libri(lst, anno_max: int, unisci_righe: bool = True):
+    """Libri ripuliti uno per uno, senza doppioni né pezzi di un'altra citazione.
+    `unisci_righe` come in `rifinisci_libri` (falso sulle liste già unite di più fonti)."""
     out, viste = [], set()
-    for lb in rifinisci_libri([senza_segno_iniziale(x) for x in lst or []]):
+    for lb in rifinisci_libri([senza_segno_iniziale(x) for x in lst or []], unisci_righe):
         lb = dict(lb)
         for k in ("titolo", "autori", "editore", "citazione", "note", "edizione"):
             if isinstance(lb.get(k), str):
@@ -730,7 +874,7 @@ def libri(lst, anno_max: int):
             continue
         viste.add(k)
         out.append(lb)
-    return out
+    return senza_contenuti(out)
 
 
 def _scomponi(lb: dict) -> bool:
@@ -818,6 +962,8 @@ def _unisci_doppi(ins: list[dict]) -> list[dict]:
             for k in ("docenti", "libri", "esami"):
                 if v.get(k):
                     dest[k] = (dest.get(k) or []) + [x for x in v[k] if x not in (dest.get(k) or [])]
+            if dest.get("libri"):
+                dest["libri"] = senza_contenuti(dest["libri"])  # come la prossima build: niente da cambiare
             via.add(id(v))
     return [i for i in ins if id(i) not in via]
 
@@ -845,7 +991,9 @@ def pulisci_corsi(corsi: list[dict], oggi: dt.date | None = None) -> None:
             if "docenti" in i:
                 i["docenti"] = docenti(i["docenti"])
             if "libri" in i:
-                i["libri"] = libri(i["libri"], anno_max)
+                # già ripuliti fonte per fonte (unisci_libri) o nella build precedente: nessuna unione
+                # tra righe vicine, che qui possono venire da fonti diverse
+                i["libri"] = libri(i["libri"], anno_max, unisci_righe=False)
                 if not i["libri"] and i.get("stato_libri") == "completo":
                     i["stato_libri"] = "da_aggiungere"
             for v in i.get("varianti") or []:
@@ -1644,6 +1792,7 @@ def _unisci_gruppo(g: list[dict], nuovi: list[dict], esistenti: set[str] | None 
             if all(x.get("codice") != v.get("codice") for x in vv):
                 vv.append(v)
     if base.get("libri"):
+        base["libri"] = senza_contenuti(base["libri"])  # (stesso libro più completo in un altro canale)
         base["stato_libri"] = "completo"
     if base.get("esami"):
         base["esami"].sort(key=lambda e: e.get("data") or "")

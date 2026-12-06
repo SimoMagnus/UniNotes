@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unige",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-06",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://corsi.unige.it/corsi/11893",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "80755",
@@ -1810,18 +1810,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/94977",
      "libri": [
       {
-       "titolo": "Edizione: EdiSES (I/2025)",
-       "autori": null,
-       "editore": "Edizione: EdiSES (I/2025)",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Edizione: EdiSES (I/2025)"
-      },
-      {
        "titolo": "Tecniche di analisi per Biotecnologie ambientali e sanitarie",
        "autori": "R. Cozzi, P. Protti, T. Ruaro",
        "editore": "EdiSES",
@@ -1851,23 +1839,23 @@
        "editore": "Piccin Nuova Libraria",
        "anno": 2024,
        "edizione": null,
-       "isbn": "9788836231942",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G.D. Christian, P.K. Dasgupta, K.A. Schug, Chimica Analitica, 7a edizione, Piccin Nuova Libraria, 2024. ISBN: 9788836231942"
-      },
-      {
-       "titolo": "Chimica Analitica",
-       "autori": "G.D. Christian, P.K. Dasgupta, K.A. Schug",
-       "editore": "Piccin Nuova Libraria",
-       "anno": 2024,
-       "edizione": null,
        "isbn": null,
        "lingua": null,
        "tipo": null,
        "note": null,
        "citazione": "G.D. Christian, P.K. Dasgupta, K.A. Schug, Chimica Analitica, 7a edizione, Piccin Nuova Libraria, 2024."
+      },
+      {
+       "titolo": "Edizione: EdiSES (I/2025) ISBN: 9788836231942",
+       "autori": null,
+       "editore": "Edizione: EdiSES (I/2025)",
+       "anno": 2025,
+       "edizione": null,
+       "isbn": "9788836231942",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Edizione: EdiSES (I/2025) ISBN: 9788836231942"
       }
      ],
      "esami": [],
@@ -2020,7 +2008,7 @@
    "url": "https://corsi.unige.it/corsi/11894",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65097",
@@ -6614,7 +6602,7 @@
    "url": "https://corsi.unige.it/corsi/12133",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "121056",
@@ -7999,7 +7987,7 @@
    "url": "https://corsi.unige.it/corsi/11954",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "73202",
@@ -12202,18 +12190,6 @@
        "citazione": "Tiziano Mannoni, Venticinque anni di archeologia globale 1. Archeologia dell’urbanistica, Genova, 1994 (lettura e analisi critica)."
       },
       {
-       "titolo": "Tiziano Mannoni, Venticinque anni di archeologia globale 1. Archeologia dell’urbanistica, Genova, 1994.",
-       "autori": null,
-       "editore": null,
-       "anno": 1994,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tiziano Mannoni, Venticinque anni di archeologia globale 1. Archeologia dell’urbanistica, Genova, 1994."
-      },
-      {
        "titolo": "Musson C., Palmer R., Campana S., In volo nel passato. Aerofotografia e cartografia archeologica, All’Insegna del Giglio, Firenze, 2005.",
        "autori": null,
        "editore": null,
@@ -13298,18 +13274,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979, capitoli I-V, VII-XIII."
-      },
-      {
-       "titolo": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979.",
-       "autori": null,
-       "editore": null,
-       "anno": 1979,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979."
       },
       {
        "titolo": "G. COSTAMAGNA - D. PUNCUH (a cura di), Mostra storica del notariato medievale ligure, in Atti della Società Ligure di Storia Patria, n.s., IV/1 1964, pp.11-76 (riproduzione di documenti e commento).",
@@ -16228,18 +16192,6 @@
        "citazione": "F. SANTANGELO – G. TRAINA, Il mondo dei Romani, Einaudi, Torino 2024."
       },
       {
-       "titolo": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164.",
-       "autori": null,
-       "editore": "Le Monnier Università",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164."
-      },
-      {
        "titolo": "G. TRAINA (a cura di), Le fonti della storia antica, Il Mulino, Bologna 2023 (parte III: Le fonti della storia romana, capitoli a cura di F. Santangelo, U. Roberto e F. Oppedisano).",
        "autori": null,
        "editore": "Il Mulino",
@@ -19116,18 +19068,6 @@
        "tipo": null,
        "note": null,
        "citazione": "B. Newhall, Storia della fotografia, Torino, Einaudi, 1984 (o edizioni successive) (titolo originale: The history of photography)"
-      },
-      {
-       "titolo": "A cura di G. Fiorentino, M. Maffioli, R. Valtorta, Storie della fotografia in Italia. Milano, Pearson, 2024. Da pag. 3 a pag. 15",
-       "autori": null,
-       "editore": "Pearson",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A cura di G. Fiorentino, M. Maffioli, R. Valtorta, Storie della fotografia in Italia. Milano, Pearson, 2024. Da pag. 3 a pag. 15"
       },
       {
        "titolo": "A cura di G. Fiorentino, M. Maffioli, R. Valtorta, Storie della fotografia in Italia. Milano, Pearson, 2024. Da pag. 3 a pag. 15, da pag. 125 a pag. 132, da pag. 187 a pag. 199.",
@@ -22108,18 +22048,6 @@
        "citazione": "F. SANTANGELO – G. TRAINA, Il mondo dei Romani, Einaudi, Torino 2024."
       },
       {
-       "titolo": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164.",
-       "autori": null,
-       "editore": "Le Monnier Università",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164."
-      },
-      {
        "titolo": "G. TRAINA (a cura di), Le fonti della storia antica, Il Mulino, Bologna 2023 (parte III: Le fonti della storia romana, capitoli a cura di F. Santangelo, U. Roberto e F. Oppedisano).",
        "autori": null,
        "editore": "Il Mulino",
@@ -22513,18 +22441,6 @@
        "tipo": null,
        "note": null,
        "citazione": "F. SANTANGELO – G. TRAINA, Il mondo dei Romani, Einaudi, Torino 2024."
-      },
-      {
-       "titolo": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164.",
-       "autori": null,
-       "editore": "Le Monnier Università",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164."
       },
       {
        "titolo": "G. TRAINA (a cura di), Le fonti della storia antica, Il Mulino, Bologna 2023 (parte III: Le fonti della storia romana, capitoli a cura di F. Santangelo, U. Roberto e F. Oppedisano).",
@@ -23135,18 +23051,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Materiale bibliografico e le tavole delle testimonianze grafiche presentate a lezione saranno scaricabili tramite pendrive (chiavetta usb) presso lo studio del docente (via Balbi, 2 al 2° piano) o reperibili in Aulaweb"
-      },
-      {
-       "titolo": "G. CENCETTI, Paleografia latina, Roma, Jouvance, 2002 (o qualsiasi altra edizione)",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. CENCETTI, Paleografia latina, Roma, Jouvance, 2002 (o qualsiasi altra edizione)"
       },
       {
        "titolo": "Scrittura e Civiltà",
@@ -24219,7 +24123,7 @@
    "url": "https://corsi.unige.it/corsi/11942",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "112120",
@@ -28078,7 +27982,7 @@
    "url": "https://corsi.unige.it/corsi/11940",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "105938",
@@ -30946,7 +30850,7 @@
    "url": "https://corsi.unige.it/corsi/9288",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "66437",
@@ -33902,7 +33806,7 @@
    "url": "https://corsi.unige.it/corsi/11931",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "103995",
@@ -36902,18 +36806,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92612",
      "libri": [
       {
-       "titolo": "Verrà messo a disposizione su Aulaweb non appena possibile un programma aggiornato del corso con indicazioni specifiche e aggiornate sui libri di testo e materiale aggiuntivo (in base agli aggiornamenti più recenti dei manuali in circolazione), distinguendo tra studenti frequentanti le lezioni e stu",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Verrà messo a disposizione su Aulaweb non appena possibile un programma aggiornato del corso con indicazioni specifiche e aggiornate sui libri di testo e materiale aggiuntivo (in base agli aggiornamenti più recenti dei manuali in circolazione), distinguendo tra studenti frequentanti le lezioni e studenti non frequentanti."
-      },
-      {
        "titolo": "Ad ogni modo, gli studenti frequentanti hanno la possibilità di studiare su appunti e slide messe a disposizione, mentre gli studenti non frequentanti, per l'a.a. 2025/2026, hanno potuto studiare sui seguenti manuali (oltre che materiale caricato su Aulaweb), nelle parti indicate su Aulaweb:",
        "autori": null,
        "editore": null,
@@ -37919,7 +37811,7 @@
    "url": "https://corsi.unige.it/corsi/11871",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -38872,18 +38764,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Galgano Istituzioni di diritto privato, Wolters Kluver-Cedam, relativamente agli argomenti oggetto del programma"
-      },
-      {
-       "titolo": "Roppo, Diritto privato, Linee essenziali, Giappichelli, ultima edizione, relativamente agli argomenti oggetto del programma",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roppo, Diritto privato, Linee essenziali, Giappichelli, ultima edizione, relativamente agli argomenti oggetto del programma"
       }
      ],
      "esami": [
@@ -42851,7 +42731,7 @@
    "url": "http://corsi.unige.it/corsi/11872",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -43803,18 +43683,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Galgano Istituzioni di diritto privato, Wolters Kluver-Cedam, relativamente agli argomenti oggetto del programma"
-      },
-      {
-       "titolo": "Roppo, Diritto privato, Linee essenziali, Giappichelli, ultima edizione, relativamente agli argomenti oggetto del programma",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roppo, Diritto privato, Linee essenziali, Giappichelli, ultima edizione, relativamente agli argomenti oggetto del programma"
       }
      ],
      "esami": [
@@ -47912,7 +47780,7 @@
    "url": "https://corsi.unige.it/corsi/9280",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "100529",
@@ -49674,18 +49542,6 @@
        "tipo": null,
        "note": null,
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
-      },
-      {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
       },
       {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
@@ -51839,7 +51695,7 @@
    "url": "https://corsi.unige.it/corsi/11865",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -53112,30 +52968,6 @@
        "tipo": null,
        "note": null,
        "citazione": "J. Carcopino, La vita quotidiana a Roma all'apogeo dell'Impero, Laterza, Paris 1939, trad. it. Bari 1941 (economica 1993 e successive ristampe)."
-      },
-      {
-       "titolo": "La donna romana",
-       "autori": "F. Cenerini",
-       "editore": "Il Mulino",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "F. Cenerini, La donna romana, Il Mulino, Bologna 2013."
-      },
-      {
-       "titolo": "Gladiatori, carri e navi. Gli spettacoli nell’antica Roma",
-       "autori": "P. Arena",
-       "editore": "Carocci",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Arena, Gladiatori, carri e navi. Gli spettacoli nell’antica Roma, Carocci, Roma 2020."
       },
       {
        "titolo": "J. Carcopino, La vita quotidiana a Roma all'apogeo dell'Impero, Laterza, Paris 1939, trad. it. Bari 1941 (Economica Laterza 1993 e successive ristampe) [a scelta una delle due parti: Prefazione e Parte prima, L'ambiente della vita romana, pp. 3-158; Prefazione e Parte seconda: L'impiego del tempo, p",
@@ -56429,30 +56261,6 @@
        "tipo": null,
        "note": null,
        "citazione": "J. Carcopino, La vita quotidiana a Roma all'apogeo dell'Impero, Laterza, Paris 1939, trad. it. Bari 1941 (economica 1993 e successive ristampe)."
-      },
-      {
-       "titolo": "La donna romana",
-       "autori": "F. Cenerini",
-       "editore": "Il Mulino",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "F. Cenerini, La donna romana, Il Mulino, Bologna 2013."
-      },
-      {
-       "titolo": "Gladiatori, carri e navi. Gli spettacoli nell’antica Roma",
-       "autori": "P. Arena",
-       "editore": "Carocci",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Arena, Gladiatori, carri e navi. Gli spettacoli nell’antica Roma, Carocci, Roma 2020."
       },
       {
        "titolo": "La vita quotidiana a Roma all'apogeo dell'Impero",
@@ -60725,18 +60533,6 @@
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
       },
       {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
-      },
-      {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
        "autori": null,
        "editore": null,
@@ -61679,30 +61475,6 @@
        "tipo": null,
        "note": null,
        "citazione": "J. Carcopino, La vita quotidiana a Roma all'apogeo dell'Impero, Laterza, Paris 1939, trad. it. Bari 1941 (economica 1993 e successive ristampe)."
-      },
-      {
-       "titolo": "La donna romana",
-       "autori": "F. Cenerini",
-       "editore": "Il Mulino",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "F. Cenerini, La donna romana, Il Mulino, Bologna 2013."
-      },
-      {
-       "titolo": "Gladiatori, carri e navi. Gli spettacoli nell’antica Roma",
-       "autori": "P. Arena",
-       "editore": "Carocci",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Arena, Gladiatori, carri e navi. Gli spettacoli nell’antica Roma, Carocci, Roma 2020."
       },
       {
        "titolo": "La vita quotidiana a Roma all'apogeo dell'Impero",
@@ -64293,7 +64065,7 @@
    "url": "https://corsi.unige.it/corsi/11895",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "80106",
@@ -66183,7 +65955,7 @@
    "url": "https://corsi.unige.it/corsi/9281",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "66803",
@@ -69409,7 +69181,7 @@
    "url": "https://corsi.unige.it/corsi/9281",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "66803",
@@ -72635,7 +72407,7 @@
    "url": "https://corsi.unige.it/corsi/9289",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67715",
@@ -75055,7 +74827,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -78684,7 +78456,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -82313,7 +82085,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -85942,7 +85714,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -89571,7 +89343,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -93200,7 +92972,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -96829,7 +96601,7 @@
    "url": "https://corsi.unige.it/corsi/9276",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67706",
@@ -100458,7 +100230,7 @@
    "url": "https://corsi.unige.it/corsi/11896",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "73027",
@@ -100533,24 +100305,11 @@
       "Giorgio Delzanno"
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/93601",
-     "libri": [
-      {
-       "titolo": "Verrà fornito dai docenti mediante Aulaweb ulteriore materiale quali dispense, manuali e programmi di simulazione. ISBN: 9788808199669",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788808199669",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Verrà fornito dai docenti mediante Aulaweb ulteriore materiale quali dispense, manuali e programmi di simulazione. ISBN: 9788808199669"
-      }
-     ],
+     "libri": [],
      "esami": [],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11896.html",
      "verificato_il": "2026-12-02",
-     "stato_libri": "completo",
+     "stato_libri": "da_aggiungere",
      "modulo_di": "Architettura dei Calcolatori",
      "id": "unige-l-31-informatica-111453",
      "stato_esami": "da_aggiungere"
@@ -101023,20 +100782,7 @@
       "Giorgio Delzanno"
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/93602",
-     "libri": [
-      {
-       "titolo": "Verrà fornito dai docenti mediante Aulaweb ulteriore materiale quali dispense, manuali e programmi di simulazione. ISBN: 9788808199669",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788808199669",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Verrà fornito dai docenti mediante Aulaweb ulteriore materiale quali dispense, manuali e programmi di simulazione. ISBN: 9788808199669"
-      }
-     ],
+     "libri": [],
      "esami": [
       {
        "tipo": "appello",
@@ -101077,7 +100823,7 @@
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11896.html",
      "verificato_il": "2026-12-02",
-     "stato_libri": "completo",
+     "stato_libri": "da_aggiungere",
      "modulo_di": "Architettura dei Calcolatori",
      "id": "unige-l-31-informatica-111454",
      "stato_esami": "completo"
@@ -102145,16 +101891,16 @@
        "citazione": "McGraw-Hill Higher Education, 2010"
       },
       {
-       "titolo": "Cambridge University Presso, 20204 ISBN: 0073376299",
+       "titolo": "Cambridge University Presso, 20204",
        "autori": null,
        "editore": "Cambridge University Presso",
        "anno": null,
        "edizione": null,
-       "isbn": "0073376299",
+       "isbn": null,
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Cambridge University Presso, 20204 ISBN: 0073376299"
+       "citazione": "Cambridge University Presso, 20204"
       }
      ],
      "esami": [
@@ -102241,16 +101987,16 @@
        "citazione": "McGraw-Hill Higher Education, 2010"
       },
       {
-       "titolo": "Cambridge University Presso, 20204 ISBN: 0073376299",
+       "titolo": "Cambridge University Presso, 20204",
        "autori": null,
-       "editore": null,
+       "editore": "Cambridge University Presso",
        "anno": null,
        "edizione": null,
-       "isbn": "0073376299",
+       "isbn": null,
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Cambridge University Presso, 20204 ISBN: 0073376299"
+       "citazione": "Cambridge University Presso, 20204"
       }
      ],
      "esami": [
@@ -102897,7 +102643,7 @@
    "url": "https://corsi.unige.it/corsi/11878",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "118126",
@@ -106705,7 +106451,7 @@
    "url": "https://corsi.unige.it/corsi/11918",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115519",
@@ -111066,7 +110812,7 @@
    "url": "https://corsi.unige.it/corsi/11949",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115519",
@@ -116589,7 +116335,7 @@
    "url": "https://corsi.unige.it/corsi/11941",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "56544",
@@ -119635,7 +119381,7 @@
    "url": "https://corsi.unige.it/corsi/11879",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115519",
@@ -123201,7 +122947,7 @@
    "url": "https://corsi.unige.it/corsi/11911",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "118126",
@@ -126876,7 +126622,7 @@
    "url": "https://corsi.unige.it/corsi/11924",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "97166",
@@ -130279,7 +130025,7 @@
    "url": "https://corsi.unige.it/corsi/11880",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "118098",
@@ -131981,16 +131727,16 @@
        "citazione": "McGraw-Hill Higher Education, 2010"
       },
       {
-       "titolo": "Cambridge University Presso, 20204 ISBN: 0073376299",
+       "titolo": "Cambridge University Presso, 20204",
        "autori": null,
-       "editore": null,
+       "editore": "Cambridge University Presso",
        "anno": null,
        "edizione": null,
-       "isbn": "0073376299",
+       "isbn": null,
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Cambridge University Presso, 20204 ISBN: 0073376299"
+       "citazione": "Cambridge University Presso, 20204"
       }
      ],
      "esami": [
@@ -135179,7 +134925,7 @@
    "url": "https://corsi.unige.it/corsi/11881",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115453",
@@ -138897,7 +138643,7 @@
    "url": "https://corsi.unige.it/corsi/11976",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "56658",
@@ -141068,7 +140814,7 @@
    "url": "https://corsi.unige.it/corsi/11882",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115495",
@@ -144733,7 +144479,7 @@
    "url": "https://corsi.unige.it/corsi/11883",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "118098",
@@ -148663,7 +148409,7 @@
    "url": "https://corsi.unige.it/corsi/11866",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "53417",
@@ -150838,18 +150584,6 @@
        "citazione": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979, capitoli I-V, VII-XIII."
       },
       {
-       "titolo": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979.",
-       "autori": null,
-       "editore": null,
-       "anno": 1979,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979."
-      },
-      {
        "titolo": "G. COSTAMAGNA - D. PUNCUH (a cura di), Mostra storica del notariato medievale ligure, in Atti della Società Ligure di Storia Patria, n.s., IV/1 1964, pp.11-76 (riproduzione di documenti e commento).",
        "autori": null,
        "editore": null,
@@ -152938,18 +152672,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Bjelland M.D., Montello D.R., Getis A., Mangano S., Piana P., Porcelloni L., Geografia umana, V edizione, McGraw Hill, Milano, 2024."
-      },
-      {
-       "titolo": "Il primo libro di geografia",
-       "autori": "Varotto M.",
-       "editore": "Einaudi",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Varotto M., Il primo libro di geografia, Einaudi, Torino, 2025."
       },
       {
        "titolo": "Tra geografia e letteratura: realtà, finzione, territorio",
@@ -158574,18 +158296,6 @@
        "citazione": "F. SANTANGELO – G. TRAINA, Il mondo dei Romani, Einaudi, Torino 2024."
       },
       {
-       "titolo": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164.",
-       "autori": null,
-       "editore": "Le Monnier Università",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164."
-      },
-      {
        "titolo": "G. TRAINA (a cura di), Le fonti della storia antica, Il Mulino, Bologna 2023 (parte III: Le fonti della storia romana, capitoli a cura di F. Santangelo, U. Roberto e F. Oppedisano).",
        "autori": null,
        "editore": "Il Mulino",
@@ -158979,18 +158689,6 @@
        "tipo": null,
        "note": null,
        "citazione": "F. SANTANGELO – G. TRAINA, Il mondo dei Romani, Einaudi, Torino 2024."
-      },
-      {
-       "titolo": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164.",
-       "autori": null,
-       "editore": "Le Monnier Università",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. GERACI – A. MARCONE – C. SALVATERRA, A. CRISTOFORI, Storia romana, Le Monnier Università, Firenze 20164."
       },
       {
        "titolo": "G. TRAINA (a cura di), Le fonti della storia antica, Il Mulino, Bologna 2023 (parte III: Le fonti della storia romana, capitoli a cura di F. Santangelo, U. Roberto e F. Oppedisano).",
@@ -159899,18 +159597,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Bjelland M.D., Montello D.R., Getis A., Mangano S., Piana P., Porcelloni L., Geografia umana, V edizione, McGraw Hill, Milano, 2024."
-      },
-      {
-       "titolo": "Il primo libro di geografia",
-       "autori": "Varotto M.",
-       "editore": "Einaudi",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Varotto M., Il primo libro di geografia, Einaudi, Torino, 2025."
       },
       {
        "titolo": "Tra geografia e letteratura: realtà, finzione, territorio",
@@ -166992,7 +166678,7 @@
    "url": "https://corsi.unige.it/corsi/11884",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -167793,18 +167479,6 @@
        "citazione": "Wells, J. C. 2008 (3rd ed.). Longman Pronunciation Dictionary. Harlow: Pearson Longman."
       },
       {
-       "titolo": "Wells, J. C. 2006. English Intonation. Cambridge: Cambridge University Press. [Section 1.6; Chapter 3; Sections 5.13, 5.13, 5.14]",
-       "autori": null,
-       "editore": null,
-       "anno": 2006,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Wells, J. C. 2006. English Intonation. Cambridge: Cambridge University Press. [Section 1.6; Chapter 3; Sections 5.13, 5.13, 5.14]"
-      },
-      {
        "titolo": "Murphy, Raymond. 2012 (4th ed.). English Grammar in Use (with Answers). Cambridge: Cambridge University Press.",
        "autori": null,
        "editore": null,
@@ -167839,18 +167513,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Swan, Michael. 2016 (4th ed.). Practical English Usage. Oxford: Oxford University Press."
-      },
-      {
-       "titolo": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press.",
-       "autori": null,
-       "editore": null,
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press."
       },
       {
        "titolo": "Wells, J. C. 2006. English Intonation. Cambridge: Cambridge University Press. [Paragrafo 1.6; Capitolo 3; Paragrafi 5.13, 5.13, 5.14]",
@@ -167899,18 +167561,6 @@
        "citazione": "F. Cammarano, G. Guazzaloca, M. S. Piretti, Storia Contemporanea. Dal XIX al XXI secolo, Milano, Le Monnier Università, 2026; limitatamente ai seguenti capitoli: dal 4 al 17 (pagg. 79 – 393)"
       },
       {
-       "titolo": "a.c., Consumi e mass media",
-       "autori": "F. Anania",
-       "editore": "Il Mulino",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "F. Anania, a.c., Consumi e mass media, Bologna, Il Mulino, 2013 (escluso il capitolo II)"
-      },
-      {
        "titolo": "Autogrill. Una storia italiana",
        "autori": "S. Colafranceschi",
        "editore": "il Mulino",
@@ -167921,18 +167571,6 @@
        "tipo": null,
        "note": null,
        "citazione": "S. Colafranceschi, Autogrill. Una storia italiana, Bologna, il Mulino, 2007"
-      },
-      {
-       "titolo": "Un paese in movimento. L’Italia negli anni Sessanta e Settanta",
-       "autori": "S. Colarizi",
-       "editore": "Laterza",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. Colarizi, Un paese in movimento. L’Italia negli anni Sessanta e Settanta, Roma-Bari, Laterza, 2020"
       },
       {
        "titolo": "Il fascismo in tre capitoli",
@@ -171930,18 +171568,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Chini M. e Bosisio C. (2014), Fondamenti di glottodidattica, Carocci. (esclusi capp. 5 e 6)"
-      },
-      {
-       "titolo": "Le Sfide di Babele",
-       "autori": "Balboni P.",
-       "editore": "UTET",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Balboni P., (2019), Le Sfide di Babele, UTET."
       },
       {
        "titolo": "AA.VV. (2012), Sillabo di riferimento per i livelli di competenza in italiano L2: Livello A2, [scarica qui]) solo pp. 9-29",
@@ -180521,7 +180147,7 @@
    "url": "https://corsi.unige.it/corsi/9282",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65459",
@@ -184022,7 +183648,7 @@
    "url": "https://corsi.unige.it/corsi/11929",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "101121",
@@ -188607,7 +188233,7 @@
    "url": "http://corsi.unige.it/corsi/11897",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "25897",
@@ -192746,7 +192372,7 @@
    "url": "https://corsi.unige.it/corsi/11938",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "117950",
@@ -192855,16 +192481,16 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/96081",
      "libri": [
       {
-       "titolo": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame. ISBN: 8891910341",
+       "titolo": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame.",
        "autori": null,
-       "editore": null,
+       "editore": "Il pacchetto della Pearsons dà accesso a una classe virtuale",
        "anno": null,
        "edizione": null,
-       "isbn": "8891910341",
+       "isbn": null,
        "lingua": null,
        "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia. https://corsi.unige.it/off.f/2025/ins/84240",
-       "citazione": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame. ISBN: 8891910341"
+       "note": null,
+       "citazione": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame."
       }
      ],
      "esami": [
@@ -193299,18 +192925,6 @@
        "citazione": "Annamaria Testa, La trama lucente, Milano, Garzanti, 2023."
       },
       {
-       "titolo": "Annamaria Testa, Minuti scritti. 12 esercizi di pensiero e di scrittura, Milano, Rizzoli ETAS, 2021.",
-       "autori": null,
-       "editore": "Rizzoli ETAS",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Annamaria Testa, Minuti scritti. 12 esercizi di pensiero e di scrittura, Milano, Rizzoli ETAS, 2021."
-      },
-      {
        "titolo": "Annamaria Testa, Minuti scritti. 12 esercizi di pensiero e di scrittura, Milano, Rizzoli ETAS, 2021 (fare tutte le esercitazioni presenti sul libro e inviarle alla docente almeno una settimana prima dell'esame)",
        "autori": null,
        "editore": "Rizzoli ETAS",
@@ -193700,16 +193314,16 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/96120",
      "libri": [
       {
-       "titolo": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame. ISBN: 9788891909695",
+       "titolo": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame.",
        "autori": null,
-       "editore": null,
+       "editore": "Il pacchetto della Pearsons dà accesso a una classe virtuale",
        "anno": null,
        "edizione": null,
-       "isbn": "9788891909695",
+       "isbn": null,
        "lingua": null,
        "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia. https://corsi.unige.it/off.f/2025/ins/84253",
-       "citazione": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame. ISBN: 9788891909695"
+       "note": null,
+       "citazione": "Il pacchetto della Pearsons dà accesso a una classe virtuale, in cui troverete risorse multimediali, inclusi esercizi online con soluzione. L'acquisto del libro e l'accesso alla classe virtuale sono indispensabili per poter sostenere l'esame."
       }
      ],
      "esami": [],
@@ -199263,7 +198877,7 @@
    "url": "https://corsi.unige.it/corsi/9283",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67680",
@@ -202528,7 +202142,7 @@
    "url": "https://corsi.unige.it/corsi/12134",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "121184",
@@ -204319,7 +203933,7 @@
    "url": "https://corsi.unige.it/corsi/9278",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67708",
@@ -207567,7 +207181,7 @@
    "url": "https://corsi.unige.it/corsi/9284",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115052",
@@ -210432,7 +210046,7 @@
    "url": "https://corsi.unige.it/corsi/11944",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "34800",
@@ -214301,18 +213915,6 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Ariolfo, Rosana (2017), “Visibilidad y percepción del español en el paisaje lingüístico genovés”, Lingue e Linguaggi, 21, pp. 7-25. ISBN: 978-84-9179-697-5"
-      },
-      {
-       "titolo": "Visibilidad y percepción del español en el paisaje lingüístico genovés",
-       "autori": "Ariolfo, Rosana (2017)",
-       "editore": null,
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
        "citazione": "Ariolfo, Rosana (2017), “Visibilidad y percepción del español en el paisaje lingüístico genovés”, Lingue e Linguaggi, 21, pp. 7-25."
       }
      ],
@@ -216750,7 +216352,7 @@
    "url": "https://corsi.unige.it/corsi/11968",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "110732",
@@ -219684,7 +219286,7 @@
    "url": "https://corsi.unige.it/corsi/11914",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "84025",
@@ -224447,7 +224049,7 @@
    "url": "https://corsi.unige.it/corsi/11898",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "114665",
@@ -227525,7 +227127,7 @@
    "url": "https://corsi.unige.it/corsi/11912",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65273",
@@ -229213,18 +228815,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Gainsforth S. , Rachele Cinerari ( acura di), Oltre il turismo. Esiste un turismo sostenibile? Eris, 2023 (TESTO DI LETTURA)"
-      },
-      {
-       "titolo": "Gainsforth S. , Rachele Cinerari ( acura di), Oltre il turismo. Esiste un turismo sostenibile? Eris, 2023",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Gainsforth S. , Rachele Cinerari ( acura di), Oltre il turismo. Esiste un turismo sostenibile? Eris, 2023"
       },
       {
        "titolo": "Aime M., Papotti D. L'altro e l'altrove. Antropologia, geografia e turismo, Einaudi, Torino, 2018",
@@ -231272,7 +230862,7 @@
    "url": "https://corsi.unige.it/corsi/11934",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -232888,7 +232478,7 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Sobrino Triana, Roxana (2018), “Las variedades de español según los hispanohablantes: corrección, incorrección y agrado lingüísticos”, Cuadernos de Lingüística de El Colegio de México, 5(2), pp. 79-119. (https://cuadernoslinguistica.colmex.mx/index.php/cl/article/view/115) ISBN: 978-84-9179-697-5"
+       "citazione": "Sobrino Triana, Roxana (2018), “Las variedades de español según los hispanohablantes: corrección, incorrección y agrado lingüísticos”, Cuadernos de Lingüística de El Colegio de México, 5(2), pp. 79-119. (https://cuadernoslinguistica.colmex.mx/index.php/cl/article/view/115)"
       }
      ],
      "esami": [
@@ -238241,7 +237831,7 @@
    "url": "https://corsi.unige.it/corsi/11870",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "109308",
@@ -242817,18 +242407,6 @@
        "citazione": "Ruskin John, The nature of gothic, (VII° cap. di: The stones of Venice, London 1851- 52) - Il testo è consultabile, in versione italiana nel volume: John Ruskin, Le pietre di Venezia, Rizzoli, Milano 1989; oppure nel volume: John Ruslin, La natura del gotico, Jaca Book, Milano 1992"
       },
       {
-       "titolo": "Ruskin John, The seven lamps of architecture, London 1849 - Consultabile nella versione italiana pubblicata da Jaca Book o da Rizzoli (nella collana B.U.R.), è inoltre possibile ritrovare molti aforimi del testo nel volume: R. Di Stefano (a cura di), John Ruskin profeta dell’architettura moderna, ES",
-       "autori": null,
-       "editore": null,
-       "anno": 1982,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Ruskin John, The seven lamps of architecture, London 1849 - Consultabile nella versione italiana pubblicata da Jaca Book o da Rizzoli (nella collana B.U.R.), è inoltre possibile ritrovare molti aforimi del testo nel volume: R. Di Stefano (a cura di), John Ruskin profeta dell’architettura moderna, ESI, Napoli 1982."
-      },
-      {
        "titolo": "Restauration",
        "autori": "Viollet Le Duc E.E., voce",
        "editore": "Jaca Book",
@@ -242959,6 +242537,18 @@
        "tipo": null,
        "note": null,
        "citazione": "Eugene Emmanuel Viollet Le Duc, voce “Restauration” in: Dictionnaire raisonné de l’architecture française du XI au XVI siècle, Paris 1854-1868 - La voce può essere consultata, in versione italiana, nel volume: M. A. Crippa (a cura di), Viollet Le Duc: Architettura ragionata. Estratti dal Dizionario, Jaca Book, Milano 1981"
+      },
+      {
+       "titolo": "Ruskin John, The seven lamps of architecture, London 1849 - Consultabile nella versione italiana pubblicata da Jaca Book o da Rizzoli (nella collana B.U.R.), è inoltre possibile ritrovare molti aforimi del testo nel volume: R. Di Stefano (a cura di), John Ruskin profeta dell’architettura moderna, ES",
+       "autori": null,
+       "editore": null,
+       "anno": 1982,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Ruskin John, The seven lamps of architecture, London 1849 - Consultabile nella versione italiana pubblicata da Jaca Book o da Rizzoli (nella collana B.U.R.), è inoltre possibile ritrovare molti aforimi del testo nel volume: R. Di Stefano (a cura di), John Ruskin profeta dell’architettura moderna, ESI, Napoli 1982 Viollet"
       }
      ],
      "esami": [],
@@ -245118,7 +244708,7 @@
    "url": "https://corsi.unige.it/corsi/11927",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "66887",
@@ -245310,18 +244900,6 @@
        "tipo": null,
        "note": null,
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
-      },
-      {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
       },
       {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
@@ -248756,18 +248334,6 @@
        "citazione": "Ambrosini M., Sociologia delle migrazioni, Il Mulino, Bologna (Ultima edizione)"
       },
       {
-       "titolo": "Giliberti L., Queirolo Palmas L. 2024, Boza. Diari dalla frontiera, Eleuthera, Milano.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giliberti L., Queirolo Palmas L. 2024, Boza. Diari dalla frontiera, Eleuthera, Milano."
-      },
-      {
        "titolo": "Giliberti L., 2020, Abitare la frontiera. Lotte neorurali e solidarietà ai migranti sul confine franco-italiano, Verona, Ombre Corte.",
        "autori": null,
        "editore": null,
@@ -250190,30 +249756,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Cardinali P., Migliorini L. (2013). Scuola e famiglia costruire alleanze. Roma, Carocci Faber."
-      },
-      {
-       "titolo": "Le sfide della valutazione",
-       "autori": "Pandolfini V., Cardinali P., Rania N., Migliorini L.",
-       "editore": "Franco Angeli",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Pandolfini V., Cardinali P., Rania N., Migliorini L. (2025) Le sfide della valutazione, Milano, Franco Angeli."
-      },
-      {
-       "titolo": "Alla ricerca del familiare",
-       "autori": "Scabini E., Cigoli V.",
-       "editore": "Cortina",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Scabini E., Cigoli V. (2012) Alla ricerca del familiare, Milano, Cortina."
       }
      ],
      "esami": [
@@ -254238,7 +253780,7 @@
    "url": "https://corsi.unige.it/corsi/11758",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "114019",
@@ -256912,7 +256454,7 @@
    "url": "https://corsi.unige.it/corsi/11891",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67249",
@@ -259169,18 +258711,6 @@
        "citazione": "Verrocchio, M.C. (a cura di) (2023). Manuale di Psicologia Clinica, parte 1 (cap.1-5), parte 2 (cap. 6-9), parte 2 (cap. 21, 22 e 25), Piccin, Padova"
       },
       {
-       "titolo": "La relazione terapeutica",
-       "autori": "Grasso M.",
-       "editore": "Il Mulino",
-       "anno": 2010,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Grasso M. (2010). La relazione terapeutica, Il Mulino, Bologna."
-      },
-      {
        "titolo": "McWilliams N. (2010). La diagnosi psicoanalitica, parte I, capitoli da 1 a 6 (180 pag.). Tr. it. Astrolabio, Roma.",
        "autori": null,
        "editore": null,
@@ -260099,7 +259629,7 @@
    "url": "http://corsi.unige.it/corsi/11946",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -261051,18 +260581,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Galgano Istituzioni di diritto privato, Wolters Kluver-Cedam, relativamente agli argomenti oggetto del programma"
-      },
-      {
-       "titolo": "Roppo, Diritto privato, Linee essenziali, Giappichelli, ultima edizione, relativamente agli argomenti oggetto del programma",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roppo, Diritto privato, Linee essenziali, Giappichelli, ultima edizione, relativamente agli argomenti oggetto del programma"
       }
      ],
      "esami": [
@@ -266490,7 +266008,7 @@
    "url": "https://corsi.unige.it/corsi/11899",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "87055",
@@ -269021,7 +268539,7 @@
    "url": "https://corsi.unige.it/corsi/11901",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "34800",
@@ -270431,7 +269949,7 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Sobrino Triana, Roxana (2018), “Las variedades de español según los hispanohablantes: corrección, incorrección y agrado lingüísticos”, Cuadernos de Lingüística de El Colegio de México, 5(2), pp. 79-119. (https://cuadernoslinguistica.colmex.mx/index.php/cl/article/view/115) ISBN: 978-84-9179-697-5"
+       "citazione": "Sobrino Triana, Roxana (2018), “Las variedades de español según los hispanohablantes: corrección, incorrección y agrado lingüísticos”, Cuadernos de Lingüística de El Colegio de México, 5(2), pp. 79-119. (https://cuadernoslinguistica.colmex.mx/index.php/cl/article/view/115)"
       }
      ],
      "esami": [
@@ -276795,7 +276313,7 @@
    "url": "https://corsi.unige.it/corsi/11886",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "117430",
@@ -279556,7 +279074,7 @@
    "url": "https://corsi.unige.it/corsi/11928",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65203",
@@ -279583,18 +279101,6 @@
        "tipo": null,
        "note": null,
        "citazione": "P. Caretti-U. De Siervo-G. Tarli Barbieri, Diritto costituzionale e pubblico, Torino, Giappichelli, 2026 (Capitoli I, II, III, IV, VI, VII, VIII, IX, XII, XIII, XV, XVI)"
-      },
-      {
-       "titolo": "P. Caretti-U. De Siervo-G. TarlI Barbieri, Diritto costituzionale e pubblico, Torino, Giappichelli, 2026",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Caretti-U. De Siervo-G. TarlI Barbieri, Diritto costituzionale e pubblico, Torino, Giappichelli, 2026"
       },
       {
        "titolo": "N.B. Tali programmi valgono per gli studenti iscritti per la prima volta al primo anno nell’a.a. 2026/27 nonché, a partire da maggio 2027, anche per tutti gli altri studenti. Per questi ultimi, fino al febbraio 2027 compreso, vale il precedente programma del corso Diritto costituzionale (salvo non s",
@@ -280809,18 +280315,6 @@
        "tipo": null,
        "note": null,
        "citazione": "ADAM – TIZZANO, Manuale di diritto dell’Unione europea, quarta ed., Torino, 2024, pp. 3-529, 543-652, 687-719, 737-776, 877-958, 965-969, 971-991."
-      },
-      {
-       "titolo": "Per il reperimento dei testi normativi si rinvia a: NASCIMBENE, Unione europea. Trattati, Giappichelli, Torino, ult. ed.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Per il reperimento dei testi normativi si rinvia a: NASCIMBENE, Unione europea. Trattati, Giappichelli, Torino, ult. ed."
       }
      ],
      "esami": [
@@ -283115,18 +282609,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026, capitoli da I a VIII."
-      },
-      {
-       "titolo": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026."
       }
      ],
      "esami": [
@@ -283186,18 +282668,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Conetti, Tonolo, Vismara Manuale di diritto internazionale privato, Giappichelli, 2024, V ed. (esclusi capitolo V, VII, X)"
-      },
-      {
-       "titolo": "Conetti, Tonolo, Vismara Manuale di diritto internazionale privato, Giappichelli, 2024, V ed.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Conetti, Tonolo, Vismara Manuale di diritto internazionale privato, Giappichelli, 2024, V ed."
       }
      ],
      "esami": [
@@ -284184,30 +283654,6 @@
        "tipo": null,
        "note": null,
        "citazione": "CARBONE-MUNARI, I porti italiani e l'Europa, Milano, Franco Angeli, 2019, per intero"
-      },
-      {
-       "titolo": "CARBONE-CELLE-LOPEZ DE GONZALO, Il diritto marittimo – Attraverso i casi e le clausole contrattuali, Torino, Giappichelli, 2024.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "CARBONE-CELLE-LOPEZ DE GONZALO, Il diritto marittimo – Attraverso i casi e le clausole contrattuali, Torino, Giappichelli, 2024."
-      },
-      {
-       "titolo": "CARBONE-MUNARI, I porti italiani e l'Europa, Milano, Franco Angeli, 2019.",
-       "autori": null,
-       "editore": "Franco Angeli",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "CARBONE-MUNARI, I porti italiani e l'Europa, Milano, Franco Angeli, 2019."
       }
      ],
      "esami": [
@@ -285377,18 +284823,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Marcheselli, La prova nel nuovo processo tributario. Giuffré 2024. Limitatamente alle parti indicate a lezione"
-      },
-      {
-       "titolo": "Marcheselli, la Prova nel nuovo processo tributario, Giuffré, 2024",
-       "autori": null,
-       "editore": "Giuffré",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Marcheselli, la Prova nel nuovo processo tributario, Giuffré, 2024"
       }
      ],
      "esami": [
@@ -287224,18 +286658,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Diritto regionale e degli enti locali",
        "autori": "G. Rolla",
        "editore": "Giuffrè",
@@ -288226,18 +287648,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -289185,18 +288595,6 @@
        "citazione": "D. Canale, Conflitti pratici. Quando il diritto diventa immorale, Editori Laterza, 2017, pp. 236 (solo i capitoli che verranno indicati in classe)."
       },
       {
-       "titolo": "Conflitti pratici. Quando il diritto diventa immorale",
-       "autori": "D. Canale",
-       "editore": "Editori Laterza",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "D. Canale, Conflitti pratici. Quando il diritto diventa immorale, Editori Laterza, 2017, pp. 236."
-      },
-      {
        "titolo": "Una giustizia a due dimensioni. Redistribuzione e riconoscimento nell'opera di Nancy Fraser",
        "autori": "A. Cavaliere",
        "editore": "G. Giappichelli Editore",
@@ -289235,7 +288633,7 @@
    "url": "https://corsi.unige.it/corsi/11876",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65023",
@@ -289504,18 +288902,6 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/99613",
      "libri": [
-      {
-       "titolo": "Diritto costituzionale",
-       "autori": "R. Bin, G. Pitruzzella",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26: la scheda 2026/27 non riporta la bibliografia. https://corsi.unige.it/off.f/2025/ins/85895",
-       "citazione": "R. Bin, G. Pitruzzella, Diritto costituzionale, Torino, Giappichelli, ultima edizione."
-      },
       {
        "titolo": "Diritto pubblico",
        "autori": "C. Pinelli",
@@ -289802,18 +289188,6 @@
        "tipo": null,
        "note": null,
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
-      },
-      {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
       },
       {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
@@ -294705,18 +294079,6 @@
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
       },
       {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
-      },
-      {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
        "autori": null,
        "editore": null,
@@ -297308,7 +296670,7 @@
    "url": "https://corsi.unige.it/corsi/11900",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "25897",
@@ -300059,7 +299421,7 @@
    "url": "https://corsi.unige.it/corsi/11867",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "73210",
@@ -300812,30 +300174,6 @@
        "tipo": null,
        "note": null,
        "citazione": "J. Carcopino, La vita quotidiana a Roma all'apogeo dell'Impero, Laterza, Paris 1939, trad. it. Bari 1941 (economica 1993 e successive ristampe)."
-      },
-      {
-       "titolo": "La donna romana",
-       "autori": "F. Cenerini",
-       "editore": "Il Mulino",
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "F. Cenerini, La donna romana, Il Mulino, Bologna 2013."
-      },
-      {
-       "titolo": "Gladiatori, carri e navi. Gli spettacoli nell’antica Roma",
-       "autori": "P. Arena",
-       "editore": "Carocci",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Arena, Gladiatori, carri e navi. Gli spettacoli nell’antica Roma, Carocci, Roma 2020."
       },
       {
        "titolo": "J. Carcopino, La vita quotidiana a Roma all'apogeo dell'Impero, Laterza, Paris 1939, trad. it. Bari 1941 (Economica Laterza 1993 e successive ristampe) [a scelta una delle due parti: Prefazione e Parte prima, L'ambiente della vita romana, pp. 3-158; Prefazione e Parte seconda: L'impiego del tempo, p",
@@ -302692,18 +302030,6 @@
        "citazione": "For NON-attending students, reading of Antrop and Van Eetvelde (2017) is required, plus an essay/chapter of your choice from the following list:"
       },
       {
-       "titolo": "Dai Prà E., Gabellieri N. (2021) Bridging geographical research and political action: the Trentino Italian region in the scientific and socialist writings of Cesare Battisti, 1895–1914,",
-       "autori": null,
-       "editore": null,
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Dai Prà E., Gabellieri N. (2021) Bridging geographical research and political action: the Trentino Italian region in the scientific and socialist writings of Cesare Battisti, 1895–1914,"
-      },
-      {
        "titolo": "Dossche R, Van Eetvelde V, Rogge E (2016) Detecting people’s and landscape’s identity in a changing mountain landscape. An example from the Northern Apennines. Landscape Research, doi/full/10.1080/01426397.2016.1187266 (impact factor: 1,012 for 2015)",
        "autori": null,
        "editore": null,
@@ -302738,6 +302064,18 @@
        "tipo": null,
        "note": null,
        "citazione": "Manuale: Antrop, M., Van Eetvelde, V., 2017. Landscape Perspectives. The Holistic Nature of Landscape. Springer"
+      },
+      {
+       "titolo": "Dai Prà E., Gabellieri N. (2021) Bridging geographical research and political action: the Trentino Italian region in the scientific and socialist writings of Cesare Battisti, 1895–1914, Journal of Historical Geography, 71, 83-93. https://doi.org/10.1016/j.jhg.2021.01.005.",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Dai Prà E., Gabellieri N. (2021) Bridging geographical research and political action: the Trentino Italian region in the scientific and socialist writings of Cesare Battisti, 1895–1914, Journal of Historical Geography, 71, 83-93. https://doi.org/10.1016/j.jhg.2021.01.005."
       }
      ],
      "esami": [
@@ -303313,18 +302651,6 @@
        "citazione": "Per tutt*: Dal volume di Joan W. Scott, Genere, politica, storia, a cura di Ida Fazio, Viella, Roma 2013: l’articolo di Joan W. Scott, Il “genere”: un’utile categoria di analisi storica, pp. 31-63 (AULAWEB)."
       },
       {
-       "titolo": "Maya De Leo, Queer. Storia culturale della comunità LGBT+, Einaudi, Torino 2021 (Biblioteca Balbisei)",
-       "autori": null,
-       "editore": "Einaudi",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Maya De Leo, Queer. Storia culturale della comunità LGBT+, Einaudi, Torino 2021 (Biblioteca Balbisei)"
-      },
-      {
        "titolo": "Enrica Asquer, Storia intima dei ceti medi. Una capitale e una periferia nell’Italia del miracolo economico, Laterza, Roma-Bari 2011",
        "autori": null,
        "editore": "Laterza",
@@ -303527,18 +302853,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Alessandra Gissi, Paola Stelliferi, Aborto. Una storia, Carocci 2024"
-      },
-      {
-       "titolo": "Elda Guerra, Elena Musiani, Il movimento politico delle donne. Una storia internazionale (XIX-XX secolo), Le Monnier, Firenze 2025",
-       "autori": null,
-       "editore": "Le Monnier",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Elda Guerra, Elena Musiani, Il movimento politico delle donne. Una storia internazionale (XIX-XX secolo), Le Monnier, Firenze 2025"
       },
       {
        "titolo": "Thomas Laqueur, L’identità sessuale dai Greci a Freud, Laterza, Roma-Bari 1992",
@@ -305009,18 +304323,6 @@
        "citazione": "Materiale bibliografico e le tavole delle testimonianze grafiche presentate a lezione saranno scaricabili tramite pendrive (chiavetta usb) presso lo studio del docente (via Balbi, 2 al 2° piano) o reperibili in Aulaweb"
       },
       {
-       "titolo": "G. CENCETTI, Paleografia latina, Roma, Jouvance, 2002 (o qualsiasi altra edizione)",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. CENCETTI, Paleografia latina, Roma, Jouvance, 2002 (o qualsiasi altra edizione)"
-      },
-      {
        "titolo": "Scrittura e Civiltà",
        "autori": null,
        "editore": null,
@@ -305645,18 +304947,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Tiziano Mannoni, Venticinque anni di archeologia globale 1. Archeologia dell’urbanistica, Genova, 1994 (lettura e analisi critica)."
-      },
-      {
-       "titolo": "Tiziano Mannoni, Venticinque anni di archeologia globale 1. Archeologia dell’urbanistica, Genova, 1994.",
-       "autori": null,
-       "editore": null,
-       "anno": 1994,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tiziano Mannoni, Venticinque anni di archeologia globale 1. Archeologia dell’urbanistica, Genova, 1994."
       },
       {
        "titolo": "Musson C., Palmer R., Campana S., In volo nel passato. Aerofotografia e cartografia archeologica, All’Insegna del Giglio, Firenze, 2005.",
@@ -307244,18 +306534,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979, capitoli I-V, VII-XIII."
-      },
-      {
-       "titolo": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979.",
-       "autori": null,
-       "editore": null,
-       "anno": 1979,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. PRATESI, Genesi e forme del documento medievale, Roma, Jouvence, 1979."
       },
       {
        "titolo": "G. COSTAMAGNA - D. PUNCUH (a cura di), Mostra storica del notariato medievale ligure, in Atti della Società Ligure di Storia Patria, n.s., IV/1 1964, pp.11-76 (riproduzione di documenti e commento).",
@@ -310634,7 +309912,7 @@
    "url": "https://corsi.unige.it/corsi/9286",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65457",
@@ -315290,7 +314568,7 @@
    "url": "https://corsi.unige.it/corsi/9298",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "121367",
@@ -318153,7 +317431,7 @@
    "url": "https://corsi.unige.it/corsi/9291",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67734",
@@ -321087,7 +320365,7 @@
    "url": "https://corsi.unige.it/corsi/9293",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67745",
@@ -323634,7 +322912,7 @@
    "url": "https://corsi.unige.it/corsi/11757",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115053",
@@ -326422,7 +325700,7 @@
    "url": "https://corsi.unige.it/corsi/9294",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67710",
@@ -329021,7 +328299,7 @@
    "url": "https://corsi.unige.it/corsi/9297",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "115053",
@@ -331291,7 +330569,7 @@
    "url": "https://corsi.unige.it/corsi/11885",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -332042,18 +331320,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Wells, J. C. 2008 (3rd ed.). Longman Pronunciation Dictionary. Harlow: Pearson Longman."
-      },
-      {
-       "titolo": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press.",
-       "autori": null,
-       "editore": null,
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press."
       },
       {
        "titolo": "Wells, J. C. 2006. English Intonation. Cambridge: Cambridge University Press. [Paragrafo 1.6; Capitolo 3; Paragrafi 5.13, 5.13, 5.14]",
@@ -333657,7 +332923,7 @@
    "url": "https://corsi.unige.it/corsi/9287",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "65457",
@@ -334218,18 +333484,6 @@
        "tipo": null,
        "note": null,
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
-      },
-      {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
       },
       {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
@@ -338366,7 +337620,7 @@
    "url": "https://corsi.unige.it/corsi/11967",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -341765,7 +341019,7 @@
    "url": "https://corsi.unige.it/corsi/11903",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "57078",
@@ -347246,7 +346500,7 @@
    "url": "https://corsi.unige.it/corsi/11873",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -350794,7 +350048,7 @@
    "url": "https://corsi.unige.it/corsi/11936",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -354741,7 +353995,7 @@
    "url": "https://corsi.unige.it/en/corsi/11930",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "106508",
@@ -358965,7 +358219,7 @@
    "url": "https://corsi.unige.it/corsi/11913",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "112119",
@@ -365019,7 +364273,7 @@
    "url": "https://corsi.unige.it/corsi/11904",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -368404,7 +367658,7 @@
    "url": "https://corsi.unige.it/en/corsi/11933",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -373585,7 +372839,7 @@
    "url": "https://corsi.unige.it/corsi/11932",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "104194",
@@ -376518,7 +375772,7 @@
    "url": "https://corsi.unige.it/corsi/11952",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "84209",
@@ -378623,7 +377877,7 @@
    "url": "https://corsi.unige.it/en/corsi/11969",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "98113",
@@ -382398,7 +381652,7 @@
    "url": "https://corsi.unige.it/corsi/11965",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -386993,7 +386247,7 @@
    "url": "https://corsi.unige.it/en/corsi/11964",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -389358,7 +388612,7 @@
    "url": "https://corsi.unige.it/corsi/11905",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "61222",
@@ -392083,7 +391337,7 @@
    "url": "https://corsi.unige.it/corsi/11943",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "112118",
@@ -395608,7 +394862,7 @@
    "url": "https://corsi.unige.it/corsi/11945",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -397907,7 +397161,7 @@
    "url": "https://corsi.unige.it/corsi/11945",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -400909,7 +400163,7 @@
    "url": "https://corsi.unige.it/corsi/11875",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -404869,7 +404123,7 @@
    "url": "https://corsi.unige.it/en/corsi/11937",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -408005,7 +407259,7 @@
    "url": "https://corsi.unige.it/corsi/11955",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "118110",
@@ -410867,7 +410121,7 @@
    "url": "https://corsi.unige.it/corsi/11970",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "114748",
@@ -413838,7 +413092,7 @@
    "url": "https://corsi.unige.it/en/corsi/11917",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "86631",
@@ -415732,18 +414986,6 @@
        "citazione": "T. D. Eastop, D. R. Croft, Energy Efficiency for Engineers and Technologist, Longman, 1990"
       },
       {
-       "titolo": "Geotermia e Pompe di Calore",
-       "autori": "S.Basta, F.Minchio",
-       "editore": "Hoepli Italia",
-       "anno": 2007,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S.Basta, F.Minchio, Geotermia e Pompe di Calore, Hoepli Italia, 2007"
-      },
-      {
        "titolo": "S.Basta, F.Minchio, Geotermia e Pompe di Calore, Hoepli Italia, 2007 L.R. Ingersoll, O.J. Zobel, and A.C. Ingersoll, Heat Conduction with Engineering, Geological, and other Applications, McGraw-Hill, New York, 1954",
        "autori": null,
        "editore": "Hoepli Italia",
@@ -416405,7 +415647,7 @@
    "url": "https://corsi.unige.it/en/corsi/11921",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "94636",
@@ -416685,18 +415927,6 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/98974",
      "libri": [
-      {
-       "titolo": "Dimitri P. Bertsekas and John Tsitsiklis, Introduction to Probability, 2nd Ed., Athena Scientific,",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Dimitri P. Bertsekas and John Tsitsiklis, Introduction to Probability, 2nd Ed., Athena Scientific,"
-      },
       {
        "titolo": "Dimitri P. Bertsekas and John Tsitsiklis, Introduction to Probability, 2nd Ed., Athena Scientific, Belmont, MA, 2008",
        "autori": null,
@@ -418978,7 +418208,7 @@
    "url": "https://corsi.unige.it/en/corsi/11994",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -422457,7 +421687,7 @@
    "url": "https://corsi.unige.it/en/corsi/11925",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "97233",
@@ -427180,7 +426410,7 @@
    "url": "https://corsi.unige.it/corsi/11966",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "69365",
@@ -431075,18 +430305,6 @@
        "citazione": "Materiale bibliografico e le tavole delle testimonianze grafiche presentate a lezione saranno scaricabili tramite pendrive (chiavetta usb) presso lo studio del docente (via Balbi, 2 al 2° piano) o reperibili in Aulaweb"
       },
       {
-       "titolo": "G. CENCETTI, Paleografia latina, Roma, Jouvance, 2002 (o qualsiasi altra edizione)",
-       "autori": null,
-       "editore": null,
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. CENCETTI, Paleografia latina, Roma, Jouvance, 2002 (o qualsiasi altra edizione)"
-      },
-      {
        "titolo": "Scrittura e Civiltà",
        "autori": null,
        "editore": null,
@@ -431689,7 +430907,7 @@
    "url": "https://corsi.unige.it/corsi/11908",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -433120,18 +432338,6 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/95219",
      "libri": [
-      {
-       "titolo": "Cosmology",
-       "autori": "P. Coles, F. Lucchin",
-       "editore": "Wiley",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Coles, F. Lucchin. Cosmology. Wiley."
-      },
       {
        "titolo": "The Early Universe",
        "autori": "E. Kolb, M. Turner",
@@ -436696,7 +435902,7 @@
    "url": "https://corsi.unige.it/corsi/11951",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "61914",
@@ -439205,7 +438411,7 @@
    "url": "https://corsi.unige.it/corsi/11919",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "117871",
@@ -442105,7 +441311,7 @@
    "url": "https://corsi.unige.it/corsi/11926",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "84533",
@@ -448619,7 +447825,7 @@
    "url": "https://corsi.unige.it/corsi/11956",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "111160",
@@ -450725,7 +449931,7 @@
    "url": "https://corsi.unige.it/corsi/11960",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "72353",
@@ -456010,7 +455216,7 @@
    "url": "https://corsi.unige.it/corsi/11959",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "56624",
@@ -459100,7 +458306,7 @@
    "url": "https://corsi.unige.it/corsi/11957",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "86902",
@@ -462108,7 +461314,7 @@
    "url": "https://corsi.unige.it/en/corsi/11962",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "90317",
@@ -465126,7 +464332,7 @@
    "url": "https://corsi.unige.it/corsi/11961",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "84510",
@@ -466071,18 +465277,6 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/93711",
      "libri": [
-      {
-       "titolo": "Sandra Pietrini, L'arte dell'attore dal Romanticismo a Brecht, Roma-Bari, Laterza, 2014.",
-       "autori": null,
-       "editore": "Laterza",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Sandra Pietrini, L'arte dell'attore dal Romanticismo a Brecht, Roma-Bari, Laterza, 2014."
-      },
       {
        "titolo": "Franco Ruffini, Stanislavskij: Dal lavoro dell'attore al lavoro su di sé, Roma-Bari, Laterza, 2015 (disponibile in ebook).",
        "autori": null,
@@ -471508,18 +470702,6 @@
        "citazione": "Mangano, S. (2026), Geografia del turismo. Nuovi turismi per nuovi mercati, Milano, Mondadori Università: capitoli 1, 3, 4, 6."
       },
       {
-       "titolo": "Geografia del turismo. Nuovi turismi per nuovi mercati",
-       "autori": "Mangano, S.",
-       "editore": "Mondadori Università",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mangano, S. (2026), Geografia del turismo. Nuovi turismi per nuovi mercati, Milano, Mondadori Università."
-      },
-      {
        "titolo": "Patrimonio immateriale e autenticità: una relazione indissolubile",
        "autori": "Bortolotto, C. (2011)",
        "editore": null,
@@ -474315,7 +473497,7 @@
    "url": "https://corsi.unige.it/corsi/11974",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -474929,18 +474111,6 @@
        "citazione": "Mangano, S. (2026), Geografia del turismo. Nuovi turismi per nuovi mercati, Milano, Mondadori Università: capitoli 1, 3, 4, 6."
       },
       {
-       "titolo": "Geografia del turismo. Nuovi turismi per nuovi mercati",
-       "autori": "Mangano, S.",
-       "editore": "Mondadori Università",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mangano, S. (2026), Geografia del turismo. Nuovi turismi per nuovi mercati, Milano, Mondadori Università."
-      },
-      {
        "titolo": "Patrimonio immateriale e autenticità: una relazione indissolubile",
        "autori": "Bortolotto, C. (2011)",
        "editore": null,
@@ -475450,18 +474620,6 @@
        "citazione": "Wells, J. C. 2008 (3rd ed.). Longman Pronunciation Dictionary. Harlow: Pearson Longman."
       },
       {
-       "titolo": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press.",
-       "autori": null,
-       "editore": null,
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press."
-      },
-      {
        "titolo": "Wells, J. C. 2006. English Intonation. Cambridge: Cambridge University Press. [Paragrafo 1.6; Capitolo 3; Paragrafi 5.13, 5.13, 5.14]",
        "autori": null,
        "editore": null,
@@ -475578,18 +474736,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Ambrosini M., Sociologia delle migrazioni, Il Mulino, Bologna (Ultima edizione)"
-      },
-      {
-       "titolo": "Giliberti L., Queirolo Palmas L. 2024, Boza. Diari dalla frontiera, Eleuthera, Milano.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giliberti L., Queirolo Palmas L. 2024, Boza. Diari dalla frontiera, Eleuthera, Milano."
       },
       {
        "titolo": "Giliberti L., 2020, Abitare la frontiera. Lotte neorurali e solidarietà ai migranti sul confine franco-italiano, Verona, Ombre Corte.",
@@ -478886,18 +478032,6 @@
        "citazione": "Ambrosini M., Sociologia delle migrazioni, Il Mulino, Bologna (Ultima edizione)"
       },
       {
-       "titolo": "Giliberti L., Queirolo Palmas L. 2024, Boza. Diari dalla frontiera, Eleuthera, Milano.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giliberti L., Queirolo Palmas L. 2024, Boza. Diari dalla frontiera, Eleuthera, Milano."
-      },
-      {
        "titolo": "Giliberti L., 2020, Abitare la frontiera. Lotte neorurali e solidarietà ai migranti sul confine franco-italiano, Verona, Ombre Corte.",
        "autori": null,
        "editore": null,
@@ -481433,7 +480567,7 @@
    "url": "https://corsi.unige.it/corsi/11953",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -481836,18 +480970,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Swan, Michael. 2016 (4th ed.). Practical English Usage. Oxford: Oxford University Press."
-      },
-      {
-       "titolo": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press.",
-       "autori": null,
-       "editore": null,
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Roach, Peter. 2009 (4th ed.). English Phonetics and Phonology. Cambridge: Cambridge University Press."
       },
       {
        "titolo": "Wells, J. C. 2006. English Intonation. Cambridge: Cambridge University Press. [Paragrafo 1.6; Capitolo 3; Paragrafi 5.13, 5.13, 5.14]",
@@ -482724,18 +481846,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Chini M. e Bosisio C. (2014), Fondamenti di glottodidattica, Carocci. (esclusi capp. 5 e 6)"
-      },
-      {
-       "titolo": "Le Sfide di Babele",
-       "autori": "Balboni P.",
-       "editore": "UTET",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Balboni P., (2019), Le Sfide di Babele, UTET."
       },
       {
        "titolo": "AA.VV. (2012), Sillabo di riferimento per i livelli di competenza in italiano L2: Livello A2, [scarica qui]) solo pp. 9-29",
@@ -486934,7 +486044,7 @@
    "url": "https://corsi.unige.it/corsi/11874",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -490648,7 +489758,7 @@
    "url": "https://corsi.unige.it/en/corsi/11939",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "118554",
@@ -495223,7 +494333,7 @@
    "url": "https://corsi.unige.it/corsi/11907",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -504036,7 +503146,7 @@
    "url": "https://corsi.unige.it/corsi/12131",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -507787,7 +506897,7 @@
    "url": "https://corsi.unige.it/en/corsi/11922",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "98802",
@@ -509022,7 +508132,7 @@
    "url": "https://corsi.unige.it/corsi/11868",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67975",
@@ -524872,7 +523982,7 @@
    "url": "https://corsi.unige.it/corsi/11906",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "73207",
@@ -526449,7 +525559,7 @@
    "url": "https://corsi.unige.it/corsi/11892",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -527642,18 +526752,6 @@
        "citazione": "(3) Golombok S. (2016). Famiglie moderne. Genitori e figli nelle nuove forme di famiglia. Edra editore"
       },
       {
-       "titolo": "(1) Seligman S. (2018). Lo sviluppo delle relazioni. Raffaello Cortina editore.",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "(1) Seligman S. (2018). Lo sviluppo delle relazioni. Raffaello Cortina editore."
-      },
-      {
        "titolo": "(2) Golombok S. (2016). Famiglie moderne. Genitori e figli nelle nuove forme di famiglia. Edra editore.",
        "autori": null,
        "editore": null,
@@ -528569,18 +527667,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Walsh F. (2008) La resilienza familiare, Milano, Cortina."
-      },
-      {
-       "titolo": "Alla ricerca del familiare",
-       "autori": "Scabini E., Cigoli V.",
-       "editore": "Cortina",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Scabini E., Cigoli V. (2012) Alla ricerca del familiare, Milano, Cortina."
       }
      ],
      "esami": [
@@ -529849,7 +528935,7 @@
    "url": "https://corsi.unige.it/corsi/11935",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "34800",
@@ -532092,18 +531178,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, with the exception of chapters 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       },
       {
        "titolo": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 9, 10, 11, 12.",
@@ -541417,7 +540491,7 @@
    "url": "https://corsi.unige.it/en/corsi/11963",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -544942,7 +544016,7 @@
    "url": "https://corsi.unige.it/en/corsi/11920",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "90443",
@@ -547512,7 +546586,7 @@
    "url": "https://corsi.unige.it/corsi/11909",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -552971,7 +552045,7 @@
    "url": "https://corsi.unige.it/corsi/11975",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "117388",
@@ -553144,18 +552218,6 @@
        "tipo": null,
        "note": null,
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
-      },
-      {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
       },
       {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
@@ -554391,7 +553453,7 @@
    "url": "https://corsi.unige.it/corsi/11266",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "109307",
@@ -554628,18 +553690,6 @@
        "tipo": null,
        "note": null,
        "citazione": "I. Barbieri Wurtz, Tertium Comparationis. Pedagogie Comparate, Crisi Sociale e Pedagogia Clinica, Anicia, Roma, 2025."
-      },
-      {
-       "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024."
       },
       {
        "titolo": "G. Sola, Trattato di Pedagogia Clinica, Il Melangolo, Genova, 2024 (soltanto capitoli 1, 2 e 3).",
@@ -556016,7 +555066,7 @@
    "url": "https://corsi.unige.it/corsi/11889",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "117561",
@@ -557738,7 +556788,7 @@
    "url": "https://corsi.unige.it/corsi/11890",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "117607",
@@ -559173,7 +558223,7 @@
    "url": "https://corsi.unige.it/corsi/11910",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "114515",
@@ -561065,7 +560115,7 @@
    "url": "https://corsi.unige.it/corsi/9279",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "70778",
@@ -562341,7 +561391,7 @@
    "url": "https://corsi.unige.it/corsi/12189",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "122251",
@@ -563563,7 +562613,7 @@
    "url": "https://corsi.unige.it/corsi/12187",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "122014",
@@ -564580,7 +563630,7 @@
    "url": "https://corsi.unige.it/corsi/11916",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -566850,18 +565900,6 @@
        "citazione": "M. Livi Bacci, Per terre e per mari. Quindici migrazioni dall’antichità ai nostri giorni, Il Mulino, Bologna, 2022"
       },
       {
-       "titolo": "Storia sociale dell'emigrazione italiana. Dall'Unità a oggi",
-       "autori": "E. Pugliese, M. Vitiello",
-       "editore": "Il Mulino",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Pugliese, M. Vitiello, Storia sociale dell'emigrazione italiana. Dall'Unità a oggi, Il Mulino, Bologna, 2024"
-      },
-      {
        "titolo": "Storia dell'immigrazione straniera in Italia. Dal 1945 ai giorni nostri",
        "autori": "M. Colucci",
        "editore": "Carocci",
@@ -568038,7 +567076,7 @@
    "url": "https://corsi.unige.it/corsi/9285",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67824",
@@ -570003,7 +569041,7 @@
    "url": "https://corsi.unige.it/corsi/11915",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "106571",
@@ -579506,7 +578544,7 @@
    "url": "https://corsi.unige.it/corsi/11877",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "84321",
@@ -580262,18 +579300,6 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
-      {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
       {
        "titolo": "Diritto regionale e degli enti locali",
        "autori": "G. Rolla",
@@ -581571,7 +580597,7 @@
    "url": "https://corsi.unige.it/corsi/11869",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "73205",
@@ -586368,18 +585394,6 @@
        "citazione": "Mangano, S. (2026), Geografia del turismo. Nuovi turismi per nuovi mercati, Milano, Mondadori Università: capitoli 1, 3, 4, 6."
       },
       {
-       "titolo": "Geografia del turismo. Nuovi turismi per nuovi mercati",
-       "autori": "Mangano, S.",
-       "editore": "Mondadori Università",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mangano, S. (2026), Geografia del turismo. Nuovi turismi per nuovi mercati, Milano, Mondadori Università."
-      },
-      {
        "titolo": "Patrimonio immateriale e autenticità: una relazione indissolubile",
        "autori": "Bortolotto, C. (2011)",
        "editore": null,
@@ -590640,7 +589654,7 @@
    "url": "https://corsi.unige.it/en/corsi/11950",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "66402",
@@ -593539,7 +592553,7 @@
    "url": "https://corsi.unige.it/corsi/11923",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -595168,7 +594182,7 @@
    "url": "https://corsi.unige.it/en/corsi/11958",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "66176",
@@ -596387,7 +595401,7 @@
    "url": "https://corsi.unige.it/corsi/11948",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "111617",
@@ -597801,18 +596815,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92377",
      "libri": [
       {
-       "titolo": "Edizione: EdiSES (I/2025)",
-       "autori": null,
-       "editore": "Edizione: EdiSES (I/2025)",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Edizione: EdiSES (I/2025)"
-      },
-      {
        "titolo": "Chimica Analitica - Trattazione algebrica e grafica degli equilibri chimici in soluzione acquosa",
        "autori": "V. Di Marco, P. Pastore, G.G. Bombi",
        "editore": "EdiSES",
@@ -597870,19 +596872,19 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "D.S. Hage, J.D. Carr, \"Chimica Analitica e Analisi quantitativa\", Piccin Nuova Libraria, Padova, 2012, ISBN: 9788829921188. ISBN: 9788836231942"
+       "citazione": "D.S. Hage, J.D. Carr, \"Chimica Analitica e Analisi quantitativa\", Piccin Nuova Libraria, Padova, 2012, ISBN: 9788829921188."
       },
       {
-       "titolo": "Chimica Analitica e Analisi quantitativa",
-       "autori": "D.S. Hage, J.D. Carr",
-       "editore": "Piccin Nuova Libraria",
-       "anno": 2012,
+       "titolo": "Edizione: EdiSES (I/2025) ISBN: 9788836231942",
+       "autori": null,
+       "editore": "Edizione: EdiSES (I/2025)",
+       "anno": 2025,
        "edizione": null,
-       "isbn": "9788829921188",
+       "isbn": "9788836231942",
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "D.S. Hage, J.D. Carr, \"Chimica Analitica e Analisi quantitativa\", Piccin Nuova Libraria, Padova, 2012, ISBN: 9788829921188."
+       "citazione": "Edizione: EdiSES (I/2025) ISBN: 9788836231942"
       }
      ],
      "esami": [
@@ -601588,7 +600590,7 @@
    "url": "https://corsi.unige.it/corsi/11947",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "111551",
@@ -602164,18 +601166,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92335",
      "libri": [
       {
-       "titolo": "Formato: copertina flessibile, Edizione: EdiSES (I/2025), N. Pagine: 820",
-       "autori": null,
-       "editore": "Edizione: EdiSES (I/2025)",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Formato: copertina flessibile, Edizione: EdiSES (I/2025), N. Pagine: 820"
-      },
-      {
        "titolo": "Introduzione alla Chimica Analitica",
        "autori": "M. Forina",
        "editore": null,
@@ -602197,19 +601187,19 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "D.A. Skoog, D.M. West, F.J. Holler, S.R. Crouch \"Fondamenti di Chimica Analitica\", EDISES, Napoli, 2005, ISBN: 8879593005 ISBN: 9788836231942"
+       "citazione": "D.A. Skoog, D.M. West, F.J. Holler, S.R. Crouch \"Fondamenti di Chimica Analitica\", EDISES, Napoli, 2005, ISBN: 8879593005"
       },
       {
-       "titolo": "Fondamenti di Chimica Analitica",
-       "autori": "D.A. Skoog, D.M. West, F.J. Holler, S.R. Crouch",
-       "editore": "EDISES",
-       "anno": 2005,
+       "titolo": "Formato: copertina flessibile, Edizione: EdiSES (I/2025), N. Pagine: 820 ISBN: 9788836231942",
+       "autori": null,
+       "editore": "Edizione: EdiSES (I/2025)",
+       "anno": 2025,
        "edizione": null,
-       "isbn": "8879593005",
+       "isbn": "9788836231942",
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "D.A. Skoog, D.M. West, F.J. Holler, S.R. Crouch \"Fondamenti di Chimica Analitica\", EDISES, Napoli, 2005, ISBN: 8879593005"
+       "citazione": "Formato: copertina flessibile, Edizione: EdiSES (I/2025), N. Pagine: 820 ISBN: 9788836231942"
       }
      ],
      "esami": [
@@ -606331,7 +605321,7 @@
    "url": "https://corsi.unige.it/corsi/11864",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "64900",
@@ -606514,18 +605504,6 @@
        "tipo": null,
        "note": null,
        "citazione": "F. Sorrentino, Le fonti del diritto italiano, CEDAM, ultima edizione"
-      },
-      {
-       "titolo": "Giancarlo Rolla, Manuale di diritto costituzionale, Torino, Giappichelli, 2024",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giancarlo Rolla, Manuale di diritto costituzionale, Torino, Giappichelli, 2024"
       },
       {
        "titolo": "Giancarlo Rolla, Manuale di diritto costituzionale, Torino, Giappichelli, 2024 (tutto il volume)",
@@ -607394,30 +606372,6 @@
        "citazione": "P. Alvazzi del Frate, M. Cavina, R. Ferrante, N. Sarti, S. Solimano, G. Speciale, E. Tavilla, Tempi del diritto. Età medievale, moderna e contemporanea, Torino, Giappichelli (edizione 2022 o 2025), limitatamente ai capitoli I, II, III, IV, V da §1 a § 7"
       },
       {
-       "titolo": "Prima lezione di diritto, Roma – Bari",
-       "autori": "P. Grossi",
-       "editore": "Laterza",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Grossi, Prima lezione di diritto, Roma – Bari, Laterza 2016."
-      },
-      {
-       "titolo": "L’Europa del diritto, Roma – Bari",
-       "autori": "P. Grossi",
-       "editore": "Laterza",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Grossi, L’Europa del diritto, Roma – Bari, Laterza 2016."
-      },
-      {
        "titolo": "Tempi del diritto. Età medievale, moderna e contemporanea",
        "autori": "P. Alvazzi del Frate, M. Cavina, R. Ferrante, M. Miletti, N. Sarti, S. Solimano, G. Speciale, E. Tavilla",
        "editore": "Giappichelli",
@@ -608106,18 +607060,6 @@
        "citazione": "(i) V. ROPPO, Diritto privato, Torino, Giappichelli, ultima edizione disponibile."
       },
       {
-       "titolo": "(i) V. ROPPO, Diritto privato, Torino, Giappichelli, ultima edizione.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "(i) V. ROPPO, Diritto privato, Torino, Giappichelli, ultima edizione."
-      },
-      {
        "titolo": "Libro di testo per gli studenti frequentanti (ovvero presenti ad almeno i 2/3 delle rilevazioni di frequenza) è: V. Roppo, Diritto Privato, Giappichelli, Torino, 2016, nelle parti corrispondenti ai temi oggetto del Modulo II.",
        "autori": null,
        "editore": "Giappichelli",
@@ -608488,30 +607430,6 @@
        "tipo": null,
        "note": null,
        "citazione": "G. PUGLIESE (con la collaborazione di F. SITZIA, L. VACCA), Istituzioni di Diritto Romano. Sintesi, II ed., G. Giappichelli Editore, Torino 1998, pp. 68-227; 232-278; 287-568."
-      },
-      {
-       "titolo": "A. PETRUCCI, Fondamenti romanistici di diritto pubblico, G. Giappichelli Editore, Torino 2022.",
-       "autori": null,
-       "editore": "G. Giappichelli Editore",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. PETRUCCI, Fondamenti romanistici di diritto pubblico, G. Giappichelli Editore, Torino 2022."
-      },
-      {
-       "titolo": "G. PUGLIESE (con la collaborazione di F. SITZIA, L. VACCA), Istituzioni di Diritto Romano. Sintesi, II ed., G. Giappichelli Editore, Torino 1998.",
-       "autori": null,
-       "editore": "G. Giappichelli Editore",
-       "anno": 1998,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. PUGLIESE (con la collaborazione di F. SITZIA, L. VACCA), Istituzioni di Diritto Romano. Sintesi, II ed., G. Giappichelli Editore, Torino 1998."
       },
       {
        "titolo": "Libri di testo per gli studenti frequentanti: F. Costabile, Temi e problemi dell’evoluzione storica del diritto pubblico romano, Giappichelli, Torino, 2016: Cap. II, pp. 39-73; Cap. III, pp. 80-84; Cap. IV, pp. 93-136; Cap. V, pp. 137-205; Cap. VI, pp. 207-224",
@@ -609284,18 +608202,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026, capitoli da I a VIII."
-      },
-      {
-       "titolo": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026."
       }
      ],
      "esami": [
@@ -610072,18 +608978,6 @@
        "tipo": null,
        "note": null,
        "citazione": "M. PELISSERO, Manuale di diritto penale. Parte generale,Giuffrè, Milano, 2026, con riferimento alle parti affontate a lezione"
-      },
-      {
-       "titolo": "M. PELISSERO, Manuale di diritto penale. Parte generale, Giuffrè, Milano, 2026",
-       "autori": null,
-       "editore": "Giuffrè",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. PELISSERO, Manuale di diritto penale. Parte generale, Giuffrè, Milano, 2026"
       },
       {
        "titolo": "C.F. GROSSO, M. PELISSERO, D. PETRINI, P. PISA, Manuale di diritto penale. Parte generale, IV ed.,Giuffrè, Milano, 2023, con l'esclusione delle parti di bibliografia, dei capitoli I, II, VIII",
@@ -610974,18 +609868,6 @@
        "tipo": null,
        "note": null,
        "citazione": "F. Furlan, S. Gianello, M. Iacometti, C. Martinelli, G. E. Vigevani, M. P. Viviani Schlein, Costituzioni comparate, G. Giappichelli Editore, Torino, 2022."
-      },
-      {
-       "titolo": "Diritto Costituzionale Comparato",
-       "autori": "G. Morbidelli, M. Volpi, G. Cerrina Feroni",
-       "editore": "G. Giappichelli Editore",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Morbidelli, M. Volpi, G. Cerrina Feroni, Diritto Costituzionale Comparato, G. Giappichelli Editore, Torino, 2024"
       },
       {
        "titolo": "I materiali didattici (slides utilizzate dalla docente a lezione, materiale normativo, dispense e testi oggetto di approfondimento) saranno disponibili sulla piattaforma di Aulaweb.",
@@ -612170,18 +611052,6 @@
        "tipo": null,
        "note": null,
        "citazione": "ADAM – TIZZANO, Manuale di diritto dell’Unione europea, quarta ed., Torino, 2024, pp. 3-529, 543-652, 687-719, 737-776, 877-958, 965-969, 971-991."
-      },
-      {
-       "titolo": "Per il reperimento dei testi normativi si rinvia a: NASCIMBENE, Unione europea. Trattati, Giappichelli, Torino, ult. ed.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Per il reperimento dei testi normativi si rinvia a: NASCIMBENE, Unione europea. Trattati, Giappichelli, Torino, ult. ed."
       }
      ],
      "esami": [
@@ -615153,18 +614023,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Marcheselli, La prova nel nuovo processo tributario. Giuffré 2024. Limitatamente alle parti indicate a lezione"
-      },
-      {
-       "titolo": "Marcheselli, la Prova nel nuovo processo tributario, Giuffré, 2024",
-       "autori": null,
-       "editore": "Giuffré",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Marcheselli, la Prova nel nuovo processo tributario, Giuffré, 2024"
       }
      ],
      "esami": [
@@ -618403,18 +617261,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Diritto regionale e degli enti locali",
        "autori": "G. Rolla",
        "editore": "Giuffrè",
@@ -619214,18 +618060,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -619980,18 +618814,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, with the exception of chapters 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       },
       {
        "titolo": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 9, 10, 11, 12.",
@@ -627485,18 +626307,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Lineamenti di diritto costituzionale della Regione Liguria",
        "autori": "P. Costanzo",
        "editore": "Giappichelli",
@@ -628414,18 +627224,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -629887,18 +628685,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       }
      ],
      "esami": [
@@ -631567,18 +630353,6 @@
        "tipo": null,
        "note": null,
        "citazione": "E. Albanesi, Disinformazione e Costituzione. Il nuovo volto del pluralismo dell'informazione nell'ecosistema digitale, Torino, Giappichelli, 2026"
-      },
-      {
-       "titolo": "E. Malfatti-S. Panizza-R. Romboli, Giustizia costituzionale, Ottava edizione, Torino, Giappichelli, 2024:",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Malfatti-S. Panizza-R. Romboli, Giustizia costituzionale, Ottava edizione, Torino, Giappichelli, 2024:"
       },
       {
        "titolo": "N.B. Tali programmi valgono per gli studenti iscritti per la prima volta al quinto anno nell’a.a. 2026/27 nonché, a partire da maggio 2027, anche per tutti gli altri studenti. Per questi ultimi vale il precedente programma del corso Diritto costituzionale II (salvo non siano gli studenti stessi a vo",
@@ -636976,18 +635750,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Lineamenti di diritto costituzionale della Regione Liguria",
        "autori": "P. Costanzo",
        "editore": "Giappichelli",
@@ -637762,18 +636524,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -638528,18 +637278,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       }
      ],
      "esami": [
@@ -639769,18 +638507,6 @@
        "citazione": "D. Canale, Conflitti pratici. Quando il diritto diventa immorale, Editori Laterza, 2017, pp. 236 (solo i capitoli che verranno indicati in classe)."
       },
       {
-       "titolo": "Conflitti pratici. Quando il diritto diventa immorale",
-       "autori": "D. Canale",
-       "editore": "Editori Laterza",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "D. Canale, Conflitti pratici. Quando il diritto diventa immorale, Editori Laterza, 2017, pp. 236."
-      },
-      {
        "titolo": "Una giustizia a due dimensioni. Redistribuzione e riconoscimento nell'opera di Nancy Fraser",
        "autori": "A. Cavaliere",
        "editore": "G. Giappichelli Editore",
@@ -639819,7 +638545,7 @@
    "url": "https://corsi.unige.it/corsi/11864",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "64979",
@@ -640670,18 +639396,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026, capitoli da I a VIII."
-      },
-      {
-       "titolo": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026."
       }
      ],
      "esami": [
@@ -642554,18 +641268,6 @@
        "tipo": null,
        "note": null,
        "citazione": "ADAM – TIZZANO, Manuale di diritto dell’Unione europea, quarta ed., Torino, 2024, pp. 3-529, 543-652, 687-719, 737-776, 877-958, 965-969, 971-991."
-      },
-      {
-       "titolo": "Per il reperimento dei testi normativi si rinvia a: NASCIMBENE, Unione europea. Trattati, Giappichelli, Torino, ult. ed.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Per il reperimento dei testi normativi si rinvia a: NASCIMBENE, Unione europea. Trattati, Giappichelli, Torino, ult. ed."
       }
      ],
      "esami": [
@@ -642829,18 +641531,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026, capitoli da I a VIII."
-      },
-      {
-       "titolo": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Parti 2 e 3: Aa.Vv., Fondamenti di diritto internazionale, Giappichelli, Torino, 2026."
       }
      ],
      "esami": [
@@ -645576,18 +644266,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Marcheselli, La prova nel nuovo processo tributario. Giuffré 2024. Limitatamente alle parti indicate a lezione"
-      },
-      {
-       "titolo": "Marcheselli, la Prova nel nuovo processo tributario, Giuffré, 2024",
-       "autori": null,
-       "editore": "Giuffré",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Marcheselli, la Prova nel nuovo processo tributario, Giuffré, 2024"
       }
      ],
      "esami": [
@@ -648865,18 +647543,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Diritto regionale e degli enti locali",
        "autori": "G. Rolla",
        "editore": "Giuffrè",
@@ -649676,18 +648342,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -650442,18 +649096,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, with the exception of chapters 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       },
       {
        "titolo": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 9, 10, 11, 12.",
@@ -657947,18 +656589,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Lineamenti di diritto costituzionale della Regione Liguria",
        "autori": "P. Costanzo",
        "editore": "Giappichelli",
@@ -658876,18 +657506,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -660349,18 +658967,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       }
      ],
      "esami": [
@@ -662029,18 +660635,6 @@
        "tipo": null,
        "note": null,
        "citazione": "E. Albanesi, Disinformazione e Costituzione. Il nuovo volto del pluralismo dell'informazione nell'ecosistema digitale, Torino, Giappichelli, 2026"
-      },
-      {
-       "titolo": "E. Malfatti-S. Panizza-R. Romboli, Giustizia costituzionale, Ottava edizione, Torino, Giappichelli, 2024:",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Malfatti-S. Panizza-R. Romboli, Giustizia costituzionale, Ottava edizione, Torino, Giappichelli, 2024:"
       },
       {
        "titolo": "N.B. Tali programmi valgono per gli studenti iscritti per la prima volta al quinto anno nell’a.a. 2026/27 nonché, a partire da maggio 2027, anche per tutti gli altri studenti. Per questi ultimi vale il precedente programma del corso Diritto costituzionale II (salvo non siano gli studenti stessi a vo",
@@ -667438,18 +666032,6 @@
      "url": "https://corsi.unige.it/off.f/2026/ins/92471",
      "libri": [
       {
-       "titolo": "Diritto Regionale",
-       "autori": "A. D’Atena",
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D’Atena, Diritto Regionale, Giappichelli, Torino, ultima ed."
-      },
-      {
        "titolo": "Lineamenti di diritto costituzionale della Regione Liguria",
        "autori": "P. Costanzo",
        "editore": "Giappichelli",
@@ -668224,18 +666806,6 @@
        "tipo": null,
        "note": null,
        "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024, relativamente agli argomenti trattati in classe, da accompagnare ai materiali forniti e caricati su Microsoft Teams."
-      },
-      {
-       "titolo": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024.",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "European Labour Law (2nd edition), a cura di Teun Jaspers, Frans Pennings, Saskia Peters, Intersentia, 2024."
       }
      ],
      "esami": [
@@ -668990,18 +667560,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Yoshifumi Tanaka, The International Law of the Sea, Cambridge University Press, 2023, ad esclusione dei capitoli 7, 10, 12."
-      },
-      {
-       "titolo": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Andrea Caligiuri, Irini Papanicolopulu, Lorenzo Schiano di Pepe, Roberto Virzo (a cura di), Italia e diritto del mare, Napoli, 2023."
       }
      ],
      "esami": [
@@ -670231,18 +668789,6 @@
        "citazione": "D. Canale, Conflitti pratici. Quando il diritto diventa immorale, Editori Laterza, 2017, pp. 236 (solo i capitoli che verranno indicati in classe)."
       },
       {
-       "titolo": "Conflitti pratici. Quando il diritto diventa immorale",
-       "autori": "D. Canale",
-       "editore": "Editori Laterza",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "D. Canale, Conflitti pratici. Quando il diritto diventa immorale, Editori Laterza, 2017, pp. 236."
-      },
-      {
        "titolo": "Una giustizia a due dimensioni. Redistribuzione e riconoscimento nell'opera di Nancy Fraser",
        "autori": "A. Cavaliere",
        "editore": "G. Giappichelli Editore",
@@ -670281,7 +668827,7 @@
    "url": "https://corsi.unige.it/corsi/11887",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "119233",
@@ -676374,7 +674920,7 @@
    "url": "https://corsi.unige.it/corsi/11888",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "119233",
@@ -680640,7 +679186,7 @@
    "url": "https://corsi.unige.it/corsi/9322",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "67650",
@@ -685498,18 +684044,6 @@
        "citazione": "Antonio Calvani, Paola Damiani, Luciana Ventriglia, Imparare efficacemente a leggere e scrivere, Roma, Carocci, 2023."
       },
       {
-       "titolo": "Gabriele Pallotti, Fabiana Rosi, Claudia Borghetti, Insegnare a scrivere nella scuola primaria. Il progetto Osservare l'interlingua, Bologna, Caissa, 2020:",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Gabriele Pallotti, Fabiana Rosi, Claudia Borghetti, Insegnare a scrivere nella scuola primaria. Il progetto Osservare l'interlingua, Bologna, Caissa, 2020:"
-      },
-      {
        "titolo": "Lilia Andrea Teruggi, Leggere e scrivere a scuola: dalla ricerca alla didattica, Roma, Carocci, 2019.",
        "autori": null,
        "editore": "Carocci",
@@ -685568,6 +684102,18 @@
        "tipo": null,
        "note": null,
        "citazione": "Veronica Ujcich, Correggere il testo scritto. Strumenti e proposte per la scuola, Roma, Carocci, 2026."
+      },
+      {
+       "titolo": "Gabriele Pallotti, Fabiana Rosi, Claudia Borghetti, Insegnare a scrivere nella scuola primaria. Il progetto Osservare l'interlingua, Bologna, Caissa, 2020. LINK: Pallotti-Borghetti-Rosi 2021.indb",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Gabriele Pallotti, Fabiana Rosi, Claudia Borghetti, Insegnare a scrivere nella scuola primaria. Il progetto Osservare l'interlingua, Bologna, Caissa, 2020. LINK: Pallotti-Borghetti-Rosi 2021.indb"
       }
      ],
      "esami": [],
@@ -687897,7 +686443,7 @@
    "url": "https://corsi.unige.it/corsi/11429",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "53397",
@@ -689545,7 +688091,7 @@
    "url": "https://corsi.unige.it/corsi/11428",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "53397",

@@ -358,16 +358,27 @@ def libri_delle_copie(c: dict) -> int:
 _STRUTTURA = ("anno", "periodo", "curriculum", "obbligatorio")
 
 
-def merge_insegnamenti(old: list[dict], new: list[dict]) -> list[dict]:
+def merge_insegnamenti(old: list[dict], new: list[dict], contributo: bool = False) -> list[dict]:
     """Unisce per id: i campi non nulli del nuovo vincono, libri ed esami si uniscono.
     Per un insegnamento completo del contributo (con il nome) anno, periodo, percorso e
-    obbligatorietà sono sempre quelli del contributo."""
+    obbligatorietà sono sempre quelli del contributo.
+    `contributo`: `new` viene da un contributo e i suoi libri sono le righe della fonte. Non si
+    uniscono subito a quelli già ripuliti: si mettono da parte in `_libri_contributi`, una lista
+    per contributo, e `unisci_libri_contributi` li unisce quando ci sono tutti."""
     by_id = {i["id"]: dict(i) for i in old}
     for n in new:
+        grezzi = None
+        if contributo and "libri" in n:
+            n = dict(n)
+            grezzi = n.pop("libri") or None
         cur = by_id.get(n["id"])
         if not cur:
             by_id[n["id"]] = n
+            if grezzi:
+                n["_libri_contributi"] = [grezzi]
             continue
+        if grezzi:
+            cur.setdefault("_libri_contributi", []).append(grezzi)
         if n.get("nome"):
             for k in _STRUTTURA:
                 if k in n:
@@ -382,9 +393,22 @@ def merge_insegnamenti(old: list[dict], new: list[dict]) -> list[dict]:
     for i in out:
         i.setdefault("libri", [])
         i.setdefault("esami", [])
-        i.setdefault("stato_libri", "completo" if i["libri"] else "da_aggiungere")
+        i.setdefault("stato_libri", "completo" if i["libri"] or i.get("_libri_contributi") else "da_aggiungere")
         i.setdefault("stato_esami", "completo" if i["esami"] else "da_aggiungere")
     return sorted(out, key=lambda i: (i.get("anno") or 99, str(i.get("periodo") or ""), i.get("nome") or ""))
+
+
+def unisci_libri_contributi(c: dict) -> int:
+    """Dopo tutti i contributi: i libri messi da parte da `merge_insegnamenti` si uniscono a
+    quelli già nel database, ogni contributo ripulito nel suo ordine (`pulizia.unisci_libri`).
+    Restituisce il numero di insegnamenti toccati."""
+    n = 0
+    for i in c.get("insegnamenti") or []:
+        liste = i.pop("_libri_contributi", None)
+        if liste:
+            i["libri"] = pulizia.unisci_libri(i.get("libri") or [], liste)
+            n += 1
+    return n
 
 
 def main() -> None:
@@ -496,7 +520,9 @@ def main() -> None:
             if cc.get("ammissione"):  # requisiti di accesso (OFA, test, inglese): il più recente vale
                 target["ammissione"] = cc["ammissione"]
             ins = assegna_id(target["id"], cc.get("insegnamenti", []))
-            target["insegnamenti"] = merge_insegnamenti(target.get("insegnamenti") or [], ins)
+            target["insegnamenti"] = merge_insegnamenti(target.get("insegnamenti") or [], ins, contributo=True)
+        for c in corsi:
+            unisci_libri_contributi(c)  # libri dei contributi: ognuno nel suo ordine, poi con quelli di prima
         for c in corsi:
             libri_delle_copie(c)  # stessa scelta in più anni: i libri della riga del codice
         app = appelli.get(uid, {})

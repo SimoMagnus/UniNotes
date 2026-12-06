@@ -428,6 +428,7 @@ class LectureRecorder extends ChangeNotifier {
       // sembrare in corso senza audio
       onDone: _onStreamDone,
     );
+    _watchFirstAudio();
     // col microfono grezzo pausa e ripresa le decide solo il registratore
     if (_raw == null) {
       _state = audio.onStateChanged().listen(_onState, onError: (_) {});
@@ -480,10 +481,13 @@ class LectureRecorder extends ChangeNotifier {
   /// conversion is not possible» del plugin su iPhone 6s con iOS 15, a ogni
   /// tentativo, senza sapere quale formato desse il microfono.
   Future<Stream<Uint8List>> _startStreamApple(AudioRecorder audio) async {
+    _firstStartError = null;
+    if (Platform.isIOS) await _prepareIosSession(audio);
     try {
       return await audio.startStream(_micConfig);
     } catch (e) {
       if (!(Platform.isIOS || Platform.isMacOS)) rethrow;
+      _firstStartError = e;
       debugPrint('Microfono, primo avvio: $e');
     }
     await Future<void>.delayed(const Duration(milliseconds: 600));
@@ -501,6 +505,67 @@ class LectureRecorder extends ChangeNotifier {
       throw _MicStartError(info == null ? '$e' : '$e [$info]');
     }
   }
+
+  /// Errore del primo tentativo di [_startStreamApple] (per la diagnosi se
+  /// poi l'audio non arriva).
+  Object? _firstStartError;
+
+  /// iPhone: sessione audio pronta per registrare prima che il plugin crei il
+  /// suo AVAudioEngine. Ipotesi (06/12/2026, iPhone 6s con iOS 15, da
+  /// confermare): il motore creato con la sessione ancora per la sola
+  /// riproduzione vede il microfono senza formato (0 Hz, nessun canale) e il
+  /// convertitore non si crea («Format conversion is not possible»). Stesse
+  /// opzioni di [_micConfig]; un errore qui non ferma l'avvio.
+  Future<void> _prepareIosSession(AudioRecorder audio) async {
+    try {
+      final ios = audio.ios;
+      if (ios == null) return;
+      await ios.setAudioSessionCategory(
+        options: const [
+          IosAudioCategoryOptions.defaultToSpeaker,
+          IosAudioCategoryOptions.allowBluetooth,
+          IosAudioCategoryOptions.allowBluetoothA2DP,
+        ],
+      );
+      await ios.setAudioSessionActive(true);
+    } catch (e) {
+      debugPrint('Sessione audio: $e');
+    }
+  }
+
+  /// iPhone e Mac: se dal microfono non arriva audio entro qualche secondo
+  /// dall'avvio, lo si dice con lo stato dell'audio letto dal sistema
+  /// (06/12/2026: build 153 su iPhone 6s, registrazione ferma a 00:00:00 e
+  /// onda piatta, senza errori). La registrazione resta aperta.
+  void _watchFirstAudio() {
+    if (!(Platform.isIOS || Platform.isMacOS) || _raw != null) return;
+    _firstAudioWatch?.cancel();
+    _firstAudioWatch = Timer(const Duration(seconds: 4), () async {
+      final w = _writer;
+      if (w == null || !active || w.duration > Duration.zero) return;
+      final info = await (_speech ?? SystemSpeech()).audioInfo();
+      final first = _firstStartError;
+      final detail = [
+        ?info,
+        if (first != null) '${tr('primo avvio', 'first start')}: $first',
+      ].join('; ');
+      unawaited(
+        ErrorLog.record(
+          'Nessun audio dal microfono',
+          null,
+          context: 'Microfono ($detail)',
+        ),
+      );
+      if (_writer != w || w.duration > Duration.zero) return;
+      writeError ??= tr(
+        'Dal microfono non arriva audio. Dettagli: $detail',
+        'No audio is coming from the microphone. Details: $detail',
+      );
+      notifyListeners();
+    });
+  }
+
+  Timer? _firstAudioWatch;
 
   /// Microfono grezzo e il suo flusso, se parte; null = si usa `record`.
   /// Qualunque cosa vada storta qui, la registrazione parte lo stesso.
@@ -969,6 +1034,7 @@ class LectureRecorder extends ChangeNotifier {
     } catch (_) {}
     _state = null;
     _ticker?.cancel();
+    _firstAudioWatch?.cancel();
     _ticker = null;
     _sessionSave?.cancel();
     await w.close();
@@ -1030,6 +1096,7 @@ class LectureRecorder extends ChangeNotifier {
   void dispose() {
     _takeId++;
     _ticker?.cancel();
+    _firstAudioWatch?.cancel();
     _sessionSave?.cancel();
     _pcm?.cancel();
     _state?.cancel();

@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io' show Platform;
 import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
@@ -333,6 +334,14 @@ String? speechUnavailableText(String? reason) => switch (reason) {
         '«Riconoscimento vocale online».',
     'On Windows, turn on Settings → Privacy & security → Speech → '
         '"Online speech recognition".',
+  ),
+  // stesso errore del sistema su iPhone e Mac, impostazioni diverse
+  // (06/12/2026: su iPhone compariva il testo del Mac)
+  'dictation' when Platform.isIOS => tr(
+    'Su iPhone il riconoscimento vocale richiede la Dettatura: attivala in '
+        'Impostazioni → Generali → Tastiera → Abilita dettatura.',
+    'On iPhone, speech recognition needs Dictation: turn it on in '
+        'Settings → General → Keyboard → Enable Dictation.',
   ),
   'dictation' => tr(
     'Sul Mac il riconoscimento vocale richiede la Dettatura: attivala in '

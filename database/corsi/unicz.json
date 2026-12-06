@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unicz",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-06",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.sfn.unicz.it/corso_studio/biotecnologie",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A001444",
@@ -1697,7 +1697,7 @@
    "url": "https://www.medicina.unicz.it/",
    "stato": "da_aggiungere",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [],
    "ammissione": {
     "accesso": "programmato",
@@ -1725,7 +1725,7 @@
    "url": "https://medicina.unicz.it/corso_studio/dietistica",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004928",
@@ -3167,7 +3167,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/economia_aziendale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -8758,7 +8758,7 @@
    "url": "https://medicina.unicz.it/corso_studio/fisioterapia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A001035",
@@ -9969,7 +9969,7 @@
    "url": "https://medicina.unicz.it/corso_studio/igiene_dentale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -11023,7 +11023,7 @@
    "url": "https://medicina.unicz.it/corso_studio/infermieristica",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004744",
@@ -12033,18 +12033,6 @@
        "citazione": "Trattato di Cure Infermieristiche,Autori: Luisa Saiani-Anna Brugnoli,Editore: Sorbona. FONDAMENTI DI RICERCA INFERMIERISTICA 2/EDdi Denise F. Polit, Cheryl Tatano Beck, McGrae-Hill."
       },
       {
-       "titolo": "Trattato di Cure Infermieristiche,Autori: Luisa Saiani-Anna Brugnoli,Editore: Sorbona.",
-       "autori": null,
-       "editore": "Sorbona",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Trattato di Cure Infermieristiche,Autori: Luisa Saiani-Anna Brugnoli,Editore: Sorbona."
-      },
-      {
        "titolo": "Polit D.F., Beck C.T. Fondamenti di ricerca infermieristica. Metodi, valutazione e utilizzo. McGraw-Hill Education.",
        "autori": null,
        "editore": "valutazione e utilizzo. McGraw-Hill Education",
@@ -12570,7 +12558,7 @@
    "url": "https://medicina.unicz.it/corso_studio/interateneo",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -13865,7 +13853,7 @@
    "url": "https://medicina.unicz.it/corso_studio/ingegneria_informatica_biomedica",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "ING0002",
@@ -15579,7 +15567,7 @@
    "url": "https://medicina.unicz.it/corso_studio/logopedia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -16368,7 +16356,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/oapp",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -19826,18 +19814,6 @@
      "url": "https://unicz.coursecatalogue.cineca.it/insegnamenti/2025/3370/2013/9999?coorte=2024",
      "libri": [
       {
-       "titolo": "R. ADAM - A. TIZZANO, Lineamenti di diritto dell’Unione Europea, Torino,",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal syllabus ufficiale (https://www.diges.unicz.it/web/new/private/uploaded/acf3f3b8e2dcdf0382df03fe8909a8ba.pdf)",
-       "citazione": "R. ADAM - A. TIZZANO, Lineamenti di diritto dell’Unione Europea, Torino,"
-      },
-      {
        "titolo": "UE e del Trattato FUE, reperibili in internet sul sito http://eur - lex.europa.eu/it/treaties/index.htm o in un codice di diritto dell’Unione europea aggiornato (ad es. B. Nascimbene, Unione europea, Trattati. 4a ed., Giappichelli, Torino, 2020).",
        "autori": null,
        "editore": null,
@@ -19848,6 +19824,18 @@
        "tipo": null,
        "note": "Dal syllabus ufficiale (https://www.diges.unicz.it/web/new/private/uploaded/acf3f3b8e2dcdf0382df03fe8909a8ba.pdf)",
        "citazione": "UE e del Trattato FUE, reperibili in internet sul sito http://eur - lex.europa.eu/it/treaties/index.htm o in un codice di diritto dell’Unione europea aggiornato (ad es. B. Nascimbene, Unione europea, Trattati. 4a ed., Giappichelli, Torino, 2020)."
+      },
+      {
+       "titolo": "R. ADAM - A. TIZZANO, Lineamenti di diritto dell’Unione Europea, Torino, Giappichelli, 2025.",
+       "autori": null,
+       "editore": null,
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus ufficiale (https://www.diges.unicz.it/web/new/private/uploaded/acf3f3b8e2dcdf0382df03fe8909a8ba.pdf)",
+       "citazione": "R. ADAM - A. TIZZANO, Lineamenti di diritto dell’Unione Europea, Torino, Giappichelli, 2025."
       }
      ],
      "esami": [
@@ -22301,7 +22289,7 @@
    "url": "https://medicina.unicz.it/corso_studio/ostetricia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A003164",
@@ -23192,7 +23180,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/scienze_investigazioni",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -26313,7 +26301,7 @@
    "url": "https://medicina.unicz.it/corso_studio/scienze_tecniche_psicologia_cognitiva",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -27048,7 +27036,7 @@
    "url": "https://www.sfn.unicz.it/corso_studio/scienze_tecnologie_cosmetiche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -27181,18 +27169,6 @@
        "tipo": null,
        "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/71/4946)",
        "citazione": "I. Bertini, F. Mani, C. Luchinat - P.W. Atkins, L. Jones - – quinta edizione – Zanichelli."
-      },
-      {
-       "titolo": "I. Bertini, F. Mani, C. Luchinat -",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/71/4946)",
-       "citazione": "I. Bertini, F. Mani, C. Luchinat -"
       }
      ],
      "esami": [],
@@ -28382,7 +28358,7 @@
    "url": "https://www.sfn.unicz.it/corso_studio/stpa",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A002844",
@@ -29762,7 +29738,7 @@
    "url": "https://medicina.unicz.it/corso_studio/scienze_motorie_sportive",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000769",
@@ -30841,7 +30817,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/Sociologia_e_Servizio_Sociale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -34992,7 +34968,7 @@
    "url": "https://medicina.unicz.it/corso_studio/tecniche_laboratorio_biomedico",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "32212",
@@ -36403,7 +36379,7 @@
    "url": "https://medicina.unicz.it/corso_studio/tecniche_neurofisiopatologia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "32925",
@@ -37410,7 +37386,7 @@
    "url": "https://medicina.unicz.it/corso_studio/radiologia_medica_radioterapia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "32435",
@@ -38653,7 +38629,7 @@
    "url": "https://www.sfn.unicz.it/corso_studio/biotecnologie_innovative_salute",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -40210,7 +40186,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/economia_aziendale_management",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -43321,7 +43297,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/economia_data_analysis_e_settore_pubblico",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -43949,7 +43925,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/healthcare_management",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -44122,7 +44098,7 @@
    "url": "https://medicina.unicz.it/corso_studio/ingegneria_biomedica",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "PS00630",
@@ -45025,7 +45001,7 @@
    "url": "https://medicina.unicz.it/corso_studio/psicologia_cognitiva_neuroscienze",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -45636,7 +45612,7 @@
    "url": "https://medicina.unicz.it/corso_studio/psicologia_forense_criminologia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -46088,7 +46064,7 @@
    "url": "https://www.sfn.unicz.it/corso_studio/scienze_chimiche_e_cosmetiche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -46749,7 +46725,7 @@
    "url": "https://medicina.unicz.it/corso_studio/lm_scienze_prof_sanitarie_tecniche_diagnostiche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -47263,7 +47239,7 @@
    "url": "https://www.medicina.unicz.it/corso_studio/scienze_tecniche_sport",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -48194,7 +48170,7 @@
    "url": "https://medicina.unicz.it/corso_studio/scienze_infermieristiche_ostetriche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -48931,7 +48907,7 @@
    "url": "https://ust.edu.al/en/home-ust/",
    "stato": "da_aggiungere",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": []
   },
   {
@@ -48950,7 +48926,7 @@
    "url": "https://www.medicina.unicz.it/corso_studio/scienze_riabilitative_prof_sanitarie",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -49358,7 +49334,7 @@
    "url": "https://www.sfn.unicz.it/corso_studio/farmacia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A002814",
@@ -49439,18 +49415,6 @@
      "url": "https://unicz.coursecatalogue.cineca.it/insegnamenti/2022/20834/2022/9999?coorte=2022",
      "libri": [
       {
-       "titolo": "Marco Abate, Matematica e Statistica, McGraw-Hill Education",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
-       "citazione": "Marco Abate, Matematica e Statistica, McGraw-Hill Education"
-      },
-      {
        "titolo": "D. Halliday, R. Resnick, J. Walker,",
        "autori": null,
        "editore": null,
@@ -49463,18 +49427,6 @@
        "citazione": "D. Halliday, R. Resnick, J. Walker,"
       },
       {
-       "titolo": "Fondamenti di Fisica, VII edizione, CEA (2015) ISBN: 8808182290 – EAN: 9788808182296",
-       "autori": null,
-       "editore": null,
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "8808182290",
-       "lingua": null,
-       "tipo": null,
-       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
-       "citazione": "Fondamenti di Fisica, VII edizione, CEA (2015) ISBN: 8808182290 – EAN: 9788808182296"
-      },
-      {
        "titolo": "Raymond A. Serway, J. W. Jewett (a cura di V. Cataudella),",
        "autori": null,
        "editore": null,
@@ -49485,18 +49437,6 @@
        "tipo": null,
        "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
        "citazione": "Raymond A. Serway, J. W. Jewett (a cura di V. Cataudella),"
-      },
-      {
-       "titolo": "Principi di Fisica, V edizione, EdiSES (2015)",
-       "autori": null,
-       "editore": null,
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
-       "citazione": "Principi di Fisica, V edizione, EdiSES (2015)"
       },
       {
        "titolo": "Fisica, Casa Editrice Ambrosiana ISBN: 9788838615610 ISBN: 9788879598644 ISBN: 9788808087737 ISBN: 9788838615610 ISBN: 9788879598644",
@@ -49523,18 +49463,6 @@
        "citazione": "Fisica, Casa Editrice Ambrosiana ISBN: 9788808087737 ISBN: 9788838615610 ISBN: 9788879598644"
       },
       {
-       "titolo": "Fisica, Casa Editrice Ambrosiana ISBN: 9788808087737 ISBN: 9788838615610",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788808087737",
-       "lingua": null,
-       "tipo": null,
-       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
-       "citazione": "Fisica, Casa Editrice Ambrosiana ISBN: 9788808087737 ISBN: 9788838615610"
-      },
-      {
        "titolo": "Fondamenti di Fisica, VII edizione, CEA (2015) ISBN: 8808182290 – EAN: 9788808182296 ISBN: 9788879598644",
        "autori": null,
        "editore": null,
@@ -49547,16 +49475,28 @@
        "citazione": "Fondamenti di Fisica, VII edizione, CEA (2015) ISBN: 8808182290 – EAN: 9788808182296 ISBN: 9788879598644"
       },
       {
-       "titolo": "Fisica, Casa Editrice Ambrosiana ISBN: 9788808087737",
+       "titolo": "Marco Abate, Matematica e Statistica, McGraw-Hill Education ISBN: 9788838615610",
        "autori": null,
        "editore": null,
        "anno": null,
        "edizione": null,
-       "isbn": "9788808087737",
+       "isbn": "9788838615610",
        "lingua": null,
        "tipo": null,
        "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
-       "citazione": "Fisica, Casa Editrice Ambrosiana ISBN: 9788808087737"
+       "citazione": "Marco Abate, Matematica e Statistica, McGraw-Hill Education ISBN: 9788838615610"
+      },
+      {
+       "titolo": "Principi di Fisica, V edizione, EdiSES (2015) ISBN: 9788879598644",
+       "autori": null,
+       "editore": null,
+       "anno": 2015,
+       "edizione": null,
+       "isbn": "9788879598644",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4836)",
+       "citazione": "Principi di Fisica, V edizione, EdiSES (2015) ISBN: 9788879598644"
       }
      ],
      "esami": [
@@ -50725,18 +50665,6 @@
        "tipo": "consigliato",
        "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4721)",
        "citazione": "G. Costantino, G. Sbardella, Chimica Farmaceutica – I edizione, EdiSES Edizioni S.r.l. Napoli, 2024. ISBN: 9788836231522 ISBN: 0-08-044513-6"
-      },
-      {
-       "titolo": "Chimica Farmaceutica – I edizione",
-       "autori": "G. Costantino, G. Sbardella",
-       "editore": "EdiSES Edizioni S.r.l",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": "9788836231522",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": "Dalla scheda ufficiale dell'insegnamento, a.a. 2026/27 (https://sfn.unicz.it/insegnamento/64/4721)",
-       "citazione": "G. Costantino, G. Sbardella, Chimica Farmaceutica – I edizione, EdiSES Edizioni S.r.l. Napoli, 2024. ISBN: 9788836231522"
       }
      ],
      "esami": [],
@@ -52085,7 +52013,7 @@
    "url": "https://www.diges.unicz.it/corso_studio/giurisprudenza",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -59326,18 +59254,6 @@
        "citazione": "GARUTI - O. MAZZA - G. VARRASO - D. VIGONI, Procedura Penale, G. Giappichelli"
       },
       {
-       "titolo": "Editore, Torino, ultima edizione;",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal syllabus ufficiale (https://www.diges.unicz.it/web/new/private/uploaded/8ffe8461a13fb3a6c809a70119b69f64.pdf)",
-       "citazione": "Editore, Torino, ultima edizione;"
-      },
-      {
        "titolo": "A. SCALFATI - A. BERNASCONI - A. DE CARO - M. MENNA - C. PANSINI - A. PULVIRENTI -",
        "autori": null,
        "editore": null,
@@ -61942,7 +61858,7 @@
    "url": "https://medicina.unicz.it/corso_studio/medicina_chirurgia",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000920",
@@ -65294,7 +65210,7 @@
    "url": "https://medicina.unicz.it/corso_studio/medicina_chirurgia_interateneo",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -66892,7 +66808,7 @@
    "url": "https://medicina.unicz.it/corso_studio/odontoiatria_protesi_dentaria",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A003453",
@@ -69199,7 +69115,7 @@
    "url": "https://medicina.unicz.it/corso_studio/scienze_formazione_primaria",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,

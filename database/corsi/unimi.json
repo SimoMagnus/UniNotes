@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unimi",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-06",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://agricoltura-sostenibile.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -2445,18 +2445,6 @@
        "citazione": "Pennacchio, Francesco. \"Gli insetti e il loro controllo.\" In Gli insetti e il loro controllo, vol. 1, pp. 131-162. LIQUORI EDITORE, 2014."
       },
       {
-       "titolo": "Elementi di Patologia vegetale. Belli G., Piccin Editore.",
-       "autori": null,
-       "editore": "Piccin Editore",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Elementi di Patologia vegetale. Belli G., Piccin Editore."
-      },
-      {
        "titolo": "Patologia vegetale. Vannacci G., Edises.",
        "autori": null,
        "editore": "Edises",
@@ -3286,7 +3274,7 @@
    "url": "https://abaa.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -8996,7 +8984,7 @@
    "url": "https://ancient-civilization.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CAH-44",
@@ -11561,7 +11549,7 @@
    "url": "https://assistenzasanitaria.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -12366,7 +12354,7 @@
    "url": "https://beniculturali-std.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -15529,7 +15517,7 @@
    "url": "https://biotecnologia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-42",
@@ -17961,18 +17949,6 @@
        "tipo": null,
        "note": null,
        "citazione": "o Mankiw N. G., Taylor M. P. (2015). Principi di Economia, Zanichelli, Bologna"
-      },
-      {
-       "titolo": "Le biotecnologie. Aspetti etici, sociali e ambientali",
-       "autori": "Tallacchini M., Terragni F.",
-       "editore": "Mondadori Bruno",
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tallacchini M., Terragni F. (2004). Le biotecnologie. Aspetti etici, sociali e ambientali, Mondadori Bruno"
       },
       {
        "titolo": "o Tallacchini M., Terragni F. (2004). Le biotecnologie. Aspetti etici, sociali e ambientali, Mondadori Bruno",
@@ -21827,7 +21803,7 @@
    "url": "https://biotecnologiemediche.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000DAB-24",
@@ -23980,7 +23956,7 @@
    "url": "https://chimica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAF-27",
@@ -26104,7 +26080,7 @@
    "url": "https://chimicaindustriale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAG-27",
@@ -27878,7 +27854,7 @@
    "url": "https://ces.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BAA-31",
@@ -30176,7 +30152,7 @@
    "url": "https://dietistica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -31513,7 +31489,7 @@
    "url": "https://eaonline.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -31889,7 +31865,7 @@
    "url": "https://ema.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BAE-35",
@@ -33900,7 +33876,7 @@
    "url": "https://econ.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B29-38",
@@ -36118,7 +36094,7 @@
    "url": "https://educazioneprofessionale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -37191,7 +37167,7 @@
    "url": "https://educazioneprofessionale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -38264,7 +38240,7 @@
    "url": "https://filosofia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CAB-112",
@@ -42317,18 +42293,6 @@
        "citazione": "De Bianchi, Silvia (2026). Time in Cosmology. In Nina Emery, The Routledge Companion to Philosophy of Time. Routledge."
       },
       {
-       "titolo": "Morganti, Matteo. Filosofia della fisica. Un'introduzione. Carocci 2016 (solo i Capitoli 3-4)",
-       "autori": null,
-       "editore": null,
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Morganti, Matteo. Filosofia della fisica. Un'introduzione. Carocci 2016 (solo i Capitoli 3-4)"
-      },
-      {
        "titolo": "Romano, Davide (2024). Filosofia della meccanica quantistica. Carocci.",
        "autori": null,
        "editore": null,
@@ -43956,18 +43920,6 @@
        "citazione": "A.G. Baumgarten, I. Kant, Il battesimo dell'Estetica, a cura di L. Amoroso, ETS 2008."
       },
       {
-       "titolo": "E. Burke, Inchiesta sul bello e il sublime, Aesthetica 2020",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Burke, Inchiesta sul bello e il sublime, Aesthetica 2020"
-      },
-      {
        "titolo": "P. Conte (a cura di), Il sublime astratto, Johan & Levi 2023",
        "autori": null,
        "editore": null,
@@ -45550,18 +45502,6 @@
        "citazione": "A. Pinotti (a cura di), Il primo libro di estetica, Einaudi 2022"
       },
       {
-       "titolo": "A. Nova (a cura di), Las Meninas, Foucault e l'enigma della rappresentazione, il Saggiatore 1997",
-       "autori": null,
-       "editore": null,
-       "anno": 1997,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Nova (a cura di), Las Meninas, Foucault e l'enigma della rappresentazione, il Saggiatore 1997"
-      },
-      {
        "titolo": "Il dubbio di Cézanne",
        "autori": "A. Nova (a cura di), Las Meninas, Foucault e l'enigma della rappresentazione, il Saggiatore 1997 - M. Merleau-Ponty",
        "editore": null,
@@ -45620,18 +45560,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Pinotti, Estetica della pittura, il Mulino, 2007"
-      },
-      {
-       "titolo": "E. Husserl, Sul teatro e altri scritti di estetica, Morcelliana 2025",
-       "autori": null,
-       "editore": null,
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Husserl, Sul teatro e altri scritti di estetica, Morcelliana 2025"
       },
       {
        "titolo": "In carne e cera. Estetica e fenomenologia dell'iperrealismo",
@@ -52933,7 +52861,7 @@
    "url": "https://fisica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAN-51",
@@ -54517,18 +54445,6 @@
        "tipo": null,
        "note": null,
        "citazione": "G. B. Arfken, H.J. Weber, \"Mathematical methods for physicists\", Elsevier"
-      },
-      {
-       "titolo": "Mathematical Methods for Physics",
-       "autori": "L. G. Molinari",
-       "editore": "Milano University Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "L. G. Molinari, \"Mathematical Methods for Physics\", Milano University Press"
       },
       {
        "titolo": "Metodi matematici della fisica",
@@ -56797,7 +56713,7 @@
    "url": "https://fisioterapia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -57777,7 +57693,7 @@
    "url": "https://suatp.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CAG-70",
@@ -58020,18 +57936,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/teorie-e-metodi-della-geografia-1",
      "libri": [
-      {
-       "titolo": "Geografia umana. Cultura, società, spazio",
-       "autori": "Fouberg E.H., Murphy A.B.",
-       "editore": "Zanichelli",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Fouberg E.H., Murphy A.B. (2022) Geografia umana. Cultura, società, spazio, Bologna, Zanichelli."
-      },
       {
        "titolo": "Murphy A. (2025), Geografia. Perché è importante, Milano, Unicopli.",
        "autori": null,
@@ -59221,18 +59125,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Raffaele Romanelli, Novecento. Lezioni di storia contemporanea, Il Mulino, 2014"
-      },
-      {
-       "titolo": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino",
-       "autori": null,
-       "editore": "il Mulino",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino"
       },
       {
        "titolo": "Tommaso Detti, Giovanni Gozzini, Storia contemporanea, vol. 1. L'Ottocento, Pearson",
@@ -62565,7 +62457,7 @@
    "url": "https://igienedentale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -63747,7 +63639,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -67903,7 +67795,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -72059,7 +71951,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -76215,7 +76107,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -80371,7 +80263,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -84527,7 +84419,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -88683,7 +88575,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -92839,7 +92731,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -96995,7 +96887,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -101151,7 +101043,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -105307,7 +105199,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -109463,7 +109355,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -113619,7 +113511,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -117775,7 +117667,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -121931,7 +121823,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -126087,7 +125979,7 @@
    "url": "https://infermieristica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -130243,7 +130135,7 @@
    "url": "https://informatica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20260000B26-39",
@@ -133420,7 +133312,7 @@
    "url": "https://informaticamusicale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -134315,18 +134207,6 @@
        "tipo": null,
        "note": null,
        "citazione": "\"Introduzione agli algoritmi e strutture dati\", 4/ed, 2023 McGraw-Hill [ISBN: 8838656215 · 9788838656217]"
-      },
-      {
-       "titolo": "Introduzione agli algoritmi e strutture dati",
-       "autori": null,
-       "editore": "2023 McGraw-Hill",
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "\"Introduzione agli algoritmi e strutture dati\", 4/ed, 2023 McGraw-Hill"
       }
      ],
      "esami": [
@@ -135094,28 +134974,16 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/programmazione-ii-2",
      "libri": [
       {
-       "titolo": "ISBN-10: 9780321714114",
+       "titolo": "ASIN: 0321714113 ISBN-10: 9780321714114 ISBN-13: 978-0321714114",
        "autori": null,
        "editore": null,
        "anno": null,
        "edizione": null,
-       "isbn": "9780321714114",
+       "isbn": "0321714113",
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "ISBN-10: 9780321714114"
-      },
-      {
-       "titolo": "ISBN-13: 978-0321714114",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9780321714114",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN-13: 978-0321714114"
+       "citazione": "ASIN: 0321714113 ISBN-10: 9780321714114 ISBN-13: 978-0321714114"
       }
      ],
      "esami": [
@@ -136955,7 +136823,7 @@
    "url": "https://icd.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -139573,7 +139441,7 @@
    "url": "https://iple.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BAF-39",
@@ -143501,7 +143369,7 @@
    "url": "https://lettere.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CAB-117",
@@ -143999,18 +143867,6 @@
        "citazione": "Giulio Ferroni, \"Profilo storico della letteratura italiana\", 2 voll., Einaudi"
       },
       {
-       "titolo": "Letteratura italiana. Manuale per studi universitari",
-       "autori": "Giancarlo Alfano, Paola Italia, Emilio Russo, Franco Tomasi",
-       "editore": "Mondadori Università",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Giancarlo Alfano, Paola Italia, Emilio Russo, Franco Tomasi, \"Letteratura italiana. Manuale per studi universitari\", 2 voll., Mondadori Università"
-      },
-      {
        "titolo": "È richiesta la conoscenza dei contenuti dell'intera opera, da leggere in una delle seguenti edizioni consigliate:",
        "autori": null,
        "editore": "da leggere in una delle seguenti edizioni consigliate:",
@@ -144093,18 +143949,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Pietro G. Beltrami, \"Gli strumenti della poesia\", Bologna, il Mulino, 1996 o successive edizioni."
-      },
-      {
-       "titolo": "Il parlar figurato. Manualetto di figure retoriche",
-       "autori": "Bice Mortara Garavelli",
-       "editore": "Laterza",
-       "anno": 2010,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bice Mortara Garavelli, \"Il parlar figurato. Manualetto di figure retoriche\", Roma-Bari, Laterza, 2010."
       },
       {
        "titolo": "«Lingua mortal non dice",
@@ -147356,18 +147200,6 @@
        "citazione": "Raffaele Romanelli, Novecento. Lezioni di storia contemporanea, Il Mulino, 2014"
       },
       {
-       "titolo": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino",
-       "autori": null,
-       "editore": "il Mulino",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino"
-      },
-      {
        "titolo": "Tommaso Detti, Giovanni Gozzini, Storia contemporanea, vol. 1. L'Ottocento, Pearson",
        "autori": null,
        "editore": "Pearson",
@@ -149144,18 +148976,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Chi non ha potuto frequentare il corso, oltre all'attento studio di uno a scelta fra i due manuali di C. Capra, Storia Moderna (1492-1848), Firenze, Le Monnier, o successive edizioni, oppure V. Criscuolo, Storia Moderna, Milano, Pearson, 2019 oltre a R. Bizzocchi, Guida allo studio della storia moderna, Roma-Bari, Laterza, 2002"
-      },
-      {
-       "titolo": "Gli italiani prima dell'Italia",
-       "autori": "C. Capra",
-       "editore": "Carocci",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "C. Capra, Gli italiani prima dell'Italia, Roma, Carocci, 2014"
       },
       {
        "titolo": "Dal Nuovo mondo all'America. Scoperte geografiche e colonialismo (secoli XV-XVI)",
@@ -151420,7 +151240,7 @@
    "url": "https://lingue.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CAD-205",
@@ -151473,18 +151293,6 @@
        "tipo": null,
        "note": null,
        "citazione": "M. Frascarelli-F.Ramaglia-B.Corpina, Elementi di sintassi, Caissa Italia, 2014."
-      },
-      {
-       "titolo": "Breve storia della linguistica",
-       "autori": "G.Graffi",
-       "editore": "Carocci",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G.Graffi, Breve storia della linguistica, Roma, Carocci, 2019."
       },
       {
        "titolo": "Introduzione alla linguistica storica",
@@ -151976,18 +151784,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Marco MODENESI (a cura di), \"Letteratura francese. L'Ottocento\", Milano, Pearson, 2022"
-      },
-      {
-       "titolo": "Il simbolismo francese",
-       "autori": "Sergio CIGADA (a cura di)",
-       "editore": null,
-       "anno": 1996,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Sergio CIGADA (a cura di), \"Il simbolismo francese\", Varese, SugarCo, 1996, pp.11-133"
       },
       {
        "titolo": "Au fond de l'inconnu pour trouver du nouveau",
@@ -154945,18 +154741,6 @@
        "citazione": "R. Ago - V. Vidotto, Storia moderna, Laterza, Roma-Bari 2021"
       },
       {
-       "titolo": "Le relazioni globali nell'età moderna, 1400-1800",
-       "autori": "C. H. Parker",
-       "editore": "Il Mulino",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "C. H. Parker, Le relazioni globali nell'età moderna, 1400-1800, Il Mulino, Bologna 2012"
-      },
-      {
        "titolo": "R. Ago - V. Vidotto, Storia moderna, Laterza, Bari-Roma 2021",
        "autori": null,
        "editore": "Laterza",
@@ -156549,30 +156333,6 @@
        "tipo": null,
        "note": null,
        "citazione": "2- CERRONI, Antonio; CARBONE, Monique Cintra. \"Lusofonia/e: limiti e possibilità di un'unione\". Revista Letras Raras. Campina Grande, v. 9, n. 4, dez. 2020, pp. 117-137."
-      },
-      {
-       "titolo": "CASTRO, Ivo. Storia della Lingua Portoghese, Roma: Bulzoni, 2006",
-       "autori": null,
-       "editore": null,
-       "anno": 2006,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "CASTRO, Ivo. Storia della Lingua Portoghese, Roma: Bulzoni, 2006"
-      },
-      {
-       "titolo": "VENÂNCIO, Fernando. Assim nasceu uma li'ngua: assi naceu ũa língua. Sobre as origens do português, Lisboa: Guerra & Paz, 2020",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "VENÂNCIO, Fernando. Assim nasceu uma li'ngua: assi naceu ũa língua. Sobre as origens do português, Lisboa: Guerra & Paz, 2020"
       },
       {
        "titolo": "Intorno alla lingua portoghese in Africa",
@@ -158751,18 +158511,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Un testo a scelta fra: 2a. J. Cercas, \"L'Impostore\", Guanda, 2015; oppure 2b. G. Culicchia, \"Il tempo di vivere con te\", Mondadori, 2021."
-      },
-      {
-       "titolo": "L'Avversario",
-       "autori": "E. Carrère",
-       "editore": null,
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Carrère, \"L'Avversario\", Adelphi, 2013"
       },
       {
        "titolo": "«Tecnicamente e moralmente, le due cose vanno di pari passo",
@@ -163151,18 +162899,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/lingua-portoghese-2-1",
      "libri": [
       {
-       "titolo": "Bazerman, Charles, 2020, Gêneros textuais, tipificação e interação, Recife: Pipa Comunicação, Campina Grande: EDUFCG, pp. 1-75.",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bazerman, Charles, 2020, Gêneros textuais, tipificação e interação, Recife: Pipa Comunicação, Campina Grande: EDUFCG, pp. 1-75."
-      },
-      {
        "titolo": "Silva, Raphael Alves da, 2023, Linguística textual, Recife: UNICAP, pp. 1-45.",
        "autori": null,
        "editore": null,
@@ -167118,18 +166854,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/lingua-portoghese-3",
      "libri": [
       {
-       "titolo": "Bazerman, Charles, 2020, Gêneros textuais, tipificação e interação, Recife: Pipa Comunicação, Campina Grande: EDUFCG, pp. 1-75.",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Bazerman, Charles, 2020, Gêneros textuais, tipificação e interação, Recife: Pipa Comunicação, Campina Grande: EDUFCG, pp. 1-75."
-      },
-      {
        "titolo": "Silva, Raphael Alves da, 2023, Linguística textual, Recife: UNICAP, pp. 1-45.",
        "autori": null,
        "editore": null,
@@ -168243,7 +167967,7 @@
    "url": "https://logopedia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -169342,7 +169066,7 @@
    "url": "https://mol.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CAB-112",
@@ -171519,7 +171243,7 @@
    "url": "https://magips.cdl.unimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF202700000BAJ-6",
@@ -172647,7 +172371,7 @@
    "url": "https://matematica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAM-65",
@@ -177601,7 +177325,7 @@
    "url": "https://mediazione.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000KAB-124",
@@ -178400,18 +178124,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/organizzazione-internazionale-2",
      "libri": [
-      {
-       "titolo": "Diritto internazionale",
-       "autori": "A. Cassese",
-       "editore": "Il Mulino",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Cassese, Diritto internazionale, quarta edizione (a cura di Micaela Frulli), Il Mulino, Bologna, 2021 (eccetto: cap. V, parr. 3-4)."
-      },
       {
        "titolo": "Diritto internazionale",
        "autori": "A. Cassese",
@@ -181000,18 +180712,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Martina Caschera, Natalia Riva (a cura di). Media cinesi. Fonti, metodi, analisi. Roma: Carocci, 2025."
-      },
-      {
-       "titolo": "Guido Samarani. La Cina contemporanea. Dalla fine dell'Impero a oggi. Torino: Einaudi, 2017.",
-       "autori": null,
-       "editore": null,
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Guido Samarani. La Cina contemporanea. Dalla fine dell'Impero a oggi. Torino: Einaudi, 2017."
       },
       {
        "titolo": "Lao She. Il ragazzo del risciò. Mondadori: Milano 2019.",
@@ -187023,18 +186723,6 @@
        "citazione": "Martina Caschera, Natalia Riva (a cura di). Media cinesi. Fonti, metodi, analisi. Roma: Carocci, 2025."
       },
       {
-       "titolo": "Guido Samarani. La Cina contemporanea. Dalla fine dell'Impero a oggi. Torino: Einaudi, 2017.",
-       "autori": null,
-       "editore": null,
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Guido Samarani. La Cina contemporanea. Dalla fine dell'Impero a oggi. Torino: Einaudi, 2017."
-      },
-      {
        "titolo": "Lao She. Il ragazzo del risciò. Mondadori: Milano 2019.",
        "autori": null,
        "editore": "Lao She. Il ragazzo del risciò. Mondadori: Milano 2019",
@@ -190785,7 +190473,7 @@
    "url": "https://ortottica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -191707,7 +191395,7 @@
    "url": "https://ostetricia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -192800,7 +192488,7 @@
    "url": "https://ostetricia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -193893,7 +193581,7 @@
    "url": "https://podologia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -195087,7 +194775,7 @@
    "url": "https://ppsv.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -197269,7 +196957,7 @@
    "url": "http://spa.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000F2A-34",
@@ -199055,7 +198743,7 @@
    "url": "https://scienzebiologiche.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAI-47",
@@ -200261,18 +199949,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/chimica-biologica-10",
      "libri": [
-      {
-       "titolo": "Nelson D.L. & Cox M.M. - Lehninger's Principles of Biochemistry, Worth Publishers / Zanichelli",
-       "autori": null,
-       "editore": "Worth Publishers / Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Nelson D.L. & Cox M.M. - Lehninger's Principles of Biochemistry, Worth Publishers / Zanichelli"
-      },
       {
        "titolo": "Voet D. & Voet, J.G. - Principles of Biochemistry, Wiley & Sons. / Zanichelli",
        "autori": null,
@@ -203915,7 +203591,7 @@
    "url": "https://beniculturali.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CAA-127",
@@ -209834,18 +209510,6 @@
        "tipo": null,
        "note": null,
        "citazione": "E. Franzini, Storia dell'estetica fenomenologica, Morcelliana, Brescia, 2025."
-      },
-      {
-       "titolo": "J.-P. Sartre, Tintoretto o il sequestrato di Venezia, Marinotti, Milano, 2005.",
-       "autori": null,
-       "editore": null,
-       "anno": 2005,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "J.-P. Sartre, Tintoretto o il sequestrato di Venezia, Marinotti, Milano, 2005."
       }
      ],
      "esami": [
@@ -217893,18 +217557,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-dellarte-contemporanea",
      "libri": [
       {
-       "titolo": "Al cuore dell'arte",
-       "autori": "S. Bandera, L. Buccino, L. Kosmopoulos, A. Negri, J. Veneziani",
-       "editore": "Treccani Scuola Editrice",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. Bandera, L. Buccino, L. Kosmopoulos, A. Negri, J. Veneziani, Al cuore dell'arte, Treccani Scuola Editrice, 2025, vol. III"
-      },
-      {
        "titolo": "G. Bora, G. Fiaccadori, A. Negri, A. Nova, I luoghi dell'arte. Storia opere percorsi, voll. V-VI, Electa-Bruno Mondadori, Milano, 2003; oppure voll. IV-V dell'edizione Electa Scuola 2010.",
        "autori": null,
        "editore": "Electa-Bruno Mondadori",
@@ -219149,30 +218801,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Henri Matisse, Scritti e pensieri sull'arte, Torino, Einaudi, 1988 (capitolo 1, pp. 3-41; capitolo 5, pp. 176-199; capitolo 6, pp. 200-219)"
-      },
-      {
-       "titolo": "Theories of Modern Art. A source book by Artists and Critics, Berkeley",
-       "autori": "H.B. Chipp",
-       "editore": "University of California Press",
-       "anno": 1968,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "H.B. Chipp, Theories of Modern Art. A source book by Artists and Critics, Berkeley, Los Angeles, London, University of California Press, 1968"
-      },
-      {
-       "titolo": "Henri Matisse, Scritti e pensieri sull'arte, Torino, Einaudi, 1988.",
-       "autori": null,
-       "editore": "Einaudi",
-       "anno": 1988,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Henri Matisse, Scritti e pensieri sull'arte, Torino, Einaudi, 1988."
       }
      ],
      "esami": [
@@ -220788,7 +220416,7 @@
    "url": "https://sepnas.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -224618,7 +224246,7 @@
    "url": "https://servizigiuridici.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000AAA-82",
@@ -242940,7 +242568,7 @@
    "url": "https://risda.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -245310,7 +244938,7 @@
    "url": "https://produzionianimali.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -250905,7 +250533,7 @@
    "url": "https://stals.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -254666,7 +254294,7 @@
    "url": "https://geologia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAJ-41",
@@ -257975,7 +257603,7 @@
    "url": "https://sie.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BAC-57",
@@ -258433,18 +258061,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Gioia, Diritto internazionale, settima edizione, Giuffrè, Milano, 2026 o, se non disponibile, 2022 (limitatamente agli argomenti trattati a lezione)"
-      },
-      {
-       "titolo": "Diritto internazionale, settima edizione",
-       "autori": "A. Gioia",
-       "editore": "Giuffrè",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Gioia, Diritto internazionale, settima edizione, Giuffrè, Milano, 2026 o, se non disponibile, 2022."
       }
      ],
      "esami": [
@@ -259097,18 +258713,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/macroeconomia-2",
      "libri": [
-      {
-       "titolo": "Blanchard, Amighini, Giavazzi, Macroeconomia. Una prospettiva europea, ed. 2024 Il",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Blanchard, Amighini, Giavazzi, Macroeconomia. Una prospettiva europea, ed. 2024 Il"
-      },
       {
        "titolo": "Blanchard, Amighini, Giavazzi, Macroeconomia. Una prospettiva europea, ed. 2024 Il Mulino",
        "autori": null,
@@ -260774,18 +260378,6 @@
        "tipo": null,
        "note": null,
        "citazione": "S. Dossi, La muraglia d'acciaio. Le Forze armate cinesi tra cambiamento e continuità, Il Mulino (2025)."
-      },
-      {
-       "titolo": "Sicurezza globale. Le nuove minacce",
-       "autori": "P. Foradori, G.Giacomello",
-       "editore": "Il Mulino",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Foradori, G.Giacomello (a cura di), Sicurezza globale. Le nuove minacce, Il Mulino (2015 o edizioni successive)."
       }
      ],
      "esami": [
@@ -261288,18 +260880,6 @@
        "citazione": "Bertaccini Tiziana, Le Americhe Latine nel XX secolo, Feltrinelli, 2014."
       },
       {
-       "titolo": "De Giuseppe Massimo - La Bella Gianni, America latina: le sfide del XXI secolo. Verso il terzo decennio, Rubettino, 2020.",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "De Giuseppe Massimo - La Bella Gianni, America latina: le sfide del XXI secolo. Verso il terzo decennio, Rubettino, 2020."
-      },
-      {
        "titolo": "Programma per gli Studenti Non Frequentanti - PROGRAMMA VALIDO DALL'APPELLO DI DICEMBRE 2026 - esame da 9 Cfu",
        "autori": null,
        "editore": null,
@@ -261310,18 +260890,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Programma per gli Studenti Non Frequentanti - PROGRAMMA VALIDO DALL'APPELLO DI DICEMBRE 2026 - esame da 9 Cfu"
-      },
-      {
-       "titolo": "Zanatta Loris, Storia dell'America latina contemporanea, Laterza 2017 VOLUME INTERO",
-       "autori": null,
-       "editore": "Laterza 2017 VOLUME INTERO",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Zanatta Loris, Storia dell'America latina contemporanea, Laterza 2017 VOLUME INTERO"
       },
       {
        "titolo": "De Giuseppe Massimo - La Bella Gianni, America latina: le sfide del XXI secolo. Verso il terzo decennio, Rubettino, 2020. VOLUME INTERO",
@@ -262715,18 +262283,6 @@
        "tipo": null,
        "note": null,
        "citazione": "W. Cleveland e M. Bunton, Storia del Medio Oriente Moderno, Mondadori, 2020, tranne: capitoli 4, 5, 7.1-2, 11.4-11.6, 12.1-12.3, 14.2-3, 19.2, 20, 24.2, 26.4."
-      },
-      {
-       "titolo": "Afghanistan: da una confederazione tribale alle crisi contemporanee",
-       "autori": "E. Giunchi",
-       "editore": "Carocci",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Giunchi, Afghanistan: da una confederazione tribale alle crisi contemporanee, Carocci, 2021"
       },
       {
        "titolo": "Storia del Medio Oriente Moderno",
@@ -264358,7 +263914,7 @@
    "url": "https://scienzemotorie.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -267826,7 +267382,7 @@
    "url": "https://scienzenaturali.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FAK-58",
@@ -268071,18 +267627,6 @@
        "tipo": null,
        "note": null,
        "citazione": "LAVAGNA & LUCARNO, Geocartografia, Zanichelli, 2008"
-      },
-      {
-       "titolo": "PRESS, SIEVER, GROTZINGER & JORDAN, Capire la Terra, Zanichelli, Bologna, 2006",
-       "autori": null,
-       "editore": "PRESS",
-       "anno": 2006,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "PRESS, SIEVER, GROTZINGER & JORDAN, Capire la Terra, Zanichelli, Bologna, 2006"
       },
       {
        "titolo": "MCKNICHT'S by DARREL HESS Geografia fisica - comprendere il paesaggio II edizione italiana a cura di F.Dramis e P.Mozzi, Piccin, 2022",
@@ -274470,7 +274014,7 @@
    "url": "https://spo.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-64",
@@ -279359,7 +278903,7 @@
    "url": "https://scienze-psicologiche.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000D1X-78",
@@ -281972,7 +281516,7 @@
    "url": "https://glo.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-64",
@@ -283940,18 +283484,6 @@
        "citazione": "Letture aggiuntive di approfondimento e utili alle presentazioni orali, la cui lista sarà resa disponibile all'inizio del corso sulla pagina Ariel del corso."
       },
       {
-       "titolo": "Sviluppo. Teorie, problemi, prospettive",
-       "autori": "Fama, Marco",
-       "editore": "prospettive\". Mondadori",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Fama, Marco. \"Sviluppo. Teorie, problemi, prospettive\". Mondadori, 2024."
-      },
-      {
        "titolo": "Perché le nazioni falliscono",
        "autori": "Acemoglu, Daron, e James Robinson",
        "editore": null,
@@ -284944,7 +284476,7 @@
    "url": "https://scienzeumanistichecomunicazione.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CAE-75",
@@ -285957,18 +285489,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Mazzei A., Strategia e management della comunicazione d'impresa. Relazioni e sense-making per gestire e competere, Franco Angeli, 2015"
-      },
-      {
-       "titolo": "Management delle aziende cooperative",
-       "autori": "Preite D., De Matteis F.",
-       "editore": "Egea",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Preite D., De Matteis F., Management delle aziende cooperative, Egea, 2022"
       },
       {
        "titolo": "Strategia e piano aziendale",
@@ -291633,18 +291153,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Bettoni, C., Usare un'altra lingua. Guida alla pragmatica interculturale, Roma: Laterza."
-      },
-      {
-       "titolo": "Graffi, G. Breve storia della linguistica, Roma: Carocci, 2020",
-       "autori": null,
-       "editore": "Roma: Carocci",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Graffi, G. Breve storia della linguistica, Roma: Carocci, 2020"
       }
      ],
      "esami": [
@@ -297919,18 +297427,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-dellarte-contemporanea",
      "libri": [
       {
-       "titolo": "Al cuore dell'arte",
-       "autori": "S. Bandera, L. Buccino, L. Kosmopoulos, A. Negri, J. Veneziani",
-       "editore": "Treccani Scuola Editrice",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. Bandera, L. Buccino, L. Kosmopoulos, A. Negri, J. Veneziani, Al cuore dell'arte, Treccani Scuola Editrice, 2025, vol. III"
-      },
-      {
        "titolo": "G. Bora, G. Fiaccadori, A. Negri, A. Nova, I luoghi dell'arte. Storia opere percorsi, voll. V-VI, Electa-Bruno Mondadori, Milano, 2003; oppure voll. IV-V dell'edizione Electa Scuola 2010.",
        "autori": null,
        "editore": "Electa-Bruno Mondadori",
@@ -299639,7 +299135,7 @@
    "url": "https://ssri.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -301943,7 +301439,7 @@
    "url": "https://secaionline.cdl.unimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -302168,7 +301664,7 @@
    "url": "https://storia.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CAF-111",
@@ -303386,18 +302882,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Raffaele Romanelli, Novecento. Lezioni di storia contemporanea, Il Mulino, 2014"
-      },
-      {
-       "titolo": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino",
-       "autori": null,
-       "editore": "il Mulino",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino"
       },
       {
        "titolo": "Tommaso Detti, Giovanni Gozzini, Storia contemporanea, vol. 1. L'Ottocento, Pearson",
@@ -305176,18 +304660,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Chi non ha potuto frequentare il corso, oltre all'attento studio di uno a scelta fra i due manuali di C. Capra, Storia Moderna (1492-1848), Firenze, Le Monnier, o successive edizioni, oppure V. Criscuolo, Storia Moderna, Milano, Pearson, 2019 oltre a R. Bizzocchi, Guida allo studio della storia moderna, Roma-Bari, Laterza, 2002"
-      },
-      {
-       "titolo": "Gli italiani prima dell'Italia",
-       "autori": "C. Capra",
-       "editore": "Carocci",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "C. Capra, Gli italiani prima dell'Italia, Roma, Carocci, 2014"
       },
       {
        "titolo": "Dal Nuovo mondo all'America. Scoperte geografiche e colonialismo (secoli XV-XVI)",
@@ -307579,18 +307051,6 @@
        "citazione": "G. Astuto, Le istituzioni politiche italiane. Da Cavour al dibattito contemporaneo, Roma, Carocci editore, 2016"
       },
       {
-       "titolo": "Governare gli italiani. Storia dello Stato",
-       "autori": "S. Cassese",
-       "editore": "Il Mulino",
-       "anno": 2019,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. Cassese, Governare gli italiani. Storia dello Stato, Bologna, Il Mulino, 2019.."
-      },
-      {
        "titolo": "La Costituzione nel Novecento. Percorsi storici e vicissitudini dello Stato di diritto",
        "autori": "L. Lacchè",
        "editore": "Giappichelli",
@@ -308821,18 +308281,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-del-cristianesimo-0",
      "libri": [
       {
-       "titolo": "Storia del cristianesimo, II: Il medioevo (VIII-XV sec.), a cura di M. Benedetti, Roma, Carocci, 2023, introduzione al secondo volume (pp. 13-29) e capp. 2, 3, 4, 5",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Storia del cristianesimo, II: Il medioevo (VIII-XV sec.), a cura di M. Benedetti, Roma, Carocci, 2023, introduzione al secondo volume (pp. 13-29) e capp. 2, 3, 4, 5"
-      },
-      {
        "titolo": "Storia del cristianesimo, II: Il medioevo (VIII-XV sec.), a cura di M. Benedetti, Roma, Carocci, 2023, capp. 6, 8, 9, 12",
        "autori": null,
        "editore": "Carocci",
@@ -309561,18 +309009,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Nova (a cura di), Las Meninas, Foucault e l'enigma della rappresentazione, il Saggiatore 1997"
-      },
-      {
-       "titolo": "E. Husserl, Sul teatro e altri scritti di estetica, Morcelliana 2025",
-       "autori": null,
-       "editore": null,
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Husserl, Sul teatro e altri scritti di estetica, Morcelliana 2025"
       },
       {
        "titolo": "In carne e cera. Estetica e fenomenologia dell'iperrealismo",
@@ -315432,18 +314868,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-del-cristianesimo",
      "libri": [
       {
-       "titolo": "Storia del cristianesimo, II: Il medioevo (VIII-XV sec.), a cura di M. Benedetti, Roma, Carocci, 2023, introduzione al secondo volume (pp. 13-29) e capp. 2, 3, 4, 5",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Storia del cristianesimo, II: Il medioevo (VIII-XV sec.), a cura di M. Benedetti, Roma, Carocci, 2023, introduzione al secondo volume (pp. 13-29) e capp. 2, 3, 4, 5"
-      },
-      {
        "titolo": "Storia del cristianesimo, II: Il medioevo (VIII-XV sec.), a cura di M. Benedetti, Roma, Carocci, 2023, capp. 6, 8, 9, 12",
        "autori": null,
        "editore": "Carocci",
@@ -316269,18 +315693,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-dellarte-contemporanea",
      "libri": [
-      {
-       "titolo": "Al cuore dell'arte",
-       "autori": "S. Bandera, L. Buccino, L. Kosmopoulos, A. Negri, J. Veneziani",
-       "editore": "Treccani Scuola Editrice",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. Bandera, L. Buccino, L. Kosmopoulos, A. Negri, J. Veneziani, Al cuore dell'arte, Treccani Scuola Editrice, 2025, vol. III"
-      },
       {
        "titolo": "G. Bora, G. Fiaccadori, A. Negri, A. Nova, I luoghi dell'arte. Storia opere percorsi, voll. V-VI, Electa-Bruno Mondadori, Milano, 2003; oppure voll. IV-V dell'edizione Electa Scuola 2010.",
        "autori": null,
@@ -318535,30 +317947,6 @@
        "citazione": "J. Donoso Cortés, Contro il liberalismo, Idrovolante edizioni, (di questo testo vanno letti: Discorso sulla dittatura, Discorso sulla situazione generale dell'Europa, e Discorso sulla situazione della Spagna, pertanto pp. 87-159)"
       },
       {
-       "titolo": "K. Marx-F. Engels, Manifesto del Partito Comunista, Einaudi,",
-       "autori": null,
-       "editore": "Einaudi",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "K. Marx-F. Engels, Manifesto del Partito Comunista, Einaudi,"
-      },
-      {
-       "titolo": "Pensieri sulla democrazia in Europa",
-       "autori": "G. Mazzini",
-       "editore": "Feltrinelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "G. Mazzini, Pensieri sulla democrazia in Europa, nuova edizione, Feltrinelli."
-      },
-      {
        "titolo": "K. Marx-F. Engels, Manifesto del Partito Comunista, Einaudi, Torino",
        "autori": null,
        "editore": "Einaudi",
@@ -319751,7 +319139,7 @@
    "url": "https://riabilitazionepsichiatrica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -320767,7 +320155,7 @@
    "url": "https://tecnicheaudiometriche.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -321644,7 +321032,7 @@
    "url": "https://tecnicheaudioprotesiche.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -322506,7 +321894,7 @@
    "url": "https://tpal.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -323363,7 +322751,7 @@
    "url": "https://fcpc.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -324467,7 +323855,7 @@
    "url": "https://tlb.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -325980,7 +325368,7 @@
    "url": "https://neurofisiopatologia.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -326695,7 +326083,7 @@
    "url": "https://trm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -327992,7 +327380,7 @@
    "url": "https://tecnicheortopediche.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -328997,7 +328385,7 @@
    "url": "https://neuropsicomotricita.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -330404,7 +329792,7 @@
    "url": "https://terapiaoccupazionale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -331668,7 +331056,7 @@
    "url": "https://tops.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000EAA-30",
@@ -333963,7 +333351,7 @@
    "url": "https://vtatm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -336691,7 +336079,7 @@
    "url": "https://viticolturaenologia.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",
@@ -338751,7 +338139,7 @@
    "url": "https://alimentazionenutrizione.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -340454,7 +339842,7 @@
    "url": "https://app.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBD-26",
@@ -343012,18 +342400,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Imperiale, F., & Sancino, A. (2022). Note da un dialogo tra GINO ZAPPA e MARK H. MOORE. SUMMA ECONOMICA, 10, 1-117."
-      },
-      {
-       "titolo": "Strategia delle amministrazioni pubbliche",
-       "autori": "Rebora, G., Meneguzzo, M.",
-       "editore": "UTET",
-       "anno": 1990,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Rebora, G., Meneguzzo, M. (1990), Strategia delle amministrazioni pubbliche. Torino: UTET."
       }
      ],
      "esami": [
@@ -343451,7 +342827,7 @@
    "url": "https://apgest.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBN-36",
@@ -346428,7 +345804,7 @@
    "url": "https://archeologia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CBF-67",
@@ -348690,18 +348066,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Lorenzo Zamboni, Manuel Fernández-Götz, Carola Metzner Nebelsick (eds) 2020, Crossing the Alps. Early Urbanism between Northern Italy and Central Europe, 900-400 BC. Leiden, Sidestone Press (online https://www.sidestone.com/books/crossing-the-alps): capitoli 1, 2, 3, uno a scelta tra i capitoli 5-17, uno a scelta tra i capitoli 18-24."
-      },
-      {
-       "titolo": "Justin Jennings, Killing Civilization. A Reassessment of Early Urbanism and its Consequences. University of New Mexico Press, 2016.",
-       "autori": null,
-       "editore": null,
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Justin Jennings, Killing Civilization. A Reassessment of Early Urbanism and its Consequences. University of New Mexico Press, 2016."
       }
      ],
      "esami": [
@@ -348755,7 +348119,7 @@
    "url": "https://bioevo.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -351463,7 +350827,7 @@
    "url": "https://biogeoscienze.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -356191,7 +355555,7 @@
    "url": "https://bcg.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBR-22",
@@ -357196,7 +356560,7 @@
    "url": "https://barb.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBG-39",
@@ -360465,7 +359829,7 @@
    "url": "https://bionutri.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBH-33",
@@ -362736,7 +362100,7 @@
    "url": "https://bo.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000DBC-16",
@@ -363077,18 +362441,6 @@
      ],
      "url": "https://www.unimi.it/en/education/degree-programme-courses/2027/radiomics",
      "libri": [
-      {
-       "titolo": "Published June 28, 2019 by Chapman and Hall/CRC ISBN 978-0-7817-8057-5 ISBN 9780815375852",
-       "autori": null,
-       "editore": null,
-       "anno": 2019,
-       "edizione": null,
-       "isbn": "9780781780575",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Published June 28, 2019 by Chapman and Hall/CRC ISBN 978-0-7817-8057-5 ISBN 9780815375852"
-      },
       {
        "titolo": "Published June 28, 2019 by Chapman and Hall/CRC ISBN 978-0-7817-8057-5",
        "autori": null,
@@ -363769,7 +363121,7 @@
    "url": "https://biotechnologybioeconomy.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000GBC-30",
@@ -365039,7 +364391,7 @@
    "url": "https://biotecnologiafarmaco.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000EBA-43",
@@ -366761,18 +366113,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/nanoparticelle-e-vettori-virali-0",
      "libri": [
       {
-       "titolo": "ISBN 978-88-470-1643-9",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788847016439",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN 978-88-470-1643-9"
-      },
-      {
        "titolo": "Cambridge University Press, 2021",
        "autori": null,
        "editore": "Cambridge University Press",
@@ -366795,6 +366135,18 @@
        "tipo": null,
        "note": null,
        "citazione": "ISBN 978-11-084-5290-8, disponibile online https://www.sba.unimi.it/"
+      },
+      {
+       "titolo": "Springer, 2010 ISBN 978-88-470-1643-9",
+       "autori": null,
+       "editore": "Springer",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": "9788847016439",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Springer, 2010 ISBN 978-88-470-1643-9"
       }
      ],
      "esami": [
@@ -368356,18 +367708,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/cell-therapy-and-gene-silencing",
      "libri": [
       {
-       "titolo": "ISBN 978-88-470-1643-9",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788847016439",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN 978-88-470-1643-9"
-      },
-      {
        "titolo": "John Wiley & Sons, Inc., 2010",
        "autori": null,
        "editore": "John Wiley & Sons",
@@ -368390,6 +367730,18 @@
        "tipo": null,
        "note": null,
        "citazione": "Print ISBN:9780470528129; Online ISBN:9780470649367; DOI:10.1002/9780470649367"
+      },
+      {
+       "titolo": "Springer, 2010 ISBN 978-88-470-1643-9",
+       "autori": null,
+       "editore": "Springer",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": "9788847016439",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Springer, 2010 ISBN 978-88-470-1643-9"
       }
      ],
      "esami": [
@@ -368939,7 +368291,7 @@
    "url": "https://csps.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBN-18",
@@ -370273,7 +369625,7 @@
    "url": "https://com.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBC-44",
@@ -373503,7 +372855,7 @@
    "url": "https://cosmis.cdl.unimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000EBC-21",
@@ -374406,7 +373758,7 @@
    "url": "https://visual.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000C85-27",
@@ -375810,18 +375162,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Scarpellini, Emanuela, Material Nation: A Consumer's History of Modern Italy, Oxford, Oxford University Press 2011."
-      },
-      {
-       "titolo": "Peter Burke, What is Cultural History?, Cambridge, Polity 2004",
-       "autori": null,
-       "editore": "Cambridge",
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Peter Burke, What is Cultural History?, Cambridge, Polity 2004"
       }
      ],
      "esami": [
@@ -377030,7 +376370,7 @@
    "url": "https://dseh.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBL-53",
@@ -378958,7 +378298,7 @@
    "url": "https://edg.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000ABB-47",
@@ -382256,7 +381596,7 @@
    "url": "https://eps.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBF-20",
@@ -384505,7 +383845,7 @@
    "url": "https://eccm.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CBH-43",
@@ -386582,18 +385922,6 @@
        "citazione": "Due testi a scelta fra: M. Anselmi, \"Ideologie Politiche\", Mondadori università, Milano 2023; N. Bobbio, \"Teorie politiche e ideologie nell'Italia del Novecento\", Passigli editori, Firenze 2025; C. Galli, \"Ideologia\", Il Mulino, Bologna 2022; N. Irti, \"La tenaglia. In difesa dell'ideologia politica\", Laterza, Roma-Bari 2014."
       },
       {
-       "titolo": "Parole al potere. Discorsi politici italiani",
-       "autori": null,
-       "editore": "Rizzoli",
-       "anno": 2011,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "\"Parole al potere. Discorsi politici italiani\", a cura di G. Pedullà, Rizzoli, Milano 2011"
-      },
-      {
        "titolo": "Il Cisalpino (1945), storia e antologia di un settimanale federalista",
        "autori": "S.B. Galli",
        "editore": null,
@@ -386903,30 +386231,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-della-cultura-contemporanea-5",
      "libri": [
-      {
-       "titolo": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita"
-      },
-      {
-       "titolo": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)"
-      },
       {
        "titolo": "Donald Sassoon, La cultura degli europei. Dal 1800 a oggi, Milano, BUR, 2011 (dalla terza parte, 1880-1920. La rivoluzione)",
        "autori": null,
@@ -388546,18 +387850,6 @@
        "citazione": "A. Briggs, P. Burke, Storia sociale dei media. Da Gutenberg a Internet, Bologna, Il Mulino, 2010, pp. 181-397 (o altra edizione dal capitolo sulla radio fino alla fine del libro)"
       },
       {
-       "titolo": "Il fascismo delle cose. Oggetti e consumi nel Ventennio",
-       "autori": "E. Scarpellini",
-       "editore": "Einaudi",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "E. Scarpellini, Il fascismo delle cose. Oggetti e consumi nel Ventennio, Torino, Einaudi, 2026 (anche ebook) solo fino a p. 198, testo consigliato"
-      },
-      {
        "titolo": "La Nuova Hollywood. Dalla rinascita degli anni Sessanta all'era del blockbuster",
        "autori": "G. King",
        "editore": "Einaudi",
@@ -389184,18 +388476,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Gunelius S., Harry Potter. Come creare un business da favola, Egea, 2008."
-      },
-      {
-       "titolo": "Economia e Management delle aziende editoriali",
-       "autori": "Preite D., Fontanella A.",
-       "editore": "Egea",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Preite D., Fontanella A., Economia e Management delle aziende editoriali, Egea, 2025."
       },
       {
        "titolo": "Magnani Paola, Proprietà intellettuale e industrie culturali, Egea, 2023",
@@ -391625,18 +390905,6 @@
        "citazione": "T. C. Jai, Omnichannel Retailing for the fashion business, Bloomsbury, 2022 (capitoli da 1 a 10 inclusi)"
       },
       {
-       "titolo": "A. Vanska, O. Gurova, Understanding fashion scandals, Bloomsbury, 2024",
-       "autori": null,
-       "editore": null,
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Vanska, O. Gurova, Understanding fashion scandals, Bloomsbury, 2024"
-      },
-      {
        "titolo": "P. von Wachernfeldt, M. Petersson McIntyre, Luxury Fashion and Media Communication, Bloomsbury, 2023",
        "autori": null,
        "editore": null,
@@ -393310,18 +392578,6 @@
        "citazione": "Simboli della politica, a cura di Francesco Benigno e Luca Scuccimarra, Roma, Viella, 2010 [Introduzione e due capitoli a scelta]."
       },
       {
-       "titolo": "Simboli della politica, a cura di Francesco Benigno e Luca Scuccimarra, Roma, Viella, 2010",
-       "autori": null,
-       "editore": null,
-       "anno": 2010,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Simboli della politica, a cura di Francesco Benigno e Luca Scuccimarra, Roma, Viella, 2010"
-      },
-      {
        "titolo": "La morte per la patria. La celebrazione dei caduti dal Risorgimento alla Repubblica, a cura di Oliver Janz e Lutz Klinkhammer, Roma, Donzelli, 2008",
        "autori": null,
        "editore": null,
@@ -393568,7 +392824,7 @@
    "url": "https://efe.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000KBD-28",
@@ -395649,7 +394905,7 @@
    "url": "https://ecgs.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBO-38",
@@ -398330,7 +397586,7 @@
    "url": "https://flsa.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CBG-56",
@@ -400072,18 +399328,6 @@
        "tipo": null,
        "note": null,
        "citazione": "B. Lo Turco, Il suono della conoscenza. Oralità, scrittura e pensiero in India, ed. Unicopli, Milano, 2023, testo integrale."
-      },
-      {
-       "titolo": "C. Della Casa, Corso di Sanscrito, Milano: Unicopli, edizione aggiornata 2021",
-       "autori": null,
-       "editore": null,
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "C. Della Casa, Corso di Sanscrito, Milano: Unicopli, edizione aggiornata 2021"
       },
       {
        "titolo": "L'induismo. Temi, tradizioni, prospettive",
@@ -407862,18 +407106,6 @@
        "citazione": "Raffaele Romanelli, Novecento. Lezioni di storia contemporanea, Il Mulino, 2014"
       },
       {
-       "titolo": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino",
-       "autori": null,
-       "editore": "il Mulino",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino"
-      },
-      {
        "titolo": "Tommaso Detti, Giovanni Gozzini, Storia contemporanea, vol. 1. L'Ottocento, Pearson",
        "autori": null,
        "editore": "Pearson",
@@ -408948,7 +408180,7 @@
    "url": "https://mef.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBG-26",
@@ -410332,7 +409564,7 @@
    "url": "https://fisica-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF202700000FBP-9",
@@ -416700,7 +415932,7 @@
    "url": "https://geophysics.cdl.unimi.it/en/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBK-13",
@@ -418993,7 +418225,7 @@
    "url": "https://merged.cdl.unimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000GBG-40",
@@ -420037,7 +419269,7 @@
    "url": "https://gps.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBI-34",
@@ -423855,7 +423087,7 @@
    "url": "https://hcai.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-46",
@@ -428543,7 +427775,7 @@
    "url": "https://informatica-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -432466,7 +431698,7 @@
        "citazione": "6th edition: Springer Nature Switzerland AG 2022 ISBN:978-3-031-05920-9"
       },
       {
-       "titolo": "ISBN:978-3-031-05921-6 (eBook) ISBN:9788880084099",
+       "titolo": "ISBN:978-3-031-05921-6 (eBook)",
        "autori": null,
        "editore": null,
        "anno": null,
@@ -432475,7 +431707,7 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "ISBN:978-3-031-05921-6 (eBook) ISBN:9788880084099"
+       "citazione": "ISBN:978-3-031-05921-6 (eBook)"
       }
      ],
      "esami": [
@@ -435640,7 +434872,7 @@
    "url": "https://llmsd.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000ABA-53",
@@ -440520,7 +439752,7 @@
    "url": "https://letteremoderne.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CBB-78",
@@ -456158,18 +455390,6 @@
        "citazione": "Raffaele Romanelli, Novecento. Lezioni di storia contemporanea, Il Mulino, 2014"
       },
       {
-       "titolo": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino",
-       "autori": null,
-       "editore": "il Mulino",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Raffaele Romanelli, Ottocento. Lezioni di storia contemporanea, il Mulino"
-      },
-      {
        "titolo": "Tommaso Detti, Giovanni Gozzini, Storia contemporanea, vol. 1. L'Ottocento, Pearson",
        "autori": null,
        "editore": "Pearson",
@@ -457122,18 +456342,6 @@
        "citazione": "Chi non ha potuto frequentare il corso, oltre all'attento studio di uno a scelta fra i due manuali di C. Capra, Storia Moderna (1492-1848), Firenze, Le Monnier, o successive edizioni, oppure V. Criscuolo, Storia Moderna, Milano, Pearson, 2019 oltre a R. Bizzocchi, Guida allo studio della storia moderna, Roma-Bari, Laterza, 2002"
       },
       {
-       "titolo": "Gli italiani prima dell'Italia",
-       "autori": "C. Capra",
-       "editore": "Carocci",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "C. Capra, Gli italiani prima dell'Italia, Roma, Carocci, 2014"
-      },
-      {
        "titolo": "Dal Nuovo mondo all'America. Scoperte geografiche e colonialismo (secoli XV-XVI)",
        "autori": "M. Donattini",
        "editore": "Roma Carocci",
@@ -457339,7 +456547,7 @@
    "url": "https://lin.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000KBA-88",
@@ -461763,18 +460971,6 @@
        "citazione": "2008), Tōkyō: Shōgakukan, ISBN: 4095154527"
       },
       {
-       "titolo": "Kanji. Grande dizionario giapponese-italiano dei caratteri, di Simone Guerra (2015), Bologna: Zanichelli,",
-       "autori": null,
-       "editore": "di Simone Guerra (2015)",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Kanji. Grande dizionario giapponese-italiano dei caratteri, di Simone Guerra (2015), Bologna: Zanichelli,"
-      },
-      {
        "titolo": "Snowden (quinta edizione 2003), Tōkyō: Kenkyūsha, ISBN: 9784767420264",
        "autori": null,
        "editore": null,
@@ -461811,7 +461007,19 @@
        "citazione": "Daijirin, di Matsumura Akira (quarta edizione 2019), Tōkyō: Sanseidō, ISBN: 4385139067"
       },
       {
-       "titolo": "Kōjien, di Shinmura Izuru (settima edizione 2018), Tōkyō: Iwanami, ISBN: 9784000801317 ISBN: 8808263347",
+       "titolo": "Kanji. Grande dizionario giapponese-italiano dei caratteri, di Simone Guerra (2015), Bologna: Zanichelli, ISBN: 8808263347",
+       "autori": null,
+       "editore": "di Simone Guerra (2015)",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": "8808263347",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Kanji. Grande dizionario giapponese-italiano dei caratteri, di Simone Guerra (2015), Bologna: Zanichelli, ISBN: 8808263347"
+      },
+      {
+       "titolo": "Kōjien, di Shinmura Izuru (settima edizione 2018), Tōkyō: Iwanami, ISBN: 9784000801317",
        "autori": null,
        "editore": null,
        "anno": 2018,
@@ -461820,7 +461028,7 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Kōjien, di Shinmura Izuru (settima edizione 2018), Tōkyō: Iwanami, ISBN: 9784000801317 ISBN: 8808263347"
+       "citazione": "Kōjien, di Shinmura Izuru (settima edizione 2018), Tōkyō: Iwanami, ISBN: 9784000801317"
       }
      ],
      "esami": [],
@@ -466377,7 +465585,7 @@
    "url": "https://lingue-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CBD-228",
@@ -472672,30 +471880,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-della-cultura-contemporanea-2",
      "libri": [
-      {
-       "titolo": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita"
-      },
-      {
-       "titolo": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)"
-      },
       {
        "titolo": "Donald Sassoon, La cultura degli europei. Dal 1800 a oggi, Milano, BUR, 2011 (dalla terza parte, 1880-1920. La rivoluzione)",
        "autori": null,
@@ -488420,30 +487604,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-della-cultura-contemporanea-1",
      "libri": [
       {
-       "titolo": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita"
-      },
-      {
-       "titolo": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)"
-      },
-      {
        "titolo": "Donald Sassoon, La cultura degli europei. Dal 1800 a oggi, Milano, BUR, 2011 (dalla terza parte, 1880-1920. La rivoluzione)",
        "autori": null,
        "editore": null,
@@ -496363,7 +495523,7 @@
    "url": "https://mass.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000KBE-29",
@@ -498098,7 +497258,7 @@
    "url": "https://mhr.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF202700000BBO-7",
@@ -499830,7 +498990,7 @@
    "url": "https://mie.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBH-30",
@@ -501473,7 +500633,7 @@
    "url": "https://matematica-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -508286,16 +507446,28 @@
        "citazione": "\"The Arithmetic of Elliptic Curves\", J.H. Silverman. Graduate Texts in Mathematics, Vol. 106. Springer, New York. (2009)."
       },
       {
-       "titolo": "Local class field theory",
-       "autori": "Iwasawa, K.",
-       "editore": "Oxford University Press",
-       "anno": 1986,
+       "titolo": "ISBN-10: 0950273422, ISBN-13: 978-0950273426",
+       "autori": null,
+       "editore": null,
+       "anno": null,
        "edizione": null,
        "isbn": "0950273422",
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Iwasawa, K. (1986). Local class field theory. Oxford University Press. ISBN-10: 0950273422, ISBN-13: 978-0950273426"
+       "citazione": "ISBN-10: 0950273422, ISBN-13: 978-0950273426"
+      },
+      {
+       "titolo": "Local class field theory",
+       "autori": "Iwasawa, K.",
+       "editore": "Oxford University Press",
+       "anno": 1986,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Iwasawa, K. (1986). Local class field theory. Oxford University Press."
       }
      ],
      "esami": [],
@@ -508388,7 +507560,7 @@
    "url": "https://medicalbiotechnology.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000DBB-30",
@@ -509388,7 +508560,7 @@
    "url": "https://migrations.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBM-33",
@@ -510583,7 +509755,7 @@
    "url": "https://mbc.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBI-40",
@@ -512819,7 +511991,7 @@
    "url": "https://mbb.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBS-33",
@@ -514881,7 +514053,7 @@
    "url": "https://mcmp.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CBJ-110",
@@ -518052,7 +517224,7 @@
    "url": "https://neuropsicologia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000DBD-27",
@@ -519090,7 +518262,7 @@
    "url": "https://plantscience.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBJ-31",
@@ -520736,7 +519908,7 @@
    "url": "https://pppa.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBJ-27",
@@ -525083,42 +524255,6 @@
        "citazione": "ANDERSON, S. A., NUSSBAUM, M. C. (2018), Confronting Torture. Essays on the Ethics, Legality, History, and Psychology of Torture Today, Chicago, University of Chicago Press (choice only among part III and IV)"
       },
       {
-       "titolo": "LEVINSON, S. (ed)(2004), Torture. A Collection, Oxford, Oxford University Press.",
-       "autori": null,
-       "editore": "Oxford",
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "LEVINSON, S. (ed)(2004), Torture. A Collection, Oxford, Oxford University Press."
-      },
-      {
-       "titolo": "PRIMORATZ, I. (ed.)(2004), Terrorism. The Philosophical Issues, London, Palgrave.",
-       "autori": null,
-       "editore": null,
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "PRIMORATZ, I. (ed.)(2004), Terrorism. The Philosophical Issues, London, Palgrave."
-      },
-      {
-       "titolo": "ROSTBØLL, C. F., SCAVENIUS T. (eds.)(2018), Compromise and Disagreement in Contemporary Political Theory, NY, Routledge.",
-       "autori": null,
-       "editore": "Routledge",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ROSTBØLL, C. F., SCAVENIUS T. (eds.)(2018), Compromise and Disagreement in Contemporary Political Theory, NY, Routledge."
-      },
-      {
        "titolo": "Interpretation and Social Criticism",
        "autori": "WALZER, M. (1985)",
        "editore": null,
@@ -525612,7 +524748,7 @@
    "url": "https://psicologia-sanita.cdl.unimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000DBA-44",
@@ -527238,7 +526374,7 @@
    "url": "https://qbio.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBT-32",
@@ -528840,7 +527976,7 @@
    "url": "https://rel.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBA-66",
@@ -531478,18 +530614,6 @@
        "tipo": null,
        "note": null,
        "citazione": "F. Cooper (2019), AFRICA SINCE 1940: THE PAST OF THE PRESENT, 2nd Ed., Cambridge U.P."
-      },
-      {
-       "titolo": "NEITHER SETTLER NOR NATIVE: The Making and Unmaking of Permanent Minorities",
-       "autori": "M. Mamdani",
-       "editore": "Harvard University Press",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Mamdani, (2020) NEITHER SETTLER NOR NATIVE: The Making and Unmaking of Permanent Minorities, Harvard University Press"
       },
       {
        "titolo": "CITIZEN AND SUBJECT. CONTEMPORARY AFRICA AND THE LEGACY OF LATE COLONIALISM",
@@ -534687,7 +533811,7 @@
    "url": "https://safetyassessment.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000EBB-15",
@@ -536054,7 +535178,7 @@
    "url": "https://afb.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000ZBB-12",
@@ -536646,7 +535770,7 @@
    "url": "https://sport.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -538122,7 +537246,7 @@
    "url": "https://sas.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -539907,7 +539031,7 @@
    "url": "https://biotecnologiaveterinaria.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000HBA-32",
@@ -541742,7 +540866,7 @@
    "url": "https://scienzechimiche.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -545795,7 +544919,7 @@
    "url": "https://sco.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000KBB-40",
@@ -547814,7 +546938,7 @@
    "url": "https://sppp.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -549052,7 +548176,7 @@
    "url": "https://scienzeterra.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBL-78",
@@ -554107,7 +553231,7 @@
    "url": "https://psp.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -555205,7 +554329,7 @@
    "url": "https://psta.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -556036,7 +555160,7 @@
    "url": "https://pstd.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-41",
@@ -556753,7 +555877,7 @@
    "url": "https://scienzealimentari-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -558991,7 +558115,7 @@
    "url": "https://produzionianimali-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -561541,7 +560665,7 @@
    "url": "https://scienzefilosofiche.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000CBC-213",
@@ -567479,18 +566603,6 @@
        "citazione": "Il materiale utilizzato in classe sarà caricato sul Team \"Teorie dell'immagine in movimento\", Canale: Edizione 2026-2027, Codice: cs4pj2r."
       },
       {
-       "titolo": "Teorie del cinema. Il dibattito contemporaneo",
-       "autori": "A. D'Aloia, R. Eugeni",
-       "editore": "Cortina",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. D'Aloia, R. Eugeni (a cura di), Teorie del cinema. Il dibattito contemporaneo, Cortina, Milano 2017,"
-      },
-      {
        "titolo": "Teorie del film",
        "autori": "T. Elsaesser, M. Hagener",
        "editore": "Einaudi",
@@ -571959,7 +571071,7 @@
    "url": "https://sio.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -572612,7 +571724,7 @@
    "url": null,
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "nome": "Etica, filosofia delle sc. ostetriche, ginecol. e neonatologiche e leadership nella pratica prof. avanz. e specializzata Mod: Medicina legale Turno: Turno",
@@ -572694,7 +571806,7 @@
    "url": null,
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "nome": "Assessment infermieristico avanzato e monitoraggio in area critica Mod: Anestesiologia Turno: Lezioni",
@@ -572869,7 +571981,7 @@
    "url": null,
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "nome": "Assistenza infermieristica specialistica neonatale e pediatrica a media complessità di cura Mod: Cardiologia e cardiochirurgia pediatrica Turno: Turno",
@@ -573014,7 +572126,7 @@
    "url": null,
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "nome": "Assessment clinico avanzato, triage territoriale e modelli interprofessionali di cure integrate Mod: Malattie dell'apparato cardiovascolare Turno: Turno",
@@ -573167,7 +572279,7 @@
    "url": "https://conservazionebeniculturali-lm.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBE-45",
@@ -574855,7 +573967,7 @@
    "url": "https://gov.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000BBE-67",
@@ -576481,18 +575593,6 @@
        "citazione": "Un testo a scelta tra: B.-C. Han, Che cos'è il potere?, Nottetempo, 2019; A. Weale, Il mito della volontà popolare, Luiss University Press, 2020; J. Dorado Romero, Democrazia tragica, Liberedizioni, 2026."
       },
       {
-       "titolo": "Un testo a scelta tra: B.-C. Han, Che cos'è il potere?, Nottetempo, 2019; A. Weale, Il mito della volontà popolare, Luiss University Press, 2020.",
-       "autori": null,
-       "editore": "Luiss University Press",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Un testo a scelta tra: B.-C. Han, Che cos'è il potere?, Nottetempo, 2019; A. Weale, Il mito della volontà popolare, Luiss University Press, 2020."
-      },
-      {
        "titolo": "Un testo a scelta tra: Y. Mény, Le vie della democrazia, il Mulino, 2024; J. Dorado Romero, Democrazia tragica, Liberedizioni, 2026; C. Galli, Democrazia, ultimo atto?, Einaudi 2023; D. Graeber, Critica della democrazia occidentale, Elèuthera, 2012.",
        "autori": null,
        "editore": "il Mulino",
@@ -577146,18 +576246,6 @@
        "tipo": null,
        "note": null,
        "citazione": "F. Cooper (2019), AFRICA SINCE 1940: THE PAST OF THE PRESENT, 2nd Ed., Cambridge U.P."
-      },
-      {
-       "titolo": "NEITHER SETTLER NOR NATIVE: The Making and Unmaking of Permanent Minorities",
-       "autori": "M. Mamdani",
-       "editore": "Harvard University Press",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Mamdani, (2020) NEITHER SETTLER NOR NATIVE: The Making and Unmaking of Permanent Minorities, Harvard University Press"
       },
       {
        "titolo": "CITIZEN AND SUBJECT. CONTEMPORARY AFRICA AND THE LEGACY OF LATE COLONIALISM",
@@ -581051,7 +580139,7 @@
    "url": "https://scienzeriabilitative.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -581922,7 +581010,7 @@
    "url": "https://scienzestoriche.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000C85-27",
@@ -584861,18 +583949,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Scarpellini, Emanuela, Material Nation: A Consumer's History of Modern Italy, Oxford, Oxford University Press 2011."
-      },
-      {
-       "titolo": "Peter Burke, What is Cultural History?, Cambridge, Polity 2004",
-       "autori": null,
-       "editore": "Cambridge",
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Peter Burke, What is Cultural History?, Cambridge, Polity 2004"
       }
      ],
      "esami": [
@@ -585220,18 +584296,6 @@
        "tipo": null,
        "note": null,
        "citazione": "L. Bertoni, Pavia alla fine del Duecento. Una società urbana tra crescita e crisi, Bologna, Clueb"
-      },
-      {
-       "titolo": "Il marchese e la città. Le signorie di Oberto Pelavicino",
-       "autori": "M. Moglia",
-       "editore": "Bruno Mondadori",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Moglia, Il marchese e la città. Le signorie di Oberto Pelavicino, Bruno Mondadori"
       },
       {
        "titolo": "Il marchese e la città. Le signorie di Oberto Pelavicino",
@@ -589486,30 +588550,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-della-cultura-contemporanea-3",
      "libri": [
       {
-       "titolo": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Albertina Vittoria, I luoghi della cultura. Istituzioni, riviste e circuiti culturali nell'Italia del '900, Roma, Carocci, in uscita"
-      },
-      {
-       "titolo": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Irene Piazzoni, Il Novecento dei libri. Una storia dell'editoria italiana, Roma, Carocci, 2021 (capp. 1-3 o capp. 4-6)"
-      },
-      {
        "titolo": "Donald Sassoon, La cultura degli europei. Dal 1800 a oggi, Milano, BUR, 2011 (dalla terza parte, 1880-1920. La rivoluzione)",
        "autori": null,
        "editore": null,
@@ -592551,18 +591591,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/storia-del-colonialismo-e-della-decolonizzazione-0",
      "libri": [
       {
-       "titolo": "Manuali: Wolfgang Reinhard, Storia del colonialismo, Einaudi; unitamente a Michael Burleigh, La genesi del mondo contemporaneo. Il crollo degli imperi coloniali 1945-1965, Feltrinelli (oppure: Id., Small Wars, Far Away Places: The Genesis of the Modern World 1945-65, Macmillan)",
-       "autori": null,
-       "editore": "Einaudi",
-       "anno": 1965,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Manuali: Wolfgang Reinhard, Storia del colonialismo, Einaudi; unitamente a Michael Burleigh, La genesi del mondo contemporaneo. Il crollo degli imperi coloniali 1945-1965, Feltrinelli (oppure: Id., Small Wars, Far Away Places: The Genesis of the Modern World 1945-65, Macmillan)"
-      },
-      {
        "titolo": "Cemil Aydin, Il lungo Ottocento. Una storia politica internazionale, Einaudi",
        "autori": null,
        "editore": "Einaudi",
@@ -592633,18 +591661,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Nicola Labanca, Oltremare. Storia dell'espansione coloniale italiana, il Mulino"
-      },
-      {
-       "titolo": "Antonio Morone, a cura di, La fine del colonialismo italiano. Politica, società e memorie, Le Monnier",
-       "autori": null,
-       "editore": "Le Monnier",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Antonio Morone, a cura di, La fine del colonialismo italiano. Politica, società e memorie, Le Monnier"
       },
       {
        "titolo": "Benjamin Stora, La guerra d'Algeria, il Mulino, unitamente a Mitchell K. Hall, La guerra del Vietnam, il Mulino",
@@ -594714,18 +593730,6 @@
        "citazione": "P.R. Rössner, From the Black Death to the New World (c.1350- 1500), in R. Naismith (ed.), Money and Coinage in the Middle Ages, Leiden, Brill 2018, pp. 63-92 (disponibile in formato pdf open access: https://brill.com/display/book/9789004383098/BP000009.xml )"
       },
       {
-       "titolo": "L. Travaini, a cura di, Valori e disvalori simbolici delle monete. I trenta denari di Giuda, Roma, Quasar 2009, pp. 13-78.",
-       "autori": null,
-       "editore": null,
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "L. Travaini, a cura di, Valori e disvalori simbolici delle monete. I trenta denari di Giuda, Roma, Quasar 2009, pp. 13-78."
-      },
-      {
        "titolo": "L. Travaini, Monete e storia nell'Italia medievale, Roma, Istituto Poligrafico e Zecca dello Stato, 2007, capitoli 1-5, pp. 11-134 (NO fine capitolo 5 e capitolo 6).",
        "autori": null,
        "editore": null,
@@ -595339,18 +594343,6 @@
        "citazione": "A. Briggs, P. Burke, Storia sociale dei media. Da Gutenberg a Internet, Bologna, Il Mulino, 2010, pp. 181-397 (o altra edizione dal capitolo sulla radio fino alla fine del libro)"
       },
       {
-       "titolo": "Il fascismo delle cose. Oggetti e consumi nel Ventennio",
-       "autori": "E. Scarpellini",
-       "editore": "Einaudi",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "E. Scarpellini, Il fascismo delle cose. Oggetti e consumi nel Ventennio, Torino, Einaudi, 2026 (anche ebook) solo fino a p. 198, testo consigliato"
-      },
-      {
        "titolo": "La Nuova Hollywood. Dalla rinascita degli anni Sessanta all'era del blockbuster",
        "autori": "G. King",
        "editore": "Einaudi",
@@ -595606,7 +594598,7 @@
    "url": "https://sicurezzainformatica.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -597740,7 +596732,7 @@
    "url": "https://arte.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CBA-84",
@@ -598246,18 +597238,6 @@
        "tipo": null,
        "note": null,
        "citazione": "L'uomo nero GREEN, \"L'Uomo nero. Materiali per una storia delle arti della modernità\", n. 22 2025"
-      },
-      {
-       "titolo": "Mario Schifano, a cura di D. Lancioni, Milano, Electa, 2026",
-       "autori": null,
-       "editore": null,
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mario Schifano, a cura di D. Lancioni, Milano, Electa, 2026"
       }
      ],
      "esami": [
@@ -599922,18 +598902,6 @@
        "citazione": ". Rosalind Krauss, Teoria e storia della fotografia, Milano, Bruno Mondadori, 1996 (ediz. italiana a cura di Elio Grazioli; 1a ediz. Le photographique. Pour une théorie des écarts, Paris, Macula, 1990) [Prefazione, Introduzione, Cap. 4, 11]"
       },
       {
-       "titolo": "André Gunthert, L'immagine condivisa. La fotografia digitale, Contrasto, Milano 2016",
-       "autori": null,
-       "editore": null,
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "André Gunthert, L'immagine condivisa. La fotografia digitale, Contrasto, Milano 2016"
-      },
-      {
        "titolo": ". Valentino Catricalà, Media Art. Prospettive delle arti verso il XXI secolo, Mimesis Editore, Milano 2016 [Premessa, Introduzione, cap. 1, 2, 3]",
        "autori": null,
        "editore": "Mimesis Editore",
@@ -599944,18 +598912,6 @@
        "tipo": null,
        "note": null,
        "citazione": ". Valentino Catricalà, Media Art. Prospettive delle arti verso il XXI secolo, Mimesis Editore, Milano 2016 [Premessa, Introduzione, cap. 1, 2, 3]"
-      },
-      {
-       "titolo": "L'uomo nero",
-       "autori": "L'uomo nero remix, a cura di Davide Colombo",
-       "editore": null,
-       "anno": 2027,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": ". L'uomo nero remix, a cura di Davide Colombo, \"L'uomo nero\", n. 25-26, primavera 2027"
       }
      ],
      "esami": [
@@ -600903,7 +599859,7 @@
    "url": "https://sic.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000FBD-90",
@@ -604163,7 +603119,7 @@
    "url": "https://snrm.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000GBD-20",
@@ -605023,7 +603979,7 @@
    "url": "https://tal.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000CBL-38",
@@ -606064,18 +605020,6 @@
        "tipo": null,
        "note": null,
        "citazione": "L. Mango, Il Novecento del teatro. Una storia, Roma, Carocci, 2019."
-      },
-      {
-       "titolo": "Dario Fo",
-       "autori": "M. Pizza",
-       "editore": "Carocci",
-       "anno": 2026,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Pizza, Dario Fo, Roma, Carocci, 2026."
       },
       {
        "titolo": "Il teatro di narrazione. Dalle periferie della storia ai grandi teatri italiani",
@@ -610418,7 +609362,7 @@
    "url": "https://mountainside.cdl.unimi.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000GBF-22",
@@ -611301,7 +610245,7 @@
    "url": "https://ctf.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-40",
@@ -613862,16 +612806,16 @@
        "citazione": "Kumar, Abbas, Aster. Robbins e Contran - Le basi patologiche delle malattie. EDRA 2021"
       },
       {
-       "titolo": "Abul K. Abbas, Andrew H. Lichtman, Shiv Pillai. Le basi dell'immunologia. Fisiopatologia del sistema immunitario. Edra 2017 ISBN: 9788836232178",
+       "titolo": "Abul K. Abbas, Andrew H. Lichtman, Shiv Pillai. Le basi dell'immunologia. Fisiopatologia del sistema immunitario. Edra 2017",
        "autori": null,
        "editore": null,
        "anno": 2017,
        "edizione": null,
-       "isbn": "9788836232178",
+       "isbn": null,
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Abul K. Abbas, Andrew H. Lichtman, Shiv Pillai. Le basi dell'immunologia. Fisiopatologia del sistema immunitario. Edra 2017 ISBN: 9788836232178"
+       "citazione": "Abul K. Abbas, Andrew H. Lichtman, Shiv Pillai. Le basi dell'immunologia. Fisiopatologia del sistema immunitario. Edra 2017"
       }
      ],
      "esami": [
@@ -617056,7 +616000,7 @@
    "url": "https://farmacia.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-40",
@@ -623361,18 +622305,6 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Gasco, Gualtieri, Melchiorre: \"Chimica Farmaceutica\" Casa Editrice Ambrosiana."
-      },
-      {
-       "titolo": "Chimica Farmaceutica",
-       "autori": "Gasco, Gualtieri, Melchiorre",
-       "editore": "Casa Editrice Ambrosiana",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
        "citazione": "Gasco, Gualtieri, Melchiorre: \"Chimica Farmaceutica\" Casa Editrice Ambrosiana, ultima edizione."
       },
       {
@@ -624768,7 +623700,7 @@
    "url": "https://giurisprudenza.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000ACA-278",
@@ -626443,18 +625375,6 @@
        "citazione": "I. Fargnoli, M. De Bernardi, Percorsi di diritto romano tra personae, res e actiones, Torino, 2017."
       },
       {
-       "titolo": "Manuale di diritto privato romano",
-       "autori": "M. Marrone",
-       "editore": "Giappichelli",
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Marrone, Manuale di diritto privato romano, Torino: Giappichelli, 2004."
-      },
-      {
        "titolo": "Il pretore disperato",
        "autori": "J.-D. Rodríguez Martín",
        "editore": "Giappichelli",
@@ -626934,18 +625854,6 @@
        "tipo": null,
        "note": null,
        "citazione": "A. Gambaro - R. Sacco, Sistemi giuridici comparati, 5ª ed., Torino, Utet, 2024."
-      },
-      {
-       "titolo": "A. Candian - A. Gambaro, Casi e materiali per un corso di diritto privato comparato, 3ª ed., Torino, Giappichelli, 2025.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": 2025,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Candian - A. Gambaro, Casi e materiali per un corso di diritto privato comparato, 3ª ed., Torino, Giappichelli, 2025."
       },
       {
        "titolo": "Che cos'è il diritto comparato",
@@ -627538,18 +626446,6 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/sociologia-del-diritto",
      "libri": [
-      {
-       "titolo": "Diritto e società. Elementi di sociologia del diritto",
-       "autori": "V. Ferrari",
-       "editore": "Laterza",
-       "anno": 2012,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "V. Ferrari, Diritto e società. Elementi di sociologia del diritto, Laterza, Roma-Bari 2012 (o ed. successive)"
-      },
       {
        "titolo": "V. Ferrari, La dinamica del diritto, in V. Ferrari, Lineamenti di sociologia del diritto. I. Azione giuridica e sistema normativo, Laterza, Roma-Bari 1997. (il testo è disponibile su Ariel)",
        "autori": null,
@@ -628317,18 +627213,6 @@
        "citazione": "M. MAGNANI, Diritto del lavoro, Giappichelli, Torino, 2025"
       },
       {
-       "titolo": "O. MAZZOTTA, Manuale di diritto del lavoro, Cedam, ult. ed.",
-       "autori": null,
-       "editore": "Cedam",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "O. MAZZOTTA, Manuale di diritto del lavoro, Cedam, ult. ed."
-      },
-      {
        "titolo": "per la parte speciale: M.T. Carinci, A. Tursi, Il diritto del lavoro tra passato e futuro, Giappichelli, 2025.",
        "autori": null,
        "editore": "Giappichelli",
@@ -628894,18 +627778,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Per gli studenti provenienti da altre Facoltà, l'integrazione dovrà essere concordata con il docente a seconda del programma svolto presso la Facoltà di provenienza."
-      },
-      {
-       "titolo": "Storia del diritto in Europa. Dal medioevo all'età contemporanea",
-       "autori": "A. Padoa Schioppa",
-       "editore": "Il Mulino",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Padoa Schioppa, Storia del diritto in Europa. Dal medioevo all'età contemporanea, Bologna, Il Mulino, 2016, seconda edizione pp. 17-494."
       },
       {
        "titolo": "G.S. Pene Vidari, Storia del diritto in età medievale e moderna, Torino, Giappichelli, 2023 (pp. 1-312) + Elementi di storia del diritto europeo. L'età contemporanea Torino, Giappichelli, 2023 (pp. 150). I due volumi sono anche acquistabili a prezzo agevolato in un unico kit (codice ISBN 97912211549",
@@ -630503,18 +629375,6 @@
        "citazione": "F.G. SCOCA (a cura di), Diritto amministrativo, Giappichelli, Torino, ultima edizione (fino al capitolo 2 della Parte 8 incluso)."
       },
       {
-       "titolo": "A. TRAVI, Lezioni di giustizia amministrativa, Torino, Giappichelli, ultima edizione",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. TRAVI, Lezioni di giustizia amministrativa, Torino, Giappichelli, ultima edizione"
-      },
-      {
        "titolo": "F. G. SCOCA (a cura di), Giustizia amministrativa, Torino, Giappichelli, ultima edizione.",
        "autori": null,
        "editore": "Giappichelli",
@@ -631894,18 +630754,6 @@
        "tipo": null,
        "note": null,
        "citazione": "E. Merlin, Elementi di diritto processuale civile, II, Il processo di primo grado e le impugnazioni, Torino, Giappichelli 2026 (disponibile in libreria solo da metà settembre 2026)"
-      },
-      {
-       "titolo": "Diritto processuale civile, vol. II",
-       "autori": "F. P. Luiso",
-       "editore": "Giuffrè",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "F. P. Luiso, Diritto processuale civile, vol. II, Milano, Giuffrè, ultima edizione."
       },
       {
        "titolo": "C. Mandrioli - A. Carratta, Corso di diritto processuale civile, vol. III, Editio minor, Torino Giappichelli, ultima edizione, comprensivo di tutti i Capitoli sopra indicati.",
@@ -635137,18 +633985,6 @@
        "tipo": null,
        "note": null,
        "citazione": "R. VILLATA, Scritti in tema di questioni di giurisdizione (tra giudice ordinario e giudice amministrativo), Padova, Wolters Kluwer, II ed."
-      },
-      {
-       "titolo": "ALDO TRAVI, Lezioni di giustizia amministrativa, Torino, Giappichelli, ultima edizione.",
-       "autori": null,
-       "editore": "Giappichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ALDO TRAVI, Lezioni di giustizia amministrativa, Torino, Giappichelli, ultima edizione."
       },
       {
        "titolo": "FRANCESCO GOISIS, La tutela del cittadino nei confronti delle sanzioni amministrative tra diritto nazionale ed europeo, Torino, 2018.",
@@ -653467,7 +652303,7 @@
    "url": "https://ims.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000DCE-146",
@@ -659866,7 +658702,7 @@
    "url": "https://medicina-centrale.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000DCA-163",
@@ -667276,42 +666112,6 @@
        "tipo": null,
        "note": null,
        "citazione": "ISBN 10: 1-4160-3675-X ISBN 13: 978-1-4160-3675-3 ISBN-13: 978-0071624978"
-      },
-      {
-       "titolo": "ISBN 10: 1-4160-3675-X",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "141603675X",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN 10: 1-4160-3675-X"
-      },
-      {
-       "titolo": "ISBN 13: 978-1-4160-3675-3",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9781416036753",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN 13: 978-1-4160-3675-3"
-      },
-      {
-       "titolo": "ISBN-13: 978-0071624978",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9780071624978",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "ISBN-13: 978-0071624978"
       }
      ],
      "esami": [
@@ -669348,7 +668148,7 @@
    "url": "https://medicina-vialba.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000DCB-127",
@@ -676669,7 +675469,7 @@
    "url": "https://medicina-spaolo.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF2027000DCC-132",
@@ -683662,7 +682462,7 @@
    "url": "https://veterinaria.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-38",
@@ -688613,7 +687413,7 @@
    "url": "https://odontoiatria.cdl.unimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000DCD-49",
@@ -690561,7 +689361,7 @@
    "url": "https://agricoltura-digitale.cdl.unimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "AF20270000B26-39",

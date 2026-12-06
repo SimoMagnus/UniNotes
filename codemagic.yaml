@@ -29,8 +29,8 @@ definitions:
       UNINOTES_VERSION: "2026.12.5"
       # stesso numero delle build per Windows e Android di questa versione (Mac App Store: N.1);
       # da togliere o alzare se una build con questo numero è già su App Store Connect.
-      # 153: prima l'ad hoc di diagnosi del microfono su iPhone, poi tutte le piattaforme
-      UNINOTES_BUILD: "153"
+      # 153-154: ad hoc di diagnosi del microfono su iPhone; poi tutte le piattaforme
+      UNINOTES_BUILD: "154"
     flutter: 3.47.5
     xcode: latest
   script:

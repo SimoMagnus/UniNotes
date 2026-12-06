@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unime",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-04",
+ "aggiornato_il": "2026-12-06",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://archeologia-e-storia-arte.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "272",
@@ -3952,7 +3952,7 @@
    "url": "https://unime.coursecatalogue.cineca.it/corsi/2026/10883?annoOrdinamento=2026",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -5939,7 +5939,7 @@
    "url": "https://biotecnologie.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "751",
@@ -8472,7 +8472,7 @@
    "url": "https://chimica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000899",
@@ -12434,7 +12434,7 @@
    "url": "https://consulente-lavoro-scienze-dei-servizi-giuridici.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "170",
@@ -17181,7 +17181,7 @@
    "url": "https://consulente-lavoro-scienze-dei-servizi-giuridici.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "170",
@@ -19073,7 +19073,7 @@
    "url": "https://discipline-arti-della-musica-e-dello-spettacolo.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1633",
@@ -23973,7 +23973,7 @@
    "url": "https://economia-aziendale.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1543",
@@ -26979,7 +26979,7 @@
    "url": "https://economia-banca-e-finanza.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1203",
@@ -29648,7 +29648,7 @@
    "url": "https://filosofia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "6490",
@@ -31908,18 +31908,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/10825/2025/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "Carocci, Roma, 2016.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Carocci, Roma, 2016."
-      },
-      {
        "titolo": "Il linguaggio, origine ed evoluzione",
        "autori": "I. Adornetti",
        "editore": "Carocci",
@@ -33604,18 +33592,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/10825/2019/9999?coorte=2024",
      "libri": [
       {
-       "titolo": "Carocci, Roma, 2016.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Carocci, Roma, 2016."
-      },
-      {
        "titolo": "Il linguaggio, origine ed evoluzione",
        "autori": "I. Adornetti",
        "editore": "Carocci",
@@ -34137,7 +34113,7 @@
    "url": "https://fisica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -37071,7 +37047,7 @@
    "url": "https://fisioterapia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -39081,7 +39057,7 @@
    "url": "https://unime.coursecatalogue.cineca.it/corsi/2026/10885?annoOrdinamento=2026",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -40072,7 +40048,7 @@
    "url": "https://infermieristica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3180",
@@ -42487,7 +42463,7 @@
    "url": "https://infermieristica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -44639,7 +44615,7 @@
    "url": "https://informatica.cdl.unime.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A002597",
@@ -45611,18 +45587,6 @@
        "citazione": "Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill – P.R. Kesten - D.L."
       },
       {
-       "titolo": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di",
-       "autori": null,
-       "editore": "Zanichelli -J.S. Walker",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di"
-      },
-      {
        "titolo": "fisica, V ed., Pearson – -G. Tonzig, Fondamenti di Meccanica Classica – -G.",
        "autori": null,
        "editore": "Pearson – -G. Tonzig",
@@ -45669,18 +45633,6 @@
        "tipo": null,
        "note": null,
        "citazione": "D. Halliday, R. Resnick, J. Wal ker: FONDAMENTI DI FISICA, ottava edizione italiana, volume unico, Zanichelli."
-      },
-      {
-       "titolo": "Corso di Fisica Vol l e 2",
-       "autori": "P.A. Tipler, G. Mosca",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P.A. Tipler, G. Mosca, Corso di Fisica Vol l e 2, IV Ed., Zanichelli"
       },
       {
        "titolo": "Gianni Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill",
@@ -48063,7 +48015,7 @@
    "url": "https://ingegneria-biomedica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -50302,7 +50254,7 @@
    "url": "https://ingegneria-civile.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -53963,18 +53915,6 @@
        "citazione": "Çengel, Yunus A.,| Cimbala, John M. Fluid Mechanics: Fundamentals And Applications, Fourth Edition McGraw-Hill Education, 2018 Exercises: Longo, S. Tanda MG. Chiapponi L. “Problems in Hydraulics and Fluid Mechanics” Springer, 2021"
       },
       {
-       "titolo": "Çengel, Yunus A.,| Cimbala, John M. Fluid Mechanics: Fundamentals And Applications, Fourth Edition McGraw-Hill Education, 2018",
-       "autori": null,
-       "editore": "Fourth Edition McGraw-Hill Education",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Çengel, Yunus A.,| Cimbala, John M. Fluid Mechanics: Fundamentals And Applications, Fourth Edition McGraw-Hill Education, 2018"
-      },
-      {
        "titolo": "Armanini, A. Principles of River Hydraulics- Springer, 2018",
        "autori": null,
        "editore": "A. Principles of River Hydraulics- Springer",
@@ -54084,18 +54024,6 @@
        "tipo": null,
        "note": null,
        "citazione": "M. Mossa, A.F. Petrillo: “Idraulica”, CEA-Milano, 2013. Y. Cengel, J. Cimbala: \"Meccanica dei fluidi\", McGraw-Hill. 2011. A. Ghetti: “Idraulica”, Ed. Libreria Cortina, Padova, 1983. D. Pnueli, C. Gutfinger: “Meccanica dei Fluidi”, Zanichelli, 1995 P. Kundu: “Fluid Mechanics”, Academy Press, 2000 Esercizi: 63 G. Alfonsi, E. Orsi “Problemi di Idraulica e Meccanica dei Fluidi” CEA Milano, 1984"
-      },
-      {
-       "titolo": "Idraulica",
-       "autori": "M. Mossa, A.F. Petrillo",
-       "editore": null,
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Mossa, A.F. Petrillo: “Idraulica”, CEA-Milano, 2013."
       },
       {
        "titolo": "Meccanica dei fluidi",
@@ -54351,7 +54279,7 @@
    "url": "https://ingegneria-elettronica-ed-informatica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -55350,18 +55278,6 @@
        "tipo": null,
        "note": null,
        "citazione": "R. Sedgewick, “Algoritmi in C.”, IV edizione, Pearson, 2015 riferimento - S. Berretti, L. Carnevali, E. Vicario, “Fondamenti di Programmazione – linguaggio C, strutture dati e algoritmi elementari, C++.” IV edizione, Esculapio, 2017"
-      },
-      {
-       "titolo": "Algoritmi in C.",
-       "autori": "R. Sedgewick",
-       "editore": "Pearson",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "R. Sedgewick, “Algoritmi in C.”, IV edizione, Pearson, 2015"
       }
      ],
      "esami": [
@@ -56712,7 +56628,7 @@
    "url": "https://ingegneria-gestionale.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "7982",
@@ -58671,7 +58587,7 @@
    "url": "https://ingegneria-industriale.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -59288,18 +59204,6 @@
        "citazione": "Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill – P.R. Kesten - D.L."
       },
       {
-       "titolo": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di",
-       "autori": null,
-       "editore": "Zanichelli -J.S. Walker",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di"
-      },
-      {
        "titolo": "fisica, V ed., Pearson – -G. Tonzig, Fondamenti di Meccanica Classica – -G.",
        "autori": null,
        "editore": "Pearson – -G. Tonzig",
@@ -59346,18 +59250,6 @@
        "tipo": null,
        "note": null,
        "citazione": "D. Halliday, R. Resnick, J. Wal ker: FONDAMENTI DI FISICA, ottava edizione italiana, volume unico, Zanichelli."
-      },
-      {
-       "titolo": "Corso di Fisica Vol l e 2",
-       "autori": "P.A. Tipler, G. Mosca",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P.A. Tipler, G. Mosca, Corso di Fisica Vol l e 2, IV Ed., Zanichelli"
       },
       {
        "titolo": "Gianni Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill",
@@ -61422,7 +61314,7 @@
    "url": "https://lettere.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "444",
@@ -67676,7 +67568,7 @@
    "url": "https://lingue-letterature-straniere-tecniche-mediazione.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -69109,18 +69001,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2025/3730/2025/9999?coorte=2025)",
        "citazione": "Monica Ruocco (et al.), Comunicare in arabo. Volume 1, Hoepli, 2022. Giuliano Mion, La lingua araba, Carocci, 2016. Eros Baldissera, Il dizionario di arabo, Zanichelli, 2014. Eventuali ulteriori materiali saranno resi disponibili agli studenti tramite la piattaforma Moodle (https://moodle2.unime.it/)."
-      },
-      {
-       "titolo": "Monica Ruocco (et al.), Comunicare in arabo. Volume 1, Hoepli, 2022.",
-       "autori": null,
-       "editore": "Hoepli",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Monica Ruocco (et al.), Comunicare in arabo. Volume 1, Hoepli, 2022."
       },
       {
        "titolo": "Giuliano Mion, La lingua araba, Carocci, 2016.",
@@ -73978,18 +73858,6 @@
        "citazione": "Mary Phelan, The Interpreter’s Resource, Multilingual Matters, Clevedon 2001. Roderick Jones, Conference Interpreting Explained, St Jerome Publishing, Manchester, 1998."
       },
       {
-       "titolo": "Mary Phelan, The Interpreter’s Resource, Multilingual Matters, Clevedon 2001.",
-       "autori": null,
-       "editore": null,
-       "anno": 2001,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Mary Phelan, The Interpreter’s Resource, Multilingual Matters, Clevedon 2001."
-      },
-      {
        "titolo": "Roderick Jones, Conference Interpreting Explained, St Jerome Publishing, Manchester, 1998.",
        "autori": null,
        "editore": null,
@@ -74849,7 +74717,7 @@
    "url": "https://logopedia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -76799,7 +76667,7 @@
    "url": "https://management-impresa.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -79951,18 +79819,6 @@
        "citazione": "Johnson G., Whittington R., Scholes K., Angwin D., Regnér P., Paci A. (2017). Strategia. Orientare organizzazioni e imprese in un mondo che cambia (11a edizione), Pearson. ISBN 9788891902726."
       },
       {
-       "titolo": "Baglieri D., Dagnino G.B. e Faraci R. (2013). Economia e Gestione delle Imprese: Capacità, Processi, Competitività (1a edizione). Isedi.",
-       "autori": null,
-       "editore": null,
-       "anno": 2013,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Baglieri D., Dagnino G.B. e Faraci R. (2013). Economia e Gestione delle Imprese: Capacità, Processi, Competitività (1a edizione). Isedi."
-      },
-      {
        "titolo": "Economia e Gestione delle Imprese",
        "autori": "Baroncelli A. e Serio L.",
        "editore": "McGraw-Hill",
@@ -81837,7 +81693,7 @@
    "url": "https://marine-biology-and-blue-biotechnologies.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000141",
@@ -83724,7 +83580,7 @@
    "url": "https://matematica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -85953,7 +85809,7 @@
    "url": "https://ortottica-ed-assistenza-oftalmologica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -87997,7 +87853,7 @@
    "url": "https://ostetricia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A001013",
@@ -90309,7 +90165,7 @@
    "url": "https://scienze-ambientali-marine-e-terrestri.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "940",
@@ -93204,7 +93060,7 @@
    "url": "https://scienze-biologiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A005666",
@@ -96428,7 +96284,7 @@
    "url": "https://scienze-del-servizio-sociale.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -100505,7 +100361,7 @@
    "url": "https://scienze-del-turismo-della-cultura-e-dell-impresa.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -106342,7 +106198,7 @@
    "url": "https://scienze-politiche-amministrazione-e-servizi.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -109730,7 +109586,7 @@
    "url": "https://scienze-politiche-amministrazione-e-servizi.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -111288,7 +111144,7 @@
    "url": "https://scienze-della-formazione-e-della-comunicazione.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "272",
@@ -118426,7 +118282,7 @@
    "url": "https://scienze-della-formazione-e-della-comunicazione.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004547",
@@ -118486,18 +118342,6 @@
       "Pennisi Paola"
      ],
      "libri": [
-      {
-       "titolo": "Carocci, Roma, 2016.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Carocci, Roma, 2016."
-      },
       {
        "titolo": "Il linguaggio, origine ed evoluzione",
        "autori": "I. Adornetti",
@@ -122151,7 +121995,7 @@
    "url": "https://scienze-informaz-tecniche-giornalistiche-social.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "2136",
@@ -123284,18 +123128,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/10825/2025/1?coorte=2025",
      "libri": [
-      {
-       "titolo": "Carocci, Roma, 2016.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Carocci, Roma, 2016."
-      },
       {
        "titolo": "Il linguaggio, origine ed evoluzione",
        "autori": "I. Adornetti",
@@ -125708,7 +125540,7 @@
    "url": "https://scienze-e-tecniche-psicologiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -128522,18 +128354,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2025/5334/2023/1?coorte=2024)",
        "citazione": "Invernizzi G. (a cura di). Manuale di psichiatria e psicologia clinica. Ed. McGraw-Hill. Capitoli: 1, 3, 4, 5, 6, 10, 11, 13, 16, 20, 22"
-      },
-      {
-       "titolo": "Manuale di psichiatria e psicologia clinica",
-       "autori": "Invernizzi G.",
-       "editore": "McGraw-Hill",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Invernizzi G. (a cura di). Manuale di psichiatria e psicologia clinica. Ed. McGraw-Hill."
       }
      ],
      "esami": [
@@ -130888,7 +130708,7 @@
    "url": "https://scienze-tecniche-psicologiche-cliniche-preventive.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -131466,18 +131286,6 @@
        "citazione": "Baumgartner E. (2018). L' osservazione del comportamento infantile. Teorie e strumenti. Ed. Carocci. Carradori G. & Sangiorgi A. (2017). L’analisi funzionale del comportamento. Prinicpi, metodi e tecniche. Erikson (cap 1,2, 5). Materiale fornito dal docente"
       },
       {
-       "titolo": "Baumgartner E. (2018). L' osservazione del comportamento infantile.",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Baumgartner E. (2018). L' osservazione del comportamento infantile."
-      },
-      {
        "titolo": "Teorie e strumenti. Ed. Carocci.",
        "autori": null,
        "editore": "Teorie e strumenti. Ed. Carocci",
@@ -131893,18 +131701,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/5359/2025/9999?coorte=2025",
      "libri": [
-      {
-       "titolo": "S. Caravita, L. Milani, D. Traficante D. (2018), Psicologia dello",
-       "autori": null,
-       "editore": null,
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. Caravita, L. Milani, D. Traficante D. (2018), Psicologia dello"
-      },
       {
        "titolo": "L. Benedetto, M. Ingrassia (2017, a cura di), Crescere connessi. Risorse e insidie del web. Parma: Edizioni Junior",
        "autori": null,
@@ -133088,7 +132884,7 @@
    "url": "https://scienze-e-tecniche-psicologiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "5439",
@@ -133109,18 +132905,6 @@
       "Pennisi Paola"
      ],
      "libri": [
-      {
-       "titolo": "Carocci, Roma, 2016.",
-       "autori": null,
-       "editore": "Carocci",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Carocci, Roma, 2016."
-      },
       {
        "titolo": "Il linguaggio, origine ed evoluzione",
        "autori": "I. Adornetti",
@@ -136343,7 +136127,7 @@
    "url": "https://www.unime.it/didattica/corsi-di-laurea-triennali-e-ciclo-unico/scienze-e-tecnologie-agrarie-la-transizione",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000192",
@@ -138457,7 +138241,7 @@
    "url": "https://scienze-e-tecnologie-della-navigazione.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -140531,7 +140315,7 @@
    "url": "https://scienze-gastronomiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004017",
@@ -140735,18 +140519,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/15018/2026/9999?coorte=2026",
      "libri": [
-      {
-       "titolo": "D. Scannicchio, E. Giroletti: Elementi di Fisica Biomedica– Edises (2015).",
-       "autori": null,
-       "editore": "E. Giroletti: Elementi di Fisica Biomedica– Edises (2015)",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "D. Scannicchio, E. Giroletti: Elementi di Fisica Biomedica– Edises (2015)."
-      },
       {
        "titolo": "D. Scannicchio, E. Giroletti: Elementi di Fisica Biomedica– Edises (2015). Dario Benedetto, Mirko Degli Esposti, Carlotta Maffei: Matematica per scienze della vita - Terza edizione, Casa Editrice Ambrosiana (2015).",
        "autori": null,
@@ -143257,7 +143029,7 @@
    "url": "https://scienze-gastronomiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004017",
@@ -145820,7 +145592,7 @@
    "url": "https://scienze-motorie-sport-e-salute.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "225",
@@ -147681,18 +147453,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Bianco Rosario, Sorrentini Alessandra, \"Management delle imprese sportive\", Giapeto Editore (ultima edizione)."
-      },
-      {
-       "titolo": "Diritto dello Sport. Profili giuspublicistici –L. Buscema - Giappichelli, Torino",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Diritto dello Sport. Profili giuspublicistici –L. Buscema - Giappichelli, Torino"
       }
      ],
      "esami": [
@@ -148196,7 +147956,7 @@
    "url": "https://scienze-nutraceutiche-e-alimenti-funzionali.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "599",
@@ -150210,7 +149970,7 @@
    "url": "https://scienze-politiche-e-delle-relazioni-internazionali.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -150447,18 +150207,6 @@
        "tipo": null,
        "note": null,
        "citazione": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022 (escluso capitolo V)"
-      },
-      {
-       "titolo": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022.",
-       "autori": null,
-       "editore": "Giappichelli editore",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022."
       }
      ],
      "esami": [
@@ -154552,18 +154300,6 @@
        "tipo": null,
        "note": null,
        "citazione": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022 (escluso capitolo V)"
-      },
-      {
-       "titolo": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022.",
-       "autori": null,
-       "editore": "Giappichelli editore",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022."
       }
      ],
      "esami": [
@@ -157947,18 +157683,6 @@
        "tipo": null,
        "note": null,
        "citazione": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022 (escluso capitolo V)"
-      },
-      {
-       "titolo": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022.",
-       "autori": null,
-       "editore": "Giappichelli editore",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "S. AMADEO, F. SPITALERI, Il diritto dell'immigrazione e dell'asilo dell'Unione europea, II edizione, Giappichelli editore, Torino, 2022."
       }
      ],
      "esami": [
@@ -160588,7 +160312,7 @@
    "url": "https://scienze-tecnologie-sicurezza-produzioni-animali.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "7724",
@@ -160642,18 +160366,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Anatomia Veterinaria Sistematica e Comparata-G.V. Pelagalli-V. Botte edi-ermes"
-      },
-      {
-       "titolo": "I Tagli delle carni-Bortolotti Roberto-Hoepli Editore.",
-       "autori": null,
-       "editore": "I Tagli delle carni-Bortolotti Roberto-Hoepli Editore",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "I Tagli delle carni-Bortolotti Roberto-Hoepli Editore."
       },
       {
        "titolo": "Modulo: 7724/2 - ANATOMIA DEGLI ANIMALI DI INTERESSE ZOOTECNICO II",
@@ -162243,7 +161955,7 @@
    "url": "https://tecnica-della-riabilitazione-psichiatrica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "7982",
@@ -164179,7 +163891,7 @@
    "url": "https://tecniche-audioprotesiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -165783,7 +165495,7 @@
    "url": "https://tecniche-prevenzione-ambiente-e-luoghi-di-lavoro.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -167574,7 +167286,7 @@
    "url": "https://tecniche-di-laboratorio-biomedico.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -169945,7 +169657,7 @@
    "url": "https://tecniche-di-neurofisiopatologia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "7293",
@@ -172594,7 +172306,7 @@
    "url": "https://tecniche-radiologia-medica-immagini-e-radioterapia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -173596,7 +173308,7 @@
        "citazione": "Master Techniques in Surgery: Thoracic Surgery: Transplantation, Tracheal Resections, Mediastinal Tumors, Extended Thoracic Resections 2015 ISBN 9781451190724."
       },
       {
-       "titolo": "Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine, 2-Volume Set, 11th ed, 2020. Elsevier, ISBN-13: 978 0323463423. ISBN: 9788879477024",
+       "titolo": "Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine, 2-Volume Set, 11th ed, 2020. Elsevier, ISBN-13: 978 0323463423.",
        "autori": null,
        "editore": "2020. Elsevier",
        "anno": 2020,
@@ -173605,7 +173317,7 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine, 2-Volume Set, 11th ed, 2020. Elsevier, ISBN-13: 978 0323463423. ISBN: 9788879477024"
+       "citazione": "Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine, 2-Volume Set, 11th ed, 2020. Elsevier, ISBN-13: 978 0323463423."
       }
      ],
      "esami": [
@@ -175129,7 +174841,7 @@
    "url": "https://terapia-della-neuro-e-psicomotricita-eta-evolutiva.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -177206,7 +176918,7 @@
    "url": "https://transnational-european-legal-studies.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A003496",
@@ -178853,7 +178565,7 @@
    "url": "https://bioingegneria.cdl.unime.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -180344,7 +180056,7 @@
    "url": "https://biologia-salute-tecnologie-applicate-e-nutrizione.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -181232,30 +180944,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2025/13077/2020/2?coorte=2024)",
        "citazione": "Lehninger, Nelson, Cox, I Principi Di Biochimica Di Lehninger. Ed. Zanichelli. Arienti Le basi molecolari della Nutrizione Piccin Liguri Nutrizione e Dietologia Zanichelli"
-      },
-      {
-       "titolo": "Lehninger, Nelson, Cox, I Principi Di Biochimica Di Lehninger. Ed.",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Lehninger, Nelson, Cox, I Principi Di Biochimica Di Lehninger. Ed."
-      },
-      {
-       "titolo": "Zanichelli. Arienti Le basi molecolari della Nutrizione Piccin Liguri",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Zanichelli. Arienti Le basi molecolari della Nutrizione Piccin Liguri"
       }
      ],
      "esami": [
@@ -183218,7 +182906,7 @@
    "url": "https://biologia-ecologia-dell-ambiente-marino-costiero.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -183388,18 +183076,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/10457/2025/2?coorte=2025",
      "libri": [
       {
-       "titolo": "Galli C.L., Corsini E., Marinovich M. - Tossicologia II edizione. Piccin Paoletti R. Nicosia S. Clementi F. - Tossicologia molecolare e cellulare. UTET",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Galli C.L., Corsini E., Marinovich M. - Tossicologia II edizione. Piccin Paoletti R. Nicosia S. Clementi F. - Tossicologia molecolare e cellulare. UTET"
-      },
-      {
        "titolo": "Galli C.L., Corsini E., Marinovich M. - Tossicologia II edizione. Piccin Paoletti R. Nicosia S. Clementi F. - Tossicologia molecolare e cellulare. UTET Lu F.C., Kacew S. - Elementi di tossicologia, IV edizione. EMSI",
        "autori": null,
        "editore": null,
@@ -183485,18 +183161,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/9622/2025/2?coorte=2025",
      "libri": [
-      {
-       "titolo": "E. Ottaviani - Compendio di immunobiologia comparata. Piccin.",
-       "autori": null,
-       "editore": "E. Ottaviani - Compendio di immunobiologia comparata. Piccin",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "E. Ottaviani - Compendio di immunobiologia comparata. Piccin."
-      },
       {
        "titolo": "E. Ottaviani - Compendio di immunobiologia comparata. Piccin. Alcuni argomenti verranno trattati tramite la consultazione di pubblicazioni scientifiche",
        "autori": null,
@@ -183584,18 +183248,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/12896/2025/2?coorte=2025",
      "libri": [
-      {
-       "titolo": "Ambrosiana. Distribuzione esclusiva Zanichelli, 2004.",
-       "autori": null,
-       "editore": "Ambrosiana. Distribuzione esclusiva Zanichelli",
-       "anno": 2004,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Ambrosiana. Distribuzione esclusiva Zanichelli, 2004."
-      },
       {
        "titolo": "Biologia marina. Biodiversità e funzionamento degli ecosistemi marini, R. Danovaro, UTET, 2019",
        "autori": null,
@@ -185149,7 +184801,7 @@
    "url": "https://biotecnologie-mediche.cdl.unime.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A001286",
@@ -185337,18 +184989,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2025/13307/2025/9999?coorte=2025)",
        "citazione": "Abul K. Abbas, Andrew H. Lichtman, Shiv Pillai. Immunologia cellulare e molecolare. Edra Editore. Robbins e Cotran. Le basi patologiche delle malattie. Vol. I e II. Edra Editore."
-      },
-      {
-       "titolo": "Abul K. Abbas, Andrew H. Lichtman, Shiv",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Abul K. Abbas, Andrew H. Lichtman, Shiv"
       },
       {
        "titolo": "Pillai. Immunologia cellulare e molecolare. Edra Editore.",
@@ -186254,7 +185894,7 @@
    "url": "https://www.unime.it/didattica/corsi-di-laurea-magistrale/biotecnologie-veterinarie",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -187615,7 +187255,7 @@
    "url": "https://lm-chimica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "1130",
@@ -190226,7 +189866,7 @@
    "url": "https://civilta-letteraria-italia-medievale-e-moderna.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "170",
@@ -193302,7 +192942,7 @@
    "url": "https://cognitive-science-and-theory-of-communication.cdl.unime.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A001306",
@@ -196107,7 +195747,7 @@
    "url": "https://comunicazione-digitale-e-giornalismo.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -198184,7 +197824,7 @@
    "url": "https://consulenza-e-gestione-di-impresa.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A002718",
@@ -200298,7 +199938,7 @@
    "url": "https://data-science.cdl.unime.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -202316,7 +201956,7 @@
    "url": "https://digital-transformation-innovation-management.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A003411",
@@ -203149,7 +202789,7 @@
    "url": "https://www.unime.it/didattica/corsi-di-laurea-magistrale/diritto-dellinnovazione-e-della-sostenibilita",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "7",
@@ -204463,7 +204103,7 @@
    "url": "https://engineering-in-computer-science.cdl.unime.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -205938,7 +205578,7 @@
    "url": "https://filosofia-contemporanea.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3600",
@@ -208336,7 +207976,7 @@
    "url": "https://geophysical-sciences-for-seismic-risk.cdl.unime.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -209499,7 +209139,7 @@
    "url": "https://unime.coursecatalogue.cineca.it/corsi/2026/10884?annoOrdinamento=2026",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -210313,7 +209953,7 @@
    "url": "https://lm-ingegneria-civile.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -212480,7 +212120,7 @@
    "url": "https://ingegneria-elettronica-per-industria.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -213948,7 +213588,7 @@
    "url": "https://www.unime.it/didattica/corsi-di-laurea-magistrale/ingegneria-gestionale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -215339,7 +214979,7 @@
    "url": "https://ingegneria-meccanica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -217422,7 +217062,7 @@
    "url": "https://lm-matematica.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -221240,7 +220880,7 @@
    "url": "https://metodi-quantitativi-economia-finanza.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -221911,18 +221551,6 @@
        "citazione": "of Banking: Methods, Applications, and Results. Oxford"
       },
       {
-       "titolo": "I Freixas, X., Laeven, Luc., Peydro, J., 2015. Systemic Risk,",
-       "autori": null,
-       "editore": null,
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "I Freixas, X., Laeven, Luc., Peydro, J., 2015. Systemic Risk,"
-      },
-      {
        "titolo": "Crises, and Macroprudential Regulation. The MIT Press",
        "autori": null,
        "editore": "and Macroprudential Regulation. The MIT Press",
@@ -221959,7 +221587,19 @@
        "citazione": "Institutions. Wiley, 5fth edition"
       },
       {
-       "titolo": "University Press, I Mishkin, F., Eakins, S. 2012. Financial Markets and",
+       "titolo": "University Press, I Freixas, X., Laeven, Luc., Peydro, J., 2015. Systemic Risk,",
+       "autori": null,
+       "editore": null,
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "University Press, I Freixas, X., Laeven, Luc., Peydro, J., 2015. Systemic Risk,"
+      },
+      {
+       "titolo": "I Mishkin, F., Eakins, S. 2012. Financial Markets and",
        "autori": null,
        "editore": null,
        "anno": 2012,
@@ -221968,7 +221608,7 @@
        "lingua": null,
        "tipo": null,
        "note": null,
-       "citazione": "University Press, I Mishkin, F., Eakins, S. 2012. Financial Markets and"
+       "citazione": "I Mishkin, F., Eakins, S. 2012. Financial Markets and"
       }
      ],
      "esami": [
@@ -222884,7 +222524,7 @@
    "url": "https://physics.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -224371,18 +224011,6 @@
        "tipo": null,
        "note": null,
        "citazione": "G.Fred Brauer Carlos Castilo-Chavez. Mathematical models in population biology and epidemiology. Second Edition. Springer (2012)."
-      },
-      {
-       "titolo": "Murray, Mathematical Biology, Springer 2002.",
-       "autori": null,
-       "editore": "Springer 2002",
-       "anno": 2002,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Murray, Mathematical Biology, Springer 2002."
       }
      ],
      "esami": [
@@ -225313,7 +224941,7 @@
    "url": "https://psicologia-clinica-della-salute-nel-ciclo-di-vita.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -227050,7 +226678,7 @@
    "url": "https://psicologia-e-neuroscienze-cognitive.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -229863,7 +229491,7 @@
    "url": "https://relazioni-internazionali.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -232369,7 +231997,7 @@
    "url": "https://scienze-alimentazione-e-nutrizione-umana.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000582",
@@ -233582,7 +233210,7 @@
    "url": "https://scienze-prof-sanitarie-tecniche-diagnostiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -234609,7 +234237,7 @@
    "url": "https://scienze-delle-pubbliche-amministrazioni.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -238327,7 +237955,7 @@
    "url": "https://scienze-e-logistica-trasporto-marittimo-aereo.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3882",
@@ -239558,7 +239186,7 @@
    "url": "https://scienze-tecniche-motorie-preventive-adattate.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -241965,18 +241593,6 @@
        "citazione": "Malattie cardiovascolari, Cardiologia dello sport. Ed. Idelson Gnocchi"
       },
       {
-       "titolo": "Il ricondizionamento all'esercizio fisico del paziente con patologia respiratoria. Dalla valutazione al trattamento. A cura di M.",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Il ricondizionamento all'esercizio fisico del paziente con patologia respiratoria. Dalla valutazione al trattamento. A cura di M."
-      },
-      {
        "titolo": "Lazzeri, A. Brivio, A Carlucci, G. Piaggi",
        "autori": null,
        "editore": null,
@@ -241987,30 +241603,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Lazzeri, A. Brivio, A Carlucci, G. Piaggi"
-      },
-      {
-       "titolo": "Endocrinologia e attività motorie; di Andrea",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Endocrinologia e attività motorie; di Andrea"
-      },
-      {
-       "titolo": "Lenzi, Gaetano Lombardi, Enio Martino,",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Lenzi, Gaetano Lombardi, Enio Martino,"
       },
       {
        "titolo": "Il ricondizionamento all'esercizio fisico del paziente con patologia respiratoria. Dalla valutazione al trattamento. A cura di M. Lazzeri, A. Brivio, A Carlucci, G. Piaggi- Edra Editore.",
@@ -242709,7 +242301,7 @@
    "url": "https://scienze-infermieristiche-ed-ostetriche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A005089",
@@ -244088,7 +243680,7 @@
    "url": "https://scienze-pedagogiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -251984,7 +251576,7 @@
    "url": "https://scienze-riabilitative-delle-professioni-sanitarie.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -253374,7 +252966,7 @@
    "url": "https://scienze-storiche-societa-culture-istituz-europa.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "988",
@@ -255526,7 +255118,7 @@
    "url": "https://servizio-sociale-politiche-studi-ricerca.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -260148,7 +259740,7 @@
    "url": "https://sicurezza-e-qualita-delle-produzioni-animali.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A000139",
@@ -261364,7 +260956,7 @@
    "url": "https://tradizione-classica-archeologia-del-mediterraneo.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -264106,7 +263698,7 @@
    "url": "https://lingue-moderne-letterature-e-traduzione.cdl.unime.it/it/il-corso",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A006499",
@@ -268197,7 +267789,7 @@
    "url": "https://turismo-e-spettacolo.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -274698,7 +274290,7 @@
    "url": "https://chimica-e-tecnologia-farmaceutiche.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "7",
@@ -276859,18 +276451,6 @@
        "citazione": "G. Costantino, G. Sbardella, Chimica Farmaceutica. Edizione I/2024 Edi"
       },
       {
-       "titolo": "Chimica Farmaceutica",
-       "autori": "A.Gasco, F. Gualtieri, C. Melchiorre",
-       "editore": "Casa Editrice",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2026/27 (altra coorte) dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2026/14091/2023/9999?coorte=2024)",
-       "citazione": "A.Gasco, F. Gualtieri, C. Melchiorre. Chimica Farmaceutica. Casa Editrice"
-      },
-      {
        "titolo": "Ambrosiana. ed 2020.",
        "autori": null,
        "editore": "Ambrosiana. ed 2020",
@@ -278036,18 +277616,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/905/2023/9999?coorte=2023",
      "libri": [
       {
-       "titolo": "A. Gasco, F. Gualtieri, C. Melchiorre - Chimica Farmaceutica – II Ed. – Casa Editrice Ambrosiana, Milano, 2020",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Gasco, F. Gualtieri, C. Melchiorre - Chimica Farmaceutica – II Ed. – Casa Editrice Ambrosiana, Milano, 2020"
-      },
-      {
        "titolo": "T.L. Lemke, D.A. Williams - Foye's Principi di Chimica Farmaceutica – VII Ed. It. - Piccin, Padova, 2021",
        "autori": null,
        "editore": null,
@@ -278169,18 +277737,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/14101/2023/9999?coorte=2023",
      "libri": [
-      {
-       "titolo": "A. Vogel - Chimica Organica Pratica. Ediz. Ambrosiana",
-       "autori": null,
-       "editore": "A. Vogel - Chimica Organica Pratica. Ediz. Ambrosiana",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Vogel - Chimica Organica Pratica. Ediz. Ambrosiana"
-      },
       {
        "titolo": "Laboratorio di preparazione estrattiva e sintetica dei farmaci",
        "autori": "L. Costantino, D. Barlocco",
@@ -278869,7 +278425,7 @@
    "url": "https://farmacia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3",
@@ -279631,30 +279187,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/14087/2026/9999?coorte=2026",
      "libri": [
-      {
-       "titolo": "Carlone N., Pompei R., Tullio V. 2021. Microbiologia Farmaceutica.",
-       "autori": null,
-       "editore": null,
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Carlone N., Pompei R., Tullio V. 2021. Microbiologia Farmaceutica."
-      },
-      {
-       "titolo": "Jawetz E., Melnick J.L., Adelberg E.A. Microbiologia Medica. 2017.",
-       "autori": null,
-       "editore": null,
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Jawetz E., Melnick J.L., Adelberg E.A. Microbiologia Medica. 2017."
-      },
       {
        "titolo": "Carlone N., Pompei R., Tullio V. 2021. Microbiologia Farmaceutica. IIIa ed. Casa editrice EdiSES.",
        "autori": null,
@@ -280724,18 +280256,6 @@
        "citazione": "G. Costantino, G. Sbardella, Chimica Farmaceutica. Edizione I/2024 Edi"
       },
       {
-       "titolo": "Chimica Farmaceutica",
-       "autori": "A.Gasco, F. Gualtieri, C. Melchiorre",
-       "editore": "Casa Editrice",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2026/27 (altra coorte) dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2026/14091/2023/9999?coorte=2024)",
-       "citazione": "A.Gasco, F. Gualtieri, C. Melchiorre. Chimica Farmaceutica. Casa Editrice"
-      },
-      {
        "titolo": "Ambrosiana. ed 2020.",
        "autori": null,
        "editore": "Ambrosiana. ed 2020",
@@ -281596,18 +281116,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/905/2023/9999?coorte=2023",
      "libri": [
       {
-       "titolo": "A. Gasco, F. Gualtieri, C. Melchiorre - Chimica Farmaceutica – II Ed. – Casa Editrice Ambrosiana, Milano, 2020",
-       "autori": null,
-       "editore": null,
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A. Gasco, F. Gualtieri, C. Melchiorre - Chimica Farmaceutica – II Ed. – Casa Editrice Ambrosiana, Milano, 2020"
-      },
-      {
        "titolo": "T.L. Lemke, D.A. Williams - Foye's Principi di Chimica Farmaceutica – VII Ed. It. - Piccin, Padova, 2021",
        "autori": null,
        "editore": null,
@@ -281729,18 +281237,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2025/9575/2023/9999?coorte=2023",
      "libri": [
-      {
-       "titolo": "Principi di Chimica degli Alimenti. Conservazione, Trasformazioni, Normativa",
-       "autori": "P. Cappelli, V. Vannucchi",
-       "editore": "Zanichelli",
-       "anno": 2016,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Cappelli, V. Vannucchi, Principi di Chimica degli Alimenti. Conservazione, Trasformazioni, Normativa. Zanichelli, Bologna (2016)."
-      },
       {
        "titolo": "P. Cappelli, V. Vannucchi, Principi di Chimica degli Alimenti. Conservazione, Trasformazioni, Normativa. Zanichelli, Bologna (2016). F. Evangelisti, P. Restani, R. Boggia, Prodotti Dietetici. Chimica, Tecnologia e Impiego. Piccin, Padova (2024).",
        "autori": null,
@@ -282083,18 +281579,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Generale e Clinica – XI Ed. 2021. Piccin Nuova Libreria; Rang H.P., Dale M.M., Ritter J.M. – Farmacologia - Casa Ed."
-      },
-      {
-       "titolo": "Ambrosiana. Rossi F, Cuomo V, Riccardi C. Farmacologia:",
-       "autori": null,
-       "editore": "Ambrosiana. Rossi F",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Ambrosiana. Rossi F, Cuomo V, Riccardi C. Farmacologia:"
       },
       {
        "titolo": "Minerva Medica, Torino, 2023.",
@@ -282446,7 +281930,7 @@
    "url": "https://giurisprudenza.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3",
@@ -283582,18 +283066,6 @@
      ],
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/13020/2020/9999?coorte=2025",
      "libri": [
-      {
-       "titolo": "Manuale di giustizia amministrativa",
-       "autori": "M. Clarich",
-       "editore": "Il Mulino Bologna",
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "M. Clarich, Manuale di giustizia amministrativa, Il Mulino Bologna, 2023,"
-      },
       {
        "titolo": "Manuale di giustizia amministrativa",
        "autori": "M. Clarich",
@@ -286414,18 +285886,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/12586/2020/9999?coorte=2025",
      "libri": [
       {
-       "titolo": "Sicchiero, Fondamenti di tecnica contrattuale, Wolters Kluwer, 2024, da pag. 5 a pag. 92.",
-       "autori": null,
-       "editore": "Wolters Kluwer",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Sicchiero, Fondamenti di tecnica contrattuale, Wolters Kluwer, 2024, da pag. 5 a pag. 92."
-      },
-      {
        "titolo": "Sicchiero, Fondamenti di tecnica contrattuale, Wolters Kluwer, 2024, da pag. 5 a pag. 92 e costituisce la base di riferimento per le tecniche di redazione delle figure contrattuali emergenti dalle più attuali dinamiche sociali.",
        "autori": null,
        "editore": "Wolters Kluwer",
@@ -286975,30 +286435,6 @@
        "tipo": null,
        "note": null,
        "citazione": "P. Grossi, L’Europa del diritto, Laterza, Roma-Bari, 2015, pp. 10-255; A."
-      },
-      {
-       "titolo": "Cappuccio, La codificazione immaginaria. vol. I, ES, Napoli, 2021, pp. 20",
-       "autori": null,
-       "editore": null,
-       "anno": 2021,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Cappuccio, La codificazione immaginaria. vol. I, ES, Napoli, 2021, pp. 20"
-      },
-      {
-       "titolo": "L’Europa del diritto",
-       "autori": "P. Grossi",
-       "editore": "Laterza",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P. Grossi, L’Europa del diritto, Laterza, Roma-Bari, 2015, pp. 10-255"
       },
       {
        "titolo": "A. Cappuccio, La codificazione immaginaria. vol. I, ES, Napoli, 2021, pp. 20-94 [Tot.319 pp.]",
@@ -292982,7 +292418,7 @@
    "url": "https://giurisprudenza.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "3",
@@ -293483,18 +292919,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2026/27 (altra coorte) dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2026/2308/2026/9999?coorte=2026)",
        "citazione": "A) A. LO GIUDICE, Il dramma del giudizio, Mimesis, Milano-Udine 2023, pp. 191. e B) A. LO GIUDICE, La democrazia infondata. Dal contratto sociale alla negoziazione degli interessi, Carocci, Roma 2012, pp. 166. e C) A. ANDRONICO, T. GRECO, F. MACIOCE (a cura di), Dimensioni del diritto, Giappichelli, Torino 2019, pp. 3-180. Numero totale di pagine: 534"
-      },
-      {
-       "titolo": "A) A. LO GIUDICE, Il dramma del giudizio, Mimesis, Milano-Udine 2023, pp. 191.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "A) A. LO GIUDICE, Il dramma del giudizio, Mimesis, Milano-Udine 2023, pp. 191."
       },
       {
        "titolo": "B) A. LO GIUDICE, La democrazia infondata. Dal contratto sociale alla negoziazione degli interessi, Carocci, Roma 2012, pp. 166.",
@@ -300783,7 +300207,7 @@
    "url": "https://medicina-e-chirurgia.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004819",
@@ -301105,18 +300529,6 @@
        "citazione": "Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill – P.R. Kesten - D.L."
       },
       {
-       "titolo": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di",
-       "autori": null,
-       "editore": "Zanichelli -J.S. Walker",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di"
-      },
-      {
        "titolo": "fisica, V ed., Pearson – -G. Tonzig, Fondamenti di Meccanica Classica – -G.",
        "autori": null,
        "editore": "Pearson – -G. Tonzig",
@@ -301163,18 +300575,6 @@
        "tipo": null,
        "note": null,
        "citazione": "D. Halliday, R. Resnick, J. Wal ker: FONDAMENTI DI FISICA, ottava edizione italiana, volume unico, Zanichelli."
-      },
-      {
-       "titolo": "Corso di Fisica Vol l e 2",
-       "autori": "P.A. Tipler, G. Mosca",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P.A. Tipler, G. Mosca, Corso di Fisica Vol l e 2, IV Ed., Zanichelli"
       },
       {
        "titolo": "Gianni Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill",
@@ -305124,7 +304524,7 @@
    "url": "https://medicina-e-chirurgia-indirizzo-biotecnologico.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "530",
@@ -305294,18 +304694,6 @@
        "citazione": "Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill – P.R. Kesten - D.L."
       },
       {
-       "titolo": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di",
-       "autori": null,
-       "editore": "Zanichelli -J.S. Walker",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di"
-      },
-      {
        "titolo": "fisica, V ed., Pearson – -G. Tonzig, Fondamenti di Meccanica Classica – -G.",
        "autori": null,
        "editore": "Pearson – -G. Tonzig",
@@ -305352,18 +304740,6 @@
        "tipo": null,
        "note": null,
        "citazione": "D. Halliday, R. Resnick, J. Wal ker: FONDAMENTI DI FISICA, ottava edizione italiana, volume unico, Zanichelli."
-      },
-      {
-       "titolo": "Corso di Fisica Vol l e 2",
-       "autori": "P.A. Tipler, G. Mosca",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P.A. Tipler, G. Mosca, Corso di Fisica Vol l e 2, IV Ed., Zanichelli"
       },
       {
        "titolo": "Gianni Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill",
@@ -310004,7 +309380,7 @@
    "url": "https://medicina-veterinaria.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004819",
@@ -310325,18 +309701,6 @@
        "citazione": "Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill – P.R. Kesten - D.L."
       },
       {
-       "titolo": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di",
-       "autori": null,
-       "editore": "Zanichelli -J.S. Walker",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Tauck, Fondamenti di Fisica, I ed., Zanichelli -J.S. Walker, Fondamenti di"
-      },
-      {
        "titolo": "fisica, V ed., Pearson – -G. Tonzig, Fondamenti di Meccanica Classica – -G.",
        "autori": null,
        "editore": "Pearson – -G. Tonzig",
@@ -310383,18 +309747,6 @@
        "tipo": null,
        "note": null,
        "citazione": "D. Halliday, R. Resnick, J. Wal ker: FONDAMENTI DI FISICA, ottava edizione italiana, volume unico, Zanichelli."
-      },
-      {
-       "titolo": "Corso di Fisica Vol l e 2",
-       "autori": "P.A. Tipler, G. Mosca",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "P.A. Tipler, G. Mosca, Corso di Fisica Vol l e 2, IV Ed., Zanichelli"
       },
       {
        "titolo": "Gianni Vannini, Gettys, Fisica, vol 1 e 2, V ed. McGraw-Hill",
@@ -311789,18 +311141,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2026/27 (altra coorte) dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2026/9173/2023/9999?coorte=2024)",
        "citazione": "Tantillo M.G. - La produzione igienica della carne, Edagricole, Milano, 2001."
-      },
-      {
-       "titolo": "Colavita G. Igiene e tecnologia degli Alimenti di origine animale. Edizioni PVI, Milano 2023.",
-       "autori": null,
-       "editore": null,
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2026/27 (altra coorte) dello stesso insegnamento (https://unime.coursecatalogue.cineca.it/insegnamenti/2026/9173/2023/9999?coorte=2024)",
-       "citazione": "Colavita G. Igiene e tecnologia degli Alimenti di origine animale. Edizioni PVI, Milano 2023."
       },
       {
        "titolo": "Colavita G. Igiene e tecnologia degli Alimenti di origine animale. Edizioni PVI, Milano 2023. Appunti delle lezioni, reperibili nella piattaforma http://moodle2.unime.it/",
@@ -313587,18 +312927,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/10778/2009/9999?coorte=2022",
      "libri": [
       {
-       "titolo": "Partizione Studenti: Iniziali Cognome A-C",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Partizione Studenti: Iniziali Cognome A-C"
-      },
-      {
        "titolo": "Modulo: 5315/4 - TIROCINIO ANIMALI DA COMPAGNIA 1",
        "autori": null,
        "editore": null,
@@ -313621,42 +312949,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Modulo: 5315/5 - TIROCINIO ANIMALI DA COMPAGNIA 2"
-      },
-      {
-       "titolo": "Partizione Studenti: Iniziali Cognome D-L",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Partizione Studenti: Iniziali Cognome D-L"
-      },
-      {
-       "titolo": "Partizione Studenti: Iniziali Cognome M-Q",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Partizione Studenti: Iniziali Cognome M-Q"
-      },
-      {
-       "titolo": "Partizione Studenti: Iniziali Cognome R-Z",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Partizione Studenti: Iniziali Cognome R-Z"
       },
       {
        "titolo": "Partizione Studenti: Iniziali Cognome A-C (mutua dall'attività formativa TIROCINIO ANIMALI DA COMPAGNIA 1 - 5315/4 del CdS MEDICINA VETERINARIA - 2011)",
@@ -314127,7 +313419,7 @@
    "url": "https://medicine-and-surgery.cdl.unime.it/en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A004819",
@@ -317558,7 +316850,7 @@
    "url": "https://odontoiatria-e-protesi-dentaria.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": null,
@@ -318504,18 +317796,6 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2024/462/2023/9999?coorte=2023",
      "libri": [
       {
-       "titolo": "Federici MEDICINA DI LABORATORIO – McGraw-Hill",
-       "autori": null,
-       "editore": "Federici MEDICINA DI LABORATORIO – McGraw-Hill",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Federici MEDICINA DI LABORATORIO – McGraw-Hill"
-      },
-      {
        "titolo": "Biologia molecolare del gene (settima edizione) (Zanichelli) Siliprandi Tettamanti CHIMICA MEDICA – piccin Baynes",
        "autori": "J.D.Watson",
        "editore": "Dominiczak BIOCHIMICA- Casa Ed. Ambrosiana",
@@ -318655,18 +317935,6 @@
       {
        "titolo": "Neuroscienze",
        "autori": "Purves et al",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Purves et al. “Neuroscienze”, Zanichelli"
-      },
-      {
-       "titolo": "Neuroscienze",
-       "autori": "Purves et al",
        "editore": "Zanichelli Bruce M. Koeppen",
        "anno": null,
        "edizione": null,
@@ -318777,18 +318045,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Gnocchi. ISBN: 978-8-879-47695-9"
-      },
-      {
-       "titolo": "Masson. ISBN: 978-8-821-45111-9",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": "9788821451119",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Masson. ISBN: 978-8-821-45111-9"
       }
      ],
      "esami": [
@@ -321338,7 +320594,7 @@
    "url": "https://scienze-della-formazione-primaria.cdl.unime.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-06",
    "insegnamenti": [
     {
      "codice": "A003449",
