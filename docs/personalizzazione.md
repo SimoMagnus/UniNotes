@@ -302,6 +302,23 @@ guidato dalla posizione vera delle pagine): schede di Esami 4,1 / 14,2 /
 dettaglio a destra 4,1 / 8,0 / 9,9; scorri Collegamenti 2,8 / 4,5 / 8,9;
 scorri Impostazioni 4,0 / 6,7 / 11,3; nessun fotogramma oltre 50 ms.
 
+Correzioni dopo il giro sull'app vera (06/12/2026, build 151–152):
+
+- il pannello traslato si disegnava fuori dall'area delle schede (sopra la
+  barra delle sezioni): uno Stack non taglia ciò che un `Transform` sposta
+  fuori, serve un `ClipRect` intorno;
+- nel salto all'indietro «Medie» → «Da sostenere» il TabBarView scambia le
+  pagine e mette «Medie» al secondo posto: la formula «posizione - 1»
+  (con «Medie» sempre terza) lasciava il pannello fermo e una striscia
+  vuota. Ora il pannello si attacca a «Medie» dov'è davvero (layoutOffset
+  della sua pagina, letto al momento del disegno, dopo la disposizione).
+  Regola: con un TabBarView non dare per fisso il posto di una pagina
+  durante un salto di più schede.
+
+Telefono (Pixel 9a, 120 Hz, build 152, tempi di SurfaceFlinger): ogni
+cambio di scheda in Esami e lo scorrimento di Collegamenti con al massimo
+un fotogramma da 16,7 ms (un periodo perso), nessuno oltre.
+
 Nella stessa misura il motore scrive su stderr circa 3.400 righe
 «Failed to update ui::AXTree … will not be in the tree» (albero di
 accessibilità di Windows), circa 200 per scena e sempre sullo stesso nodo

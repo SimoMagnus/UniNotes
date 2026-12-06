@@ -26,7 +26,10 @@ definitions:
       - uninotes_variables_for_codemagic
     vars:
       RUNNER_TEMP: /tmp/uninotes
-      UNINOTES_VERSION: "2026.12.4"
+      UNINOTES_VERSION: "2026.12.5"
+      # stesso numero delle build per Windows e Android di questa versione (Mac App Store: 152.1);
+      # da togliere o alzare se una build con questo numero è già su App Store Connect
+      UNINOTES_BUILD: "152"
     flutter: 3.47.5
     xcode: latest
   script:
