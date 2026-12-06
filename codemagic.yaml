@@ -120,7 +120,8 @@ workflows:
       - *dipendenze
       - name: Modello Whisper integrato (57 MiB, non nel repository)
         script: python3 tool/prepara_modello_whisper.py
-      - name: Progetto Xcode con versione e opzioni dell'App Store
+      - &progetto_ios
+        name: Progetto Xcode con versione e opzioni dell'App Store
         script: |
           #!/usr/bin/env bash
           flutter build ios --release --config-only --no-codesign \
@@ -133,7 +134,8 @@ workflows:
       # Widget e Live Activity (estensione WidgetUniNotes, facoltativa): se un passo non riesce,
       # archivio senza estensioni come le build precedenti. Archivio senza firma: la firma la fa
       # -exportArchive con i certificati gestiti nel cloud di Apple.
-      - name: Archivio dell'app (xcodebuild archive, con i widget se possibile)
+      - &archivio_ios
+        name: Archivio dell'app (xcodebuild archive, con i widget se possibile)
         script: |
           #!/usr/bin/env bash
           set -euo pipefail
@@ -197,6 +199,44 @@ workflows:
     artifacts:
       - /tmp/uninotes/asc/ios/*.ipa
       - /tmp/uninotes/asc/ios/*.plist
+
+  # Ad hoc per gli iPhone registrati nel team (developer.apple.com → Devices), da installare con
+  # Safari senza TestFlight (iPhone fermi a iOS 15, dove TestFlight non si installa): stesso
+  # archivio, stesse opzioni, stessa versione e stesso numero di build di ios-app-store (l'ad hoc
+  # non va su App Store Connect: nessun conflitto). Metodo «release-testing» con il profilo ad hoc
+  # gestito nel cloud di Apple, che contiene i dispositivi registrati. IPA e manifest vanno nella
+  # release «ultima-build» di GitHub; pagina di installazione: sito/ios-prova/.
+  ios-adhoc:
+    name: iPhone registrati (ad hoc, da Safari)
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    working_directory: app
+    environment: *ambiente
+    scripts:
+      - *xcode26
+      - *numero
+      - *dipendenze
+      - name: Modello Whisper integrato (57 MiB, non nel repository)
+        script: python3 tool/prepara_modello_whisper.py
+      - *progetto_ios
+      - *archivio_ios
+      - name: Firma nel cloud di Apple (UniNotes-ios-adhoc.ipa per gli iPhone registrati)
+        script: |
+          #!/usr/bin/env bash
+          set -euo pipefail
+          uscita="$RUNNER_TEMP/asc/adhoc"
+          bash tool/app_store_connect.sh esporta "$RUNNER_TEMP/asc/Runner.xcarchive" "$RUNNER_TEMP/asc/ios-adhoc" release-testing
+          ipa=$(ls "$RUNNER_TEMP"/asc/ios-adhoc/*.ipa | head -n 1)
+          mkdir -p "$uscita"
+          cp "$ipa" "$uscita/UniNotes-ios-adhoc.ipa"
+          bash tool/app_store_connect.sh manifesto "$uscita/UniNotes-ios-adhoc-manifest.plist" \
+            io.github.simomagnus.universitynotes "$APP_VERSION" \
+            "https://github.com/SimoMagnus/UniNotes/releases/download/ultima-build/UniNotes-ios-adhoc.ipa"
+          bash tool/app_store_connect.sh profilo "$uscita/UniNotes-ios-adhoc.ipa" || echo "profilo dell'IPA ad hoc non leggibile"
+          ls -l "$uscita"
+    artifacts:
+      - /tmp/uninotes/asc/adhoc/*.ipa
+      - /tmp/uninotes/asc/adhoc/*.plist
 
   macos-app-store:
     name: macOS (Mac App Store, TestFlight)
