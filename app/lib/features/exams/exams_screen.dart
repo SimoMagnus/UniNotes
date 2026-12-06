@@ -113,7 +113,8 @@ class _ExamsScreenState extends State<ExamsScreen>
           controller: _tabs,
           // le scritte restano intere: con poco spazio le schede scorrono
           isScrollable: scrollTabs,
-          tabAlignment: scrollTabs ? TabAlignment.start : null,
+          // centrate se ci stanno, scorrono da sinistra solo se non ci stanno
+          tabAlignment: scrollTabs ? TabAlignment.center : null,
           tabs: [
             Tab(
               text: tr('Da sostenere', 'To take'),

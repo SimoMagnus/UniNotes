@@ -522,6 +522,7 @@ const _contracts = <_Contract>[
       'pause': [_android, _ios, _macos, _windows],
       'resume': [_android, _ios, _macos, _windows],
       'stop': [_android, _ios, _macos, _windows],
+      'audioInfo': [_ios, _macos],
     },
     toDart: {
       'partial': [_android, _ios, _macos, _windows],

@@ -66,17 +66,15 @@ PULSANTI = [
     ("Community", "Server Discord", "Aule studio, spazi per regione, fuorisede, Erasmus, svago", "discord", "discord"),
     ("Community", "Gruppo Telegram", "Assistenza, idee, studio e vita universitaria", "telegram", "telegram"),
     ("Community", "Il tuo ateneo su Telegram", "Un argomento per ogni regione", "telegram-atenei", "telegram"),
-    ("Community", "r/UniNotes su Reddit", "Domande e discussioni aperte a tutti", "reddit", "reddit"),
     ("Novità", "Canale Telegram", "Nuove versioni e aggiornamenti dei dati", "telegram-canale", "telegram"),
-    ("Novità", "Canale WhatsApp", "Le stesse novità su WhatsApp", "whatsapp", "whatsapp"),
 ]
-# YouTube ha la sua sezione in PULSANTI, qui non si ripete
-SOCIAL = [("Instagram", "instagram"), ("TikTok", "tiktok"), ("Threads", "threads"),
-          ("X", "x"), ("Facebook", "facebook")]
+# YouTube ha la sua sezione in PULSANTI, qui non si ripete. Dal 06/12/2026 nella pagina solo YouTube, Telegram,
+# Discord e come social TikTok, Instagram e Facebook: i link corti di Reddit, WhatsApp, Threads e X restano in GO
+# (indirizzi già pubblicati), ma non compaiono più
+SOCIAL = [("TikTok", "tiktok"), ("Instagram", "instagram"), ("Facebook", "facebook")]
 CONTATTI = [
     ("Assistenza", "uninotes-supporto@googlegroups.com"),
-    ("Stampa", "uninotes-stampa.stir677@passinbox.com"),
-    ("Aziende ed enti", "uninotes-partner.stem084@passinbox.com"),
+    ("Sponsor e collab", "uninotes-partner.stem084@passinbox.com"),
 ]
 
 
@@ -150,7 +148,7 @@ def aggregatore() -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>UniNotes · Link</title>
-<meta name="description" content="UniNotes, l'app gratuita per organizzare l'università: download, canale YouTube, community su Discord, Telegram, WhatsApp e Reddit, social e contatti.">
+<meta name="description" content="UniNotes, l'app gratuita per organizzare l'università: download, canale YouTube, community su Discord e Telegram, social e contatti.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:title" content="UniNotes · Link">
@@ -242,7 +240,7 @@ def aggregatore() -> str:
 <dl>
 {contatti}
 </dl>
-<p><a href="../privacy.html" {NUOVA}>Informativa sulla privacy</a><br>
+<p><a href="../privacy.html" {NUOVA}>Informativa sulla privacy</a> · <a href="../termini.html" {NUOVA}>Termini di utilizzo</a><br>
 UniNotes è sviluppata in modo indipendente e non è collegata a nessuna università.</p>
 </footer>
 </main>

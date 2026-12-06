@@ -3,7 +3,9 @@
     python tools/pagine_legali.py
 
 Legge PRIVACY.md e TERMINI.md e scrive sito/privacy.html e sito/termini.html
-(stesso stile scuro della pagina di download). Va rilanciato quando cambiano i
+(stesso stile scuro della pagina di download). Le due pagine non contano le visite
+(scelta del 06/12/2026): resta solo #toggle-conteggio, che spegne o riaccende il conteggio
+su questo browser per tutto il sito. Va rilanciato quando cambiano i
 due testi.
 """
 import html
@@ -45,12 +47,6 @@ PAGINA = """<!doctype html>
       var spento = localStorage.getItem('skipgc') === 't';
       if (spento) localStorage.removeItem('skipgc'); else localStorage.setItem('skipgc', 't');
       alert(spento ? 'Conteggio delle visite riattivato su questo browser.' : 'Conteggio delle visite spento su questo browser.');
-    }}
-    if (navigator.sendBeacon && !navigator.webdriver && document.visibilityState !== 'prerender' &&
-        localStorage.getItem('skipgc') !== 't') {{
-      var e = encodeURIComponent;
-      navigator.sendBeacon('https://uninotes.goatcounter.com/count?p=' + e(location.pathname) + '&t=' + e(document.title) +
-        '&r=' + e(document.referrer) + '&s=' + screen.width + '&rnd=' + Math.random().toString(36).slice(2, 7));
     }}
   }} catch (err) {{}}
 }})();

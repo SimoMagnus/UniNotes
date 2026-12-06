@@ -99,7 +99,8 @@ class _StudyScreenState extends State<StudyScreen> {
         title: Text(tr('Studio', 'Study')),
         bottom: TabBar(
           isScrollable: big,
-          tabAlignment: big ? TabAlignment.start : null,
+          // centrate se ci stanno, scorrono da sinistra solo se non ci stanno
+          tabAlignment: big ? TabAlignment.center : null,
           onTap: (_) => AppFeedback.of(context).toggle(),
           tabs: [
             Tab(

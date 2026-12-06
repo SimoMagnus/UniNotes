@@ -73,6 +73,8 @@ final class LiveSpeech: NSObject {
     case "pause", "resume":
       // in pausa l'audio semplicemente non arriva
       result(nil)
+    case "audioInfo":
+      result(audioInfo())
     case "stop":
       if let e = engine {
         e.finish()
@@ -83,6 +85,45 @@ final class LiveSpeech: NSObject {
     default:
       result(FlutterMethodNotImplemented)
     }
+  }
+
+  /// Stato dell'audio per capire perché la registrazione non parte
+  /// ("audioInfo", 06/12/2026: «Format conversion is not possible» del
+  /// plugin record su iPhone 6s con iOS 15): sessione, percorso, permesso e
+  /// formato del microfono visto da AVAudioEngine (quello da cui il plugin
+  /// costruisce il convertitore). Solo lettura: non cambia la sessione.
+  private func audioInfo() -> String {
+    var parts: [String] = []
+    #if os(iOS)
+      let s = AVAudioSession.sharedInstance()
+      parts.append("sessione \(s.category.rawValue) \(s.mode.rawValue)")
+      parts.append("\(Int(s.sampleRate)) Hz, preferiti \(Int(s.preferredSampleRate))")
+      parts.append("canali \(s.inputNumberOfChannels) su \(s.maximumInputNumberOfChannels)")
+      parts.append(s.isInputAvailable ? "ingresso disponibile" : "nessun ingresso")
+      let permesso: String
+      switch s.recordPermission {
+      case .granted: permesso = "concesso"
+      case .denied: permesso = "negato"
+      default: permesso = "da chiedere"
+      }
+      parts.append("permesso \(permesso)")
+      let ingressi = s.currentRoute.inputs.map { $0.portType.rawValue }.joined(separator: ",")
+      let uscite = s.currentRoute.outputs.map { $0.portType.rawValue }.joined(separator: ",")
+      parts.append("percorso \(ingressi) -> \(uscite)")
+    #else
+      let permesso: String
+      switch AVCaptureDevice.authorizationStatus(for: .audio) {
+      case .authorized: permesso = "concesso"
+      case .denied, .restricted: permesso = "negato"
+      default: permesso = "da chiedere"
+      }
+      parts.append("permesso \(permesso)")
+    #endif
+    let f = AVAudioEngine().inputNode.inputFormat(forBus: 0)
+    let tipo = f.isInterleaved ? "interleaved" : "non interleaved"
+    parts.append(
+      "microfono \(Int(f.sampleRate)) Hz, \(f.channelCount) canali, formato \(f.commonFormat.rawValue) \(tipo)")
+    return parts.joined(separator: "; ")
   }
 
   /// Cosa c'è per [locale]. Da iOS/macOS 26 anche "analyzer": stato del

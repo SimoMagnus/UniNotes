@@ -32,12 +32,6 @@
       if (spento) localStorage.removeItem('skipgc'); else localStorage.setItem('skipgc', 't');
       alert(spento ? 'Conteggio delle visite riattivato su questo browser.' : 'Conteggio delle visite spento su questo browser.');
     }
-    if (navigator.sendBeacon && !navigator.webdriver && document.visibilityState !== 'prerender' &&
-        localStorage.getItem('skipgc') !== 't') {
-      var e = encodeURIComponent;
-      navigator.sendBeacon('https://uninotes.goatcounter.com/count?p=' + e(location.pathname) + '&t=' + e(document.title) +
-        '&r=' + e(document.referrer) + '&s=' + screen.width + '&rnd=' + Math.random().toString(36).slice(2, 7));
-    }
   } catch (err) {}
 })();
 </script>

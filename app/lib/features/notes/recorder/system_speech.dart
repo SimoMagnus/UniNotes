@@ -98,6 +98,19 @@ class SystemSpeech {
     return null;
   }
 
+  /// iPhone e Mac: stato dell'audio del sistema (sessione, percorso,
+  /// permesso, formato del microfono) per l'errore di una registrazione che
+  /// non parte. Solo lettura; null dove il canale non risponde.
+  Future<String?> audioInfo() async {
+    try {
+      return await _channel
+          .invokeMethod<String>('audioInfo')
+          .timeout(const Duration(seconds: 5));
+    } catch (_) {
+      return null;
+    }
+  }
+
   /// Cosa offre il sistema per [locale] (es. «it-IT»). Con [prepare] (Mac)
   /// il modello della lingua di SpeechAnalyzer, se manca, si scarica in
   /// background per la registrazione dopo.

@@ -387,7 +387,7 @@ class LectureRecorder extends ChangeNotifier {
           unawaited(s.save().catchError((Object _) {}));
         });
         _recordStarts++;
-        stream = await audio.startStream(_micConfig);
+        stream = await _startStreamApple(audio);
       } catch (e) {
         // microfono occupato da un'altra app o assente
         try {
@@ -471,6 +471,35 @@ class LectureRecorder extends ChangeNotifier {
     _listenLifecycle();
     _startTicker();
     notifyListeners();
+  }
+
+  /// Avvio del flusso del microfono con `record`. Su iPhone e Mac, se non
+  /// parte, un secondo tentativo dopo una breve attesa; se non parte neanche
+  /// quello, l'errore porta lo stato dell'audio letto dal sistema (sessione,
+  /// percorso, permesso, formato del microfono). 06/12/2026: «Format
+  /// conversion is not possible» del plugin su iPhone 6s con iOS 15, a ogni
+  /// tentativo, senza sapere quale formato desse il microfono.
+  Future<Stream<Uint8List>> _startStreamApple(AudioRecorder audio) async {
+    try {
+      return await audio.startStream(_micConfig);
+    } catch (e) {
+      if (!(Platform.isIOS || Platform.isMacOS)) rethrow;
+      debugPrint('Microfono, primo avvio: $e');
+    }
+    await Future<void>.delayed(const Duration(milliseconds: 600));
+    try {
+      return await audio.startStream(_micConfig);
+    } catch (e) {
+      final info = await (_speech ?? SystemSpeech()).audioInfo();
+      unawaited(
+        ErrorLog.record(
+          e,
+          null,
+          context: "Microfono (${info ?? "stato dell'audio non letto"})",
+        ),
+      );
+      throw _MicStartError(info == null ? '$e' : '$e [$info]');
+    }
   }
 
   /// Microfono grezzo e il suo flusso, se parte; null = si usa `record`.
@@ -1010,4 +1039,12 @@ class LectureRecorder extends ChangeNotifier {
     unawaited(_rec?.dispose());
     super.dispose();
   }
+}
+
+/// Avvio del microfono non riuscito, con lo stato dell'audio (iPhone e Mac).
+class _MicStartError implements Exception {
+  _MicStartError(this.text);
+  final String text;
+  @override
+  String toString() => text;
 }
