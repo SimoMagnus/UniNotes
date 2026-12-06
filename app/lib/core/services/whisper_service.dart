@@ -892,6 +892,7 @@ class WhisperService {
   /// integrato):
   /// 1. [requested] (scelto per questa trascrizione);
   /// 2. il modello predefinito delle impostazioni;
+  ///    (sul telefono con la RAM nota 1 e 2 solo se il dispositivo li regge)
   /// 3. il più accurato che il dispositivo regge ([deviceCanRun]);
   /// 4. il più accurato in assoluto (RAM sconosciuta o tutti troppo
   ///    pesanti: meglio provare che non trascrivere).
@@ -900,16 +901,6 @@ class WhisperService {
     String? requested,
     DeviceProfile? device,
   }) async {
-    for (final id in [requested, await selectedModelId()]) {
-      if (id != null && installed.contains(id)) return whisperModelById(id);
-    }
-    final known = [
-      for (final id in installed)
-        if (whisperModelById(id) case final m? when m.italianOk) m,
-    ]..sort(_byAccuracy);
-    if (known.isEmpty) {
-      return installed.isEmpty ? null : whisperModelById(installed.first);
-    }
     var d = device;
     if (d == null) {
       try {
@@ -918,9 +909,32 @@ class WhisperService {
         d = null;
       }
     }
+    // telefono con la RAM nota: anche il modello scelto deve reggere (un
+    // modello da ~1 GB su un iPhone da 2 GB chiude l'app per memoria)
+    bool fits(WhisperModelInfo m) =>
+        d == null || !d.phone || d.ramBytes == null || deviceCanRun(m, d);
+    for (final id in [requested, await selectedModelId()]) {
+      if (id == null || !installed.contains(id)) continue;
+      final m = whisperModelById(id);
+      if (m == null || fits(m)) return m;
+    }
+    final known = [
+      for (final id in installed)
+        if (whisperModelById(id) case final m? when m.italianOk) m,
+    ]..sort(_byAccuracy);
+    if (known.isEmpty) {
+      return installed.isEmpty ? null : whisperModelById(installed.first);
+    }
     if (d != null) {
       for (final m in known) {
         if (deviceCanRun(m, d)) return m;
+      }
+      // telefono: se nessuno regge, il più leggero (il più accurato
+      // finirebbe la memoria)
+      if (d.phone && d.ramBytes != null) {
+        return ([
+          ...known,
+        ]..sort((a, b) => a.ramBytes.compareTo(b.ramBytes))).first;
       }
     }
     return known.first;

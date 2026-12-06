@@ -609,6 +609,22 @@ const _contracts = <_Contract>[
     wrappers: ['_call'],
   ),
   _Contract(
+    'io.github.simomagnus.universitynotes/suoni',
+    // iPhone: suoni brevi come suoni di sistema (mpv cambiava la sessione
+    // audio e fermava la registrazione)
+    dart: ['lib/core/feedback/feedback_service.dart'],
+    native: {
+      _ios: [_appDelegate],
+    },
+    fromDart: {
+      'play': [_ios],
+    },
+    args: {
+      _ios: ['asset'],
+    },
+    receivers: ['_channel'],
+  ),
+  _Contract(
     'io.github.simomagnus.universitynotes/attivita',
     // registrazione in corso sul Mac: niente App Nap (MacRecordingActivity)
     dart: ['lib/features/notes/recorder/background_controls.dart'],

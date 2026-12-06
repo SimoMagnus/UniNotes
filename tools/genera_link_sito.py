@@ -50,6 +50,7 @@ GO = {
     "facebook": "https://www.facebook.com/UniNotes",
     "github": "https://github.com/SimoMagnus/UniNotes",
     "sostieni": BASE + "sostieni.html",
+    "faq": BASE + "faq",
 }
 
 # un link per ogni bio o descrizione: /<sigla>/ → pagina aggregatore con ?s=<sigla>
@@ -232,6 +233,7 @@ def aggregatore() -> str:
 </section>
 <section aria-label="Progetto"><h2>Progetto</h2>
 <nav class="altri">
+<a href="../go/faq/" {NUOVA}>{icona("faq")}Domande frequenti</a>
 <a href="../go/sostieni/" {NUOVA}>{icona("kofi")}Sostieni il progetto</a>
 <a href="../go/github/" {NUOVA}>{icona("github")}Codice su GitHub</a>
 </nav>

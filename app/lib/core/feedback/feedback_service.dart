@@ -64,6 +64,32 @@ class MediaKitSoundPlayer implements SoundPlayer {
   }
 }
 
+/// iPhone: suoni brevi come suoni di sistema (lato nativo in AppDelegate,
+/// canale «suoni»), che non toccano la sessione audio. Con media_kit (mpv)
+/// ogni suono la metteva in sola riproduzione: il segnale d'inizio della
+/// registrazione, che parte mentre si apre il microfono, la fermava o la
+/// rompeva (06/12/2026, iPhone 6s). Mai mpv su iPhone, neanche se il canale
+/// non risponde: allora niente suono.
+class NativeSoundPlayer implements SoundPlayer {
+  NativeSoundPlayer({MethodChannel? channel})
+    : _channel = channel ?? const MethodChannel(channelName);
+
+  static const channelName = 'io.github.simomagnus.universitynotes/suoni';
+  final MethodChannel _channel;
+
+  @override
+  Future<void> play(AppSound sound) async {
+    try {
+      await _channel.invokeMethod<bool>('play', {'asset': sound.asset});
+    } catch (e) {
+      debugPrint('Suono non riprodotto: $e');
+    }
+  }
+
+  @override
+  Future<void> dispose() async {}
+}
+
 /// Vibrazione del sistema (nei test si registra).
 typedef HapticRunner = Future<void> Function(HapticKind kind);
 
@@ -111,7 +137,8 @@ class AppFeedback {
     }
   }
 
-  SoundPlayer get _sounds => _player ??= MediaKitSoundPlayer();
+  SoundPlayer get _sounds =>
+      _player ??= Platform.isIOS ? NativeSoundPlayer() : MediaKitSoundPlayer();
 
   Future<void> load(SettingsRepository s) async {
     prefs.value = FeedbackPrefs.parse(

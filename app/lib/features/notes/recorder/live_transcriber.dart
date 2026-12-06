@@ -929,7 +929,12 @@ class LiveTranscriber extends ChangeNotifier {
       quick = eng.quick;
       final pl = planner =
           _customPlanner ??
-          (eng.quick ? LiveWindowPlanner() : LiveWindowPlanner.slow());
+          // finestre fitte solo con almeno 3 core: con 2 (iPhone 6s, telefoni
+          // vecchi) Whisper dal vivo teneva un core al 100% per tutta la
+          // lezione e il resto dell'app scattava
+          (eng.quick && Platform.numberOfProcessors > 2
+              ? LiveWindowPlanner()
+              : LiveWindowPlanner.slow());
       pl.startAt(from);
       pl.skipTo(_recorded);
       state = LiveState.running;

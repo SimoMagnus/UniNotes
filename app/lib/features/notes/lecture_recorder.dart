@@ -777,6 +777,12 @@ class LectureRecorder extends ChangeNotifier {
     if (phase != RecorderPhase.paused) return;
     if (_micLost) return _reopenMic();
     if (writeError != null) return;
+    // iPhone: «Riprendi» riapre il microfono da capo invece di riavviare il
+    // motore audio del plugin, che riparte con il formato letto all'avvio:
+    // dopo una telefonata o un cambio di cuffie/Bluetooth il formato può
+    // essere cambiato e iOS chiude l'app con un'eccezione che non si può
+    // intercettare. La riapertura continua nello stesso file.
+    if (Platform.isIOS && _raw == null) return _reopenMic();
     _resuming = _raw != null;
     try {
       await (_raw?.resume() ?? _audio.resume());

@@ -33,6 +33,13 @@ protocol LiveSpeechEngine: AnyObject {
   func append(_ data: Data)
   func finish()
   func cancel()
+  func pause()
+  func resume()
+}
+
+extension LiveSpeechEngine {
+  func pause() {}
+  func resume() {}
 }
 
 final class LiveSpeech: NSObject {
@@ -71,8 +78,14 @@ final class LiveSpeech: NSObject {
         engine?.append(data.data)
       }
       result(nil)
-    case "pause", "resume":
-      // in pausa l'audio semplicemente non arriva
+    case "pause":
+      // in pausa l'audio non arriva; SFSpeechRecognizer chiude la richiesta
+      // e manda come definitivo il testo provvisorio (06/12/2026: dopo una
+      // pausa l'ultima parola restava provvisoria e si perdeva)
+      engine?.pause()
+      result(nil)
+    case "resume":
+      engine?.resume()
       result(nil)
     case "audioInfo":
       result(audioInfo())
@@ -142,8 +155,7 @@ final class LiveSpeech: NSObject {
   /// Stato dell'audio per capire perché la registrazione non parte
   /// ("audioInfo", 06/12/2026: «Format conversion is not possible» del
   /// plugin record su iPhone 6s con iOS 15): sessione, percorso, permesso e
-  /// formato del microfono visto da AVAudioEngine (quello da cui il plugin
-  /// costruisce il convertitore). Solo lettura: non cambia la sessione.
+  /// frequenza e canali della sessione. Solo lettura: non cambia la sessione.
   private func audioInfo() -> String {
     var parts: [String] = []
     #if os(iOS)
@@ -171,10 +183,9 @@ final class LiveSpeech: NSObject {
       }
       parts.append("permesso \(permesso)")
     #endif
-    let f = AVAudioEngine().inputNode.inputFormat(forBus: 0)
-    let tipo = f.isInterleaved ? "interleaved" : "non interleaved"
-    parts.append(
-      "microfono \(Int(f.sampleRate)) Hz, \(f.channelCount) canali, formato \(f.commonFormat.rawValue) \(tipo)")
+    // niente AVAudioEngine qui: un motore temporaneo, liberato subito dopo
+    // inputNode, faceva leggere memoria già liberata mentre il plugin record
+    // usava il microfono (06/12/2026, build 155: chiusura dell'app)
     if !routeChanges.isEmpty {
       parts.append("cambi di percorso \(routeChanges.joined(separator: ", "))")
     }
@@ -371,6 +382,9 @@ final class SFSpeechEngine: LiveSpeechEngine {
   private var finishing = false
   private var errors = 0
   private var lastErrorAt = Date.distantPast
+  /// Richieste chiuse da [closeCurrent] con il testo provvisorio già mandato
+  /// come definitivo: quello che ne arriva dopo si ignora.
+  private var closed = Set<ObjectIdentifier>()
 
   init?(locale: Locale, emit: @escaping (String, [String: Any]) -> Void) {
     guard let r = SFSpeechRecognizer(locale: locale) else { return nil }
@@ -404,6 +418,10 @@ final class SFSpeechEngine: LiveSpeechEngine {
     result: SFSpeechRecognitionResult?,
     error: Error?
   ) {
+    if closed.contains(ObjectIdentifier(req)) {
+      if error != nil || result?.isFinal == true { closed.remove(ObjectIdentifier(req)) }
+      return
+    }
     let current = req === request
     if let r = result {
       let text = r.bestTranscription.formattedString
@@ -467,12 +485,36 @@ final class SFSpeechEngine: LiveSpeechEngine {
     }
   }
 
-  /// Chiude la richiesta in corso (il suo testo definitivo arriva dopo) e
-  /// ne apre subito un'altra per l'audio che segue.
+  /// Chiude la richiesta in corso e ne apre subito un'altra per l'audio che
+  /// segue (vedi [closeCurrent]).
   private func rotate() {
-    let old = request
+    closeCurrent()
     newRequest()
-    old?.endAudio()
+  }
+
+  /// Chiude la richiesta in corso mandando subito come definitivo il suo
+  /// testo provvisorio. Prima il provvisorio si azzerava aprendo la richiesta
+  /// nuova e si contava sul testo definitivo della vecchia: se la vecchia si
+  /// chiudeva con un errore (frequente sugli iPhone vecchi) le ultime parole
+  /// si perdevano (06/12/2026, iPhone 6s).
+  private func closeCurrent() {
+    guard let old = request else { return }
+    if !lastPartial.isEmpty {
+      emit("result", ["text": lastPartial])
+      lastPartial = ""
+    }
+    closed.insert(ObjectIdentifier(old))
+    request = nil
+    old.endAudio()
+  }
+
+  func pause() {
+    guard !finishing else { return }
+    closeCurrent()
+  }
+
+  func resume() {
+    if request == nil && !finishing { newRequest() }
   }
 
   func finish() {

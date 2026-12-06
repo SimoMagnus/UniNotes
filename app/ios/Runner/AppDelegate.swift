@@ -1,3 +1,4 @@
+import AudioToolbox
 import BackgroundTasks
 import Flutter
 import UIKit
@@ -25,6 +26,8 @@ import flutter_local_notifications
   /// background_controls.dart, docs/widget.md).
   static let liveActivityChannelName =
     "io.github.simomagnus.universitynotes/live_activity"
+  /// Suoni brevi dell'app (lib/core/feedback/feedback_service.dart).
+  static let soundChannelName = "io.github.simomagnus.universitynotes/suoni"
   /// Comandi dei pulsanti della Live Activity (App Intents eseguiti
   /// nell'app, ios/WidgetUniNotes/RecordingIntents.swift).
   static let recordingCommandNotification = Notification.Name(
@@ -35,6 +38,14 @@ import flutter_local_notifications
   /// Prove nel calendario del dispositivo (UniNotesCalendar, sotto).
   private var calendar: UniNotesCalendar?
   private var liveActivityChannel: FlutterMethodChannel?
+  /// Suoni brevi come suoni di sistema (AudioServicesPlaySystemSound): non
+  /// toccano la sessione audio. Con media_kit (mpv) ogni suono la metteva in
+  /// sola riproduzione e il segnale d'inizio, che parte mentre si apre il
+  /// microfono, fermava o rompeva la registrazione (06/12/2026, iPhone 6s:
+  /// «Format conversion is not possible», registrazione ferma dopo un
+  /// secondo, chiusura dell'app).
+  private var soundChannel: FlutterMethodChannel?
+  private var soundIds: [String: SystemSoundID] = [:]
   /// Osservatore dei pulsanti della Live Activity (uno solo).
   private var recordingObserver: NSObjectProtocol?
   /// Trascrizione istantanea delle lezioni (LiveSpeech.swift).
@@ -185,6 +196,22 @@ import flutter_local_notifications
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "UniNotesOpenWith") {
       openWith = UniNotesOpenWith(messenger: registrar.messenger())
     }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "UniNotesSounds") {
+      let channel = FlutterMethodChannel(
+        name: AppDelegate.soundChannelName,
+        binaryMessenger: registrar.messenger()
+      )
+      channel.setMethodCallHandler { [weak self] call, result in
+        guard call.method == "play",
+          let asset = (call.arguments as? [String: Any])?["asset"] as? String
+        else {
+          result(FlutterMethodNotImplemented)
+          return
+        }
+        result(self?.playSound(asset: asset, registrar: registrar) ?? false)
+      }
+      soundChannel = channel
+    }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "UniNotesLiveActivity") {
       let channel = FlutterMethodChannel(
         name: AppDelegate.liveActivityChannelName,
@@ -205,6 +232,24 @@ import flutter_local_notifications
         self?.liveActivityChannel?.invokeMethod("command", arguments: command)
       }
     }
+  }
+
+  /// Suono breve [asset] (percorso dell'asset Flutter, WAV) come suono di
+  /// sistema; false se il file non c'è o il sistema non lo apre. Segue il
+  /// tasto del silenzioso come gli altri suoni dei tasti.
+  private func playSound(asset: String, registrar: FlutterPluginRegistrar) -> Bool {
+    if let id = soundIds[asset] {
+      AudioServicesPlaySystemSound(id)
+      return true
+    }
+    let key = registrar.lookupKey(forAsset: asset)
+    guard let path = Bundle.main.path(forResource: key, ofType: nil) else { return false }
+    var id: SystemSoundID = 0
+    let status = AudioServicesCreateSystemSoundID(URL(fileURLWithPath: path) as CFURL, &id)
+    guard status == kAudioServicesNoError else { return false }
+    soundIds[asset] = id
+    AudioServicesPlaySystemSound(id)
+    return true
   }
 
   /// Avvio, aggiornamento e chiusura della Live Activity. Senza l'estensione
