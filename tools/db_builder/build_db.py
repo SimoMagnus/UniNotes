@@ -28,7 +28,7 @@ import html
 import re
 import sys
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, datetime, timezone
 
 import periodi_dedotti
@@ -233,10 +233,96 @@ def write_json(p: pathlib.Path, data) -> None:
     p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def persone(d) -> set[tuple[str, str]]:
+    """Docenti come coppie di parole consecutive («ostuni angela»): un nome proprio in comune
+    (Giuseppe, Maria) non dice che è lo stesso docente. Negli appelli i docenti sono un testo
+    («COGNOME NOME COGNOME NOME» o «COGNOME NOME, COGNOME NOME»), negli insegnamenti una lista
+    di «Cognome Nome» o «Nome Cognome» (si prendono entrambi gli ordini)."""
+    out: set[tuple[str, str]] = set()
+    for x in (d if isinstance(d, list) else [d]):
+        w = [t for t in norm(str(x or "")).split() if len(t) >= 2]
+        out |= {(w[k], w[k + 1]) for k in range(len(w) - 1)}
+        if isinstance(d, list) and len(w) >= 2:
+            out |= {(w[-1], w[0]), (w[1], w[0])}
+    return out
+
+
 def _docenti_in_comune(docenti: list[str], esami: list[dict]) -> bool:
-    """Almeno un cognome (parola di 3+ lettere) dei docenti dell'insegnamento negli appelli."""
-    parole = {w for d in docenti for w in norm(d).split() if len(w) >= 3}
-    return bool(parole & {w for e in esami for w in norm(e.get("docenti") or "").split() if len(w) >= 3})
+    """Almeno un docente dell'insegnamento negli appelli (nome e cognome, non solo una parola:
+    prima bastava un nome proprio in comune)."""
+    p = persone(docenti)
+    return any(p & persone(e.get("docenti")) for e in esami)
+
+
+def _chiave_url(u: str | None) -> str:
+    u = (u or "").strip().lower().split("://", 1)[-1]
+    return (u[4:] if u.startswith("www.") else u).rstrip("/")
+
+
+class PagineCorsi:
+    """Pagine dei corsi (url e url_catalogo) -> corsi. Alcune fonti di appelli sono la pagina
+    degli esami di un corso (Sapienza `.../course/<id>/attendance/exams`, Bologna
+    `corsi.unibo.it/laurea/<Nome>/appelli`): un appello letto lì è di quel corso, anche se il
+    codice dell'attività è lo stesso in altri corsi (es. Sapienza AAF1433 «ADE» in 97 corsi,
+    ognuno con i suoi appelli). Prima l'appello andava a tutti i corsi con quel codice."""
+
+    def __init__(self, corsi: list[dict]):
+        pref: dict[str, set[str]] = defaultdict(set)
+        for c in corsi:
+            for k in ("url", "url_catalogo"):
+                p = _chiave_url(c.get(k))
+                if "/" in p:  # (solo il dominio non basta: è il sito di tutto l'ateneo o del dipartimento)
+                    pref[p].add(c["id"])
+        # una pagina che è l'inizio di quella di un altro corso è troppo generica (es. «corsi.unibo.it/laurea»)
+        self.pref = {p: ids for p, ids in pref.items()
+                     if not any(q != p and q.startswith(p + "/") for q in pref)}
+
+    def corsi(self, e: dict) -> dict[str, str]:
+        """{id corso: pagina} delle pagine che elencano l'appello (`pagine`, altrimenti `fonte`)."""
+        out: dict[str, str] = {}
+        for pag in e.get("pagine") or [e.get("fonte")]:
+            f = _chiave_url(pag)
+            migliore = max((p for p in self.pref if f == p or (f.startswith(p) and f[len(p)] in "/?#&")),
+                           key=len, default=None)
+            for cid in self.pref.get(migliore, ()):
+                out.setdefault(cid, pag)
+        return out
+
+
+def appelli_del_corso(c: dict, esami: list[dict], pagine: PagineCorsi, conta: Counter) -> list[dict]:
+    """Via gli appelli letti dalla pagina degli esami di altri corsi (e non di questo); a quelli
+    del corso la pagina del corso come fonte."""
+    out = []
+    for e in esami:
+        cc = pagine.corsi(e)
+        if cc and c["id"] not in cc:
+            conta["pagina_altro_corso"] += 1
+            continue
+        e = dict(e, fonte=cc[c["id"]]) if cc else dict(e)
+        e.pop("pagine", None)
+        out.append(e)
+    return out
+
+
+def appelli_dei_docenti(i: dict, out: list[dict], altri_corsi: list[set], stesso_corso: list[set],
+                        conta: Counter) -> list[dict]:
+    """Via gli appelli con docenti che non sono quelli dell'insegnamento ma quelli di un altro
+    insegnamento con lo stesso codice (stesso codice d'attività in più corsi o canali, ognuno con
+    i suoi appelli; es. UniBa 011280 «Inglese»: in ogni corso il suo docente): l'appello resta
+    all'altro, che ha quei docenti. Per un altro insegnamento dello stesso corso (canali, che poi
+    si uniscono) solo se a questo resta almeno un appello dei suoi docenti."""
+    pi = persone(i.get("docenti"))
+    if not pi or not (altri_corsi or stesso_corso):
+        return out
+    pe = [persone(e.get("docenti")) for e in out]
+    propri = any(p & pi for p in pe)
+    tenuti = []
+    for e, p in zip(out, pe):
+        if p and not (p & pi) and (any(p & a for a in altri_corsi) or (propri and any(p & a for a in stesso_corso))):
+            conta["docente_altro_insegnamento"] += 1
+            continue
+        tenuti.append(e)
+    return tenuti
 
 
 def stato_corso(c: dict) -> str:
@@ -534,21 +620,44 @@ def main() -> None:
             for e in lst:
                 if e.get("titolo"):
                     per_nome[norm(e["titolo"])].add(cod)
+        def _copia(c: dict) -> bool:
+            return bool(c.get("piano_da") or (re.search(r"(?i)\breplica\b", c.get("nome") or "") and not any(
+                i.get("docenti") for i in c.get("insegnamenti") or [])))
+
+        pagine = PagineCorsi(corsi)
+        docenti_per_codice: dict[str, list[tuple[int, str, set]]] = defaultdict(list)
         for c in corsi:
-            copia = c.get("piano_da") or (re.search(r"(?i)\breplica\b", c.get("nome") or "") and not any(
-                i.get("docenti") for i in c.get("insegnamenti") or []))
+            for i in ([] if _copia(c) else c.get("insegnamenti") or []):
+                p = persone(i.get("docenti"))
+                for x in ({i.get("codice")} | set(i.get("codici_alternativi") or [])) - {None, ""}:
+                    if p:
+                        docenti_per_codice[x].append((id(i), c["id"], p))
+        tolti: Counter = Counter()
+        for c in corsi:
+            copia = _copia(c)
             for i in ([] if copia else c.get("insegnamenti") or []):  # gli appelli cambiano da sede a sede
+                if i.get("esami"):
+                    i["esami"] = appelli_del_corso(c, i["esami"], pagine, tolti)
                 cod = i.get("codice") or ""
                 stesso_nome = per_nome.get(norm(i.get("nome") or ""), ())
-                if not cod and len(stesso_nome) == 1:
-                    cod = next(iter(stesso_nome))
-                elif cod and cod not in app and len(stesso_nome) == 1:
-                    # codice del catalogo diverso da quello della bacheca (es. eCampus): lo stesso nome
-                    # non basta (corsi diversi hanno insegnamenti omonimi), servono anche i docenti
-                    cand = next(iter(stesso_nome))
-                    if _docenti_in_comune(i.get("docenti") or [], app[cand]):
-                        cod = cand
+                if cod not in app and stesso_nome:
+                    # codice del catalogo diverso da quello della bacheca (es. eCampus) o assente: lo
+                    # stesso nome non basta (corsi diversi hanno insegnamenti omonimi), servono anche i
+                    # docenti, se l'insegnamento li ha; tra più codici omonimi quello dei suoi docenti
+                    cand = sorted(stesso_nome)
+                    if i.get("docenti"):
+                        cand = [x for x in cand if _docenti_in_comune(i["docenti"], app[x])]
+                    elif cod:
+                        cand = []
+                    if len(cand) == 1:
+                        cod = cand[0]
                 nuovi = [e for e in app.get(cod, []) if (e.get("data") or "") >= oggi[:4]]
+                if cod and cod != (i.get("codice") or "") and i.get("docenti"):
+                    # preso per nome: solo gli appelli dei suoi docenti (lo stesso codice della bacheca
+                    # può avere gli appelli di altri corsi omonimi, con altri docenti)
+                    pi = persone(i["docenti"])
+                    nuovi = [e for e in nuovi if persone(e.get("docenti")) & pi]
+                nuovi = appelli_del_corso(c, nuovi, pagine, tolti)
                 if nuovi:
                     viste = {(e.get("data"), e.get("ora"), e.get("tipo")) for e in i.get("esami") or []}
                     aggiunti = []
@@ -561,8 +670,17 @@ def main() -> None:
                         aggiunti.append({k2: v for k2, v in e.items() if k2 != "titolo"})
                     i["esami"] = sorted((i.get("esami") or []) + aggiunti, key=lambda e: e.get("data") or "")
                     i["stato_esami"] = "completo"
+                if i.get("esami"):
+                    codici_i = ({i.get("codice")} | set(i.get("codici_alternativi") or [])) - {None, ""}
+                    altri = [(cid, p) for x in codici_i for (k, cid, p) in docenti_per_codice.get(x, []) if k != id(i)]
+                    i["esami"] = appelli_dei_docenti(i, i["esami"], [p for cid, p in altri if cid != c["id"]],
+                                                     [p for cid, p in altri if cid == c["id"]], tolti)
+                if not i.get("esami") and i.get("stato_esami") == "completo":
+                    i["stato_esami"] = "da_aggiungere"
             c["insegnamenti"] = merge_insegnamenti([], c.get("insegnamenti") or [])
             c["stato"] = stato_corso(c)
+        if tolti:
+            print(f"[{uid}] appelli non di questo insegnamento tolti: {dict(tolti)}")
         pulizia.durata_per_tipo(corsi)  # durata coerente con il tipo (LM 2 anni, ciclo unico 5 o 6)
         pulizia.pulisci_corsi(corsi)  # normalizzazioni sicure (periodi, testi, docenti, libri, esami)
         pulizia.rivedi_varianti(corsi)  # varianti già nel file che non sono una traduzione: di nuovo insegnamenti

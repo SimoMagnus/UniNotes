@@ -8468,19 +8468,6 @@
        "tipo": "appello",
        "titolo": null,
        "data": "2027-01-11",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "VEZZOLI CARLO ARNALDO",
-       "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
-       "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": null,
-       "data": "2027-01-11",
        "ora": "14:15",
        "luogo": null,
        "modalita": null,
@@ -8493,12 +8480,12 @@
       {
        "tipo": "appello",
        "titolo": null,
-       "data": "2027-02-08",
+       "data": "2027-01-11",
        "ora": "09:15",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-02-01",
+       "iscrizioni_al": "2027-01-04",
        "docenti": "VEZZOLI CARLO ARNALDO",
        "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
        "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
@@ -8513,6 +8500,19 @@
        "iscrizioni_dal": "2026-12-18",
        "iscrizioni_al": "2027-02-01",
        "docenti": "PROSERPIO CARLO",
+       "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
+       "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
+      },
+      {
+       "tipo": "appello",
+       "titolo": null,
+       "data": "2027-02-08",
+       "ora": "09:15",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-20",
+       "iscrizioni_al": "2027-02-01",
+       "docenti": "VEZZOLI CARLO ARNALDO",
        "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
        "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
       }
@@ -91515,19 +91515,6 @@
       {
        "tipo": "appello",
        "titolo": null,
-       "data": "2027-01-13",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-22",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "FOLEGATI PAOLA",
-       "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
-       "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": null,
        "data": "2027-01-15",
        "ora": null,
        "luogo": null,
@@ -91548,19 +91535,6 @@
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2027-01-12",
        "docenti": "BASSI ANDREA, D'ANDREA COSIMO",
-       "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
-       "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": null,
-       "data": "2027-02-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-22",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "FOLEGATI PAOLA",
        "note": "appello per gli iscritti all'insegnamento nell'a.a. 2025/2026",
        "fonte": "https://onlineservices.polimi.it/info_appelli/app/"
       },

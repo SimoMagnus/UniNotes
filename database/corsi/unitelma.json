@@ -131911,18 +131911,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "CALVANO ROBERTA",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-09",
        "ora": "09:00",
        "luogo": null,
@@ -131930,18 +131918,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-12-09",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "CALVANO ROBERTA",
        "note": null,
        "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -137183,30 +137159,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-17",
-       "docenti": "SUCAMELI FRANCESCO",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-25",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-15",
-       "docenti": "SUCAMELI FRANCESCO",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-25",
        "ora": "14:00",
        "luogo": null,
@@ -137999,30 +137951,6 @@
        "iscrizioni_dal": "2026-09-12",
        "iscrizioni_al": "2026-10-12",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-28",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-18",
-       "docenti": "CASCAVILLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "CASCAVILLA ALESSANDRO",
        "note": null,
        "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -141705,30 +141633,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-08-23",
-       "iscrizioni_al": "2026-09-27",
-       "docenti": "BELMONTE ROSALBA",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "BELMONTE ROSALBA",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-18",
        "ora": "10:00",
        "luogo": null,
@@ -141736,18 +141640,6 @@
        "iscrizioni_dal": "2026-10-04",
        "iscrizioni_al": "2026-11-03",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "BELMONTE ROSALBA",
        "note": null,
        "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -146175,7 +146067,32 @@
        "citazione": "C.M. Bianca e M. Bianca, Istituzioni di diritto privato, IV ed., Giuffrè, 2025, Lo studio del manuale e l’ascolto delle videolezioni devono sempre accompagnarsi alla conoscenza diretta delle fonti normative richiamate. È, quindi, indispensabile la consultazione assidua del codice civile aggiornato alle più recenti modifiche normative."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-28",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "NAPOLI GAETANO EDOARDO BERTELLI FRANCESCA CALOIARO LUCA ANTONIO DI MARTINO ERMELINDA DI MARZIO PAOLO JACOVITTI ELEONORA MOLLO ANTONIO PAGNOTTA MARGHERITA RENDINA CAROLINA SICILIANO VALENTINA",
+       "note": null,
+       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-01",
+       "iscrizioni_al": "2026-12-06",
+       "docenti": "NAPOLI GAETANO EDOARDO BERTELLI FRANCESCA CALOIARO LUCA ANTONIO DI MARTINO ERMELINDA DI MARZIO PAOLO JACOVITTI ELEONORA MOLLO ANTONIO PAGNOTTA MARGHERITA RENDINA CAROLINA SICILIANO VALENTINA",
+       "note": null,
+       "fonte": "https://unitelma.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unitelma.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",

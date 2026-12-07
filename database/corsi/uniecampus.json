@@ -1170,13 +1170,26 @@
      ],
      "url": "https://uniecampus.coursecatalogue.cineca.it/insegnamenti/2026/2463/2017/9999?coorte=2024",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-17",
+       "ora": "15:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-10-26",
+       "iscrizioni_al": "2026-11-11",
+       "docenti": "D'ERCOLE VINCENZO",
+       "note": null,
+       "fonte": "https://uniecampus.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://uniecampus.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "uniecampus-l-3-design-e-discipline-della-moda-moda048",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "MODA052",

@@ -30696,18 +30696,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-08-23",
-       "iscrizioni_al": "2026-09-27",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
@@ -30715,18 +30703,6 @@
        "iscrizioni_dal": "2026-09-09",
        "iscrizioni_al": "2026-11-09",
        "docenti": "MISTRETTA MARINA MARINO CONCETTINA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-13",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
        "note": null,
        "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -30744,18 +30720,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-06",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:30",
        "luogo": null,
@@ -30765,114 +30729,6 @@
        "docenti": "MISTRETTA MARINA MARINO CONCETTINA",
        "note": null,
        "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-20",
-       "iscrizioni_al": "2027-03-27",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-02",
-       "iscrizioni_al": "2027-06-06",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-27",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-06",
-       "iscrizioni_al": "2027-07-11",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-22",
-       "iscrizioni_al": "2027-09-26",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-17",
-       "iscrizioni_al": "2027-11-21",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-05",
-       "iscrizioni_al": "2028-01-09",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-09",
-       "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unirc.coursecatalogue.cineca.it",
@@ -55655,66 +55511,6 @@
        "docenti": "PIZZONIA GIUSEPPE POETA STEFANO MARIA",
        "note": null,
        "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "POLLARI NICOLÒ",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "POLLARI NICOLÒ",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-04-22",
-       "iscrizioni_al": "2027-05-15",
-       "docenti": "POLLARI NICOLÒ",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-19",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-19",
-       "iscrizioni_al": "2027-06-12",
-       "docenti": "POLLARI NICOLÒ",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-01",
-       "docenti": "POLLARI NICOLÒ",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unirc.coursecatalogue.cineca.it",
@@ -56877,42 +56673,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "MUSARELLA CARMELO MARIA SPAMPINATO GIOVANNI",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "MUSARELLA CARMELO MARIA SPAMPINATO GIOVANNI",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "MUSARELLA CARMELO MARIA SPAMPINATO GIOVANNI",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-25",
@@ -75424,18 +75184,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "MISTRETTA MARINA MARINO CONCETTINA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-18",
        "ora": "15:00",
        "luogo": null,
@@ -75448,18 +75196,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "MISTRETTA MARINA MARINO CONCETTINA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "15:00",
        "luogo": null,
@@ -75467,18 +75203,6 @@
        "iscrizioni_dal": "2026-12-06",
        "iscrizioni_al": "2027-01-10",
        "docenti": "PIETRAFESA MATILDE MARIAROSA CONSOLATA MARINO CONCETTINA NUCARA ANTONINO FRANCESCO PANZERA MARIA FRANCESCA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "MISTRETTA MARINA MARINO CONCETTINA",
        "note": null,
        "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -106697,170 +106421,13 @@
        "citazione": "F. Kreith - Principi di trasmissione del calore – Liguori Editore"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-08-26",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-11",
-       "iscrizioni_al": "2027-03-18",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-04-22",
-       "iscrizioni_al": "2027-05-27",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-14",
-       "iscrizioni_al": "2027-06-18",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-27",
-       "iscrizioni_al": "2027-07-01",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-07",
-       "iscrizioni_al": "2027-09-11",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-27",
-       "iscrizioni_al": "2027-10-01",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-07",
-       "iscrizioni_al": "2027-11-11",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-11-04",
-       "iscrizioni_al": "2027-12-09",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-15",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "NUCARA ANTONINO FRANCESCO MARINO CONCETTINA PANZERA MARIA FRANCESCA PIETRAFESA MATILDE MARIAROSA CONSOLATA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unirc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unirc-lm-4-c-u-architettura-88t016",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "1001143",
@@ -120033,30 +119600,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-24",
-       "iscrizioni_al": "2026-09-17",
-       "docenti": "PIZZONIA GIUSEPPE POETA STEFANO MARIA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-03",
-       "docenti": "PIZZONIA GIUSEPPE POETA STEFANO MARIA",
-       "note": null,
-       "fonte": "https://unirc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-12",

@@ -16089,30 +16089,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-15",
-       "docenti": "FASANELLA MICHELE VERRASTRO DONATO",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-11-16",
-       "docenti": "FASANELLA MICHELE VERRASTRO DONATO",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-18",
        "ora": "08:30",
        "luogo": null,
@@ -22717,49 +22693,12 @@
        "citazione": "Binelli Giorgio - Ghisotti Daniela. Genetica - II edizione (2023). EdiSES. ISBN/EAN: 9788836231430"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-04",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "LOGOZZO GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "LOGOZZO GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "LOGOZZO GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unibas.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "id": "unibas-l-25-l-26-sistemi-agroalimentari-sostenibili-agr0244",
      "stato_libri": "completo",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "modalita_esame": "orale"
     },
     {
@@ -56877,26 +56816,13 @@
        "citazione": "D. Baglieri, G. Dagnino, R. Faraci, “Economia e Gestione delle Imprese. Capacità, Processi, Competitività”, Isedi, 2013 (studiare solo i capitoli 3, 6, 7, 8 e 14)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "ROSSI CARLA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unibas.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unibas-lm-1-lm-80-scienze-antropologiche-e-geografiche-per-i-patrimoni-cultura-ecn0007",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "Dedotto dalle date del periodo didattico (15/02/2027–11/06/2027)"
     },
     {
@@ -56964,38 +56890,13 @@
        "citazione": "Francesco Marano, Fare a occhio. Antropologia della cucina in Basilicata, Matera, Altrimedia Edizioni, 2015"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-04",
-       "iscrizioni_al": "2026-10-14",
-       "docenti": "MARANO FRANCESCO BERNARDI VALERIO COPERTINO DOMENICO FERRACUTI SANDRA MIRIZZI FERDINANDO FELICE PORTIOLI CLAUDIA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-04",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "MARANO FRANCESCO BERNARDI VALERIO COPERTINO DOMENICO FERRACUTI SANDRA MIRIZZI FERDINANDO FELICE PORTIOLI CLAUDIA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unibas.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unibas-lm-1-lm-80-scienze-antropologiche-e-geografiche-per-i-patrimoni-cultura-let0156",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "Dedotto dalle date del periodo didattico (14/09/2026–15/01/2027)"
     },
     {
@@ -59527,50 +59428,13 @@
        "citazione": "(2) M. Lupi, Sparta. Storia e rappresentazioni di una città greca, Roma, Carocci 2017."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-04",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "PARADISO ANNALISA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-17",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "PARADISO ANNALISA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-17",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "PARADISO ANNALISA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unibas.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unibas-lm-1-lm-80-scienze-antropologiche-e-geografiche-per-i-patrimoni-cultura-dcm0311",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "DCM0428",
@@ -79422,18 +79286,6 @@
        "docenti": "DE LUCA CLAUDIO FABIANO ALESSIO SCALCIONE VINCENZO NUNZIO TIANO ANTONELLA",
        "note": null,
        "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-13",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "SCALCIONE VINCENZO NUNZIO",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unibas.coursecatalogue.cineca.it",
@@ -82210,18 +82062,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "ELLERO MARIA",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-06",

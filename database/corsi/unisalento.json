@@ -108,18 +108,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "IMBRIANI EUGENIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-13",
        "ora": "09:15",
        "luogo": null,
@@ -2799,18 +2787,6 @@
        "docenti": "FRISONE FLAVIA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "ROMANO CATERINA TISE' BERNADETTE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB13R/lb13r",
@@ -2873,78 +2849,6 @@
        "docenti": "TOOMASPOEG KRISTJAN PETRACCA LUCIANA SOMAINI FRANCESCO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB13R/lb13r",
@@ -4617,42 +4521,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "BARBAGALLO SALVATORE MINECCIA FRANCESCO PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "09:15",
        "luogo": null,
@@ -5659,30 +5527,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "16:30",
        "luogo": null,
@@ -5690,18 +5534,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-02-01",
        "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -7025,12 +6857,25 @@
        "citazione": "Giovanni Vitolo, Il Medioevo. I caratteri originali di un'età di transizione, Firenze, Sansoni, 2000, Paolo Delogu, Introduzione alla storia medievale, Bologna, Il Mulino, 2003, Paolo Cammarosano, Italia medievale. Struttura e geografia delle fonti scritte, Roma, Carocci, 1991 (diverse ristampe)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-09",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-09",
+       "iscrizioni_al": "2026-11-07",
+       "docenti": "TOOMASPOEG KRISTJAN PETRACCA LUCIANA SOMAINI FRANCESCO",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.unisalento.it/offerta-formativa-a.a.-2024/2025/-/dettaglio/corso/LB13/beni-culturali",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-1-beni-culturali-storia-medievale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -8986,18 +8831,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "CARICATO ANNA PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "08:30",
        "luogo": null,
@@ -9029,18 +8862,6 @@
        "iscrizioni_dal": "2026-10-06",
        "iscrizioni_al": "2026-11-01",
        "docenti": "PERRONE LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CARICATO ANNA PAOLA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -9106,18 +8927,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "CARICATO ANNA PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:00",
        "luogo": null,
@@ -9142,18 +8951,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "CARICATO ANNA PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "14:00",
        "luogo": null,
@@ -9166,30 +8963,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "CARICATO ANNA PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CARICATO ANNA PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "09:00",
        "luogo": null,
@@ -9209,18 +8982,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-02-06",
        "docenti": "PRETE PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "CARICATO ANNA PAOLA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -9233,18 +8994,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-02-19",
        "docenti": "PERRONE LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "CARICATO ANNA PAOLA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -9288,25 +9037,85 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "14:00",
+       "data": "2026-10-28",
+       "ora": "15:00",
        "luogo": null,
        "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "PASCALI STEFANO CICCARESE GIOVANNI TOMMASI FRANCESCO",
+       "iscrizioni_dal": "2026-10-12",
+       "iscrizioni_al": "2026-10-25",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-07",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-26",
+       "iscrizioni_al": "2027-01-01",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO CONGEDO FABRIZIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
-       "data": "2026-11-26",
-       "ora": "14:00",
+       "data": "2027-01-13",
+       "ora": "15:00",
        "luogo": null,
        "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2026-11-23",
-       "docenti": "PASCALI STEFANO CICCARESE GIOVANNI TOMMASI FRANCESCO",
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-09",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO CONGEDO FABRIZIO",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-14",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-06",
+       "iscrizioni_al": "2027-02-13",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO CONGEDO FABRIZIO",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-28",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "PANDURINO ANDREA MANCARELLA SALVATORE MONGELLI ANTONIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -15552,78 +15361,6 @@
        "docenti": "TOOMASPOEG KRISTJAN PETRACCA LUCIANA SOMAINI FRANCESCO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB40R/lb40r",
@@ -17903,18 +17640,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-28",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "STRIANI FABRIZIO GRASSI EMANUELE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "10:00",
        "luogo": null,
@@ -18412,30 +18137,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "ROMANO LUIGI ANZILLI LUCA DURANTE FABRIZIO SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "ROMANO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "09:00",
        "luogo": null,
@@ -18443,42 +18144,6 @@
        "iscrizioni_dal": "2026-10-01",
        "iscrizioni_al": "2026-10-31",
        "docenti": "CIURLIA PIERANGELO CHIAROLLA MARIA MASTROLEO GIOVANNI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-03",
-       "docenti": "ROMANO LUIGI ANZILLI LUCA DURANTE FABRIZIO SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "ROMANO LUIGI ANZILLI LUCA DURANTE FABRIZIO SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "ROMANO LUIGI ANZILLI LUCA DURANTE FABRIZIO SCOLOZZI DONATO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -21119,18 +20784,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-28",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "CIURLIA PIERANGELO CHIAROLLA MARIA MASTROLEO GIOVANNI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-30",
        "ora": "09:00",
        "luogo": null,
@@ -21152,18 +20805,6 @@
        "docenti": "ROMANO LUIGI",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "CIURLIA PIERANGELO CHIAROLLA MARIA MASTROLEO GIOVANNI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -23920,18 +23561,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "09:00",
        "luogo": null,
@@ -23939,42 +23568,6 @@
        "iscrizioni_dal": "2026-10-04",
        "iscrizioni_al": "2026-11-08",
        "docenti": "BARBAGALLO SALVATORE MINECCIA FRANCESCO PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "PATISSO GIUSEPPE CARBONE FAUSTO ERMETE PELLEGRINO MANUELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-17",
-       "docenti": "PATISSO GIUSEPPE CARBONE FAUSTO ERMETE",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -24074,18 +23667,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-08",
        "docenti": "COLACI ANNA MARIA ELLERANI PIER GIUSEPPE PESARE MIMMO ANGELO RUTIGLIANO SARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "LEO SANDRA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -24365,18 +23946,6 @@
        "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-03",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CHRISTIANSEN THOMAS, WULSTAN",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -26585,18 +26154,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "DEL GOTTARDO EZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-21",
        "ora": "09:00",
        "luogo": null,
@@ -28083,25 +27640,12 @@
        "citazione": "Giuseppe Previtali, Che cosa sono le digital humanities, Roma, Carocci, 2022."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-07",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "LEONE MARCO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB16R/lb16r",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unisalento-l-5-filosofia-a000289",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/03/2027",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/252637/letteratura-italiana"
@@ -29429,30 +28973,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FRISONE FLAVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FRISONE FLAVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "09:15",
        "luogo": null,
@@ -29636,18 +29156,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
@@ -29660,48 +29168,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-11",
        "iscrizioni_al": "2027-01-17",
        "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "PETRACCA LUCIANA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -30225,25 +29697,12 @@
        "citazione": "Tommaso d’Aquino, Quaestiones disputatae de malo, trad. it., ESD-Edizioni Studio Domenicano 2003 (passi scelti)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "RUBINO ELISA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB16R/lb16r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-5-filosofia-10379",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/03/2027",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/219348/storia-della-filosofia-medievale"
@@ -31324,18 +30783,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-02",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-29",
        "ora": "09:00",
        "luogo": null,
@@ -31379,18 +30826,6 @@
        "iscrizioni_dal": "2026-09-16",
        "iscrizioni_al": "2026-11-03",
        "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-15",
-       "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -31444,30 +30879,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "D'EGIDIO ANGELA SURANO PAOLO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "D'EGIDIO ANGELA SURANO PAOLO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "10:00",
        "luogo": null,
@@ -31487,18 +30898,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-02-01",
        "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "D'EGIDIO ANGELA SURANO PAOLO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -31705,18 +31104,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "DEL GOTTARDO EZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-21",
@@ -33209,30 +32596,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FRISONE FLAVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FRISONE FLAVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "09:15",
        "luogo": null,
@@ -33413,18 +32776,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
@@ -33437,48 +32788,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-11",
        "iscrizioni_al": "2027-01-17",
        "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "PETRACCA LUCIANA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -34660,25 +33975,12 @@
        "citazione": "Tommaso d’Aquino, Quaestiones disputatae de malo, trad. it., ESD-Edizioni Studio Domenicano 2003 (passi scelti)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "RUBINO ELISA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB16R/lb16r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-5-filosofia-10379-a2",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "07530",
@@ -35107,18 +34409,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "PERRONE BEATRICE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-09",
@@ -36684,12 +35974,49 @@
      ],
      "url": "https://www.unisalento.it/offerta-formativa-a.a.-2024/2025/-/dettaglio/insegnamento/184235/lingua-inglese",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-29",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2026-12-22",
+       "docenti": "IAIA PIETRO LUIGI",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2027-01-05",
+       "docenti": "IAIA PIETRO LUIGI",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-08",
+       "ora": "16:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2027-02-01",
+       "docenti": "IAIA PIETRO LUIGI",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.unisalento.it/offerta-formativa-a.a.-2024/2025/-/dettaglio/corso/LB16/filosofia",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unisalento-l-5-filosofia-lingua-inglese",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -47728,30 +47055,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": null,
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-11-13",
-       "docenti": "DE TOMASI FERDINANDO CO' GIAMPAOLO DE PAOLIS FRANCESCO GIRLANDA LUCA MARUCCIO GIUSEPPE MONTANINO DANIELE NUCITA ACHILLE PANAREO MARCO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-17",
-       "docenti": "DE TOMASI FERDINANDO CO' GIAMPAOLO DE PAOLIS FRANCESCO GIRLANDA LUCA MARUCCIO GIUSEPPE MONTANINO DANIELE NUCITA ACHILLE PANAREO MARCO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-07",
        "ora": "09:00",
        "luogo": null,
@@ -51017,18 +50320,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-16",
        "ora": "14:00",
        "luogo": null,
@@ -51053,18 +50344,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "11:00",
        "luogo": null,
@@ -51077,18 +50356,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-19",
        "ora": "11:00",
        "luogo": null,
@@ -51096,18 +50363,6 @@
        "iscrizioni_dal": "2027-01-20",
        "iscrizioni_al": "2027-02-15",
        "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "PELLEGRINO LORENZO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -56110,30 +55365,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-12",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "14:00",
        "luogo": null,
@@ -56146,18 +55377,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "14:00",
        "luogo": null,
@@ -56165,18 +55384,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-02-06",
        "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "FILIPPINI SARA ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -57528,18 +56735,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA NEGRO LUIGI SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "14:00",
        "luogo": null,
@@ -57547,42 +56742,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-05",
        "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA NEGRO LUIGI SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-09",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -57612,30 +56771,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": null,
@@ -57655,30 +56790,6 @@
        "iscrizioni_dal": "2026-12-30",
        "iscrizioni_al": "2027-01-25",
        "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -60489,109 +59600,12 @@
        "citazione": "A. Sanini, Lezioni di Geometria ed Esercizi di Geometria, Levrotto & Bella, Torino."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-12",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "FILIPPINI SARA ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "PELLEGRINO LORENZO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB09R/lb09r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-9-ingegneria-meccanica-02009",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://logistica.unisalento.it/PortaleStudenti/combo.php?sw=ec_&aa=2026&page=corsi"
     },
     {
@@ -60780,18 +59794,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "MANNO DANIELA ERMINIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "09:30",
        "luogo": null,
@@ -60816,18 +59818,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "MANNO DANIELA ERMINIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "14:00",
        "luogo": null,
@@ -60835,18 +59825,6 @@
        "iscrizioni_dal": "2026-12-29",
        "iscrizioni_al": "2027-01-24",
        "docenti": "PERRONE LORENZO ALFINITO ELEONORA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "MANNO DANIELA ERMINIA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -61437,78 +60415,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "DEL PRETE ANTONIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "DEL PRETE ANTONIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "DEL PRETE ANTONIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "10:00",
        "luogo": null,
@@ -61522,48 +60428,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "DEL PRETE ANTONIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
        "ora": "09:30",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-03",
        "iscrizioni_al": "2027-01-29",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "DEL PRETE ANTONIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -61576,30 +60446,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-02-06",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "DEL PRETE ANTONIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -61618,48 +60464,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "DEL PRETE ANTONIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
        "ora": "09:30",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-19",
        "iscrizioni_al": "2027-02-14",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-18",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "DEL PRETE ANTONIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -61672,18 +60482,6 @@
        "iscrizioni_dal": "2027-01-25",
        "iscrizioni_al": "2027-02-20",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-22",
-       "docenti": "DEL PRETE ANTONIO CALABRESE MAURIZIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -62539,12 +61337,49 @@
        "citazione": "P. Foraboschi, Principi di ingegneria chimica, UTET, Torino."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-18",
+       "docenti": "ESPOSITO CORCIONE CAROLA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-02-01",
+       "docenti": "ESPOSITO CORCIONE CAROLA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-26",
+       "iscrizioni_al": "2027-02-21",
+       "docenti": "ESPOSITO CORCIONE CAROLA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.unisalento.it/offerta-formativa-a.a.-2024/2025/-/dettaglio/corso/LB09/ingegneria-meccanica",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-9-ingegneria-meccanica-fenomeni-di-trasporto",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -68050,30 +66885,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "16:30",
        "luogo": null,
@@ -68081,18 +66892,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-02-01",
        "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -68938,30 +67737,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FRISONE FLAVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FRISONE FLAVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-11",
@@ -70436,25 +69211,12 @@
        "citazione": "G. BALDI-G. ZACCARIA- M. RAZETTI, L’attualità della letteratura, Torino, Paravia, 2013"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "SCARDICCHIO ANDREA BIANCO VINCENZO PRETE SILVIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB11R/lb11r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-10-lettere-04195",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/224728/letteratura-italiana-contemporanea"
@@ -72210,18 +70972,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
@@ -72234,48 +70984,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-11",
        "iscrizioni_al": "2027-01-17",
        "docenti": "SOMAINI FRANCESCO PETRACCA LUCIANA VASSALLO MARIA ROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "PETRACCA LUCIANA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -75136,25 +73850,12 @@
        "citazione": "Bilingue: R. BOCH, Il Boch. Dizionario francese/italiano, italiano/francese. Bologna, Zanichelli (ultima edizione)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "D'ANDREA GIULIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB38R/lb38r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-11-lingue-culture-e-letterature-straniere-a005575",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/254092/lingua-e-traduzione-lingua-francese-i"
@@ -75198,25 +73899,12 @@
        "citazione": "Alcina Franch, Juan y Blecua, José Manuel. 1998. Gramática Española. Barcelona, Ariel."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "DE LAURENTIIS ANTONELLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB38R/lb38r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-11-lingue-culture-e-letterature-straniere-06681",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/254093/lingua-e-traduzione-lingua-spagnola-i"
@@ -75755,54 +74443,6 @@
        "docenti": "CAROPPO ELISABETTA DE MARCO VITTORIO PATISSO GIUSEPPE ROMANO MICHELE",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB38R/lb38r",
@@ -76226,25 +74866,12 @@
        "citazione": "H. Martínez García. Construcciones temporales. Madrid, Arco Libros, 1996."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "DE LAURENTIIS ANTONELLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB38R/lb38r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-11-lingue-culture-e-letterature-straniere-a005597",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/219050/lingua-e-traduzione-lingua-spagnola-ii"
@@ -76644,18 +75271,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "MANCA ELENA BIANCHI FRANCESCA KATAN DAVID MARK",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-11",
@@ -80096,12 +78711,49 @@
        "citazione": "Dispense, slide ed esercizi forniti dalla docente nel corso delle lezioni e messi a disposizione sulla piattaforma E-learning (https://elearning.unisalento.it/course/view.php?id=2338)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-21",
+       "iscrizioni_al": "2027-01-12",
+       "docenti": "MARRA LAURA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-26",
+       "docenti": "MARRA LAURA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-01-31",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "MARRA LAURA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.unisalento.it/offerta-formativa-a.a.-2024/2025/-/dettaglio/corso/LB53/management-delle-organizzazioni-turistiche",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-15-management-delle-organizzazioni-turistiche-lingua-spagnola",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -80929,6 +79581,18 @@
        "docenti": "TAFURO ALESSANDRA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-09",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-09",
+       "iscrizioni_al": "2026-11-06",
+       "docenti": "TAFURO ALESSANDRA CASCIONE EUGENIO DI CAGNO PIERLUCA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB46R/lb46r",
@@ -82517,18 +81181,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-06",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -82537,18 +81189,6 @@
        "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA NEGRO LUIGI SPINA CHIARA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -82588,30 +81228,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:00",
        "luogo": null,
@@ -82636,30 +81252,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "09:00",
        "luogo": null,
@@ -82679,30 +81271,6 @@
        "iscrizioni_dal": "2027-01-10",
        "iscrizioni_al": "2027-02-06",
        "docenti": "METAFUNE GIORGIO GUSTAVO ERMANNO MANGINO ELISABETTA MARIA ALBANESE ANGELA ANNA ANGIULI LUCIANA NEGRO LUIGI CITO SIMONE SPINA CHIARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "SCOLOZZI DONATO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "SCOLOZZI DONATO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -87294,25 +85862,12 @@
        "citazione": "Bilingue: R. BOCH, Il Boch. Dizionario francese/italiano, italiano/francese. Bologna, Zanichelli (ultima edizione)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "D'ANDREA GIULIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB19R/lb19r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-12-scienza-e-tecnica-della-mediazione-linguistica-a005575",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/251089/lingua-e-traduzione-lingua-francese-i"
@@ -87561,25 +86116,12 @@
        "citazione": "Alcina Franch, Juan y Blecua, José Manuel. 1998. Gramática Española. Barcelona, Ariel."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "DE LAURENTIIS ANTONELLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB19R/lb19r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-12-scienza-e-tecnica-della-mediazione-linguistica-06681",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/251099/lingua-e-traduzione-lingua-spagnola-i"
@@ -88902,18 +87444,6 @@
        "docenti": "IAIA PIETRO LUIGI",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-03",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CHRISTIANSEN THOMAS, WULSTAN IAIA PIETRO LUIGI PROVENZANO MARIAROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB19R/lb19r",
@@ -90074,25 +88604,12 @@
        "citazione": "H. Martínez García. Construcciones temporales. Madrid, Arco Libros, 1996."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "DE LAURENTIIS ANTONELLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB19R/lb19r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-12-scienza-e-tecnica-della-mediazione-linguistica-a005597",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/222296/lingua-e-traduzione-lingua-spagnola-ii"
@@ -91026,18 +89543,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-10",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-08",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "DE MARCO VITTORIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
        "ora": "09:30",
        "luogo": null,
        "modalita": "orale",
@@ -91046,18 +89551,6 @@
        "docenti": "ROMANO MICHELE CAROPPO ELISABETTA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "CAROPPO ELISABETTA DE MARCO VITTORIO PATISSO GIUSEPPE ROMANO MICHELE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB19R/lb19r",
@@ -91106,18 +89599,6 @@
        "iscrizioni_dal": "2026-10-02",
        "iscrizioni_al": "2026-11-06",
        "docenti": "MANCA ELENA BIANCHI FRANCESCA KATAN DAVID MARK",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "GUIDO MARIA GRAZIA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -93197,18 +91678,6 @@
        "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-03",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CHRISTIANSEN THOMAS, WULSTAN",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -99562,18 +98031,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-16",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "MIGLIETTA ANNARITA APRILE MARCELLO LEONE PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-10",
        "ora": "14:00",
        "luogo": null,
@@ -99581,42 +98038,6 @@
        "iscrizioni_dal": "2026-09-12",
        "iscrizioni_al": "2026-11-05",
        "docenti": "DELL'ANNA MARIA VITTORIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "MIGLIETTA ANNARITA APRILE MARCELLO LEONE PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "MIGLIETTA ANNARITA APRILE MARCELLO LEONE PAOLA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-02-18",
-       "docenti": "MIGLIETTA ANNARITA APRILE MARCELLO LEONE PAOLA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -103658,18 +102079,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "ZARA VINCENZO LUNETTI PAOLA FERRAMOSCA ALESSANDRA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-19",
        "ora": "14:30",
        "luogo": null,
@@ -105370,30 +103779,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-18",
        "ora": "08:30",
        "luogo": null,
@@ -105413,30 +103798,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-12-13",
        "docenti": "PROVENZANO MARIAROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-29",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-22",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "IAIA PIETRO LUIGI",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -105485,18 +103846,6 @@
        "iscrizioni_dal": "2027-01-08",
        "iscrizioni_al": "2027-02-01",
        "docenti": "PROVENZANO MARIAROSARIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "IAIA PIETRO LUIGI",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -106492,25 +104841,12 @@
        "citazione": "Elementi di Sociologia, di Bagnasco, Barbagli, Cavalli. Il Mulino"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "STRAZZERI IRENE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB17R/lb17r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-36-scienze-politiche-e-delle-relazioni-internazionali-a000828",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/03/2027",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/217639/sociologia-generale"
@@ -106578,18 +104914,6 @@
        "docenti": "LABBATE SILVIO CAROPPO ELISABETTA DE MARCO VITTORIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "CAROPPO ELISABETTA DE MARCO VITTORIO PATISSO GIUSEPPE ROMANO MICHELE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -106688,12 +105012,61 @@
        "citazione": "V. CERULLI IRELLI, Lineamenti di Diritto amministrativo, Giappichelli, Torino, ultima edizione."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-07",
+       "iscrizioni_al": "2026-11-10",
+       "docenti": "ACCETTURA BARBARA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-14",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "BROCCA MARCO ACCETTURA BARBARA DE GIORGI GABRIELLA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-14",
+       "iscrizioni_al": "2027-01-25",
+       "docenti": "BROCCA MARCO ACCETTURA BARBARA DE GIORGI GABRIELLA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-14",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "BROCCA MARCO ACCETTURA BARBARA DE GIORGI GABRIELLA",
+       "note": null,
+       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.unisalento.it/offerta-formativa-a.a.-2024/2025/-/dettaglio/corso/LB17/scienze-politiche-e-delle-relazioni-internazionali",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-36-scienze-politiche-e-delle-relazioni-internazionali-diritto-amministrativo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -108026,54 +106399,6 @@
        "docenti": "CAROPPO ELISABETTA DE MARCO VITTORIO PATISSO GIUSEPPE ROMANO MICHELE",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "DE DONNO DARIA LABBATE SILVIO PETRACCA LUCIANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB27R/lb27r",
@@ -108197,18 +106522,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "COLACI ANNA MARIA ELLERANI PIER GIUSEPPE PESARE MIMMO ANGELO RUTIGLIANO SARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-11",
@@ -109426,25 +107739,12 @@
        "citazione": "Ferrarotti, F. (2020). Max Weber. Il problema del potere. Roma: Armando Editore."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "BEVILACQUA EMILIANO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB26R/lb26r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-l-40-sociologia-a004287",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/268552/istituzioni-di-sociologia"
@@ -109784,42 +108084,6 @@
        "docenti": "DEL GOTTARDO EZIO",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-17",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "TEMPESTA MARCELLO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-17",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "TEMPESTA MARCELLO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-17",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "TEMPESTA MARCELLO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LB26R/lb26r",
@@ -110690,18 +108954,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "PELLE' MARIA LOREDANA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-10",
@@ -153900,30 +152152,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "16:30",
        "luogo": null,
@@ -153931,18 +152159,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-02-01",
        "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -158099,30 +156315,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "16:30",
        "luogo": null,
@@ -158130,18 +156322,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-02-01",
        "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -158554,18 +156734,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "BIANCHI FRANCESCA BOYD JULIA BRENDA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-10",
@@ -159880,25 +158048,12 @@
        "citazione": "Giacomo Leopardi, Zibaldone di pensieri, a cura di Fabiana Cacciapuoti, Milano, Feltrinelli; Franco D’Intino e Massimo Natale, Leopardi, Roma, Carocci."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-07",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "LEONE MARCO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM57R/lm57r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-37-lingue-moderne-letterature-e-traduzione-02670",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/03/2027",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/260702/letteratura-italiana"
@@ -160455,25 +158610,12 @@
        "citazione": "I materiali presentati a lezione e le dispense ufficiali sono disponibili sulla piattaforma https://elearning.unisalento.it/ (corso Lingua tedesca I LM37/94 2021/22)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "SUTZL BARBARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM57R/lm57r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-37-lingue-moderne-letterature-e-traduzione-06682",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/260716/lingua-e-traduzione-lingua-tedesca-i"
@@ -161173,25 +159315,12 @@
        "citazione": "Bilingue: R. BOCH, Dizionario francese/italiano, italiano/francese, Bologna, Zanichelli (ultima edizione)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "D'ANDREA GIULIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM57R/lm57r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-37-lingue-moderne-letterature-e-traduzione-a005592",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/219126/lingua-e-traduzione-lingua-francese-ii"
@@ -161445,18 +159574,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "MANCA ELENA BIANCHI FRANCESCA KATAN DAVID MARK",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-11",
@@ -161938,25 +160055,12 @@
        "citazione": "Cinato-Kather, L.: Mediazione linguistica tedesco-italiano:aspetti teorici e applicativi, esempi di strategie traduttive, casi di testi tradotti,Milano 2011."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "SUTZL BARBARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM57R/lm57r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-37-lingue-moderne-letterature-e-traduzione-a005598",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/219134/lingua-e-traduzione-lingua-tedesca-ii"
@@ -178598,25 +176702,12 @@
        "citazione": "M. Nudds, C. O’Callaghan, Sounds & Perception, Oxford University Press, 2009."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "DE LEO DANIELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM30R/lm30r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-78-scienze-filosofiche-a000879",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/03/2027",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/262205/filosofia-teoretica"
@@ -181860,18 +179951,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "09:00",
        "luogo": null,
@@ -181879,42 +179958,6 @@
        "iscrizioni_dal": "2026-09-03",
        "iscrizioni_al": "2026-11-02",
        "docenti": "CHRISTIANSEN THOMAS, WULSTAN",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "D'EGIDIO ANGELA",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -187250,66 +185293,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-29",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-22",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "IAIA PIETRO LUIGI",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "10:00",
        "luogo": null,
@@ -187329,18 +185312,6 @@
        "iscrizioni_dal": "2026-11-27",
        "iscrizioni_al": "2027-02-01",
        "docenti": "D'EGIDIO ANGELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "IAIA PIETRO LUIGI",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -189160,18 +187131,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "BIANCHI FRANCESCA BOYD JULIA BRENDA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-10",
@@ -191703,25 +189662,12 @@
        "citazione": "I materiali presentati a lezione e le dispense ufficiali sono disponibili sulla piattaforma https://elearning.unisalento.it/ (corso Lingua tedesca I LM37/94 2021/22)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "SUTZL BARBARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM33R/lm33r",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-94-traduzione-tecnico-scientifica-e-interpretariato-06682",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/255596/lingua-e-traduzione-lingua-tedesca-i"
@@ -193631,25 +191577,12 @@
        "citazione": "Bilingue: R. BOCH, Dizionario francese/italiano, italiano/francese, Bologna, Zanichelli (ultima edizione)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "D'ANDREA GIULIA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM33R/lm33r",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unisalento-lm-94-traduzione-tecnico-scientifica-e-interpretariato-a005592",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/03/2027",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/219218/lingua-e-traduzione-lingua-francese-ii"
@@ -193889,18 +191822,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "MANCA ELENA BIANCHI FRANCESCA KATAN DAVID MARK",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-11",
@@ -194417,25 +192338,12 @@
        "citazione": "I materiali presentati a lezione e le dispense ufficiali sono disponibili sulla piattaforma https://elearning.unisalento.it/ (corso Lingua tedesca II LM37/94 2022/23)."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "SUTZL BARBARA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM33R/lm33r",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unisalento-lm-94-traduzione-tecnico-scientifica-e-interpretariato-a005598",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "04/06/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/219230/lingua-e-traduzione-lingua-tedesca-ii"
@@ -202402,109 +200310,12 @@
        "citazione": "F. Nobile, P. Mastrorilli, La Chimica di Base con Esercizi, Casa editrice Ambrosiana, Milano"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-17",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-11-13",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-18",
-       "docenti": "DEL SOLE ROBERTA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM73R/lm73r",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unisalento-lm-41-medicina-e-chirurgia-a005380",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "01/10/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://medicinasperimentale.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/268881/chimica"
@@ -205999,18 +203810,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "09:00",
        "luogo": null,
@@ -206018,42 +203817,6 @@
        "iscrizioni_dal": "2026-10-04",
        "iscrizioni_al": "2026-11-08",
        "docenti": "BARBAGALLO SALVATORE MINECCIA FRANCESCO PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PATISSO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "PATISSO GIUSEPPE CARBONE FAUSTO ERMETE PELLEGRINO MANUELA",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-17",
-       "docenti": "PATISSO GIUSEPPE CARBONE FAUSTO ERMETE",
        "note": null,
        "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -206667,25 +204430,12 @@
        "citazione": "Fondamenti di Zoologia – Hickman et al. - Parte Generale - Edizioni McGraw-Hill"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-19",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-16",
-       "docenti": "MUSCO LUIGI BELMONTE GENUARIO FURFARO GIULIA GIANGRANDE ADRIANA LICCIANO MARGHERITA MIGLIETTA ANNA MARIA PIRAINO STEFANO ROSSI SERGIO",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/corso/LM63/lm63",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unisalento-lm-85-bis-scienze-della-formazione-primaria-a002678",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_inizio": "21/09/2026",
      "periodo_fine": "15/01/2027",
      "periodo_fonte": "https://www.bbcc.unisalento.it/offerta-formativa/percorsi-di-studio/-/dettaglio/insegnamento/218945/zoologia"
@@ -207199,18 +204949,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "PERRONE BEATRICE",
-       "note": null,
-       "fonte": "https://unisalento.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-09",

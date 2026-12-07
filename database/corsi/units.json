@@ -90294,13 +90294,38 @@
        "citazione": "D. Bini, M. Capovani, O. Menchi: Metodi numerici per l'algebra lineare, Zanichelli, Bologna, 1996."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-01-20",
+       "docenti": "MARTINEZ CALOMARDO ANGELES",
+       "note": null,
+       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-02-03",
+       "iscrizioni_al": "2027-02-17",
+       "docenti": "MARTINEZ CALOMARDO ANGELES",
+       "note": null,
+       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://units.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale congiunti",
      "id": "units-l-31-intelligenza-artificiale-e-data-analytics-269sm",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "079EC",
@@ -149681,13 +149706,26 @@
        "citazione": "TAM, Laura (2004), Dizionario spagnolo-italiano. Diccionario italiano-español, Hoepli, Milano"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-26",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-24",
+       "iscrizioni_al": "2026-11-25",
+       "docenti": "PRENZ BETINA LILIAN",
+       "note": null,
+       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://units.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "units-l-36-scienze-internazionali-e-diplomatiche-522sp",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "524SP",
@@ -164865,13 +164903,26 @@
        "citazione": "Allenamento cognitivo a circuito. Pedrinelli Carrara L. Ed. Erickson, 2018"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-11-18",
+       "iscrizioni_al": "2026-12-23",
+       "docenti": "SINDICI CRISTIANA",
+       "note": null,
+       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://units.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "units-l-snt2-tecnica-della-riabilitazione-psichiatrica-abilitante-alla-pr-1040me",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "1035ME",
@@ -201629,13 +201680,26 @@
        "citazione": "TAM, Laura (2004), Dizionario spagnolo-italiano. Diccionario italiano-español, Hoepli, Milano"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-26",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-24",
+       "iscrizioni_al": "2026-11-25",
+       "docenti": "PRENZ BETINA LILIAN",
+       "note": null,
+       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://units.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "units-lm-52-lm-81-diplomazia-e-cooperazione-internazionale-522sp",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "524SP",
@@ -255005,30 +255069,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "PADOANO ELIO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "PADOANO ELIO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "10:00",
        "luogo": null,
@@ -255048,18 +255088,6 @@
        "iscrizioni_dal": "2027-01-15",
        "iscrizioni_al": "2027-02-08",
        "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "PADOANO ELIO",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -273376,30 +273404,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "09:45",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-11",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": "10:00",
        "luogo": null,
@@ -273424,30 +273428,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "10:00",
        "luogo": null,
@@ -273455,54 +273435,6 @@
        "iscrizioni_dal": "2026-12-28",
        "iscrizioni_al": "2027-02-14",
        "docenti": "PADOANO ELIO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-08",
-       "iscrizioni_al": "2027-06-01",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-06",
-       "iscrizioni_al": "2027-06-29",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-20",
-       "iscrizioni_al": "2027-07-13",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-07",
-       "iscrizioni_al": "2027-08-31",
-       "docenti": "BERTO RAUL",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -276795,30 +276727,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "09:45",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-11",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": "10:00",
        "luogo": null,
@@ -276843,30 +276751,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "10:00",
        "luogo": null,
@@ -276874,54 +276758,6 @@
        "iscrizioni_dal": "2026-12-28",
        "iscrizioni_al": "2027-02-14",
        "docenti": "PADOANO ELIO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-08",
-       "iscrizioni_al": "2027-06-01",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-06",
-       "iscrizioni_al": "2027-06-29",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-20",
-       "iscrizioni_al": "2027-07-13",
-       "docenti": "BERTO RAUL",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-07",
-       "iscrizioni_al": "2027-08-31",
-       "docenti": "BERTO RAUL",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -411821,13 +411657,26 @@
        "citazione": "Oral and Maxillofacial Pathology V edition, Elsevier edition. Authors: Brad W. Neville, Douglas D. Damm, Carl M. Allen, Angela C. Chi."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-19",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-12",
+       "iscrizioni_al": "2026-10-18",
+       "docenti": "ROMAN-POGNUZ ERIK",
+       "note": null,
+       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://units.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "units-sas-5513-odontoiatria-pediatrica-sso02pf2",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "SSO03PF3",

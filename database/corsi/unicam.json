@@ -5571,30 +5571,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "CUCCIOLONI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-12",
-       "docenti": "CUCCIOLONI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-28",
        "ora": "09:00",
        "luogo": null,
@@ -5631,18 +5607,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "CUCCIOLONI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "10:00",
        "luogo": null,
@@ -5662,18 +5626,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-12-16",
        "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "CUCCIOLONI MASSIMILIANO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -17611,42 +17563,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-27",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-28",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-26",
-       "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-26",
-       "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "10:00",
        "luogo": null,
@@ -17659,30 +17575,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:00",
        "luogo": null,
@@ -17690,30 +17582,6 @@
        "iscrizioni_dal": "2026-10-26",
        "iscrizioni_al": "2026-12-17",
        "docenti": "CUCCIOLONI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-17",
-       "docenti": "ANGELETTI MAURO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-04-07",
-       "docenti": "ANGELETTI MAURO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -20948,30 +20816,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-25",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-11-23",
-       "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": null,
@@ -20979,18 +20823,6 @@
        "iscrizioni_dal": "2027-01-10",
        "iscrizioni_al": "2027-01-25",
        "docenti": "GALLOPPO DANIELE",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "MASCITTI JACOPO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -21009,36 +20841,12 @@
       {
        "tipo": "appello",
        "data": "2027-03-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-14",
-       "iscrizioni_al": "2027-03-01",
-       "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-03",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-02-14",
        "iscrizioni_al": "2027-03-01",
        "docenti": "GALLOPPO DANIELE",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-30",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-13",
-       "iscrizioni_al": "2027-06-28",
-       "docenti": "MASCITTI JACOPO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -21057,60 +20865,12 @@
       {
        "tipo": "appello",
        "data": "2027-07-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-27",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-06-27",
        "iscrizioni_al": "2027-07-12",
        "docenti": "GALLOPPO DANIELE",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-15",
-       "iscrizioni_al": "2027-08-30",
-       "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-15",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-29",
-       "iscrizioni_al": "2027-09-13",
-       "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-24",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-11-07",
-       "iscrizioni_al": "2027-11-22",
-       "docenti": "MASCITTI JACOPO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -21849,18 +21609,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "GALLOPPO DANIELE",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "09:30",
        "luogo": null,
@@ -21868,18 +21616,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-02-08",
        "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "GALLOPPO DANIELE",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -21897,18 +21633,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-03-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-14",
-       "iscrizioni_al": "2027-03-01",
-       "docenti": "GALLOPPO DANIELE",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-30",
        "ora": "09:30",
        "luogo": null,
@@ -21921,18 +21645,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-13",
-       "iscrizioni_al": "2027-06-28",
-       "docenti": "GALLOPPO DANIELE",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-14",
        "ora": "09:30",
        "luogo": null,
@@ -21940,18 +21652,6 @@
        "iscrizioni_dal": "2027-06-27",
        "iscrizioni_al": "2027-07-12",
        "docenti": "MASCITTI JACOPO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-27",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "GALLOPPO DANIELE",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -22220,30 +21920,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "10:00",
        "luogo": null,
@@ -22275,90 +21951,6 @@
        "iscrizioni_dal": "2027-03-14",
        "iscrizioni_al": "2027-04-07",
        "docenti": "SANTINI CARLO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-04-16",
-       "iscrizioni_al": "2027-06-04",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-12",
-       "iscrizioni_al": "2027-07-11",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-01",
-       "iscrizioni_al": "2027-09-12",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-09-16",
-       "iscrizioni_al": "2027-10-03",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-12-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-11-01",
-       "iscrizioni_al": "2027-12-12",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-01",
-       "iscrizioni_al": "2028-02-01",
-       "docenti": "PELLEI MAURA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-23",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-02-05",
-       "iscrizioni_al": "2028-02-17",
-       "docenti": "PELLEI MAURA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -23177,26 +22769,13 @@
        "citazione": "Liguori, Seconda Edizione, 1983 ISBN: 8820710226 ISBN-13: 9788820710224"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "CORONA DARIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicam.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unicam-l-30-fisica-st0442",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "SST0070",
@@ -26919,13 +26498,26 @@
        "citazione": "Robert Sedgewick e Kevin Wayne. Introduction to Programming in Java: An Interdisciplinary Approach, edizione 2017, Addison-Wesley Professional. Materiale didattico fornito dai docenti. Esercizi forniti dai docenti."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-21",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-14",
+       "iscrizioni_al": "2026-10-20",
+       "docenti": "LORETI MICHELE",
+       "note": null,
+       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unicam.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unicam-l-31-informatica-per-la-comunicazione-digitale-sst0072",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "ST1213",
@@ -80217,170 +79809,13 @@
        "citazione": "C.M. Bishop, Pattern Recognition and Machine Learning, Springer - 2006 D. Barber, Bayesian Reasoning and Machine Learning, Cambridge University Press. - 2012 T. Hastie, R. Tibshirani, J. Friedman, The Elements of Statistical Learning, Springer - 2008 Note del docente"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-10",
-       "iscrizioni_al": "2027-03-12",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-12",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-26",
-       "iscrizioni_al": "2027-06-25",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-09",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-03",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-18",
-       "iscrizioni_al": "2027-09-17",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-09-29",
-       "iscrizioni_al": "2027-10-29",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-29",
-       "iscrizioni_al": "2028-01-28",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-11",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-03-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-02-02",
-       "iscrizioni_al": "2028-03-03",
-       "docenti": "DE LEONE RENATO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicam.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unicam-lm-18-informatica-computer-science-st1193",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "ST1194",
@@ -91329,18 +90764,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-20",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "PETTINARI CLAUDIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "15:00",
        "luogo": null,
@@ -91360,18 +90783,6 @@
        "iscrizioni_dal": "2027-01-12",
        "iscrizioni_al": "2027-02-11",
        "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "PETTINARI CLAUDIO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -94873,36 +94284,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-13",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "VOLPINI ROSARIA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
        "ora": "16:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-08-01",
        "iscrizioni_al": "2026-10-06",
        "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "VOLPINI ROSARIA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -94932,18 +94319,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "VOLPINI ROSARIA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "16:00",
        "luogo": null,
@@ -94951,18 +94326,6 @@
        "iscrizioni_dal": "2026-10-01",
        "iscrizioni_al": "2027-01-07",
        "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "VOLPINI ROSARIA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -94987,18 +94350,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-03-04",
        "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-18",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-26",
-       "iscrizioni_al": "2027-03-13",
-       "docenti": "VOLPINI ROSARIA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -96048,18 +95399,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-16",
        "ora": "09:00",
        "luogo": null,
@@ -96084,30 +95423,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-11-24",
-       "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-11",
        "ora": "09:00",
        "luogo": null,
@@ -96115,18 +95430,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-12-09",
        "docenti": "MARUCCI GABRIELLA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-05",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "QUAGLIA WILMA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -96144,30 +95447,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-05",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-06",
-       "iscrizioni_al": "2027-02-23",
-       "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-12",
        "ora": "09:00",
        "luogo": null,
@@ -96175,18 +95454,6 @@
        "iscrizioni_dal": "2027-02-08",
        "iscrizioni_al": "2027-03-10",
        "docenti": "MARUCCI GABRIELLA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-02",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-06",
-       "iscrizioni_al": "2027-03-23",
-       "docenti": "QUAGLIA WILMA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -97877,18 +97144,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-20",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-19",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "15:00",
        "luogo": null,
@@ -97896,30 +97151,6 @@
        "iscrizioni_dal": "2026-01-20",
        "iscrizioni_al": "2026-12-17",
        "docenti": "PETTINARI CLAUDIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "PETTINARI RICCARDO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -97949,18 +97180,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-03-05",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-03-04",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-19",
        "ora": "15:00",
        "luogo": null,
@@ -97973,18 +97192,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-02",
-       "iscrizioni_al": "2027-04-01",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-23",
        "ora": "15:00",
        "luogo": null,
@@ -97992,114 +97199,6 @@
        "iscrizioni_dal": "2027-03-22",
        "iscrizioni_al": "2027-04-22",
        "docenti": "TOMBESI ALESSIA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-07",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-04-07",
-       "iscrizioni_al": "2027-05-06",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-04",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-04",
-       "iscrizioni_al": "2027-06-03",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-29",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-29",
-       "iscrizioni_al": "2027-07-28",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-24",
-       "iscrizioni_al": "2027-09-23",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-12",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-10-12",
-       "iscrizioni_al": "2027-11-11",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-12-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-11-17",
-       "iscrizioni_al": "2027-12-16",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-14",
-       "iscrizioni_al": "2028-01-13",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-11",
-       "iscrizioni_al": "2028-02-10",
-       "docenti": "PETTINARI RICCARDO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-03-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-02-10",
-       "iscrizioni_al": "2028-03-09",
-       "docenti": "PETTINARI RICCARDO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -100807,18 +99906,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-08-01",
-       "iscrizioni_al": "2026-10-06",
-       "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-10",
        "ora": "09:30",
        "luogo": null,
@@ -100826,30 +99913,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-05",
        "docenti": "VOLPINI ROSARIA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "DEL BELLO FABIO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -100867,18 +99930,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:30",
        "luogo": null,
@@ -100891,30 +99942,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-03-04",
-       "docenti": "DEL BELLO FABIO",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-18",
        "ora": "15:30",
        "luogo": null,
@@ -100922,18 +99949,6 @@
        "iscrizioni_dal": "2027-02-26",
        "iscrizioni_al": "2027-03-13",
        "docenti": "VOLPINI ROSARIA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-04-01",
-       "docenti": "DEL BELLO FABIO",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -102273,30 +101288,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-14",
-       "docenti": "MARUCCI GABRIELLA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "MARUCCI GABRIELLA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-13",
        "ora": "08:00",
        "luogo": null,
@@ -102321,18 +101312,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "MARUCCI GABRIELLA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "08:00",
        "luogo": null,
@@ -102340,18 +101319,6 @@
        "iscrizioni_dal": "2026-12-05",
        "iscrizioni_al": "2027-01-05",
        "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "MARUCCI GABRIELLA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -102381,18 +101348,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-03-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-08",
-       "iscrizioni_al": "2027-03-10",
-       "docenti": "MARUCCI GABRIELLA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-02",
        "ora": "08:00",
        "luogo": null,
@@ -102400,18 +101355,6 @@
        "iscrizioni_dal": "2027-03-06",
        "iscrizioni_al": "2027-03-23",
        "docenti": "QUAGLIA WILMA",
-       "note": null,
-       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-15",
-       "iscrizioni_al": "2027-04-14",
-       "docenti": "MARUCCI GABRIELLA",
        "note": null,
        "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
       }

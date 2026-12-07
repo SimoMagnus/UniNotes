@@ -1127,18 +1127,6 @@
        "docenti": "TAUFER EMANUELE",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "ESPA GIUSEPPE",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
@@ -2093,42 +2081,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "DELLA LUCIA MARIA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "SCHIAVO STEFANO CEVENINI FABIO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "NOTARO SANDRA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "10:30",
        "luogo": null,
@@ -2136,30 +2088,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-25",
        "docenti": "GATTI LUCIA VON JACOBI NADIA LAURA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "MURARD ELIE CESARE ROCH",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "SCHIAVO STEFANO CEVENINI FABIO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -2841,30 +2769,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-15",
        "docenti": "BROCCARDO ELEONORA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ERZEGOVESI LUCA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "BAZZANA FLAVIO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -22585,18 +22489,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "TAUFER EMANUELE",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "16:00",
        "luogo": null,
@@ -22939,18 +22831,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-21",
        "docenti": "ZAMARIAN MARCO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "TONELLATO MARCO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -23603,30 +23483,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-21",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "GATTI LUCIA VON JACOBI NADIA LAURA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "DELLA LUCIA MARIA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
        "ora": "12:00",
        "luogo": null,
        "modalita": "scritto",
@@ -23645,30 +23501,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-12-17",
        "docenti": "NOTARO SANDRA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "GATTI LUCIA VON JACOBI NADIA LAURA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "MURARD ELIE CESARE ROCH",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -23814,30 +23646,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "BROCCARDO ELEONORA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ERZEGOVESI LUCA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": "15:00",
        "luogo": null,
@@ -23845,18 +23653,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-30",
        "docenti": "BAZZANA FLAVIO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "BROCCARDO ELEONORA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -47156,30 +46952,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "FRACCARO DEBORAH",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": "Laboratorio multimediale 1 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FRACCARO DEBORAH",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:00",
        "luogo": null,
@@ -47189,18 +46961,6 @@
        "docenti": "BRIGHENTI ANDREA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": "Laboratorio multimediale 1 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FRACCARO DEBORAH",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -52616,62 +52376,13 @@
        "citazione": "Boieri, P., & Chiti, G. (1994). Precorso di matematica. Zanichelli."
       }
      ],
-     "esami": [
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "MARQUES PEREIRA RICARDO ALBERTO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "MARQUES PEREIRA RICARDO ALBERTO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "MARQUES PEREIRA RICARDO ALBERTO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "MARQUES PEREIRA RICARDO ALBERTO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unitn-l-18-gestione-aziendale-120000",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "codici_alternativi": [
       "124000"
      ],
@@ -53107,18 +52818,6 @@
        "docenti": "TAUFER EMANUELE",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "ESPA GIUSEPPE",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
@@ -53506,36 +53205,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-25",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "ZAMARIAN MARCO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-21",
        "docenti": "TONELLATO MARCO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ZAMARIAN MARCO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -53653,60 +53328,12 @@
       {
        "tipo": "appello",
        "data": "2026-12-21",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "GATTI LUCIA VON JACOBI NADIA LAURA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-12-17",
        "docenti": "DELLA LUCIA MARIA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "SCHIAVO STEFANO CEVENINI FABIO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "NOTARO SANDRA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "GATTI LUCIA VON JACOBI NADIA LAURA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -53719,18 +53346,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-25",
        "docenti": "MURARD ELIE CESARE ROCH",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "SCHIAVO STEFANO CEVENINI FABIO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -53975,18 +53590,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-10-28",
-       "ora": "17:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "AMATO STEFANO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-11",
@@ -54450,18 +54053,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "BROCCARDO ELEONORA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -54469,30 +54060,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "ERZEGOVESI LUCA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "BAZZANA FLAVIO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "BROCCARDO ELEONORA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -58577,30 +58144,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "CHITTARO FRANCESCA CARLOTTA MARCHESE ANDREA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "CHITTARO FRANCESCA CARLOTTA MARCHESE ANDREA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "08:30",
        "luogo": null,
@@ -58996,36 +58539,12 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-11-05",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "POSTINGHEL ELISA ANTOLINI DARIO STRAFFELINI CESARE",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-11-05",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-10-05",
        "iscrizioni_al": "2026-11-02",
        "docenti": "PEROTTI ALESSANDRO PAGLIACCI MICHELA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-01-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "POSTINGHEL ELISA LUSHA LEJDI ROMANÒ IVAN",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -59043,30 +58562,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "POSTINGHEL ELISA LUSHA LEJDI ROMANÒ IVAN",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "POSTINGHEL ELISA LUSHA LEJDI ROMANÒ IVAN",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-11",
        "ora": "14:00",
        "luogo": null,
@@ -59074,18 +58569,6 @@
        "iscrizioni_dal": "2027-01-12",
        "iscrizioni_al": "2027-02-08",
        "docenti": "PEROTTI ALESSANDRO PAGLIACCI MICHELA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "POSTINGHEL ELISA LUSHA LEJDI ROMANÒ IVAN",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -74841,18 +74324,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "BRUNETTI ROMEO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "08:30",
        "luogo": null,
@@ -74872,18 +74343,6 @@
        "iscrizioni_dal": "2027-01-10",
        "iscrizioni_al": "2027-02-06",
        "docenti": "CHITTARO FRANCESCA CARLOTTA MARCHESE ANDREA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "BRUNETTI ROMEO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -75308,18 +74767,6 @@
       },
       {
        "tipo": "prova_in_itinere",
-       "data": "2026-11-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "PEROTTI ALESSANDRO PAGLIACCI MICHELA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
        "data": "2027-01-08",
        "ora": "09:00",
        "luogo": null,
@@ -75327,18 +74774,6 @@
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2027-01-05",
        "docenti": "POSTINGHEL ELISA LUSHA LEJDI ROMANÒ IVAN",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PEROTTI ALESSANDRO PAGLIACCI MICHELA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -75363,18 +74798,6 @@
        "iscrizioni_dal": "2027-01-04",
        "iscrizioni_al": "2027-01-31",
        "docenti": "POSTINGHEL ELISA LUSHA LEJDI ROMANÒ IVAN",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "PEROTTI ALESSANDRO PAGLIACCI MICHELA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -104604,18 +104027,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "BRIGHENTI ANDREA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "09:00",
        "luogo": "Laboratorio multimediale 1 (Via T. Gar)",
@@ -104625,18 +104036,6 @@
        "docenti": "FRACCARO DEBORAH",
        "note": null,
        "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "BRIGHENTI ANDREA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
@@ -205526,18 +204925,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "SOZZANI SAMUELE GUIDO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "14:00",
        "luogo": null,
@@ -220781,30 +220168,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "GIANGIULIO MAURIZIO",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": "Aula 108 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FRANCHI ELENA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": "Aula 108 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FRANCHI ELENA",
        "note": null,
        "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -239156,30 +238519,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-02-05",
        "docenti": "SOZZANI SAMUELE GUIDO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "BROCCARDO ELEONORA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "BROCCARDO ELEONORA",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -307041,50 +306380,13 @@
        "citazione": "Berk, J. B., & DeMarzo, P.M. (2019). Temi avanzati di finanza aziendale. Pearson Italia."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "SOZZANI SAMUELE GUIDO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "BROCCARDO ELEONORA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "BROCCARDO ELEONORA",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unitn-lm-77-management-1627991-121471",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "121483",
@@ -367622,50 +366924,13 @@
        "citazione": "I. Calvino, La giornata di uno scrutatore, Mondadori, Milano, 2023"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "KAY MIRIAM",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Aula 002 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "KAY MIRIAM",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:30",
-       "luogo": "Aula 002 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "KAY MIRIAM",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unitn-lm-84-scienze-storiche-130249",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "130247",
@@ -368537,50 +367802,13 @@
        "citazione": "A. M. Ortese, Alonso e i visionari, Adelphi, Milano, 2023"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "RIZZANTE MASSIMO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "09:00",
-       "luogo": "Aula 117 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "RIZZANTE MASSIMO",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": "Aula 117 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "RIZZANTE MASSIMO",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unitn-lm-84-scienze-storiche-130251",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "130833",
@@ -371382,18 +370610,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "12:00",
-       "luogo": "Aula 223",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GIANGIULIO MAURIZIO",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-21",
        "ora": "09:00",
        "luogo": "Aula 108 (Via T. Gar)",
@@ -371413,18 +370629,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "FRANCHI ELENA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "14:00",
-       "luogo": "Aula 223",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GIANGIULIO MAURIZIO",
        "note": null,
        "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
       }
@@ -420915,13 +420119,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51488_659567_97257/2023/51488?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a011-fi-discipline-letterarie-e-latino-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-49",
@@ -421420,13 +420649,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51431_659922_97257/2025/51431?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a013-fi-discipline-letterarie-latino-e-greco-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-77",
@@ -422015,13 +421269,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51427_659420_97257/2025/51427?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a012-fi-discipline-letterarie-nell-istruzione-secondaria-di-i-e-ii-g-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-49",
@@ -422495,13 +421774,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51435_659691_97257/2025/51435?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a018-fi-filosofia-e-scienze-umane-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",
@@ -422932,13 +422236,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51492_659584_97257/2023/51492?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a019-fi-filosofia-e-storia-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-49",
@@ -423580,13 +422909,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51460_659435_97257/2025/51460?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-ab22-fi-lingue-e-culture-straniere-nell-istruzione-secondaria-di-i-e-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",
@@ -424135,13 +423489,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51464_659446_97257/2025/51464?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-ad22-fi-lingue-e-culture-straniere-nell-istruzione-secondaria-di-i-e-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",
@@ -424787,13 +424166,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51496_659602_97257/2023/51496?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a027-fi-matematica-e-fisica-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",
@@ -425338,13 +424742,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51502_659700_97257/2023/51502?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a028-fi-matematica-e-scienze-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",
@@ -425874,13 +425303,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51475_659472_97257/2023/51475?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a041-fi-scienze-e-tecnologie-informatiche-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",
@@ -426342,13 +425796,38 @@
      ],
      "url": "https://unitn.coursecatalogue.cineca.it/insegnamenti/2026/51508_659721_97257/2023/51508?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MULATTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unitn-a050-fi-scienze-naturali-chimiche-e-biologiche-fi-48",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "FI-50",

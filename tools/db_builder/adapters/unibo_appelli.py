@@ -84,17 +84,21 @@ def fetch_appelli(uid: str = "unibo", corsi: list[dict] | None = None, log=print
     """{codice insegnamento: [esame, …]} dalle pagine appelli dei siti dei corsi."""
     if corsi is None:
         corsi = json.loads((ROOT / "database" / "corsi" / f"{uid}.json").read_text(encoding="utf-8"))["corsi"]
-    siti: dict[str, str] = {}
-    for u in [x.get(k) for x in corsi for k in ("url", "url_catalogo")] + \
-             [i.get("fonte") for x in corsi for i in x.get("insegnamenti") or []]:
+    def _base(u: str | None) -> str | None:
         m = re.match(r"https?://corsi\.unibo\.it/([^?#]+)", u or "")
         if not m:
-            continue
+            return None
         parti = [p for p in m.group(1).split("/") if p]
         # corsi.unibo.it/<tipo>/<Nome> o, per alcuni corsi, corsi.unibo.it/<nome>
         n = 2 if len(parti) >= 2 and parti[0].lower() in TIPI else 1
-        base = "https://corsi.unibo.it/" + "/".join(parti[:n])
-        siti.setdefault(base.lower(), base)
+        return "https://corsi.unibo.it/" + "/".join(parti[:n])
+
+    siti: dict[str, str] = {}
+    for u in [x.get(k) for x in corsi for k in ("url", "url_catalogo")] + \
+             [i.get("fonte") for x in corsi for i in x.get("insegnamenti") or []]:
+        base = _base(u)
+        if base:
+            siti.setdefault(base.lower(), base)
     siti = sorted(siti.values(), key=str.lower)
     c = Client(rate=4.0)
 
@@ -118,21 +122,40 @@ def fetch_appelli(uid: str = "unibo", corsi: list[dict] | None = None, log=print
     with cf.ThreadPoolExecutor(4) as ex:
         for righe in ex.map(sito, siti):
             for cod, e in righe:  # stesso appello per più docenti o corsi: uno solo con tutti i docenti
-                v = res.setdefault(cod, {}).setdefault((e["data"], e["ora"], e["tipo"]), dict(e))
+                # `pagine`: i siti dei corsi che elencano l'appello; la build lo dà solo a quei corsi
+                v = res.setdefault(cod, {}).setdefault((e["data"], e["ora"], e["tipo"]), dict(e, pagine=[]))
+                if e["fonte"] not in v["pagine"]:
+                    v["pagine"].append(e["fonte"])
                 if e["docenti"] and e["docenti"] not in (v["docenti"] or "").split(", "):
                     v["docenti"] = ", ".join(x for x in (v["docenti"], e["docenti"]) if x)
-    fin = {k: sorted(v.values(), key=lambda e: (e["data"], e["ora"] or "")) for k, v in res.items()}
     # moduli dei corsi integrati: le pagine degli appelli riportano il codice del corso integrato
-    # (la riga "padre" del piano, campo interno `_ci` messo da adapters/unibo.py), non dei moduli
+    # (la riga "padre" del piano, campo interno `_ci` messo da adapters/unibo.py), non dei moduli.
+    # Corso per corso: il modulo prende gli appelli del corso integrato elencati nel sito del SUO
+    # corso, se lì non ne ha di propri (prima bastava che il codice del modulo avesse appelli nel
+    # sito di un altro corso per lasciarlo senza, es. 27533 «Fisica 1» di Chimica e chimica dei materiali)
+    def nel_sito(e: dict, basi: set[str]) -> bool:
+        return any(p.lower().startswith(b + "/") for p in e.get("pagine") or [] for b in basi)
+
     moduli = 0
     for x in corsi:
+        basi = {b.lower() for b in (_base(x.get(k)) for k in ("url", "url_catalogo")) if b}
         for i in x.get("insegnamenti") or []:
             ci, cod = i.pop("_ci", None), i.get("codice")
-            if ci and cod and cod not in fin and ci in fin:
-                fin[cod] = [dict(e, note="; ".join(n for n in (
-                    f"Esame del corso integrato {ci} {e.get('titolo') or ''}".strip(), e.get("note")) if n))
-                    for e in fin[ci]]
-                moduli += 1
+            if not ci and i.get("modulo_di") and basi:
+                # (il contributo salvato non ha il codice del corso integrato, solo il nome: quello
+                # che il sito del corso elenca con lo stesso nome, se è uno solo)
+                nome = re.sub(r"\W+", " ", i["modulo_di"].lower()).strip()
+                cand = {k for k, v in res.items() for e in v.values()
+                        if nel_sito(e, basi) and re.sub(r"\W+", " ", (e.get("titolo") or "").lower()).strip() == nome}
+                ci = cand.pop() if len(cand) == 1 else None
+            if not (ci and cod and basi) or any(nel_sito(e, basi) for e in res.get(cod, {}).values()):
+                continue
+            del_ci = [e for e in res.get(ci, {}).values() if nel_sito(e, basi)]
+            for e in del_ci:
+                res.setdefault(cod, {}).setdefault((e["data"], e["ora"], e["tipo"]), dict(e, note="; ".join(n for n in (
+                    f"Esame del corso integrato {ci} {e.get('titolo') or ''}".strip(), e.get("note")) if n)))
+            moduli += bool(del_ci)
+    fin = {k: sorted(v.values(), key=lambda e: (e["data"], e["ora"] or "")) for k, v in res.items()}
     if moduli:
         log(f"[{uid}] appelli dei corsi integrati assegnati a {moduli} codici di modulo")
     log(f"[{uid}] appelli: {len(siti)} siti, {sum(len(v) for v in fin.values())} date per {len(fin)} insegnamenti; "

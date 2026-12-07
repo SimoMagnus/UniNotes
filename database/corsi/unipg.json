@@ -7246,25 +7246,12 @@
        "citazione": "Chimica - La natura molecolare della materia e delle sue trasformazioni, M.S Silberberg, P.G. Amateis, McGraw Hill"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-17",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-16",
-       "docenti": "VIVANI RICCARDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8023&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "id": "unipg-l-27-chimica-50170105",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "GP000251",
@@ -14922,18 +14909,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "SCANNERINI ANNA LIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:30",
        "luogo": null,
@@ -14946,18 +14921,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "SCANNERINI ANNA LIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "09:30",
        "luogo": null,
@@ -14965,18 +14928,6 @@
        "iscrizioni_dal": "2027-01-27",
        "iscrizioni_al": "2027-02-13",
        "docenti": "BARTOCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-04",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "SCANNERINI ANNA LIA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -17287,18 +17238,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -17311,18 +17250,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "09:00",
        "luogo": null,
@@ -17330,30 +17257,6 @@
        "iscrizioni_dal": "2026-11-06",
        "iscrizioni_al": "2027-02-06",
        "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-30",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-22",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-02-20",
-       "iscrizioni_al": "2027-03-18",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -17383,18 +17286,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-04",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-03-23",
-       "iscrizioni_al": "2027-05-31",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-14",
        "ora": "10:00",
        "luogo": null,
@@ -17419,18 +17310,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-05",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-08",
        "ora": "10:00",
        "luogo": null,
@@ -17438,18 +17317,6 @@
        "iscrizioni_dal": "2027-03-02",
        "iscrizioni_al": "2027-09-06",
        "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-17",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-07-17",
-       "iscrizioni_al": "2027-09-13",
-       "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -21110,18 +20977,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "BARTOCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "09:30",
        "luogo": null,
@@ -21129,18 +20984,6 @@
        "iscrizioni_dal": "2026-12-10",
        "iscrizioni_al": "2027-01-16",
        "docenti": "SCANNERINI ANNA LIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "BARTOCCI LUCA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -21158,18 +21001,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "BARTOCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": "09:30",
        "luogo": null,
@@ -21182,18 +21013,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-15",
-       "iscrizioni_al": "2027-04-03",
-       "docenti": "BARTOCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-08",
        "ora": "09:30",
        "luogo": null,
@@ -21201,54 +21020,6 @@
        "iscrizioni_dal": "2027-03-20",
        "iscrizioni_al": "2027-04-05",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-29",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "MARI LIBERO MARIO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-12",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "MARI LIBERO MARIO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-07-04",
-       "iscrizioni_al": "2027-07-11",
-       "docenti": "MARI LIBERO MARIO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-09-01",
-       "iscrizioni_al": "2027-09-07",
-       "docenti": "MARI LIBERO MARIO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -21901,18 +21672,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "INNOCENTI FEDERICA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-07",
@@ -32745,12 +32504,25 @@
        "citazione": "P. Zanello, R. Gobetto, R. Zanoni, Conoscere la Chimica, CEA, Milano (2009)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-20",
+       "ora": "13:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-31",
+       "iscrizioni_al": "2026-11-17",
+       "docenti": "CAVALLI SIMONETTA",
+       "note": null,
+       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8223&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "id": "unipg-l-30-fisica-gp005448",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "GP005452",
@@ -36912,18 +36684,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-01",
-       "iscrizioni_al": "2026-10-13",
-       "docenti": "ITALIANI MARCO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "12:00",
        "luogo": null,
@@ -37163,18 +36923,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-11-01",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "NOCENTINI GIUSEPPE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
@@ -37182,18 +36930,6 @@
        "iscrizioni_dal": "2026-11-21",
        "iscrizioni_al": "2026-12-11",
        "docenti": "ORABONA CIRIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-18",
-       "docenti": "DELFINO DOMENICO VITTORIO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -37506,30 +37242,6 @@
        "docenti": "MONTI RICCARDO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-07-01",
-       "iscrizioni_al": "2026-10-12",
-       "docenti": "BELLEZZA GUIDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-07-01",
-       "iscrizioni_al": "2026-10-12",
-       "docenti": "BELLEZZA GUIDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -38172,18 +37884,6 @@
        "docenti": "GIONTELLA MIRELLA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-01",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "GRAVAGNA MATILDE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=253&annoregolamento=2024&tab=INS",
@@ -38367,72 +38067,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-22",
        "ora": "09:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-13",
        "iscrizioni_al": "2026-10-21",
        "docenti": "AMODEO ROBERTA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-18",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "FOLLETTI ILENIA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -38725,18 +38365,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-27",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "CIROCCHI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-27",
        "ora": "08:30",
        "luogo": null,
        "modalita": "scritto e orale",
@@ -38745,18 +38373,6 @@
        "docenti": "GIUSTI GIAN DOMENICO BOSELLI CARLO SIMONTE RACHELE VERSO MELINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-23",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-30",
-       "iscrizioni_al": "2026-11-15",
-       "docenti": "CIROCCHI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -40334,18 +39950,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-08",
-       "iscrizioni_al": "2026-09-28",
-       "docenti": "ORABONA CIRIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-02",
        "ora": "14:30",
        "luogo": null,
@@ -40403,30 +40007,6 @@
        "docenti": "NOCENTINI GIUSEPPE",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "ORABONA CIRIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-18",
-       "docenti": "DELFINO DOMENICO VITTORIO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=254&annoregolamento=2025&tab=INS",
@@ -40822,18 +40402,6 @@
        "docenti": "RONDELLI FABIO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "BOSELLI CARLO BARBERINI FRANCESCO DEL SORDO RACHELE DE ROBERTIS EDOARDO NAGLIERI STEFANIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -41880,18 +41448,6 @@
        "docenti": "CIROCCHI ROBERTO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GIUSTI GIAN DOMENICO BARBERINI FRANCESCO SIMONTE RACHELE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=254&annoregolamento=2024&tab=INS",
@@ -42814,49 +42370,12 @@
        "citazione": "Prevenzione e terapia dietetica (2a ed.) E. Del Toma - Ed.Il pensiero Scientifico"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-10-21",
-       "docenti": "VOLPI CLAUDIA PASTORELLI MARTA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-10-21",
-       "docenti": "VOLPI CLAUDIA PASTORELLI MARTA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "VOLPI CLAUDIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=252&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipg-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628436-gp005081",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": null,
@@ -42935,37 +42454,12 @@
        "citazione": "Comodo N. & Maciocco Igiene e Sanità Pubblica. Manuale per le professioni sanitarie"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-06",
-       "docenti": "VILLARINI ANNA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-21",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "VILLARINI ANNA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=252&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipg-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628436-gp005082",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "50583011",
@@ -43253,18 +42747,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-01",
-       "iscrizioni_al": "2026-10-13",
-       "docenti": "ITALIANI MARCO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "12:00",
        "luogo": null,
@@ -43348,18 +42830,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-08",
-       "iscrizioni_al": "2026-09-28",
-       "docenti": "ORABONA CIRIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-02",
        "ora": "14:30",
        "luogo": null,
@@ -43403,30 +42873,6 @@
        "iscrizioni_dal": "2026-10-01",
        "iscrizioni_al": "2026-10-16",
        "docenti": "CAVALLO MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-11-01",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "NOCENTINI GIUSEPPE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "ORABONA CIRIANA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -44321,18 +43767,6 @@
        "docenti": "GIONTELLA MIRELLA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-01",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "GRAVAGNA MATILDE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=252&annoregolamento=2024&tab=INS",
@@ -44468,72 +43902,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-22",
        "ora": "09:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-13",
        "iscrizioni_al": "2026-10-21",
        "docenti": "AMODEO ROBERTA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-23",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-18",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "FOLLETTI ILENIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "FOLLETTI ILENIA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -101372,18 +100746,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "BARBIERI GIOVANNI CRUZZOLIN RICCARDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-07",
        "ora": "09:00",
        "luogo": null,
@@ -102724,18 +102086,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-29",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "16:00",
        "luogo": null,
@@ -102743,54 +102093,6 @@
        "iscrizioni_dal": "2026-10-28",
        "iscrizioni_al": "2026-11-04",
        "docenti": "BARBIERI GIOVANNI CRUZZOLIN RICCARDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-08",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-04",
-       "iscrizioni_al": "2027-03-19",
-       "docenti": "MONTESPERELLI PAOLO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -107904,18 +107206,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "MANNELLA FEDERICA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "11:00",
        "luogo": null,
@@ -107940,18 +107230,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MANNELLA FEDERICA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:30",
        "luogo": null,
@@ -107964,18 +107242,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MANNELLA FEDERICA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "09:30",
        "luogo": null,
@@ -107985,30 +107251,6 @@
        "docenti": "CASTELLI LUCA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "MANNELLA FEDERICA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-31",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-03-15",
-       "iscrizioni_al": "2027-03-26",
-       "docenti": "MANNELLA FEDERICA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -108336,157 +107578,12 @@
        "citazione": "Tunisini A., Ferrucci L., Pencarelli T. (2020), Economia e management delle imprese. Strategie e strumenti per la competitività e la gestione aziendale, Hoepli, Milano"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "RUNFOLA ANDREA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "RUNFOLA ANDREA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "RUNFOLA ANDREA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-15",
-       "iscrizioni_al": "2027-02-18",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-08",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-21",
-       "iscrizioni_al": "2027-04-05",
-       "docenti": "RUNFOLA ANDREA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-09",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-04-01",
-       "iscrizioni_al": "2027-04-08",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-05-29",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-07",
-       "iscrizioni_al": "2027-06-12",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-21",
-       "iscrizioni_al": "2027-06-30",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-07-01",
-       "iscrizioni_al": "2027-07-08",
-       "docenti": "FERRUCCI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8438&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unipg-l-18-scienze-economiche-e-aziendali-20002509",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "20003909",
@@ -108515,49 +107612,12 @@
        "citazione": "Blanchard O., Amighini A., Giavazzi F. “Macroeconomia – Una prospettiva europea”, Il Mulino, Nuova edizione, 2024"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "VISAGGIO MAURO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "VISAGGIO MAURO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "VISAGGIO MAURO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8438&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipg-l-18-scienze-economiche-e-aziendali-20003909",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "20004209",
@@ -108746,109 +107806,12 @@
        "citazione": "Recommended reading for further study:- DE HAAN J.- OOSTERLOO S.- SCHOENMAKER D., Financial Markets and Institutions, A European Perspective, Cambridge University, 2020 Edition (ad esclusione di: Chapters 6 and 14, Par.13.6 and Boxes 2.4, 9.4, 11.1, 11.3, 11.4).- FORESTIERI G. - MOTTURA P., Il sistema finanziario, VI edizione, Egea, Milano, 2013.- ONADO M., Economia e regolamentazione del sistema finanziario, Il Mulino, Bologna, 5^ ed. 2021"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-29",
-       "iscrizioni_al": "2027-04-03",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-31",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-30",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-21",
-       "iscrizioni_al": "2027-06-26",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-07-05",
-       "iscrizioni_al": "2027-07-10",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-09-01",
-       "iscrizioni_al": "2027-09-07",
-       "docenti": "GALLO MANUELA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=5812&annoregolamento=2024&tab=INS",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "id": "unipg-l-18-scienze-economiche-e-aziendali-20001909",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "20003206",
@@ -109186,126 +108149,6 @@
        "docenti": "ARCURI CATALDO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-11",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-17",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-03",
-       "iscrizioni_al": "2027-05-26",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-06-14",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-04",
-       "iscrizioni_al": "2027-06-28",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-21",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-02",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-14",
-       "docenti": "STABILE ANNA MARIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8443&annoregolamento=2026&tab=INS",
@@ -112638,18 +111481,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "15:00",
        "luogo": null,
@@ -112659,18 +111490,6 @@
        "docenti": "GARRISI RAFFAELE",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -112695,78 +111514,6 @@
        "docenti": "GARRISI RAFFAELE",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-01",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-02",
-       "iscrizioni_al": "2027-05-31",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-16",
-       "iscrizioni_al": "2027-06-14",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-30",
-       "iscrizioni_al": "2027-06-28",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-09",
-       "iscrizioni_al": "2027-09-07",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-12",
-       "iscrizioni_al": "2028-01-10",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-25",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-26",
-       "iscrizioni_al": "2028-01-24",
-       "docenti": "MERCANTI IVAN",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8033&annoregolamento=2025&tab=INS",
@@ -114203,18 +112950,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "10:00",
        "luogo": null,
@@ -114227,18 +112962,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "10:00",
        "luogo": null,
@@ -114248,18 +112971,6 @@
        "docenti": "MANNELLA FEDERICA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -114284,66 +112995,6 @@
        "docenti": "MANNELLA FEDERICA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-31",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-28",
-       "iscrizioni_al": "2027-03-28",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-04-30",
-       "iscrizioni_al": "2027-05-28",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-14",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-05",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-08-30",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-07-30",
-       "iscrizioni_al": "2027-08-27",
-       "docenti": "CASTELLI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=7823&annoregolamento=2026&tab=INS",
@@ -115150,18 +113801,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "15:00",
        "luogo": null,
@@ -115174,18 +113813,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "15:00",
        "luogo": null,
@@ -115193,18 +113820,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-25",
        "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "MICHELI SILVIA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -115234,30 +113849,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-04-05",
-       "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-03",
-       "iscrizioni_al": "2027-05-28",
-       "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-04",
        "ora": "15:00",
        "luogo": null,
@@ -115270,30 +113861,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-02",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-02",
-       "iscrizioni_al": "2027-07-11",
-       "docenti": "MICHELI SILVIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-16",
        "ora": "15:00",
        "luogo": null,
@@ -115301,18 +113868,6 @@
        "iscrizioni_dal": "2027-06-05",
        "iscrizioni_al": "2027-07-12",
        "docenti": "MANGIAVACCHI LUCIA PIERONI LUCA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-02",
-       "iscrizioni_al": "2027-09-06",
-       "docenti": "MICHELI SILVIA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -118370,25 +116925,12 @@
        "citazione": "Samuelson, William D. Nordhaus, Carlo A. Bollino. McGraw-Hill, Milano (2019)"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "PIERONI LUCA MANGIAVACCHI LUCIA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=7824&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipg-l-39-servizio-sociale-10000909",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A005373",
@@ -119268,18 +117810,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-29",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "16:00",
        "luogo": null,
@@ -119287,54 +117817,6 @@
        "iscrizioni_dal": "2026-10-28",
        "iscrizioni_al": "2026-11-04",
        "docenti": "BARBIERI GIOVANNI CRUZZOLIN RICCARDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-08",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "MONTESPERELLI PAOLO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-04",
-       "iscrizioni_al": "2027-03-19",
-       "docenti": "MONTESPERELLI PAOLO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -135414,30 +133896,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "15:00",
        "luogo": null,
@@ -135447,18 +133905,6 @@
        "docenti": "ROSIGNOLI PATRIZIA FABIANI ROBERTO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -135474,18 +133920,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-22",
        "ora": "17:00",
        "luogo": null,
@@ -135495,66 +133929,6 @@
        "docenti": "ROSIGNOLI PATRIZIA FABIANI ROBERTO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2027-06-03",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2027-06-17",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2027-07-08",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2027-08-26",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2027-09-09",
-       "docenti": "FABIANI ROBERTO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8025&annoregolamento=2026&tab=INS",
@@ -148108,25 +146482,12 @@
        "citazione": "May Sinclair, Uncanny Stories (selected stories) any edition"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-20",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-16",
-       "docenti": "CAPORICCI CAMILLA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8036&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unipg-lm-78-filosofia-ed-etica-delle-relazioni-40a00040",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A003514",
@@ -153770,25 +152131,12 @@
        "citazione": "May Sinclair, Uncanny Stories (selected stories) any edition"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-20",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-16",
-       "docenti": "CAPORICCI CAMILLA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8036&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unipg-lm-78-filosofia-ed-etica-delle-relazioni-40a00040-a2",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "35014909",
@@ -165199,30 +163547,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -165232,18 +163556,6 @@
        "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -165295,30 +163607,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-12",
-       "iscrizioni_al": "2027-06-10",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-06-22",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-01",
        "ora": "09:00",
        "luogo": null,
@@ -165326,18 +163614,6 @@
        "iscrizioni_dal": "2027-06-01",
        "iscrizioni_al": "2027-06-30",
        "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-08",
-       "docenti": "FRANZONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -165352,30 +163628,6 @@
        "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-18",
-       "iscrizioni_al": "2027-09-16",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-12-13",
-       "iscrizioni_al": "2028-01-11",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -172547,18 +170799,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-11-18",
-       "docenti": "VALIGI DANIELA CAMBI COSTANZA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "09:00",
        "luogo": null,
@@ -172568,66 +170808,6 @@
        "docenti": "DI MATTEO LUCIO VALIGI DANIELA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "VALIGI DANIELA CAMBI COSTANZA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "VALIGI DANIELA CAMBI COSTANZA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-23",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2027-03-19",
-       "docenti": "VALIGI DANIELA CAMBI COSTANZA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2027-06-17",
-       "docenti": "VALIGI DANIELA CAMBI COSTANZA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-21",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2027-07-17",
-       "docenti": "VALIGI DANIELA CAMBI COSTANZA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8433&annoregolamento=2025&tab=INS",
@@ -195190,30 +193370,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -195223,18 +193379,6 @@
        "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -195286,30 +193430,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-12",
-       "iscrizioni_al": "2027-06-10",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-06-22",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-01",
        "ora": "09:00",
        "luogo": null,
@@ -195317,18 +193437,6 @@
        "iscrizioni_dal": "2027-06-01",
        "iscrizioni_al": "2027-06-30",
        "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-08",
-       "docenti": "FRANZONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -195343,30 +193451,6 @@
        "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-18",
-       "iscrizioni_al": "2027-09-16",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-12-13",
-       "iscrizioni_al": "2028-01-11",
-       "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -212150,61 +210234,12 @@
        "citazione": "Colin Baerd, Michael Cann \"Chimica Ambientale\", Zanichelli"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "ROMANI ALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "ROMANI ALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "ROMANI ALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-18",
-       "iscrizioni_al": "2027-03-22",
-       "docenti": "ROMANI ALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8027&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipg-lm-60-scienze-e-tecnologie-naturalistiche-e-ambientali-a000222",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "55120706",
@@ -231870,61 +229905,12 @@
        "citazione": "Per gli esercizi: M. V. D'Auria, O. Tagliatela Scafati, A. Zampella Guida ragionata allo svolgimento di esercizi di Chimica Organica, Loghia"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "PIERMATTI ORIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "PIERMATTI ORIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "PIERMATTI ORIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-03",
-       "iscrizioni_al": "2027-02-23",
-       "docenti": "PIERMATTI ORIANA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8657&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipg-lm-13-chimica-e-tecnologia-farmaceutiche-55999308",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "65010306",
@@ -252629,30 +250615,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "ARCURI CATALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "ARCURI CATALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
        "luogo": null,
@@ -260406,30 +258368,6 @@
        "docenti": "RIUZZI FRANCESCA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "ARCURI CATALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "ARCURI CATALDO",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -285254,18 +283192,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "GARRISI RAFFAELE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "08:30",
        "luogo": null,
@@ -285278,18 +283204,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "GARRISI RAFFAELE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "08:30",
        "luogo": null,
@@ -285299,30 +283213,6 @@
        "docenti": "MERCANTI IVAN",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "GARRISI RAFFAELE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-05",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-03-28",
-       "docenti": "GARRISI RAFFAELE",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -285677,42 +283567,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-26",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-11-25",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -285737,18 +283591,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "10:00",
        "luogo": null,
@@ -285756,54 +283598,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-02-09",
        "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-21",
-       "iscrizioni_al": "2027-03-31",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-11",
-       "iscrizioni_al": "2027-06-09",
-       "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -285833,18 +283627,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-01",
-       "iscrizioni_al": "2027-06-30",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-09",
        "ora": "10:00",
        "luogo": null,
@@ -285852,18 +283634,6 @@
        "iscrizioni_dal": "2027-06-09",
        "iscrizioni_al": "2027-07-08",
        "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-15",
-       "iscrizioni_al": "2027-09-13",
-       "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -285888,30 +283658,6 @@
        "iscrizioni_dal": "2027-12-13",
        "iscrizioni_al": "2028-01-11",
        "docenti": "FRANZONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-14",
-       "iscrizioni_al": "2028-01-12",
-       "docenti": "POGGIONI VALENTINA",
-       "note": null,
-       "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2028-01-11",
-       "iscrizioni_al": "2028-02-09",
-       "docenti": "POGGIONI VALENTINA",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }

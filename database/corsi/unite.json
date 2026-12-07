@@ -2508,30 +2508,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:30",
        "luogo": null,
@@ -2539,18 +2515,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-04",
        "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "MAZZARA SABRINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -2575,30 +2539,6 @@
        "iscrizioni_dal": "2026-11-07",
        "iscrizioni_al": "2026-12-05",
        "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "MAZZARA SABRINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -5569,18 +5509,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "MARAZZITA GIUSEPPE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "15:00",
        "luogo": null,
@@ -5588,30 +5516,6 @@
        "iscrizioni_dal": "2026-10-06",
        "iscrizioni_al": "2026-10-30",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MARAZZITA GIUSEPPE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -5672,18 +5576,6 @@
        "iscrizioni_dal": "2026-11-11",
        "iscrizioni_al": "2026-11-27",
        "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "MARAZZITA GIUSEPPE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -6131,18 +6023,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "16:00",
        "luogo": null,
@@ -6162,30 +6042,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-09",
        "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-01",
-       "docenti": "RAMETTA RAFFAELLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -6510,54 +6366,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-10",
        "ora": "11:00",
        "luogo": null,
@@ -6565,30 +6373,6 @@
        "iscrizioni_dal": "2026-10-07",
        "iscrizioni_al": "2026-11-06",
        "docenti": "PROVVISIERO GIOVANNI",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -6779,18 +6563,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-05",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
        "ora": "16:30",
        "luogo": null,
        "modalita": null,
@@ -6838,18 +6610,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "09:00",
        "luogo": null,
@@ -6857,18 +6617,6 @@
        "iscrizioni_dal": "2026-11-10",
        "iscrizioni_al": "2026-11-26",
        "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "FABRI ALESSANDRA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -6972,18 +6720,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "CAVALIERE MARTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "09:00",
        "luogo": null,
@@ -7020,18 +6756,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "CAVALIERE MARTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:00",
        "luogo": null,
@@ -7063,18 +6787,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-09",
        "docenti": "DI FABIO MATTEO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "CAVALIERE MARTINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -7368,30 +7080,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "SCAPIN ANDREIA CRISTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "SCAPIN ANDREIA CRISTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "11:00",
        "luogo": null,
@@ -7435,18 +7123,6 @@
        "iscrizioni_dal": "2026-11-13",
        "iscrizioni_al": "2026-11-27",
        "docenti": "PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "SCAPIN ANDREIA CRISTINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -8775,26 +8451,13 @@
        "citazione": "PEZZINI I., TERRACCIANO B. (a cura), La moda tra senso e cambiamento. Teorie, oggetti, spazi, Meltemi, Milano, 2020 (3 saggi a scelta dello studente)"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "TRAINI STEFANO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unite.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unite-l-3-discipline-delle-arti-della-musica-e-dello-spettacolo-4095",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A000535",
@@ -13439,18 +13102,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "MANCINI DANIELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-12",
        "ora": "09:00",
        "luogo": null,
@@ -13458,30 +13109,6 @@
        "iscrizioni_dal": "2026-09-27",
        "iscrizioni_al": "2026-10-10",
        "docenti": "D'AMICO LUCIANO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "MANCINI DANIELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "MANCINI DANIELA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -13719,30 +13346,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-13",
        "ora": "10:30",
        "luogo": null,
@@ -13750,30 +13353,6 @@
        "iscrizioni_dal": "2026-09-28",
        "iscrizioni_al": "2026-10-11",
        "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "RINALDI FRANCESCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -13798,30 +13377,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-12-01",
        "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "RINALDI FRANCESCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -15141,30 +14696,6 @@
        "iscrizioni_dal": "2026-09-23",
        "iscrizioni_al": "2026-10-06",
        "docenti": "DI DOMIZIO MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "CATULLO ERMANNO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "CATULLO ERMANNO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -16624,18 +16155,6 @@
        "iscrizioni_dal": "2026-09-23",
        "iscrizioni_al": "2026-10-06",
        "docenti": "ROMOLI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "PICCOLO ROSSANA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -20807,18 +20326,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2026-10-06",
-       "docenti": "ROMOLI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "13:30",
        "luogo": null,
@@ -20826,30 +20333,6 @@
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-09",
        "docenti": "PICCOLO ROSSANA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-18",
-       "iscrizioni_al": "2026-12-01",
-       "docenti": "ROMOLI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-18",
-       "iscrizioni_al": "2026-12-01",
-       "docenti": "ROMOLI ALESSANDRO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -20929,30 +20412,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "VARDANEGA AGNESE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-14",
-       "docenti": "VARDANEGA AGNESE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "10:30",
        "luogo": null,
@@ -20960,18 +20419,6 @@
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-04",
        "docenti": "ZOCCHI ANGELA MARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "VARDANEGA AGNESE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -25205,18 +24652,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "ZOCCHI ANGELA MARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-01",
        "ora": "15:30",
        "luogo": null,
@@ -26622,66 +26057,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-03",
        "ora": "13:30",
        "luogo": null,
@@ -26689,18 +26064,6 @@
        "iscrizioni_dal": "2026-11-18",
        "iscrizioni_al": "2026-12-01",
        "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "DESIDERIO SAUL",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -26768,66 +26131,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-03",
        "ora": "13:30",
        "luogo": null,
@@ -26835,18 +26138,6 @@
        "iscrizioni_dal": "2026-11-18",
        "iscrizioni_al": "2026-12-01",
        "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "DESIDERIO SAUL",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -26951,30 +26242,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-13",
        "ora": "10:30",
        "luogo": null,
@@ -26982,30 +26249,6 @@
        "iscrizioni_dal": "2026-09-28",
        "iscrizioni_al": "2026-10-11",
        "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "RINALDI FRANCESCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -27032,30 +26275,6 @@
        "docenti": "RAMETTA RAFFAELLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -27109,30 +26328,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-13",
        "ora": "10:30",
        "luogo": null,
@@ -27140,30 +26335,6 @@
        "iscrizioni_dal": "2026-09-28",
        "iscrizioni_al": "2026-10-11",
        "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "RINALDI FRANCESCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -27190,30 +26361,6 @@
        "docenti": "RAMETTA RAFFAELLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -28973,18 +28120,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-05",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
        "ora": "16:30",
        "luogo": null,
        "modalita": null,
@@ -29020,30 +28155,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -29057,36 +28168,12 @@
       {
        "tipo": "appello",
        "data": "2026-11-30",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-11-10",
        "iscrizioni_al": "2026-11-26",
        "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "D'ORSOGNA MARINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -29166,18 +28253,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "PISTOIA EMANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "10:00",
        "luogo": null,
@@ -29202,18 +28277,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "PISTOIA EMANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "10:00",
        "luogo": null,
@@ -29233,30 +28296,6 @@
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-04",
        "docenti": "SCIANNELLA LUCIA GIUDITTA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "PISTOIA EMANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "PISTOIA EMANUELA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -29909,30 +28948,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-05",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "D'ORSOGNA MARINA VALENTINI FEDERICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
@@ -29944,42 +28959,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "CIMINI SALVATORE VALENTINI FEDERICO D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -29993,36 +28972,12 @@
       {
        "tipo": "appello",
        "data": "2026-11-30",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-11-10",
        "iscrizioni_al": "2026-11-26",
        "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "D'ORSOGNA MARINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -30037,18 +28992,6 @@
        "docenti": "DETTORI SALVATORE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "CIMINI SALVATORE VALENTINI FEDERICO D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -30175,18 +29118,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "MARCHESI ANTONIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "12:30",
        "luogo": null,
@@ -30199,18 +29130,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "MARCHESI ANTONIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-03",
        "ora": "12:30",
        "luogo": null,
@@ -30218,18 +29137,6 @@
        "iscrizioni_dal": "2026-11-06",
        "iscrizioni_al": "2026-11-29",
        "docenti": "GRECO ROBERTA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "MARCHESI ANTONIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -30493,18 +29400,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2026-10-06",
-       "docenti": "DI DOMIZIO MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-13",
        "ora": "09:00",
        "luogo": null,
@@ -30524,30 +29419,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2026-11-29",
        "docenti": "CATULLO ERMANNO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "DI DOMIZIO MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "DI DOMIZIO MARCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -31468,18 +30339,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "16:00",
        "luogo": null,
@@ -31499,30 +30358,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-09",
        "docenti": "RINALDI FRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "RAMETTA RAFFAELLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-01",
-       "docenti": "RAMETTA RAFFAELLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -31845,18 +30680,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "MARAZZITA GIUSEPPE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "15:00",
        "luogo": null,
@@ -31864,30 +30687,6 @@
        "iscrizioni_dal": "2026-10-06",
        "iscrizioni_al": "2026-10-30",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MARAZZITA GIUSEPPE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -31948,18 +30747,6 @@
        "iscrizioni_dal": "2026-11-11",
        "iscrizioni_al": "2026-11-27",
        "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "MARAZZITA GIUSEPPE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -32027,18 +30814,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-27",
-       "iscrizioni_al": "2026-10-10",
-       "docenti": "D'AMICO LUCIANO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "12:00",
        "luogo": null,
@@ -32058,18 +30833,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-11-26",
        "docenti": "MANCINI DANIELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "D'AMICO LUCIANO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -32519,42 +31282,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "CIMINI SALVATORE VALENTINI FEDERICO D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "D'ORSOGNA MARINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -32598,18 +31325,6 @@
        "iscrizioni_dal": "2026-11-10",
        "iscrizioni_al": "2026-11-26",
        "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "D'ORSOGNA MARINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -32622,18 +31337,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-11-28",
        "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "CIMINI SALVATORE VALENTINI FEDERICO D'ORSOGNA MARINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -32932,18 +31635,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "ROSSI PIERFRANCESCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "12:30",
        "luogo": null,
@@ -33023,18 +31714,6 @@
        "iscrizioni_dal": "2026-11-06",
        "iscrizioni_al": "2026-11-30",
        "docenti": "GRECO ROBERTA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "ROSSI PIERFRANCESCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -33371,18 +32050,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "09:30",
        "luogo": null,
@@ -33395,18 +32062,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:30",
        "luogo": null,
@@ -33414,18 +32069,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-02",
        "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "RINALDI MANUELA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -34392,30 +33035,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "12:30",
        "luogo": null,
@@ -34435,18 +33054,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-11-28",
        "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "ROSSI VALENTINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -34503,18 +33110,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "10:00",
        "luogo": null,
@@ -34522,18 +33117,6 @@
        "iscrizioni_dal": "2026-09-12",
        "iscrizioni_al": "2026-10-03",
        "docenti": "CIPOLLONI CLAUDIA MICHETTI MICHELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -34551,18 +33134,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-02",
        "ora": "10:00",
        "luogo": null,
@@ -34572,18 +33143,6 @@
        "docenti": "CIPOLLONI CLAUDIA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -38445,30 +37004,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:30",
        "luogo": null,
@@ -38476,18 +37011,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-04",
        "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "MAZZARA SABRINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -38512,42 +37035,6 @@
        "iscrizioni_dal": "2026-11-07",
        "iscrizioni_al": "2026-12-05",
        "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "VACCARELLI FRANCESCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -43274,18 +41761,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-10",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-13",
        "ora": "10:00",
        "luogo": null,
@@ -43310,18 +41785,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
@@ -43329,30 +41792,6 @@
        "iscrizioni_dal": "2026-10-14",
        "iscrizioni_al": "2026-11-09",
        "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-12-02",
-       "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-07",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -43377,18 +41816,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-12-14",
        "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "VACCARELLI FRANCESCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -46313,38 +44740,13 @@
        "citazione": "Melissa A. Schilling, Francesco Izzo. Gestione dell'innovazione. 5 edizione, ISBN 978-8838699986, Editore McGraw-Hill Education"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-24",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "GORELOVA IRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "GORELOVA IRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unite.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unite-lm-59-comunicazione-marketing-e-innovazione-digitale-a000518",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A000989",
@@ -60646,30 +59048,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "SIRIMARCO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "SIRIMARCO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:30",
        "luogo": null,
@@ -60689,18 +59067,6 @@
        "iscrizioni_dal": "2026-11-05",
        "iscrizioni_al": "2026-11-26",
        "docenti": "SARACENI GUIDO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "SIRIMARCO MARIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -60770,36 +59136,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-05",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-09-15",
        "iscrizioni_al": "2026-10-01",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DI SALVATORE ENZO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -60829,18 +59171,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "10:30",
        "luogo": null,
@@ -60853,42 +59183,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-01",
        "ora": "15:00",
        "luogo": null,
@@ -60896,18 +59190,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-11-27",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "DI SALVATORE ENZO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -61205,30 +59487,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "09:30",
        "luogo": null,
@@ -61248,30 +59506,6 @@
        "iscrizioni_dal": "2026-11-06",
        "iscrizioni_al": "2026-11-26",
        "docenti": "LOSCHIAVO LUCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "BARTOCCI ANDREA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -61642,18 +59876,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "IAIONE MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-02",
        "ora": "09:00",
        "luogo": null,
@@ -61666,18 +59888,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "IAIONE MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "09:00",
        "luogo": null,
@@ -61685,18 +59895,6 @@
        "iscrizioni_dal": "2026-11-03",
        "iscrizioni_al": "2026-11-26",
        "docenti": "RUSSO DOMENICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "IAIONE MASSIMILIANO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -62051,30 +60249,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-20",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-20",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-06",
        "ora": "16:00",
        "luogo": null,
@@ -62135,18 +60309,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-18",
-       "iscrizioni_al": "2026-12-01",
-       "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-04",
        "ora": "14:00",
        "luogo": null,
@@ -62154,18 +60316,6 @@
        "iscrizioni_dal": "2026-11-07",
        "iscrizioni_al": "2026-11-30",
        "docenti": "DESIDERIO SAUL",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-18",
-       "iscrizioni_al": "2026-12-02",
-       "docenti": "PIGNALOSA DARIA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -62233,30 +60383,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "MARIANELLO MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "MARIANELLO MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "12:30",
        "luogo": null,
@@ -62276,18 +60402,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-11-28",
        "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "MARIANELLO MARCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -62391,18 +60505,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "09:30",
        "luogo": null,
@@ -62415,18 +60517,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:30",
        "luogo": null,
@@ -62434,18 +60524,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-02",
        "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "RINALDI MANUELA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -62571,18 +60649,6 @@
        "docenti": "FABRI ALESSANDRA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -62660,18 +60726,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "09:30",
        "luogo": null,
@@ -62684,18 +60738,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:30",
        "luogo": null,
@@ -62703,18 +60745,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-02",
        "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "RINALDI MANUELA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -62770,18 +60800,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "GERACI ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "11:30",
        "luogo": null,
@@ -62801,18 +60819,6 @@
        "iscrizioni_dal": "2026-09-15",
        "iscrizioni_al": "2026-10-05",
        "docenti": "MARCHESI ANTONIO FORASTIERO ROSITA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-10-13",
-       "docenti": "GERACI ANNALISA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -62887,18 +60893,6 @@
        "docenti": "MARCHESI ANTONIO FORASTIERO ROSITA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "GERACI ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -62964,18 +60958,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "ROCCHI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "15:30",
        "luogo": null,
@@ -62995,30 +60977,6 @@
        "iscrizioni_dal": "2026-10-09",
        "iscrizioni_al": "2026-11-06",
        "docenti": "PIERDONATI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "ROCCHI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "ROCCHI FRANCESCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -63123,18 +61081,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "FANELLI GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "12:00",
        "luogo": null,
@@ -63142,18 +61088,6 @@
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-11-07",
        "docenti": "POLI GIORGIO GIUSEPPE SOTGIU NICOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "FANELLI GIUSEPPINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -63168,30 +61102,6 @@
        "docenti": "POLI GIORGIO GIUSEPPE SOTGIU NICOLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "FANELLI GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "FANELLI GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -64329,18 +62239,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "10:00",
        "luogo": null,
@@ -64348,18 +62246,6 @@
        "iscrizioni_dal": "2026-09-12",
        "iscrizioni_al": "2026-10-03",
        "docenti": "CIPOLLONI CLAUDIA MICHETTI MICHELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -64377,18 +62263,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-02",
        "ora": "10:00",
        "luogo": null,
@@ -64398,18 +62272,6 @@
        "docenti": "CIPOLLONI CLAUDIA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -65736,30 +63598,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "12:30",
        "luogo": null,
@@ -65779,18 +63617,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-11-28",
        "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "ROSSI VALENTINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -66334,18 +64160,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-02",
        "ora": "09:00",
        "luogo": null,
@@ -66358,18 +64172,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "09:00",
        "luogo": null,
@@ -66377,18 +64179,6 @@
        "iscrizioni_dal": "2026-11-03",
        "iscrizioni_al": "2026-11-26",
        "docenti": "RUSSO DOMENICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "ROSSI VALENTINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -66578,18 +64368,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "PITTIRUTI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-06",
        "ora": "10:30",
        "luogo": null,
@@ -66602,18 +64380,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "PITTIRUTI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "10:30",
        "luogo": null,
@@ -66621,18 +64387,6 @@
        "iscrizioni_dal": "2026-10-07",
        "iscrizioni_al": "2026-10-30",
        "docenti": "DEL COCO ROSITA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "PITTIRUTI MARCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -66699,30 +64453,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "SCAPIN ANDREIA CRISTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "SCAPIN ANDREIA CRISTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "11:00",
        "luogo": null,
@@ -66766,18 +64496,6 @@
        "iscrizioni_dal": "2026-11-13",
        "iscrizioni_al": "2026-11-27",
        "docenti": "PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "SCAPIN ANDREIA CRISTINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -67245,18 +64963,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "JORIO FEDERICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-02",
        "ora": "13:15",
        "luogo": null,
@@ -67264,30 +64970,6 @@
        "iscrizioni_dal": "2026-10-06",
        "iscrizioni_al": "2026-10-29",
        "docenti": "ABBASCIANO ARIANNA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "JORIO FEDERICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "JORIO FEDERICO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -67366,18 +65048,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "PROVVISIERO GIOVANNI",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "12:30",
        "luogo": null,
@@ -67390,18 +65060,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "12:30",
        "luogo": null,
@@ -67409,30 +65067,6 @@
        "iscrizioni_dal": "2026-10-09",
        "iscrizioni_al": "2026-11-01",
        "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "PROVVISIERO GIOVANNI",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "PROVVISIERO GIOVANNI",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -67524,30 +65158,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "SIRIMARCO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "SIRIMARCO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:30",
        "luogo": null,
@@ -67567,18 +65177,6 @@
        "iscrizioni_dal": "2026-11-05",
        "iscrizioni_al": "2026-11-26",
        "docenti": "SARACENI GUIDO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "SIRIMARCO MARIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -67804,18 +65402,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "10:00",
        "luogo": null,
@@ -67823,18 +65409,6 @@
        "iscrizioni_dal": "2026-09-12",
        "iscrizioni_al": "2026-10-03",
        "docenti": "CIPOLLONI CLAUDIA MICHETTI MICHELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -67852,18 +65426,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-02",
        "ora": "10:00",
        "luogo": null,
@@ -67873,18 +65435,6 @@
        "docenti": "CIPOLLONI CLAUDIA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -67950,30 +65500,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "11:30",
        "luogo": null,
@@ -67995,30 +65521,6 @@
        "docenti": "LOSCHIAVO LUCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -68544,18 +66046,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "RUSSO DOMENICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "14:00",
        "luogo": null,
@@ -68568,18 +66058,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "RUSSO DOMENICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "14:00",
        "luogo": null,
@@ -68587,18 +66065,6 @@
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-10-31",
        "docenti": "IAIONE MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "RUSSO DOMENICO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -68837,48 +66303,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-05",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-09-15",
        "iscrizioni_al": "2026-10-01",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "MARAZZITA GIUSEPPE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -68908,66 +66338,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MARAZZITA GIUSEPPE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "DI SALVATORE ENZO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-01",
        "ora": "15:00",
        "luogo": null,
@@ -68975,18 +66345,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-11-27",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "MARAZZITA GIUSEPPE",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -69243,45 +66601,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "PIERDONATI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "PIERDONATI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "PIERDONATI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
-     "stato_esami": "completo",
+     "esami": [],
+     "stato_esami": "da_aggiungere",
      "modalita_esame": "orale",
      "periodo_fonte": "Dedotto dalle date del periodo didattico (01/03/2027–11/06/2027)"
     },
@@ -69608,18 +66929,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "14:30",
        "luogo": null,
@@ -69632,18 +66941,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "14:30",
        "luogo": null,
@@ -69651,18 +66948,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-11-26",
        "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "BELLOCCHI PAOLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -69743,18 +67028,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-20",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-06",
        "ora": "16:00",
        "luogo": null,
@@ -69815,18 +67088,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-18",
-       "iscrizioni_al": "2026-12-01",
-       "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-04",
        "ora": "14:00",
        "luogo": null,
@@ -69836,18 +67097,6 @@
        "docenti": "DESIDERIO SAUL",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-18",
-       "iscrizioni_al": "2026-12-02",
-       "docenti": "PIGNALOSA DARIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "stato_esami": "completo",
@@ -69902,18 +67151,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-07",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-07",
        "ora": "10:30",
        "luogo": null,
        "modalita": null,
@@ -69932,30 +67169,6 @@
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-10-31",
        "docenti": "MARIANELLO MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "AMBROSINI LORENA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -70055,18 +67268,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "14:30",
        "luogo": null,
@@ -70079,18 +67280,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-10",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "BELLOCCHI PAOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "14:30",
        "luogo": null,
@@ -70098,18 +67287,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-11-26",
        "docenti": "RINALDI MANUELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-07",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "BELLOCCHI PAOLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -70152,42 +67329,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "FABRI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-02",
@@ -70277,18 +67418,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-07",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "POLI GIORGIO GIUSEPPE SOTGIU NICOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-07",
        "ora": "10:00",
        "luogo": null,
        "modalita": null,
@@ -70301,36 +67430,12 @@
       {
        "tipo": "appello",
        "data": "2026-11-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "POLI GIORGIO GIUSEPPE SOTGIU NICOLA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-11-07",
        "docenti": "FANELLI GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "POLI GIORGIO GIUSEPPE SOTGIU NICOLA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -70434,30 +67539,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "PIERDONATI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "PIERDONATI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "10:00",
        "luogo": null,
@@ -70477,18 +67558,6 @@
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2026-11-28",
        "docenti": "ROCCHI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "PIERDONATI MARCO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -71252,18 +68321,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "CIPOLLONI CLAUDIA MICHETTI MICHELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "15:00",
        "luogo": null,
@@ -71276,18 +68333,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "CIPOLLONI CLAUDIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-01",
        "ora": "15:00",
        "luogo": null,
@@ -71295,18 +68340,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-11-27",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "CIPOLLONI CLAUDIA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -72010,18 +69043,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "CASTELLUCCI IGNAZIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "10:00",
        "luogo": null,
@@ -72035,36 +69056,12 @@
       {
        "tipo": "appello",
        "data": "2026-11-05",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "CASTELLUCCI IGNAZIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
        "ora": "17:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-01",
        "docenti": "VENUSIO TAMBURRINO LUIGI CASTELLUCCI IGNAZIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "CASTELLUCCI IGNAZIO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -72144,18 +69141,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DEL COCO ROSITA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-02",
        "ora": "12:00",
        "luogo": null,
@@ -72168,18 +69153,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DEL COCO ROSITA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "12:00",
        "luogo": null,
@@ -72187,18 +69160,6 @@
        "iscrizioni_dal": "2026-11-03",
        "iscrizioni_al": "2026-11-26",
        "docenti": "PITTIRUTI MARCO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "DEL COCO ROSITA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -72229,30 +69190,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BASILAVECCHIA MASSIMO PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "13:00",
        "luogo": null,
@@ -72272,54 +69209,6 @@
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-10-31",
        "docenti": "SCAPIN ANDREIA CRISTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "BASILAVECCHIA MASSIMO PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "BASILAVECCHIA MASSIMO PACE ANNALISA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "PACE ANNALISA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -72728,18 +69617,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "15:00",
        "luogo": null,
@@ -72761,42 +69638,6 @@
        "docenti": "VAVALLI JACOPO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "DETTORI SALVATORE",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -73008,18 +69849,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "RUSSO DOMENICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "15:30",
        "luogo": null,
@@ -73032,18 +69861,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "RUSSO DOMENICO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "14:00",
        "luogo": null,
@@ -73051,18 +69868,6 @@
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-10-31",
        "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "RUSSO DOMENICO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -73545,18 +70350,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-07",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-07",
        "ora": "15:30",
        "luogo": null,
        "modalita": null,
@@ -73575,30 +70368,6 @@
        "iscrizioni_dal": "2026-10-08",
        "iscrizioni_al": "2026-10-31",
        "docenti": "ROSSI VALENTINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "AMBROSINI LORENA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "AMBROSINI LORENA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -74088,18 +70857,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "CIPOLLONI CLAUDIA MICHETTI MICHELA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "15:00",
        "luogo": null,
@@ -74112,18 +70869,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "CIPOLLONI CLAUDIA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-01",
        "ora": "15:00",
        "luogo": null,
@@ -74131,18 +70876,6 @@
        "iscrizioni_dal": "2026-11-04",
        "iscrizioni_al": "2026-11-27",
        "docenti": "BERTOLINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "CIPOLLONI CLAUDIA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -74442,30 +71175,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "PROVVISIERO GIOVANNI",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "11:00",
        "luogo": null,
@@ -74473,54 +71182,6 @@
        "iscrizioni_dal": "2026-10-07",
        "iscrizioni_al": "2026-10-30",
        "docenti": "FIORILLO MARIO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "PROVVISIERO GIOVANNI",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "PROVVISIERO GIOVANNI",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "RUSCITTI GIANMARIA ALESSANDRO",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -74576,18 +71237,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "LOSCHIAVO LUCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "16:00",
        "luogo": null,
@@ -74607,30 +71256,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-10-29",
        "docenti": "BARTOCCI ANDREA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "LOSCHIAVO LUCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "LOSCHIAVO LUCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -75399,30 +72024,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-11",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:30",
        "luogo": null,
@@ -75430,18 +72031,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2026-11-04",
        "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "MAZZARA SABRINA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -75466,42 +72055,6 @@
        "iscrizioni_dal": "2026-11-07",
        "iscrizioni_al": "2026-12-05",
        "docenti": "VACCARELLI FRANCESCA ROSATI FRANCESCA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "MAZZARA SABRINA",
-       "note": null,
-       "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "VACCARELLI FRANCESCA",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }

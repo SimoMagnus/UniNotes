@@ -17681,18 +17681,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "12:00",
-       "luogo": "Aula C2.3 (Aula Magna Est), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Leone Ludovica",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "12:00",
        "luogo": "Aula C1.3 (Aula 2) ([MO 07] - Foro Boario (Economia))",
@@ -17714,18 +17702,6 @@
        "docenti": "CURZI YLENIA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "10:15",
-       "luogo": "Aula C2.3 (Aula Magna Est), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Leone Ludovica",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -19782,18 +19758,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "15:45",
-       "luogo": "Aula C2.3 (Aula Magna Est), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luppi Barbara",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-12",
        "ora": "12:00",
        "luogo": "Aula C2.2 (Aula Magna Ovest) ([MO 07] - Foro Boario (Economia))",
@@ -19815,18 +19779,6 @@
        "docenti": "BEVERELLI COSIMO",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "14:00",
-       "luogo": "Aula C1.7 (Aula 7), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luppi Barbara",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
@@ -21402,18 +21354,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "12:00",
-       "luogo": "Aula C2.3 (Aula Magna Est), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Leone Ludovica",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "12:00",
        "luogo": "Aula C1.3 (Aula 2), [MO 07]  - Foro Boario (Economia)",
@@ -21421,18 +21361,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Curzi Ylenia",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "10:15",
-       "luogo": "Aula C2.3 (Aula Magna Est), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Leone Ludovica",
        "note": null,
        "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -23591,18 +23519,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "08:30",
-       "luogo": "Aula C2.2 (Aula Magna Ovest), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Beverelli Cosimo",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "15:45",
        "luogo": "Aula C2.3 (Aula Magna Est) ([MO 07] - Foro Boario (Economia))",
@@ -23624,18 +23540,6 @@
        "docenti": "LUPPI BARBARA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "12:00",
-       "luogo": "Aula C2.2 (Aula Magna Ovest), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Beverelli Cosimo",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -25589,18 +25493,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "12:00",
-       "luogo": "Aula C1.3 (Aula 2), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Curzi Ylenia",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "10:15",
        "luogo": "Aula C2.3 (Aula Magna Est) ([MO 07] - Foro Boario (Economia))",
@@ -25622,18 +25514,6 @@
        "docenti": "LEONE LUDOVICA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "14:00",
-       "luogo": "Aula C1.7 (Aula 7), [MO 07]  - Foro Boario (Economia)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Curzi Ylenia",
-       "note": null,
-       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
@@ -42492,6 +42372,78 @@
        "docenti": "CRISTOFORI PAOLA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-21",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2026-12-18",
+       "docenti": "FELISETTI CAMILLA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "FELISETTI CAMILLA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2027-01-18",
+       "docenti": "FELISETTI CAMILLA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2027-02-01",
+       "docenti": "FELISETTI CAMILLA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "FELISETTI CAMILLA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2027-02-15",
+       "docenti": "FELISETTI CAMILLA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
@@ -43918,54 +43870,6 @@
        "docenti": "GALLIGANI EMANUELE",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "REBEGOLDI SIMONE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "REBEGOLDI SIMONE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "REBEGOLDI SIMONE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "REBEGOLDI SIMONE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
@@ -55972,6 +55876,42 @@
        "docenti": "MERCURI CARLO",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2027-01-11",
+       "docenti": "MERCURI CARLO",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "MERCURI CARLO",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": "MERCURI CARLO",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
@@ -67851,30 +67791,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "GAVIOLI LAURA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "GAVIOLI LAURA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "08:00",
        "luogo": null,
@@ -67882,18 +67798,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-06",
        "docenti": "BONDI MARINA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "GAVIOLI LAURA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -67971,50 +67875,13 @@
        "citazione": "Aragonés, L. Palencia. R. “GRAMÁTICA DE USO DEL ESPAÑOL nivel C1-C2“, Teoría y práctica con solucionario, Editorial SM-ele"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ZARCO GLORIA JULIETA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ZARCO GLORIA JULIETA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "ZARCO GLORIA JULIETA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimore-l-12-lingue-e-culture-europee-c2-ultspa",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "C1_ULTTED",
@@ -68081,26 +67948,13 @@
      ],
      "url": "https://unimore.coursecatalogue.cineca.it/insegnamenti/2026/22045/2017/9999?coorte=2024",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "KAUNZNER ULRIKE ADELHEID",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unimore-l-12-lingue-e-culture-europee-c2-ultted",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "LCE-00085",
@@ -70240,13 +70094,74 @@
        "citazione": "Chimica, biochimica e biologia applicata; M. Stefani, N. Taddei (Zanichelli)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-12",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-01-14",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "VILELLA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-15",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-04",
+       "iscrizioni_al": "2027-02-24",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-26",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-18",
+       "iscrizioni_al": "2027-02-25",
+       "docenti": "VILELLA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimore-l-snt2-logopedia-abilitante-alla-professione-sanitaria-di-logopedis-logo270-04",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LOGO270_05",
@@ -74408,54 +74323,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "GALLIGANI EMANUELE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "GALLIGANI EMANUELE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "GALLIGANI EMANUELE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-08",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "GALLIGANI EMANUELE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-07",
        "ora": "09:30",
        "luogo": null,
@@ -75336,38 +75203,13 @@
        "citazione": "Testi consigliati per approfondimenti: A. B. Downey, Think Python: How to Think Like a Computer Scientist, 2nd Edition, O'Reilly Media, 2015. M. Lutz, Learning Python, 5th Edition, O'Reilly Media, 2013"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "FERRANDO ANGELO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "FERRANDO ANGELO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimore-l-35-matematica-mn1-1140",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MN1-1283",
@@ -83014,18 +82856,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-27",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "GARUTI GIULIO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-28",
        "ora": "09:00",
        "luogo": null,
@@ -83110,18 +82940,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-27",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "GARUTI GIULIO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-10-28",
@@ -83222,18 +83040,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-27",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "FREGNI MARIA CECILIA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "08:00",
        "luogo": null,
@@ -83241,18 +83047,6 @@
        "iscrizioni_dal": "2026-11-27",
        "iscrizioni_al": "2026-12-12",
        "docenti": "TURCHI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "FREGNI MARIA CECILIA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -83265,30 +83059,6 @@
        "iscrizioni_dal": "2026-12-30",
        "iscrizioni_al": "2027-01-14",
        "docenti": "TURCHI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "FREGNI MARIA CECILIA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "FREGNI MARIA CECILIA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -89810,6 +89580,30 @@
        "docenti": "PANARARI MASSIMILIANO",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "11:00",
+       "luogo": "Aula D1.4 (Aula 3), [RE 04] - Palazzo Dossetti (Comunicazione)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Panarari Massimiliano",
+       "note": null,
+       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "11:00",
+       "luogo": "Aula D1.1 (Aula 2), [RE 04] - Palazzo Dossetti (Comunicazione)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Panarari Massimiliano",
+       "note": null,
+       "fonte": "https://www.aule.unimore.it/PortaleStudentiUnimore/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
@@ -99520,13 +99314,50 @@
        "citazione": "Analisi matematica 1 con elementi di geometria e algebra lineare. Zanichelli, 2014"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-15",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-04",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "PRATO MARCO",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-04",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "PRATO MARCO",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-04",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "PRATO MARCO",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimore-l-ds-scienze-strategiche-11-214-021",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "11-214-004",
@@ -104194,13 +104025,74 @@
        "citazione": "Chimica, biochimica e biologia applicata; M. Stefani, N. Taddei (Zanichelli)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-12",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-01-14",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "VILELLA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-15",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-04",
+       "iscrizioni_al": "2027-02-24",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-26",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-18",
+       "iscrizioni_al": "2027-02-25",
+       "docenti": "VILELLA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimore-l-snt2-tecnica-della-riabilitazione-psichiatrica-abilitante-alla-pr-trp-270-04",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "TRP_270_05",
@@ -111769,13 +111661,74 @@
        "citazione": "Chimica, biochimica e biologia applicata; M. Stefani, N. Taddei (Zanichelli)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-12",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-01-14",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "VILELLA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-15",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-04",
+       "iscrizioni_al": "2027-02-24",
+       "docenti": "VILELLA ANTONIETTA COSENTINO KATIA FUSILLO GIAMPIETRO PAGNONI GIUSEPPE",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-26",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-18",
+       "iscrizioni_al": "2027-02-25",
+       "docenti": "VILELLA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimore.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimore-l-snt2-terapia-occupazionale-abilitante-alla-professione-sanitaria-to-270-04",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "TO_270_09",
@@ -208808,18 +208761,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "15:45",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "TURCHI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-27",
        "ora": "14:00",
        "luogo": null,
@@ -208844,30 +208785,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "TURCHI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "TURCHI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "09:00",
        "luogo": null,
@@ -208887,18 +208804,6 @@
        "iscrizioni_dal": "2027-01-28",
        "iscrizioni_al": "2027-02-12",
        "docenti": "FREGNI MARIA CECILIA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "TURCHI ALESSANDRO",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -209122,18 +209027,6 @@
        "iscrizioni_dal": "2026-10-01",
        "iscrizioni_al": "2026-10-02",
        "docenti": "GARUTI GIULIO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DEI CAS ELEONORA ANNA ALEXANDRA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },

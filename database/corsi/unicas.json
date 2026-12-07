@@ -89,18 +89,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "10:00",
-       "luogo": "aule 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "Faella Luisa",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": "aula 2s.1",
@@ -108,18 +96,6 @@
        "iscrizioni_dal": "2026-12-02",
        "iscrizioni_al": "2027-01-17",
        "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "10:00",
-       "luogo": "aule 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "Faella Luisa",
        "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -144,18 +120,6 @@
        "iscrizioni_dal": "2026-12-02",
        "iscrizioni_al": "2027-02-10",
        "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": "aule 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "Faella Luisa",
        "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -714,49 +678,12 @@
        "citazione": "Seconda edizione - Casa Editrice Ambrosiana. Distribuzione esclusiva Zanichelli 2021"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Wyss Jeffery",
-       "note": "Autunnale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": "studio",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-16",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "Wyss Jeffery",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:00",
-       "luogo": "Sala del consiglio",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Wyss Jeffery",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=cacba69f-d15f-4e06-9a1f-5cfeb480805a&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-l-7-civil-and-environmental-engineering-30006",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "96141",
@@ -3319,18 +3246,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2018-05-15",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Celenza Domenico",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "13:00",
        "luogo": "google meet",
@@ -3742,30 +3657,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2017-12-05",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Di Palo Cinzia",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "09:30",
        "luogo": null,
@@ -3773,18 +3664,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-11",
        "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "16:00",
-       "luogo": "Aula 1.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-10-10",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Di Giacinto Marina",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -4144,18 +4023,6 @@
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=579b5fac-127e-478e-bcdd-052e26396ad3&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2019-12-10",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Matera Pasquale",
-       "note": "Estiva",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-18",
@@ -4520,18 +4387,6 @@
        "iscrizioni_al": "2026-12-07",
        "docenti": "De Rosa Marcello",
        "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2017-01-19",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "Di Fonzo Antonella",
-       "note": "Estiva",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
       {
@@ -5760,48 +5615,12 @@
       {
        "tipo": "appello",
        "data": "2026-12-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Moretta Tartaglione Andrea",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
        "ora": "11:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-05",
        "docenti": "Formisano Vincenzo",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "Moretta Tartaglione Andrea",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "Moretta Tartaglione Andrea",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -6273,18 +6092,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2018-05-15",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Celenza Domenico",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "10:00",
        "luogo": null,
@@ -6541,18 +6348,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-07",
        "docenti": "Balzano Simona",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2019-05-09",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Demni Houyem",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -7383,18 +7178,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2017-12-05",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "09:30",
        "luogo": null,
@@ -7402,18 +7185,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-11",
        "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "16:00",
-       "luogo": "Aula 1.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2023-12-09",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Di Giacinto Marina",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -7775,18 +7546,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2019-12-10",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Matera Pasquale",
-       "note": "Estiva",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "10:00",
        "luogo": "aula da definire",
@@ -8005,18 +7764,6 @@
        "iscrizioni_al": "2026-12-07",
        "docenti": "De Rosa Marcello",
        "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2017-01-19",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "Di Fonzo Antonella",
-       "note": "Estiva",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
       {
@@ -9195,18 +8942,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2018-05-15",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Celenza Domenico",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "13:00",
        "luogo": "google meet",
@@ -9431,18 +9166,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2017-12-05",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "09:30",
        "luogo": null,
@@ -9450,54 +9173,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-11",
        "docenti": "Di Palo Cinzia",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "16:00",
-       "luogo": "Aula 1.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-10-10",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "Pianese Augusto",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -9982,18 +9657,6 @@
        "iscrizioni_al": "2026-12-07",
        "docenti": "De Rosa Marcello",
        "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2017-01-19",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "Di Fonzo Antonella",
-       "note": "Estiva",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
       {
@@ -10842,18 +10505,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "Guarracino Mario Rosario",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-24",
        "ora": "13:30",
        "luogo": null,
@@ -10861,18 +10512,6 @@
        "iscrizioni_dal": "2026-12-20",
        "iscrizioni_al": "2027-02-19",
        "docenti": "Demni Houyem",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-26",
-       "docenti": "Guarracino Mario Rosario",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -11434,18 +11073,6 @@
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=c10b3fab-88f4-4d3f-a307-1278e2d49309&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2019-12-10",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Matera Pasquale",
-       "note": "Estiva",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-18",
@@ -12228,18 +11855,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-07",
        "docenti": "Balzano Simona",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2019-05-09",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Demni Houyem",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -13441,18 +13056,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2017-12-05",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "09:30",
        "luogo": null,
@@ -13460,18 +13063,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-11",
        "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "16:00",
-       "luogo": "Aula 1.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2023-12-09",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Di Giacinto Marina",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -14128,18 +13719,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2019-12-10",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Matera Pasquale",
-       "note": "Estiva",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "10:00",
        "luogo": "aula da definire",
@@ -14416,18 +13995,6 @@
        "iscrizioni_al": "2026-12-07",
        "docenti": "De Rosa Marcello",
        "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2017-01-19",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "Di Fonzo Antonella",
-       "note": "Estiva",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
       {
@@ -15890,30 +15457,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "11:00",
        "luogo": null,
@@ -15921,42 +15464,6 @@
        "iscrizioni_dal": "2018-05-15",
        "iscrizioni_al": "2026-12-15",
        "docenti": "Celenza Domenico",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "13:00",
-       "luogo": "google meet",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "Cuozzo Benedetta",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -16230,30 +15737,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Di Palo Cinzia",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "16:00",
        "luogo": "Aula 1.1",
@@ -16261,30 +15744,6 @@
        "iscrizioni_dal": "2025-10-10",
        "iscrizioni_al": "2026-12-15",
        "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "Pianese Augusto",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -16776,54 +16235,6 @@
        "docenti": "Matera Pasquale",
        "note": "Estiva",
        "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "10:00",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "Salamone Luigi",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-18",
-       "docenti": "Salamone Luigi",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "14:30",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "Salamone Luigi",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "10:00",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "Salamone Luigi",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
       }
      ],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=3a681567-7650-4538-ac95-72b5ec4c6640&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -16871,12 +16282,25 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=3a681567-7650-4538-ac95-72b5ec4c6640&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2018-01-09",
+       "iscrizioni_al": "2026-12-11",
+       "docenti": "Cherti Stefano",
+       "note": null,
+       "fonte": "https://unicas-public.gomp.it/PublicData"
+      }
+     ],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=3a681567-7650-4538-ac95-72b5ec4c6640&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-l-18-economia-e-management-del-made-in-italy-95583",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "91770",
@@ -16921,18 +16345,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "De Rosa Marcello",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-16",
        "ora": "10:00",
        "luogo": null,
@@ -16941,30 +16353,6 @@
        "iscrizioni_al": "2026-12-13",
        "docenti": "Di Fonzo Antonella",
        "note": "Estiva",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "De Rosa Marcello",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "De Rosa Marcello",
-       "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
      ],
@@ -17089,30 +16477,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "11:00",
        "luogo": null,
@@ -17120,30 +16484,6 @@
        "iscrizioni_dal": "2018-05-15",
        "iscrizioni_al": "2026-12-15",
        "docenti": "Celenza Domenico",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "Cuozzo Benedetta",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "Cuozzo Benedetta",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -17311,18 +16651,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "14:00",
-       "luogo": "aula da definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Balzano Simona",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "10:00",
        "luogo": null,
@@ -17330,30 +16658,6 @@
        "iscrizioni_dal": "2019-05-09",
        "iscrizioni_al": "2026-12-11",
        "docenti": "Demni Houyem",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "Balzano Simona",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "Balzano Simona",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -17763,18 +17067,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "16:00",
        "luogo": "Aula 1.1",
@@ -17782,30 +17074,6 @@
        "iscrizioni_dal": "2023-12-09",
        "iscrizioni_al": "2026-12-15",
        "docenti": "Di Giacinto Marina",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "Pianese Augusto",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "Pianese Augusto",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -18850,18 +18118,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "Demni Houyem",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "11:00",
        "luogo": null,
@@ -18869,18 +18125,6 @@
        "iscrizioni_dal": "2026-11-20",
        "iscrizioni_al": "2027-01-28",
        "docenti": "Guarracino Mario Rosario",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "Demni Houyem",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -24553,18 +23797,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "10:00",
-       "luogo": "aule 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "Faella Luisa",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": "aula 2s.1",
@@ -24572,18 +23804,6 @@
        "iscrizioni_dal": "2026-12-02",
        "iscrizioni_al": "2027-01-17",
        "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "10:00",
-       "luogo": "aule 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "Faella Luisa",
        "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -24608,18 +23828,6 @@
        "iscrizioni_dal": "2026-12-02",
        "iscrizioni_al": "2027-02-10",
        "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": "aule 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "Faella Luisa",
        "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -27756,66 +26964,6 @@
        "docenti": "Maffucci Antonio",
        "note": "Autunnale",
        "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "Di Capua Giulia",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "Di Capua Giulia",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "Di Capua Giulia",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "Di Capua Giulia",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "Di Capua Giulia",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
       }
      ],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=4ff91271-b40c-43dd-9514-5b61611753e7&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -27900,85 +27048,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=4ff91271-b40c-43dd-9514-5b61611753e7&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "15:00",
-       "luogo": "aula 1n.3",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "Cortellessa Gino",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:30",
-       "luogo": "aula 1.3",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "Cortellessa Gino",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:30",
-       "luogo": "Studio docente",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "Cortellessa Gino",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "10:30",
-       "luogo": "aula 1.3",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "Cortellessa Gino",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "10:30",
-       "luogo": "Studio docente",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "Cortellessa Gino",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "Cortellessa Gino",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=4ff91271-b40c-43dd-9514-5b61611753e7&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-l-9-ingegneria-gestionale-94539",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "94537",
@@ -28212,18 +27287,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "14:00",
-       "luogo": "aula da definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Balzano Simona",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "10:00",
        "luogo": null,
@@ -28231,30 +27294,6 @@
        "iscrizioni_dal": "2019-05-09",
        "iscrizioni_al": "2026-12-11",
        "docenti": "Demni Houyem",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "Balzano Simona",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "Balzano Simona",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -28914,18 +27953,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": "aula 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "10:00",
        "luogo": "aule 2s.1",
@@ -28938,30 +27965,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": "aula 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": "aula 2s.1",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "10:00",
        "luogo": "aule 2s.1",
@@ -28969,18 +27972,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-02-14",
        "docenti": "Faella Luisa",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "Corbo Esposito Antonio",
        "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -29988,18 +28979,6 @@
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=960ac380-a499-4c2d-b149-bc0921beadeb&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "Maffucci Antonio",
-       "note": "Autunnale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-12",
@@ -34116,37 +33095,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=7e114216-fa8b-4470-aa3f-b933747d07dc&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": "AULA DA DEFINIRE",
-       "modalita": "orale",
-       "iscrizioni_dal": "2023-01-01",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Gamberini Roberto",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": "AULA DA DEFINIRE",
-       "modalita": "orale",
-       "iscrizioni_dal": "2023-01-01",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "Gamberini Roberto",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=7e114216-fa8b-4470-aa3f-b933747d07dc&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-l-10-lettere-40373",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "40582",
@@ -36841,37 +35795,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=7e114216-fa8b-4470-aa3f-b933747d07dc&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": "AULA DA DEFINIRE",
-       "modalita": "orale",
-       "iscrizioni_dal": "2023-01-01",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Gamberini Roberto",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": "AULA DA DEFINIRE",
-       "modalita": "orale",
-       "iscrizioni_dal": "2023-01-01",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "Gamberini Roberto",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=7e114216-fa8b-4470-aa3f-b933747d07dc&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-l-10-lettere-40373-a2",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "40854",
@@ -38884,18 +37813,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-06-30",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "Riggio Andrea",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "12:30",
        "luogo": null,
@@ -38903,18 +37820,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-23",
        "docenti": "Cardillo Maria Cristina",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-06-30",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "Riggio Andrea",
        "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -39912,37 +38817,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=7e114216-fa8b-4470-aa3f-b933747d07dc&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": "AULA DA DEFINIRE",
-       "modalita": "orale",
-       "iscrizioni_dal": "2023-01-01",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Gamberini Roberto",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": "AULA DA DEFINIRE",
-       "modalita": "orale",
-       "iscrizioni_dal": "2023-01-01",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "Gamberini Roberto",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=7e114216-fa8b-4470-aa3f-b933747d07dc&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-l-10-lettere-40373-a3",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "40854",
@@ -43970,18 +42850,6 @@
        "iscrizioni_al": "2026-12-11",
        "docenti": "Riggio Andrea",
        "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "Cardillo Maria Cristina",
-       "note": "Straordinaria",
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
       {
@@ -59888,18 +58756,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Intrisano Carmelo",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-11",
        "ora": "09:00",
        "luogo": null,
@@ -59907,30 +58763,6 @@
        "iscrizioni_dal": "2018-05-17",
        "iscrizioni_al": "2026-12-08",
        "docenti": "Micheli Anna Paola",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "Intrisano Carmelo",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "Intrisano Carmelo",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -77624,18 +76456,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Intrisano Carmelo",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-11",
        "ora": "09:00",
        "luogo": null,
@@ -77643,30 +76463,6 @@
        "iscrizioni_dal": "2018-05-17",
        "iscrizioni_al": "2026-12-08",
        "docenti": "Micheli Anna Paola",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "Intrisano Carmelo",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "Intrisano Carmelo",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       }
@@ -78163,61 +76959,12 @@
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=7a2db4cd-37ad-47ea-8465-b3b892d4ffac&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": "aula 2s.1",
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": "aula 2s.1",
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": "aula 2s.1",
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "Corbo Esposito Antonio",
-       "note": "Straordinaria",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=7a2db4cd-37ad-47ea-8465-b3b892d4ffac&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unicas-lm-32-ingegneria-informatica-94676",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "96276",
@@ -90038,18 +88785,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2018-05-17",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "Micheli Anna Paola",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -91710,18 +90445,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-07",
        "docenti": "Intrisano Carmelo",
-       "note": null,
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2018-05-17",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "Micheli Anna Paola",
        "note": null,
        "fonte": "https://unicas-public.gomp.it/PublicData"
       },
@@ -105694,37 +104417,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=720384ff-10f5-437f-90b1-e5ca4e938dae&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-01",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "Maiello Francesco",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-01",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "Maiello Francesco",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=720384ff-10f5-437f-90b1-e5ca4e938dae&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-lmg-01-giurisprudenza-91463",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "91451",
@@ -108348,37 +107046,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=720384ff-10f5-437f-90b1-e5ca4e938dae&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-01",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "Maiello Francesco",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-01",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "Maiello Francesco",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=720384ff-10f5-437f-90b1-e5ca4e938dae&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-lmg-01-giurisprudenza-91463-a5",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "91451",
@@ -108983,25 +107656,12 @@
       }
      ],
      "url": "https://unicas-public.gomp.it/PublicData?uid=720384ff-10f5-437f-90b1-e5ca4e938dae&mode=CourseDetail&iso=ita&academicYear=2026",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-01",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "Beneduce Pasquale",
-       "note": "Invernale",
-       "fonte": "https://unicas-public.gomp.it/PublicData"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicas-public.gomp.it/PublicData?uid=720384ff-10f5-437f-90b1-e5ca4e938dae&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicas-lmg-01-giurisprudenza-91218-a5",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "70132",

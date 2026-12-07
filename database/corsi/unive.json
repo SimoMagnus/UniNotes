@@ -147,30 +147,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "FAGGIAN SILVIA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-06",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "FAGGIAN SILVIA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "15:00",
        "luogo": "Aula 4A, Aula 5A, San Giobbe",
@@ -183,18 +159,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "12:00",
-       "luogo": "Aula 7A, Aula 8A, San Giobbe",
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FAGGIAN SILVIA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "09:00",
        "luogo": "Aula 4A, Aula 5A, San Giobbe",
@@ -202,18 +166,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "BASTIANELLO LORENZO, TRIOSSI VERONDINI MATTEO MARIA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "11:00",
-       "luogo": "Aula 8A, Aula 9A, San Giobbe",
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FAGGIAN SILVIA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       }
@@ -3752,18 +3704,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "CARDIN MARTA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "09:00",
        "luogo": null,
@@ -4290,18 +4230,6 @@
        "docenti": "LUCCHETTA MARCELLA PARADISO ANTONIO",
        "note": null,
        "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CECCONI ADRIANO",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -7886,30 +7814,6 @@
      "url": "https://www.unive.it/data/insegnamento/724611",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": "Aula 1N, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BONICELLI ROSANNA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": "Aula 0M, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BONICELLI ROSANNA",
-       "note": "prova orale",
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-28",
@@ -14511,18 +14415,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "RUSI MICHELA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "10:00",
        "luogo": null,
@@ -20567,37 +20459,12 @@
        "citazione": "Angelo Guerraggio, Matematica, Pearson 2023 (per eventuale consultazione)"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "CARDIN MARTA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-21",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "TOLOTTI MARCO PELLIZZARI PAOLO FAVARETTO DANIELA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15765/economia-aziendale-etr11-2626",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-18-economia-aziendale-et0045",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/8597/insegnamenti-e-orari/1"
     },
     {
@@ -23332,18 +23199,6 @@
        "docenti": "CARDIN MARTA",
        "note": null,
        "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-21",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "TOLOTTI MARCO PELLIZZARI PAOLO FAVARETTO DANIELA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.unive.it/data/it/15767/economia-e-commercio-etr4-2626",
@@ -23718,37 +23573,12 @@
        "citazione": "Monica Bonacina, Patrice De Micco, Microeconomia. Esercizi, Egea, 6a edizione, 2020"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": "Aula 24, San Sebastiano",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BUIA RALUCA ELENA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": "Aula Gianni Toniolo, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BUIA RALUCA ELENA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15767/economia-e-commercio-etr4-2626",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-33-economia-e-commercio-et0031",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/8645/insegnamenti-e-orari/1"
     },
     {
@@ -24038,18 +23868,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-21",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "LUCCHETTA MARCELLA PARADISO ANTONIO",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:00",
        "luogo": null,
@@ -24059,18 +23877,6 @@
        "docenti": "CECCONI ADRIANO",
        "note": null,
        "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "LUCCHETTA MARCELLA PARADISO ANTONIO",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.unive.it/data/it/8668/economia-e-commercio-etr4-2525",
@@ -24159,25 +23965,12 @@
        "citazione": "Alexander Holmes, Barbara Illowsky, Susan Dean (2023) Introductory Business Statistics 2e, OpenStax, Book url: https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "BOZZA SILVIA PARPINEL FRANCESCA CROSATO LISA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/8668/economia-e-commercio-etr4-2525",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-33-economia-e-commercio-et0060",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/8645/insegnamenti-e-orari/2"
     },
     {
@@ -24256,25 +24049,12 @@
        "citazione": "AA.VV., Diritto commerciale, a cura di L. De Angelis, 3a ed., Wolters Kluwer Cedam, Milano, 2024: capp. I, III, IV, VI, VII, VIII, IX, X, XI, XII, XVI (tranne sez. V, parr. 14-16), XVIII, XIX, corrispondenti alle pp. 1-49, 119-151, 169-428, 463-523, 589-617."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "MARTINA GIULIANA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/8668/economia-e-commercio-etr4-2525",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-33-economia-e-commercio-et0009",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/8645/insegnamenti-e-orari/2"
     },
     {
@@ -26163,18 +25943,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "15:00",
-       "luogo": "Aula 4A, Aula 5A, San Giobbe",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BASTIANELLO LORENZO, TRIOSSI VERONDINI MATTEO MARIA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "12:00",
        "luogo": "Aula 7A, Aula 8A, San Giobbe",
@@ -26182,18 +25950,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "FAGGIAN SILVIA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": "Aula 4A, Aula 5A, San Giobbe",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BASTIANELLO LORENZO, TRIOSSI VERONDINI MATTEO MARIA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -26991,12 +26747,25 @@
        "citazione": "T.J. Biehler, The mathematics of money, McGraw-Hill, 2008 (Chapters 1 to 5 and selected applications from part two)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "09:00",
+       "luogo": "Aula 7A, San Giobbe",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "BARRO DIANA",
+       "note": null,
+       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
+      }
+     ],
      "fonte": "https://www.unive.it/data/it/8874/economics-and-business-etr9-2525",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-33-economics-and-business-et0089",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.unive.it/data/it/8869/insegnamenti-e-orari/2"
     },
     {
@@ -28906,37 +28675,12 @@
        "citazione": "Caterina Roggero, Storia del Nord Africa indipendente. Tra imperialismi, nazionalismi e autoritarismi, Bompiani 2019 (il capitolo V non è obbligatorio)"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "TASCA LUISA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "LEVIS SULLAM SIMON",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15824/filosofia-e-storia-ftr2-2626",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-5-filosofia-ft0269",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/9321/insegnamenti-e-orari/1"
     },
     {
@@ -38698,37 +38442,12 @@
        "citazione": "Manuale di algebra lineare, C. Flavi, Città Studi Edizioni."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": "Aula 1, Campus scientifico via Torino (edificio Zeta)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FERRO NICOLA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "10:00",
-       "luogo": "Aula Delta 0A, Campus scientifico via Torino (edificio Delta)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FERRO NICOLA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15801/european-computer-science-ctr3-2626",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-l-31-informatica-ct0632",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/9095/insegnamenti-e-orari/1"
     },
     {
@@ -48058,18 +47777,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "RUSI MICHELA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "10:00",
        "luogo": null,
@@ -56829,18 +56536,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "14:30",
-       "luogo": "Aula 3, Treviso - Palazzo San Paolo",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SCARSELLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-17",
@@ -99341,18 +99036,6 @@
        "docenti": "SCARSELLA ALESSANDRO",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": "Studio del docente",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "STELLA MASSIMO",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://www.unive.it/data/it/8975/mediazione-linguistica-e-culturale-ltr5-2525",
@@ -109267,30 +108950,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": "Aula 1N, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LIGI GIANLUCA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": "Aula 1B, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LIGI GIANLUCA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "10:00",
        "luogo": "Aula gradoni, Santa Marta",
@@ -109661,30 +109320,6 @@
        "docenti": "BONARDI LUCA",
        "note": null,
        "fonte": "https://unive.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "12:00",
-       "luogo": "Aula MF5, Polo didattico San Basilio (MF - Magazzini Frigoriferi)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "TOMASELLA GIUSEPPE",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "15:00",
-       "luogo": "Aula MF5, Polo didattico San Basilio (MF - Magazzini Frigoriferi)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "TOMASELLA GIUSEPPE",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://www.unive.it/data/it/15842/antropologico-ftr5-2626",
@@ -109761,38 +109396,13 @@
        "citazione": "Alyson L. Greiner, Giuseppe Dematteis, Carla Lanza, Geografia umana. Un approccio visuale, 4° edizione, Torino, Utet, 2023 (escluso il capitolo 11)"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "12:00",
-       "luogo": "Aula MF5, Polo didattico San Basilio (MF - Magazzini Frigoriferi)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "TOMASELLA GIUSEPPE",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "15:00",
-       "luogo": "Aula MF5, Polo didattico San Basilio (MF - Magazzini Frigoriferi)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "TOMASELLA GIUSEPPE",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15841/archivistico-bibliotecario-ftr5-2626",
      "verificato_il": "2026-12-03",
      "periodo_fonte": "https://www.unive.it/data/it/9467/insegnamenti-e-orari/1",
      "stato_libri": "completo",
      "id": "unive-l-42-storia-ft0094",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "FT0625",
@@ -110315,30 +109925,6 @@
        "docenti": "RUSI MICHELA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "PALMA FLAVIA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "PALMA FLAVIA",
-       "note": null,
-       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.unive.it/data/it/15840/storico-dallegemonia-europea-alla-mondializzazione-ftr5-2626",
@@ -111186,30 +110772,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "BENUSSI MATTEO",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": "Aula 1N, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LIGI GIANLUCA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": "Aula 1B, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LIGI GIANLUCA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -117863,30 +117425,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "BENUSSI MATTEO",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": "Aula 1N, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LIGI GIANLUCA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": "Aula 1B, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LIGI GIANLUCA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -180378,30 +179916,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "15:45",
-       "luogo": "Aula 2B, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "ROSSI DANIELA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": "Aula 7, Rio Novo",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "ROSSI DANIELA, IURATO ALESSIA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-17",
        "ora": "12:45",
        "luogo": "Aula 2B, Polo didattico San Basilio (Magazzino 5)",
@@ -183040,18 +182554,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "SPARVOLI CARLOTTA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
-       "luogo": "Aula 3, Treviso - Palazzo San Paolo",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MORBIATO ANNA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -189764,18 +189266,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": "Aula 8, Rio Novo",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GALLELLI BEATRICE",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": "15:45",
        "luogo": "Aula 2B, Polo didattico San Basilio (Magazzino 5)",
@@ -189795,30 +189285,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "ROSSI DANIELA, IURATO ALESSIA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "12:45",
-       "luogo": "Aula 2B, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GALLELLI BEATRICE",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "15:45",
-       "luogo": "Aula 2B, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GALLELLI BEATRICE",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       }
@@ -226940,37 +226406,12 @@
        "citazione": "Stephen Bailey (2021). Academic Writing for University Students. London & New York: Routledge."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": "Aula 0F, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "ZANETTIN FEDERICO, RIGGS ASHLEY MERRILL",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "14:00",
-       "luogo": "Studio del docente",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "ZANETTIN FEDERICO, RIGGS ASHLEY MERRILL",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15713/filologico-editoriale-lm5-2626",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-lm-39-scienze-del-linguaggio-lmj090",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://www.unive.it/data/it/3756/insegnamenti-e-orari/1"
     },
     {
@@ -227421,25 +226862,12 @@
        "citazione": "PARTE A) Wittig, Susan. 2014. Stylistic and Narrative Structures in the Middle English Romances. Austin, University of Texas Press."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": "Aula 2L, Polo didattico San Basilio (Magazzino 4)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BUZZONI MARINA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unive.it/data/it/15712/language-sciences-lm5-2626",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "unive-lm-39-scienze-del-linguaggio-lm5410",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "codici_alternativi": [
       "LM5550"
      ],
@@ -263217,18 +262645,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "14:00",
-       "luogo": "Aula 0F, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SPARVOLI CARLOTTA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "14:00",
        "luogo": "Aula 3, Treviso - Palazzo San Paolo",
@@ -263236,18 +262652,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "MORBIATO ANNA",
-       "note": null,
-       "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "14:00",
-       "luogo": "Aula 0F, Polo didattico San Basilio (Magazzino 5)",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SPARVOLI CARLOTTA",
        "note": null,
        "fonte": "https://orari.unive.it/AgendaWebUnive/index.php?view=easytest&include=et_cdl&_lang=it"
       }

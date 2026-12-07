@@ -9,8 +9,13 @@ stessa data diventano un appello solo.
 La pagina degli appelli di un corso elenca anche attività con codici di ordinamenti o coorti
 precedenti (es. 10610046 «Human-robot interaction» per il piano 2026/27 con 10627431). Queste
 date si associano all'insegnamento dello STESSO corso con lo STESSO nome solo se il docente
-dell'appello è tra i docenti dell'insegnamento e il codice dell'insegnamento non ha appelli
-propri; la nota indica l'attività d'origine.
+dell'appello è tra i docenti dell'insegnamento (o l'insegnamento non ne indica) e il codice
+dell'insegnamento non ha appelli propri nella pagina di quel corso; la nota indica l'attività
+d'origine.
+
+Lo stesso codice è spesso in più corsi, ognuno con i suoi appelli (es. AAF1433 «ADE» in 97
+corsi): ogni appello porta in `pagine` le pagine dei corsi che lo elencano e la build lo dà solo
+a quei corsi (build_db.PagineCorsi).
 """
 from __future__ import annotations
 
@@ -78,12 +83,17 @@ def fetch_appelli(uid: str = "uniroma1", corsi: list[dict] | None = None, log=pr
             per_corso.setdefault(k, []).extend(x.get("insegnamenti") or [])
 
     def unisci(dest: dict[str, dict], e: dict) -> None:
-        v = dest.setdefault(e["data"], dict(e))
+        # `pagine`: le pagine dei corsi che elencano l'appello (lo stesso codice, es. AAF1433 «ADE»,
+        # è in molti corsi, ognuno con i suoi appelli): la build lo dà solo ai corsi di quelle pagine
+        v = dest.setdefault(e["data"], dict(e, pagine=[]))
+        if e["fonte"] not in v["pagine"]:
+            v["pagine"].append(e["fonte"])
         if e["docenti"] and e["docenti"] not in (v["docenti"] or "").split(", "):
             v["docenti"] = ", ".join(x for x in (v["docenti"], e["docenti"]) if x)
 
     res: dict[str, dict[str, dict]] = {}
     estranei: dict[tuple[str, str], list[dict]] = {}  # (corso, codice non nel piano del corso) -> esami
+    nella_pagina: dict[str, set[str]] = {}  # corso -> codici con appelli nella sua pagina
     with cf.ThreadPoolExecutor(3) as ex:
         for i, righe in zip(ids, ex.map(pagina, ids)):
             piano = {x.get("codice") for x in per_corso.get(i, [])}
@@ -91,23 +101,27 @@ def fetch_appelli(uid: str = "uniroma1", corsi: list[dict] | None = None, log=pr
                 if e["data"] < oggi:
                     continue
                 unisci(res.setdefault(cod, {}), e)
+                nella_pagina.setdefault(i, set()).add(cod)
                 if cod not in piano:
                     estranei.setdefault((i, cod), []).append(e)
-    fin = {k: sorted(v.values(), key=lambda e: e["data"]) for k, v in res.items()}
-    # attività di ordinamenti/coorti precedenti: insegnamento omonimo dello stesso corso e docente
-    omonimi: dict[str, dict[str, dict]] = {}
+    # attività di ordinamenti/coorti precedenti: insegnamento omonimo dello stesso corso e docente.
+    # «senza appelli propri» vale per la pagina di QUESTO corso: prima bastavano gli appelli dello
+    # stesso codice in un altro corso per non dare a questo i suoi (es. 10626418 «Chimica generale e
+    # inorganica» di Biotecnologie agro-alimentari, che la pagina del corso elenca come 1016546).
+    omonimi: set[str] = set()
     for (i, cod), esami in estranei.items():
         nome = _norm(esami[0]["titolo"])
         cand = [x for x in per_corso.get(i, []) if x.get("codice") and _norm(x.get("nome")) == nome]
-        if len({x["codice"] for x in cand}) != 1 or cand[0]["codice"] in fin:
+        if len({x["codice"] for x in cand}) != 1 or cand[0]["codice"] in nella_pagina.get(i, set()):
             continue
         docenti = [d for x in cand for d in x.get("docenti") or []]
         nota = f"Appello dell'attività {cod} ({esami[0]['titolo']}) dello stesso corso"
         for e in esami:
-            if _stesso_docente(e["docenti"], docenti):
-                unisci(omonimi.setdefault(cand[0]["codice"], {}), dict(e, note=nota))
-    for k, v in omonimi.items():
-        fin[k] = sorted(v.values(), key=lambda e: e["data"])
+            # (senza docenti nel piano basta il nome uguale nella pagina dello stesso corso)
+            if not docenti or _stesso_docente(e["docenti"], docenti):
+                unisci(res.setdefault(cand[0]["codice"], {}), dict(e, note=nota))
+                omonimi.add(cand[0]["codice"])
+    fin = {k: sorted(v.values(), key=lambda e: e["data"]) for k, v in res.items()}
     log(f"[{uid}] insegnamenti con appelli di un'attività omonima dello stesso corso e docente: {len(omonimi)}")
     log(f"[{uid}] appelli: {len(ids)} corsi, {sum(len(v) for v in fin.values())} date future per {len(fin)} "
         f"insegnamenti; richieste: {c.requests}")

@@ -5263,30 +5263,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "SECONDINO ENRICA JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA SECONDINO ENRICA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "12:00",
        "luogo": null,
@@ -5294,126 +5270,6 @@
        "iscrizioni_dal": "2027-01-03",
        "iscrizioni_al": "2027-02-03",
        "docenti": "GUBIANI GESSICA ACCARDI MARGHERITA JULIAN MICHELLE LYNN LA SPINA CRISTINA ELLARD MICHAEL ANTHONY BISIO ALLEGRA SPARNACCI KATIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "SECONDINO ENRICA JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA SECONDINO ENRICA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-08",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-14",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-24",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-28",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-11-09",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-01-18",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-08",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-01",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -7931,78 +7787,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "GUBIANI GESSICA ACCARDI MARGHERITA JULIAN MICHELLE LYNN LA SPINA CRISTINA ELLARD MICHAEL ANTHONY BISIO ALLEGRA SPARNACCI KATIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "SECONDINO ENRICA JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA SECONDINO ENRICA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "GUBIANI GESSICA ACCARDI MARGHERITA JULIAN MICHELLE LYNN LA SPINA CRISTINA ELLARD MICHAEL ANTHONY BISIO ALLEGRA SPARNACCI KATIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "SECONDINO ENRICA JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA SECONDINO ENRICA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-06-15",
@@ -16531,49 +16315,12 @@
        "citazione": "Pepi De Caleo - Brucchi Luchino, Manuale di economia del lavoro, Il Mulino, Bologna, 2015, capp. I, II, III, IV, V. Pasquale Tridico, Economia del Lavoro, Mondadori Università, Milano, 2019, capp. 11, 12 e 13. Materiale suggerito a lezione Per ulteriori informazioni, si prega di consultare la pagina del corso su D.I.R. all’indirizzo: https://www.dir.uniupo.it"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "DENARO DARIO BAICI ELIANA COMOLI MAURIZIO PIACENZA MASSIMILIANO PONZANO FERRUCCIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "DENARO DARIO BAICI ELIANA COMOLI MAURIZIO PIACENZA MASSIMILIANO PONZANO FERRUCCIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-22",
-       "docenti": "DENARO DARIO BAICI ELIANA COMOLI MAURIZIO PIACENZA MASSIMILIANO PONZANO FERRUCCIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300075/1420_A139_A140",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "uniupo-l-18-economia-aziendale-replica-alessandria-ec0112",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "EC0311",
@@ -28124,18 +27871,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": null,
@@ -28143,18 +27878,6 @@
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-22",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -28184,18 +27907,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-15",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-28",
        "ora": "08:30",
        "luogo": null,
@@ -28203,18 +27914,6 @@
        "iscrizioni_dal": "2027-05-23",
        "iscrizioni_al": "2027-06-21",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-27",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-07-20",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -28232,30 +27931,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-06",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-11-11",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-11-19",
        "ora": "08:30",
        "luogo": null,
@@ -28263,18 +27938,6 @@
        "iscrizioni_dal": "2027-08-04",
        "iscrizioni_al": "2027-11-12",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-31",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-01-24",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -28299,18 +27962,6 @@
        "iscrizioni_dal": "2028-01-05",
        "iscrizioni_al": "2028-02-07",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-08",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -35285,6 +34936,30 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "13:00",
        "luogo": null,
@@ -35292,6 +34967,18 @@
        "iscrizioni_dal": "2027-01-02",
        "iscrizioni_al": "2027-02-02",
        "docenti": "JULIAN MICHELLE LYNN GRASSI PIETRO SECONDINO ENRICA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -37217,18 +36904,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -37236,18 +36911,6 @@
        "iscrizioni_dal": "2025-12-29",
        "iscrizioni_al": "2026-01-23",
        "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -38164,18 +37827,6 @@
      "url": "https://of.uniupo.it/syllabus/2026/300072/1846_A157_A158/C135471",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "ALBIZZATI ERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-26",
@@ -40154,18 +39805,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -40173,18 +39812,6 @@
        "iscrizioni_dal": "2025-12-29",
        "iscrizioni_al": "2026-01-23",
        "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -41104,18 +40731,6 @@
      "libri": [],
      "stato_libri": "da_aggiungere",
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "ALBIZZATI ERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-26",
@@ -42932,18 +42547,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -42951,18 +42554,6 @@
        "iscrizioni_dal": "2025-12-29",
        "iscrizioni_al": "2026-01-23",
        "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -50186,18 +49777,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -50205,18 +49784,6 @@
        "iscrizioni_dal": "2025-12-29",
        "iscrizioni_al": "2026-01-23",
        "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -52908,85 +52475,12 @@
      ],
      "url": "https://of.uniupo.it/syllabus/2026/300070/1843_A152_A153_A154_A155_A156/C144027",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-19",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-02",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-28",
-       "iscrizioni_al": "2027-09-20",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/1843_A152_A153_A154_A155_A156",
      "verificato_il": "2026-12-02",
      "id": "uniupo-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-ms2156",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0043",
@@ -53210,18 +52704,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-01-23",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -53229,162 +52711,6 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-01",
        "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-13",
-       "iscrizioni_al": "2026-02-07",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-22",
-       "iscrizioni_al": "2028-01-16",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-25",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "ROMUSSI EMANUELE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-06",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -53411,37 +52737,12 @@
      ],
      "url": "https://of.uniupo.it/syllabus/2026/300070/1843_A152_A153_A154_A155_A156/C144034",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/1843_A152_A153_A154_A155_A156",
      "verificato_il": "2026-12-02",
      "id": "uniupo-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-ms0025",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0133",
@@ -53567,37 +52868,12 @@
        "citazione": "Marinella Sommaruga “Comunicare con il paziente” La consapevolezza della relazione nella professione infermieristica” Carocci Editore, 2005"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/1843_A152_A153_A154_A155_A156",
      "verificato_il": "2026-12-02",
      "id": "uniupo-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-ms0021",
      "stato_libri": "completo",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS2170",
@@ -54883,81 +54159,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-19",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-02",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-28",
-       "iscrizioni_al": "2027-09-20",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0043",
@@ -55089,201 +54292,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-01-23",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-13",
-       "iscrizioni_al": "2026-02-07",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-22",
-       "iscrizioni_al": "2028-01-16",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-25",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "ROMUSSI EMANUELE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-06",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0025",
@@ -55307,33 +54317,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0133",
@@ -55479,33 +54464,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS2170",
@@ -57033,18 +55993,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-01-23",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -57052,162 +56000,6 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-01",
        "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-13",
-       "iscrizioni_al": "2026-02-07",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-22",
-       "iscrizioni_al": "2028-01-16",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-25",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "ROMUSSI EMANUELE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-06",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -57236,33 +56028,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0133",
@@ -57408,33 +56175,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS2170",
@@ -58743,81 +57485,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-19",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-02",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-28",
-       "iscrizioni_al": "2027-09-20",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0043",
@@ -58964,18 +57633,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-01-23",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -58983,162 +57640,6 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-01",
        "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-13",
-       "iscrizioni_al": "2026-02-07",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-22",
-       "iscrizioni_al": "2028-01-16",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-25",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "ROMUSSI EMANUELE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-06",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -59167,33 +57668,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0133",
@@ -60670,81 +59146,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-19",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-02",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-28",
-       "iscrizioni_al": "2027-09-20",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0043",
@@ -60891,18 +59294,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-01-23",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -60910,162 +59301,6 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-01",
        "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-13",
-       "iscrizioni_al": "2026-02-07",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-22",
-       "iscrizioni_al": "2028-01-16",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-25",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "ROMUSSI EMANUELE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-06",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -61266,33 +59501,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS2170",
@@ -62595,81 +60805,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-05-19",
-       "iscrizioni_al": "2027-06-11",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-02",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-08-28",
-       "iscrizioni_al": "2027-09-20",
-       "docenti": "MARUFFI SUYEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0043",
@@ -62816,18 +60953,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-01-23",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -62835,162 +60960,6 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-01",
        "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-13",
-       "iscrizioni_al": "2026-02-07",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-09-02",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-12-22",
-       "iscrizioni_al": "2028-01-16",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-12-25",
-       "iscrizioni_al": "2028-01-19",
-       "docenti": "ROMUSSI EMANUELE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-12",
-       "iscrizioni_al": "2028-02-06",
-       "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ROMUSSI EMANUELE MELLE ANDREA ROCCHETTI VINCENZO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -63019,33 +60988,8 @@
      ],
      "libri": [],
      "stato_libri": "da_aggiungere",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "PRATILLO SONIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS0133",
@@ -63191,33 +61135,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "ILARI FEDERICA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo"
+     "esami": [],
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS2170",
@@ -64348,18 +62267,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2026-10-26",
-       "docenti": "ARAZZI MARCO MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "13:30",
        "luogo": null,
@@ -64379,30 +62286,6 @@
        "iscrizioni_dal": "2026-12-20",
        "iscrizioni_al": "2027-01-19",
        "docenti": "FRANCESCHINIS GIULIANA ANNAMARIA LAI MIRKO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "ARAZZI MARCO MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "ARAZZI MARCO MONTANI STEFANIA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -65455,18 +63338,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "BELLONI PAOLO NICOLAZZO SERENA BARRERA LEON LUISA FERNANDA CEROTTI DAVIDE MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "14:00",
        "luogo": null,
@@ -65474,18 +63345,6 @@
        "iscrizioni_dal": "2026-10-04",
        "iscrizioni_al": "2026-11-04",
        "docenti": "THESEIDER DUPRE' DANIELE BARRERA LEON LUISA FERNANDA CEROTTI DAVIDE GUAZZONE MARCO MONTANI STEFANIA BELLONI PAOLO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "BELLONI PAOLO NICOLAZZO SERENA BARRERA LEON LUISA FERNANDA CEROTTI DAVIDE MONTANI STEFANIA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -65534,18 +63393,6 @@
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-02-05",
        "docenti": "THESEIDER DUPRE' DANIELE BARRERA LEON LUISA FERNANDA CEROTTI DAVIDE GUAZZONE MARCO MONTANI STEFANIA BELLONI PAOLO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "BELLONI PAOLO NICOLAZZO SERENA BARRERA LEON LUISA FERNANDA CEROTTI DAVIDE MONTANI STEFANIA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -65724,30 +63571,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "ZAMPARO MARCO BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ZAMPARO MARCO BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "14:00",
        "luogo": null,
@@ -65755,18 +63578,6 @@
        "iscrizioni_dal": "2026-12-26",
        "iscrizioni_al": "2027-01-25",
        "docenti": "TODINO ANNA PAOLA ANDRA' CHIARA BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "ZAMPARO MARCO BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -65998,18 +63809,6 @@
        "iscrizioni_dal": "2026-09-29",
        "iscrizioni_al": "2026-10-29",
        "docenti": "EGIDI LAVINIA ANGLANO COSIMO FILOMENO MONTANI DORIANA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-06",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "BRINGHENTI DANIELE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -66289,30 +64088,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "ZAMPARO MARCO BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ZAMPARO MARCO BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "14:00",
        "luogo": null,
@@ -66320,18 +64095,6 @@
        "iscrizioni_dal": "2026-12-26",
        "iscrizioni_al": "2027-01-25",
        "docenti": "TODINO ANNA PAOLA ANDRA' CHIARA BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "ZAMPARO MARCO BUOSO DAVIDE FERRERO ALBERTO GRASSI PIETRO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -66775,30 +64538,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "BOTTRIGHI ALESSIO GIANNINI PAOLA MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "BOTTRIGHI ALESSIO GIANNINI PAOLA MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "14:00",
        "luogo": null,
@@ -66909,30 +64648,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "TESTA ALBERTO CEROTTI DAVIDE FRANCESCHINIS GIULIANA ANNAMARIA MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "TESTA ALBERTO CEROTTI DAVIDE FRANCESCHINIS GIULIANA ANNAMARIA MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "09:00",
        "luogo": null,
@@ -66940,18 +64655,6 @@
        "iscrizioni_dal": "2026-12-29",
        "iscrizioni_al": "2027-01-28",
        "docenti": "LEONARDI GIORGIO CEROTTI DAVIDE MONTANI STEFANIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "TESTA ALBERTO CEROTTI DAVIDE FRANCESCHINIS GIULIANA ANNAMARIA MONTANI STEFANIA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -67541,6 +65244,54 @@
        "iscrizioni_dal": "2026-10-06",
        "iscrizioni_al": "2026-11-06",
        "docenti": "ASCHIERI PAOLO MARIA GRASSI PIETRO CASTELLANI LEONARDO MONTANI STEFANIA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-19",
+       "docenti": "BALANZINO ALESSIA ARGERI MARIO BOCCALERI ENRICO RAMELLO LUCIANO BARONE VINCENZO",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "15:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "ARGERI MARIO BALANZINO ALESSIA BOCCALERI ENRICO RAMELLO LUCIANO BARONE VINCENZO",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "BALANZINO ALESSIA ARGERI MARIO BOCCALERI ENRICO RAMELLO LUCIANO BARONE VINCENZO",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "15:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "ARGERI MARIO BALANZINO ALESSIA BOCCALERI ENRICO BARONE VINCENZO RAMELLO LUCIANO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -68161,18 +65912,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "CANONICO MASSIMO MONTANI STEFANIA MUNAFO' MAURIZIO MATTEO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "14:00",
        "luogo": null,
@@ -68180,30 +65919,6 @@
        "iscrizioni_dal": "2026-10-06",
        "iscrizioni_al": "2026-11-05",
        "docenti": "GALANTINO STEFANO CANONICO MASSIMO MONTANI STEFANIA SACCO ALESSIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "CANONICO MASSIMO MONTANI STEFANIA MUNAFO' MAURIZIO MATTEO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "CANONICO MASSIMO MONTANI STEFANIA MUNAFO' MAURIZIO MATTEO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
       }
@@ -68378,33 +66093,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CODETTA RAITERI DANIELE NICOLAZZO SERENA MONTANI STEFANIA PENNISI MARZIO ALFIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-18",
-       "docenti": "CODETTA RAITERI DANIELE NICOLAZZO SERENA MONTANI STEFANIA PENNISI MARZIO ALFIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
-     "stato_esami": "completo",
+     "esami": [],
+     "stato_esami": "da_aggiungere",
      "codici_alternativi": [
       "S1730"
      ]
@@ -116131,30 +113821,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DIGILIO GIUSEPPE LALLI DANIELA MASINI MARIA ANGELA SACCONE MARCO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-03",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DIGILIO GIUSEPPE LALLI DANIELA SACCONE MARCO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -116515,49 +114181,12 @@
        "citazione": "Botta, B. et al., Chimica Organica Essenziale, Edi-Ermes, 2018."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "PISCOPO LAURA MASINI MARIA ANGELA TEI LORENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "PISCOPO LAURA MASINI MARIA ANGELA TEI LORENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "PISCOPO LAURA MASINI MARIA ANGELA TEI LORENZO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300073/1929_A111_A137",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "uniupo-l-13-scienze-biologiche-s0007",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MF0272",
@@ -116697,18 +114326,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "JACAZIO NICOLO' CUCCO MARCO FAVA LUCIANO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "10:00",
        "luogo": null,
@@ -116733,18 +114350,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "JACAZIO NICOLO' CUCCO MARCO FAVA LUCIANO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "10:00",
        "luogo": null,
@@ -116764,18 +114369,6 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-08",
        "docenti": "CORTESE PIETRO MASINI MARIA ANGELA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "JACAZIO NICOLO' CUCCO MARCO FAVA LUCIANO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -118615,18 +116208,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "GUBIANI GESSICA ACCARDI MARGHERITA JULIAN MICHELLE LYNN LA SPINA CRISTINA ELLARD MICHAEL ANTHONY BISIO ALLEGRA SPARNACCI KATIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "14:30",
        "luogo": null,
@@ -118651,18 +116232,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "GUBIANI GESSICA ACCARDI MARGHERITA JULIAN MICHELLE LYNN LA SPINA CRISTINA ELLARD MICHAEL ANTHONY BISIO ALLEGRA SPARNACCI KATIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "14:30",
        "luogo": null,
@@ -118682,102 +116251,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-02-16",
        "docenti": "JULIAN MICHELLE LYNN MASINI MARIA ANGELA STAN IRINA SUZANA SECONDINO ENRICA LA SPINA CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-08",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-14",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-24",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-28",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-11-09",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-01-18",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-08",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-01",
-       "docenti": "PARINI ILARIA TOMMASO LAURA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -120960,49 +118433,12 @@
        "citazione": "Madigan M.D., Martinko J.M. “Brock Biologia dei microrganismi - Microbiologia generale, ambientale e industriale\" Ed. Pearson, 2022"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "BONA ELISA CUCCO MARCO GAMALERO ELISA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "BONA ELISA CUCCO MARCO GAMALERO ELISA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "BONA ELISA CUCCO MARCO GAMALERO ELISA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300073/1929_A111_A137",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "uniupo-l-13-scienze-biologiche-replica-vercelli-mf0279",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MF0271",
@@ -121398,6 +118834,30 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "13:00",
        "luogo": null,
@@ -121405,6 +118865,18 @@
        "iscrizioni_dal": "2027-01-03",
        "iscrizioni_al": "2027-02-02",
        "docenti": "JULIAN MICHELLE LYNN ELLARD MICHAEL ANTHONY MASINI MARIA ANGELA STAN IRINA SUZANA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -128580,18 +126052,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -128599,18 +126059,6 @@
        "iscrizioni_dal": "2025-12-29",
        "iscrizioni_al": "2026-01-23",
        "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -131698,18 +129146,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -131717,18 +129153,6 @@
        "iscrizioni_dal": "2025-12-29",
        "iscrizioni_al": "2026-01-23",
        "docenti": "ROMUSSI EMANUELE CAMERONE PATRIZIA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "JULIAN MICHELLE LYNN LEONARDI TIZIANO ANGELO LEVENSON DE SANCHEZ JENNIFER LOUISE",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -145670,18 +143094,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-05",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "12:00",
        "luogo": null,
@@ -145689,18 +143101,6 @@
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-19",
        "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "POMATI PAOLO AINA CARMEN",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -145718,30 +143118,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-07",
-       "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-22",
        "ora": "14:00",
        "luogo": null,
@@ -145754,18 +143130,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-21",
-       "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-27",
        "ora": "14:00",
        "luogo": null,
@@ -145773,18 +143137,6 @@
        "iscrizioni_dal": "2027-05-23",
        "iscrizioni_al": "2027-07-20",
        "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-08-25",
-       "docenti": "POMATI PAOLO AINA CARMEN",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -145814,18 +143166,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-11-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-11-12",
-       "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2028-01-31",
        "ora": "14:00",
        "luogo": null,
@@ -145833,30 +143173,6 @@
        "iscrizioni_dal": "2028-01-05",
        "iscrizioni_al": "2028-01-24",
        "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-31",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-01-24",
-       "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-07",
-       "docenti": "POMATI PAOLO AINA CARMEN",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -182052,18 +179368,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": null,
@@ -182071,18 +179375,6 @@
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-22",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -182112,18 +179404,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-15",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-28",
        "ora": "08:30",
        "luogo": null,
@@ -182131,18 +179411,6 @@
        "iscrizioni_dal": "2027-05-23",
        "iscrizioni_al": "2027-06-21",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-27",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-07-20",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -182160,30 +179428,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-06",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-11-11",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-11-19",
        "ora": "08:30",
        "luogo": null,
@@ -182191,18 +179435,6 @@
        "iscrizioni_dal": "2027-08-04",
        "iscrizioni_al": "2027-11-12",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-31",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-01-24",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -182227,18 +179459,6 @@
        "iscrizioni_dal": "2028-01-05",
        "iscrizioni_al": "2028-02-07",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-08",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -183641,18 +180861,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": null,
@@ -183660,18 +180868,6 @@
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-22",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -183701,18 +180897,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-15",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-28",
        "ora": "08:30",
        "luogo": null,
@@ -183720,18 +180904,6 @@
        "iscrizioni_dal": "2027-05-23",
        "iscrizioni_al": "2027-06-21",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-27",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-07-20",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -183749,30 +180921,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-06",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-11-11",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-11-19",
        "ora": "08:30",
        "luogo": null,
@@ -183780,18 +180928,6 @@
        "iscrizioni_dal": "2027-08-04",
        "iscrizioni_al": "2027-11-12",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-31",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-01-24",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -183816,18 +180952,6 @@
        "iscrizioni_dal": "2028-01-05",
        "iscrizioni_al": "2028-02-07",
        "docenti": "POMATI PAOLO AINA CARMEN",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2028-01-05",
-       "iscrizioni_al": "2028-02-08",
-       "docenti": "LORIA EMILIANO MEINI CRISTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       }
@@ -209793,12 +206917,49 @@
      ],
      "url": "https://of.uniupo.it/syllabus/2026/300070/A173/C145675",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/A173",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "uniupo-lm-snt1-scienze-infermieristiche-specialistiche-nelle-cure-intensive-ms3269",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "MS3254",
@@ -209961,12 +207122,49 @@
      ],
      "url": "https://of.uniupo.it/syllabus/2026/300070/A174/C145689",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "SINGER STEVEN LOUIS JULIAN MICHELLE LYNN",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/A174",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "uniupo-lm-snt1-scienze-infermieristiche-specialistiche-nelle-cure-primarie-ms3257",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "MS3254",
@@ -229055,11 +226253,84 @@
      "url": "https://of.uniupo.it/syllabus/2026/300075/A076_A119/C142153",
      "fonte": "https://of.uniupo.it/syllabus/2026/300075/A076_A119",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "RAJNERI ELEONORA ACHILLE DAVIDE",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "ACHILLE DAVIDE RAJNERI ELEONORA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "RAJNERI ELEONORA ACHILLE DAVIDE",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "ACHILLE DAVIDE RAJNERI ELEONORA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "RAJNERI ELEONORA ACHILLE DAVIDE",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "ACHILLE DAVIDE RAJNERI ELEONORA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "verificato_il": "2026-12-02",
      "id": "uniupo-lmg-01-giurisprudenza-ec0361",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "EC0570",
@@ -229277,11 +226548,48 @@
        "citazione": "The Core L'economia Il Mulino 2018 disponibile in open access al link https://www.core-econ.org/the-economy/it/"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "AMIGHINI ALESSIA CASALIN FABRIZIO",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "AMIGHINI ALESSIA CASALIN FABRIZIO",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "AMIGHINI ALESSIA CASALIN FABRIZIO",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "verificato_il": "2026-12-02",
      "id": "uniupo-lmg-01-giurisprudenza-ec0381",
      "stato_libri": "completo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "EC0382",
@@ -230980,11 +228288,48 @@
      "url": "https://of.uniupo.it/syllabus/2026/300075/A076_A119/C131313",
      "fonte": "https://of.uniupo.it/syllabus/2026/300075/A076_A119",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-18",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "GRANDE ELISABETTA SERAFINO ANDREA ACHILLE DAVIDE CARDILLO IVAN GARDELLA BIANCA VERONESE BARBARA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "GRANDE ELISABETTA SERAFINO ANDREA ACHILLE DAVIDE CARDILLO IVAN GARDELLA BIANCA VERONESE BARBARA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-23",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-21",
+       "iscrizioni_al": "2027-02-20",
+       "docenti": "GRANDE ELISABETTA SERAFINO ANDREA ACHILLE DAVIDE CARDILLO IVAN GARDELLA BIANCA VERONESE BARBARA",
+       "note": null,
+       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "verificato_il": "2026-12-02",
      "id": "uniupo-lmg-01-giurisprudenza-ec0419",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "EC0404",
@@ -237658,18 +235003,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "CICLAMINI DAVIDE CASSESE GIANLUCA PALUMBO CARLOTTA PANARO FABRIZIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "13:00",
        "luogo": null,
@@ -237677,18 +235010,6 @@
        "iscrizioni_dal": "2026-12-18",
        "iscrizioni_al": "2027-01-07",
        "docenti": "GENTILLI SERGIO RONGA MARIO VOLPE ALESSANDRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CICLAMINI DAVIDE CASSESE GIANLUCA PALUMBO CARLOTTA PANARO FABRIZIO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -237706,18 +235027,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "CICLAMINI DAVIDE CASSESE GIANLUCA PALUMBO CARLOTTA PANARO FABRIZIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "13:00",
        "luogo": null,
@@ -237725,18 +235034,6 @@
        "iscrizioni_dal": "2027-01-15",
        "iscrizioni_al": "2027-02-04",
        "docenti": "GENTILLI SERGIO RONGA MARIO VOLPE ALESSANDRO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "CICLAMINI DAVIDE CASSESE GIANLUCA PALUMBO CARLOTTA PANARO FABRIZIO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -238899,25 +236196,12 @@
        "citazione": "Harrison's Principles of Internal Medicine. 21°Ed. McGraw-Hill (2022), disponibile on line su Access Medicine The Washington Manual of Medical Therapeutics, 36/E. Lippincott, Williams & Wilkins (2019) Goodman & Gilman's The Pharmacological Basis of Therapeutics, 12ed (Ed. On line su Access Medicine) Drug Monographs (Ed. On line su Access Medicine)"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "CASTELLO LUIGI MARIO CAMPANINI MAURO PIRISI MARIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/1804_A131_A141",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "uniupo-lm-41-medicina-e-chirurgia-mc102",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "codici_alternativi": [
       "MS1026"
      ]
@@ -239615,37 +236899,12 @@
        "citazione": "GRAMMAR AND VOCABULARY FOR THE REAL WORLD OXFORD ISBN 978 0 19 481030 2 Answer Key, Student Book + Answer Book + Ebook"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ACCARDI MARGHERITA SINGER STEVEN LOUIS",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-20",
-       "docenti": "ACCARDI MARGHERITA SINGER STEVEN LOUIS",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://of.uniupo.it/syllabus/2026/300070/1804_A131_A141",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "uniupo-lm-41-medicina-e-chirurgia-replica-alessandria-ms2372",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "MS3025",
@@ -239754,57 +237013,8 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BALDANZI GIANLUCA BERTONI ALESSANDRA CAPELLO DANIELA PELICCI GIULIANA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-25",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "BALDANZI GIANLUCA BERTONI ALESSANDRA CAPELLO DANIELA PELICCI GIULIANA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "BALDANZI GIANLUCA BERTONI ALESSANDRA CAPELLO DANIELA PELICCI GIULIANA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "BALDANZI GIANLUCA BERTONI ALESSANDRA CAPELLO DANIELA PELICCI GIULIANA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/ListaAppelliOfferta.do"
-      }
-     ],
-     "stato_esami": "completo",
+     "esami": [],
+     "stato_esami": "da_aggiungere",
      "codici_alternativi": [
       "MS3026"
      ]

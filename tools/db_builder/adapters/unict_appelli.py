@@ -114,7 +114,10 @@ def fetch_appelli(uid: str = "unict", corsi: list[dict] | None = None, anno: int
         for d in ex.map(corso, corsi):
             for k, lst in d.items():
                 for e in lst:  # stessa data per più canali/docenti: un appello con tutti i docenti
-                    v = res.setdefault(k, {}).setdefault((e["data"], e["ora"]), dict(e))
+                    # `pagine`: i calendari dei corsi che elencano l'appello; la build lo dà solo a quei corsi
+                    v = res.setdefault(k, {}).setdefault((e["data"], e["ora"]), dict(e, pagine=[]))
+                    if e["fonte"] not in v["pagine"]:
+                        v["pagine"].append(e["fonte"])
                     if e["docenti"] and e["docenti"] not in (v["docenti"] or "").split(", "):
                         v["docenti"] = ", ".join(x for x in (v["docenti"], e["docenti"]) if x)
     fin = {k: sorted(v.values(), key=lambda e: (e["data"], e["ora"] or "")) for k, v in res.items()}

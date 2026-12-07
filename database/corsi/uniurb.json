@@ -204,6 +204,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-22",
+       "iscrizioni_al": "2026-11-06",
+       "docenti": "MACEDI ELEONORA FORMICA MAURO FUSI VIERI",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "15:00",
        "luogo": null,
@@ -211,6 +223,30 @@
        "iscrizioni_dal": "2026-10-23",
        "iscrizioni_al": "2026-11-07",
        "docenti": "MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-26",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "MACEDI ELEONORA FORMICA MAURO FUSI VIERI",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": "MACEDI ELEONORA FORMICA MAURO FUSI VIERI",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -804,6 +840,42 @@
        "docenti": "BIAGIOTTI SARA",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-23",
+       "iscrizioni_al": "2026-11-07",
+       "docenti": "MAGNANI MAURO BIANCHI MARZIA CASABIANCA ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-25",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "MAGNANI MAURO BIANCHI MARZIA CASABIANCA ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-04",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-15",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "MAGNANI MAURO BIANCHI MARZIA CASABIANCA ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757507.pdf",
@@ -887,12 +959,49 @@
        "citazione": "F. Amaldi, P. Benedetti, G. Pesole, P. Plevani. BIOLOGIA MOLECOLARE, Terza edizione, Casa Editrice Ambrosiana, 2018."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-10",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-21",
+       "iscrizioni_al": "2026-11-05",
+       "docenti": "BIANCHI MARZIA MAGNANI MAURO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "BIANCHI MARZIA MAGNANI MAURO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-16",
+       "iscrizioni_al": "2027-01-31",
+       "docenti": "BIANCHI MARZIA MAGNANI MAURO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757507.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-2-biotecnologie-biologia-molecolare",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -4437,12 +4546,85 @@
        "citazione": "Tunisini A., Ferrucci L.,Pencarelli T., (NUOVA EDIZIONE 2020), Economia e management delle imprese. Strategie e strumenti per la competitività e la gestione aziendale, Milano, HOEPLI (CAP. 11 ESCLUSO)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-29",
+       "iscrizioni_al": "2026-12-09",
+       "docenti": "PENCARELLI TONINO PAGANO ALESSANDRO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "PAGANO ALESSANDRO PENCARELLI TONINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "PENCARELLI TONINO PAGANO ALESSANDRO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-01-20",
+       "docenti": "PAGANO ALESSANDRO PENCARELLI TONINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-24",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "PENCARELLI TONINO PAGANO ALESSANDRO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-04",
+       "docenti": "PAGANO ALESSANDRO PENCARELLI TONINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757512/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-18-l-33-economia-e-management-economia-e-gestione-delle-imprese",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -4719,12 +4901,85 @@
        "citazione": "edizione Mulino 2018 (collana Strimenti)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-15",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2026-12-10",
+       "docenti": "TRAVAGLINI GIUSEPPE BELLOCCHI ALESSANDRO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-17",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-02",
+       "iscrizioni_al": "2026-12-12",
+       "docenti": "RICCI ANDREA TRAVAGLINI GIUSEPPE",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "RICCI ANDREA TRAVAGLINI GIUSEPPE",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "TRAVAGLINI GIUSEPPE BELLOCCHI ALESSANDRO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-04",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-20",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "RICCI ANDREA TRAVAGLINI GIUSEPPE",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "TRAVAGLINI GIUSEPPE BELLOCCHI ALESSANDRO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757512/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-18-l-33-economia-e-management-macroeconomia",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -6213,12 +6468,49 @@
        "citazione": "A. Carinci, T. Tassani, Mnuale di diritto tributario, Giappichelli (ultima edizione)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "STRADINI FRANCESCA RIGHINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "STRADINI FRANCESCA RIGHINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "STRADINI FRANCESCA RIGHINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757512/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-18-l-33-economia-e-management-diritto-tributario",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -6258,6 +6550,42 @@
        "docenti": "CAMPANELLA PIERA ANGELINI LUCIANO BIAGIOTTI ALICE DELOGU ANGELO LAZZARI CHIARA MAGI ELENA PACI NATALIA TUFO MARCO",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-15",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "CAMPANELLA PIERA ANGELINI LUCIANO BIAGIOTTI ALICE DELOGU ANGELO LAZZARI CHIARA MAGI ELENA PACI NATALIA TUFO MARCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-14",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "CAMPANELLA PIERA ANGELINI LUCIANO BIAGIOTTI ALICE DELOGU ANGELO LAZZARI CHIARA MAGI ELENA PACI NATALIA TUFO MARCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-28",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "CAMPANELLA PIERA ANGELINI LUCIANO BIAGIOTTI ALICE DELOGU ANGELO LAZZARI CHIARA MAGI ELENA PACI NATALIA TUFO MARCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/corsi/1757512/insegnamenti-e-programmi",
@@ -6650,12 +6978,49 @@
        "citazione": "Fusi, Giorgi, Lippolis, Caltagirone. CHIMICA. PRINCIPI GENERALI con ESERCIZI. Idelson Gnocchi editore."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "PADERNI DANIELE FORMICA MAURO MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "PADERNI DANIELE FORMICA MAURO MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-22",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "PADERNI DANIELE FORMICA MAURO MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757519.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-34-geologia-per-la-sostenibilita-ambientale-chimica-generale-e-inorganica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -7867,12 +8232,49 @@
      ],
      "url": "https://www.uniurb.it/insegnamenti-e-programmi/271176",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-02",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "LUCCIARINI OSVALDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-16",
+       "iscrizioni_al": "2027-01-31",
+       "docenti": "LUCCIARINI OSVALDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-31",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "LUCCIARINI OSVALDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757519.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "id": "uniurb-l-34-geologia-per-la-sostenibilita-ambientale-diritto-dell-ambiente-e-del-territorio",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -8813,6 +9215,42 @@
        "docenti": "RAMADORI HENRY",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "18:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "PESCE ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-01-20",
+       "docenti": "PESCE ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-08",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-24",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "PESCE ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/corsi/1757514/insegnamenti-e-programmi",
@@ -9340,7 +9778,7 @@
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-20-informazione-media-pubblicita-storia-contemporanea",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": null,
@@ -13322,12 +13760,49 @@
        "citazione": "Tunisini A., Ferrucci L., Pencarelli T., 2020, Economia e Management delle Imprese: Strategie e Strumenti per la Competitività e la Gestione aziendale. Ed. Ulrico Hoepli, Milano"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "CIOPPI MARCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "CIOPPI MARCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "CIOPPI MARCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757509/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-11-lingue-moderne-applicate-economia-e-gestione-delle-imprese",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -15948,12 +16423,37 @@
        "citazione": "LACLOS, Pierre Choderlos de, Les Liaisons dangereuses, Paris, Pocket, coll. « Pocket Classiques », 2018."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "CAMPAGNOLI EMILIO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-21",
+       "iscrizioni_al": "2027-01-31",
+       "docenti": "CAMPAGNOLI EMILIO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757509/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-11-lingue-moderne-applicate-letteratura-francese-ii",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -17267,7 +17767,7 @@
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-11-lingue-moderne-applicate-storia-contemporanea",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": null,
@@ -17788,6 +18288,30 @@
        "docenti": "DALL'OLIO GUIDO",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "SARTI RAFFAELLA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "SARTI RAFFAELLA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/corsi/1757509/insegnamenti-e-programmi",
@@ -18476,12 +19000,49 @@
        "citazione": "L. Jeffries, Critical Stylistics. The Power of English, London, Bloomsbury, 2009, (selected chapters)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-01-20",
+       "docenti": "ZULLO FEDERICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "ZULLO FEDERICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "ZULLO FEDERICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757509/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-11-lingue-moderne-applicate-lingua-inglese-ii",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.uniurb.it/insegnamenti-e-programmi/271705"
     },
     {
@@ -19822,12 +20383,25 @@
        "citazione": "2 Biologia molecolare del gene: Alexander Gann, James D. Watson, Tania A. Baker, Stephen P. Bell, Michael Levine, Richard Losick. Editore Zanichelli 2022"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-21",
+       "iscrizioni_al": "2026-11-05",
+       "docenti": "RUZZO ANNAMARIA GAMBARDELLA STEFANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757517.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-29-scienza-della-nutrizione-biologia-molecolare",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -20029,6 +20603,18 @@
        "docenti": "BIAGIOTTI SARA",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-18",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-29",
+       "iscrizioni_al": "2026-11-13",
+       "docenti": "ROSSI LUIGIA PIERIGE' FRANCESCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757517.pdf",
@@ -20643,12 +21229,60 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-04",
+       "ora": null,
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-03",
+       "docenti": "MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "15:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-23",
        "iscrizioni_al": "2026-11-07",
+       "docenti": "MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2026-12-11",
+       "docenti": "MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-01-28",
        "docenti": "MONTIS RICCARDO",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -21282,12 +21916,49 @@
        "citazione": "J. D. Watson, A.A. Caudy, R.M. Myers, J.A. Witkowski. DNA RICOMBINANTE, Zanichelli, 2009."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-21",
+       "iscrizioni_al": "2026-11-05",
+       "docenti": "AMICUCCI ANTONELLA PALMA FRANCESCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-30",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "AMICUCCI ANTONELLA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": "AMICUCCI ANTONELLA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757510.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-13-scienze-biologiche-biologia-molecolare",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -21517,6 +22188,30 @@
        "docenti": "ZAMAI LORIS CANONICO BARBARA",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-01",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "ZAMAI LORIS CANONICO BARBARA PAPA STEFANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-22",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "ZAMAI LORIS CANONICO BARBARA PAPA STEFANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757510.pdf",
@@ -22638,6 +23333,30 @@
        "docenti": "SISTI MAURIZIO DE SANTI MAURO",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-30",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "BALDELLI GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-20",
+       "iscrizioni_al": "2027-02-04",
+       "docenti": "BALDELLI GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757510.pdf",
@@ -23679,12 +24398,37 @@
        "citazione": "Stefano G. Azzarà: Dov'è Dio dopo Gaza. Il genocidio postmoderno e la crisi dell'universalismo liberale, Mimesis, Milano 2026, pp. 130-244."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "AZZARA' GIUSEPPE STEFANO ALESSANDRONI EMILIANO FROSINI FABIO RASPA VENANZIO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-21",
+       "iscrizioni_al": "2027-01-31",
+       "docenti": "AZZARA' GIUSEPPE STEFANO ALESSANDRONI EMILIANO FROSINI FABIO RASPA VENANZIO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757513.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-19-scienze-dell-educazione-storia-della-filosofia",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -26142,12 +26886,37 @@
        "citazione": "Fioretti S. (2026), Educare alla sostenibilità. Prospettive future e strategie didattiche, FrancoAngeli OPEN ACCESS, Milano. Il link per l'accesso al volume edito in open access sarà reso disponibile nel mese di ottobre 2026."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "FIORETTI SILVIA BALDACCI MASSIMO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "FIORETTI SILVIA BALDACCI MASSIMO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757513.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-19-scienze-dell-educazione-didattica-generale",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.uniurb.it/insegnamenti-e-programmi/271441"
     },
     {
@@ -26362,12 +27131,37 @@
        "citazione": "Cinque voci a scelta del Dizionario critico di pedagogia, a cura di Massimo Baldacci, FrancoAngeli, Milano (disponibile in open access)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "16:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-01-15",
+       "docenti": "TRAVAGLINI ROBERTO AZZARA' GIUSEPPE STEFANO DONNINI GLORIA PATREGNANI GABRIELLA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "16:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "TRAVAGLINI ROBERTO AZZARA' GIUSEPPE STEFANO DONNINI GLORIA PATREGNANI GABRIELLA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757513.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-19-scienze-dell-educazione-pedagogia-generale",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.uniurb.it/insegnamenti-e-programmi/271440"
     },
     {
@@ -26788,6 +27582,30 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-04",
        "docenti": "RAMADORI HENRY",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "GARDELLINI GIULIANA BARZOTTI PATRICIA SILVANA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "GARDELLINI GIULIANA BARZOTTI PATRICIA SILVANA",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -28228,12 +29046,61 @@
        "citazione": "Baldacci M. (a cura di) (2025), Dizionario critico di pedagogia . Milano: FrancoAngeli. (Solo le parti del volume relative ai lemmi di Comunità e Società, le quali saranno rese disponibili all'interno della piattaforma Moodle › blended.uniurb.it)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "BALDACCI MASSIMO BOCCIOLESI ENRICO FIORETTI SILVIA MARANI GIOVANNA MICHELINI MARIA CHIARA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "MICHELINI MARIA CHIARA BERTINI MARIA ALESSANDRA CALDERONE MICHELA CRESCENTINI SOPHIA MANENTI SIMONETTA MASSARO PAOLA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MICHELINI MARIA CHIARA BERTINI MARIA ALESSANDRA CALDERONE MICHELA CRESCENTINI SOPHIA MANENTI SIMONETTA MASSARO PAOLA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "BALDACCI MASSIMO BOCCIOLESI ENRICO FIORETTI SILVIA MARANI GIOVANNA MICHELINI MARIA CHIARA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757516/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-24-scienze-e-tecniche-psicologiche-pedagogia-generale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -28767,12 +29634,37 @@
        "citazione": "Pallini, S. (2019). PSICOLOGIA DELL'ATTACCAMENTO: PROCESSI INTERPERSONALI E VALENZE EDUCATIVE. Milano, Franco Angeli. (Escluso capitolo 10)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "PONTI LUCIA COLLI ANTONELLO D'AGOSTINO ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "PONTI LUCIA COLLI ANTONELLO D'AGOSTINO ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757516/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-24-scienze-e-tecniche-psicologiche-psicologia-dello-sviluppo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -29626,12 +30518,37 @@
        "citazione": "Borgna, E. (2015). Parlarsi. La comunicazione perduta. Einaudi. pp. 92"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "D'AGOSTINO ALESSANDRA COLLI ANTONELLO PONTI LUCIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "D'AGOSTINO ALESSANDRA COLLI ANTONELLO PONTI LUCIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757516/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-24-scienze-e-tecniche-psicologiche-psicologia-clinica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -31143,12 +32060,49 @@
        "citazione": "L. CALIFANO - F. FABRIZZI - M. RUBECHI, Guida ragionata alla Costituzione italiana, Maggioli, Rimini, 2024 (edizione blu)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "ROSA FRANCESCA CALIFANO LICIA DOMINICI ALLEGRA FURIANI RAMONA GALLI FEDERICO RUBECHI MASSIMO STEGHER GIULIASERENA TONELLI LUCA MARIA VASINO GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "ROSA FRANCESCA CALIFANO LICIA DOMINICI ALLEGRA FURIANI RAMONA GALLI FEDERICO RUBECHI MASSIMO STEGHER GIULIASERENA TONELLI LUCA MARIA VASINO GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-26",
+       "iscrizioni_al": "2027-02-05",
+       "docenti": "ROSA FRANCESCA CALIFANO LICIA DOMINICI ALLEGRA FURIANI RAMONA GALLI FEDERICO RUBECHI MASSIMO STEGHER GIULIASERENA TONELLI LUCA MARIA VASINO GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757511.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-14-scienze-giuridiche-per-il-lavoro-e-per-la-pubblica-amministr-diritto-costituzionale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -33543,6 +34497,42 @@
        "docenti": "MARTELLI FILIPPO",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-01",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "GUIDI GIANLUCA MARIA ASSIDUO MARIA FABRIZI FEDERICA MONTANI MATTEO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-01",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "GUIDI GIANLUCA MARIA ASSIDUO MARIA FABRIZI FEDERICA MONTANI MATTEO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-20",
+       "iscrizioni_al": "2027-02-04",
+       "docenti": "GUIDI GIANLUCA MARIA ASSIDUO MARIA FABRIZI FEDERICA MONTANI MATTEO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.uniurb.it/corsi/1757515/insegnamenti-e-programmi",
@@ -33707,6 +34697,30 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-04",
        "docenti": "RAMADORI HENRY",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "DE RUGERIIS RENATA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "DE RUGERIIS RENATA",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -34233,12 +35247,37 @@
        "citazione": "Ruggeri C., Dall’inferno si ritorna, Giunti, 2015."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "PERSI ROSELLA LOLLI SILVIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-14",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "PERSI ROSELLA LOLLI SILVIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757515/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-22-scienze-motorie-sportive-e-della-salute-pedagogia-generale",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.uniurb.it/insegnamenti-e-programmi/271494"
     },
     {
@@ -37024,12 +38063,49 @@
        "citazione": "F. Bordignon, L. Ceccarini, J. L. Newell (a cura di), Cambio di rotta. L’Italia al voto del 2022, Fondazione Giangiacomo Feltrinelli, Milano, 2022 (e-book)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-29",
+       "iscrizioni_al": "2026-12-09",
+       "docenti": "BORDIGNON FABIO CECCARINI LUIGINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "BORDIGNON FABIO CECCARINI LUIGINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-08",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-24",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "BORDIGNON FABIO CECCARINI LUIGINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757520/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-36-scienze-politiche-economiche-e-del-governo-scienza-politica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -37347,7 +38423,7 @@
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-36-scienze-politiche-economiche-e-del-governo-storia-contemporanea",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": null,
@@ -38157,12 +39233,49 @@
        "citazione": "Approfondimento “La bancarotta di Lehman, i timori di un’altra Grande Depressione e il cambiamento nella funzione di consumo"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "SACCHI AGNESE ROMBALDONI ROSALBA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "SACCHI AGNESE ROMBALDONI ROSALBA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-31",
+       "iscrizioni_al": "2027-02-10",
+       "docenti": "SACCHI AGNESE ROMBALDONI ROSALBA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757520/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-36-scienze-politiche-economiche-e-del-governo-macroeconomia",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -38463,12 +39576,49 @@
        "citazione": "Boesso G., Bozzolan S., Parbonetti A. (2023), Economia Aziendale. Modelli, misure, casi, McGrawHill Education, Milano. Capitoli da studiare: Prefazione, 1, 2, 3 (ad esclusione dei paragrafi 3.4 e 3.5) e 5 (tranne paragrafo 5.1.4)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-30",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "SENTUTI ANNALISA FEDERICI ANDREA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "SENTUTI ANNALISA FEDERICI ANDREA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "SENTUTI ANNALISA FEDERICI ANDREA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757520/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-36-scienze-politiche-economiche-e-del-governo-economia-aziendale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -38792,12 +39942,49 @@
        "citazione": "E. Casetta - F.Fracchia, Manuale di Diritto Amministrativo - Editore Giuffre Francis Lefevbre - Edi. 26 - Anno 2024"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "11:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-24",
+       "iscrizioni_al": "2027-01-03",
+       "docenti": "MACCARI LORIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "11:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-14",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "MACCARI LORIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "11:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-28",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "MACCARI LORIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757520/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-36-scienze-politiche-economiche-e-del-governo-diritto-amministrativo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -46337,12 +47524,37 @@
        "citazione": "Cinque voci a scelta del Dizionario Critico di pedagogia, a cura di Baldacci, Franco Angeli (disponibile in open access)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "BALDACCI MASSIMO BOCCIOLESI ENRICO FIORETTI SILVIA MARANI GIOVANNA MICHELINI MARIA CHIARA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "BALDACCI MASSIMO BOCCIOLESI ENRICO FIORETTI SILVIA MARANI GIOVANNA MICHELINI MARIA CHIARA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757508/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-10-scienze-umanistiche-discipline-letterarie-artistiche-e-filos-pedagogia-generale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -46429,7 +47641,32 @@
        "citazione": "T. Detti, G. Gozzini, Storia contemporanea. Il Novecento (II volume), Pearson, 2021 (fino al cap.17)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757508/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
@@ -47230,7 +48467,7 @@
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-40-l-39-sociologia-e-servizio-sociale-storia-contemporanea",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": null,
@@ -47964,12 +49201,49 @@
        "citazione": "E. Casetta - F.Fracchia, Manuale di Diritto Amministrativo - Editore Giuffre Francis Lefevbre - Edi. 26 - Anno 2024"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "11:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-24",
+       "iscrizioni_al": "2027-01-03",
+       "docenti": "MACCARI LORIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "11:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-14",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "MACCARI LORIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "11:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-28",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "MACCARI LORIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757521/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-40-l-39-sociologia-e-servizio-sociale-diritto-amministrativo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -49004,12 +50278,49 @@
        "citazione": "Fava T. La Destra e la Sinistra nell’era dei populismi. Uno studio di caso, in Polis, 2, 2022, pp. 219-255."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-03",
+       "iscrizioni_al": "2026-12-13",
+       "docenti": "FAVA TERENZIO FRATTO FRANCESCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-14",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "FAVA TERENZIO FRATTO FRANCESCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-04",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "FAVA TERENZIO FRATTO FRANCESCO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757521/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-40-l-39-sociologia-e-servizio-sociale-scienza-politica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -50036,12 +51347,49 @@
        "citazione": "LETTURA CONSIGLIATA: Buccoliero e Soavi, Proteggere i bambini dalla violenza assistita, Franco Angeli"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "PEDICONI MARIA ROMANI SAVINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "PEDICONI MARIA ROMANI SAVINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "PEDICONI MARIA ROMANI SAVINO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757521/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-l-40-l-39-sociologia-e-servizio-sociale-psicologia-clinica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -54161,6 +55509,30 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-24",
        "iscrizioni_al": "2026-11-08",
+       "docenti": "POTENZA LUCIA ANNA MARIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-22",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "POTENZA LUCIA ANNA MARIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-23",
+       "iscrizioni_al": "2027-02-07",
        "docenti": "POTENZA LUCIA ANNA MARIA",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -66056,7 +67428,7 @@
      "verificato_il": "2026-12-03",
      "id": "uniurb-lm-78-filosofia-dell-informazione-storia-contemporanea",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "nome": "Storia del Pensiero Filosofico",
@@ -69878,12 +71250,61 @@
      ],
      "url": "https://www.uniurb.it/insegnamenti-e-programmi/270635",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2026-12-10",
+       "docenti": "BELLEI CRISTIANO MARIA SCALZO DOMENICO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "BELLEI CRISTIANO MARIA SCALZO DOMENICO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "BELLEI CRISTIANO MARIA SCALZO DOMENICO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "BELLEI CRISTIANO MARIA SCALZO DOMENICO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757546/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "id": "uniurb-lm-87-gestione-delle-politiche-dei-servizi-sociali-e-multicultural-filosofia-politica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -75490,7 +76911,32 @@
        "citazione": "T. Detti, G. Gozzini, Storia contemporanea. Il Novecento (II volume), Pearson, 2021 (fino al cap.17)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757528/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
@@ -82992,12 +84438,37 @@
        "citazione": "G. Kress and T. van Leeuwen, Reading Images: The Grammar of Visual Design, 2nd ed. London: Routledge, 2006."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "MORINI MASSIMILIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "MORINI MASSIMILIANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757534/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-37-lingue-per-le-professioni-nel-contesto-globale-lingua-inglese-ii",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.uniurb.it/insegnamenti-e-programmi/270705"
     },
     {
@@ -83205,12 +84676,37 @@
        "citazione": "Kilian, Jörg, Thomas Niehr & Jürgen Schiewe (2016): Sprachkritik. Berlin: De Gruyter."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-01-15",
+       "docenti": "EHRHARDT CLAUS",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "EHRHARDT CLAUS",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757534/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-37-lingue-per-le-professioni-nel-contesto-globale-lingua-tedesca-ii",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.uniurb.it/insegnamenti-e-programmi/270715"
     }
    ],
@@ -87743,12 +89239,37 @@
        "citazione": "Baldacci M. (a cura di), Dizionario critico di pedagogia. Milano: FrancoAngeli, (Soltanto le parti del volume relative ai lemmi: Scienze dell’educazione, a cura di M.Chiara Michelini; Modelli educativi, a cura di Luca Odini))"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-30",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "BERTINI MARIA ALESSANDRA ANTONIONI ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-04",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-20",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "BERTINI MARIA ALESSANDRA ANTONIONI ALESSANDRA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757545.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-85-pedagogia-metodologia-delle-scienze-umane",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -89154,7 +90675,32 @@
        "citazione": "T. Detti, G. Gozzini, Storia contemporanea. Il Novecento (II volume), Pearson, 2021 (fino al cap.17)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757545.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
@@ -99307,7 +100853,32 @@
        "citazione": "T. Detti, G. Gozzini, Storia contemporanea. Il Novecento (II volume), Pearson, 2021 (fino al cap.17)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/corsi/1757547/insegnamenti-e-programmi",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
@@ -101111,6 +102682,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-22",
+       "iscrizioni_al": "2026-11-06",
+       "docenti": "MACEDI ELEONORA FORMICA MAURO FUSI VIERI",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "15:00",
        "luogo": null,
@@ -101118,6 +102701,30 @@
        "iscrizioni_dal": "2026-10-23",
        "iscrizioni_al": "2026-11-07",
        "docenti": "MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-26",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "MACEDI ELEONORA FORMICA MAURO FUSI VIERI",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": "MACEDI ELEONORA FORMICA MAURO FUSI VIERI",
        "note": null,
        "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -103937,12 +105544,49 @@
        "citazione": "Fusi, Giorgi, Lippolis, Caltagirone Fondamenti di Chimica: principi generali - esercizi. Idelson Gnocchi editore; ISBN: 978-88-79477857"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-19",
+       "iscrizioni_al": "2027-01-03",
+       "docenti": "MACEDI ELEONORA GIORGI LUCA MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-09",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "MACEDI ELEONORA GIORGI LUCA MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-23",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "MACEDI ELEONORA GIORGI LUCA MONTIS RICCARDO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757527.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lmr-02-conservazione-e-restauro-dei-beni-culturali-abilitante-ai-se-chimica-generale-e-inorganica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -106272,12 +107916,49 @@
      ],
      "url": "https://www.uniurb.it/insegnamenti-e-programmi/269907",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-02",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "DEVECCHI ALICE",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-16",
+       "iscrizioni_al": "2027-01-31",
+       "docenti": "DEVECCHI ALICE",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-30",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "DEVECCHI ALICE",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757527.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "id": "uniurb-lmr-02-conservazione-e-restauro-dei-beni-culturali-abilitante-ai-se-storia-dell-arte-contemporanea",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -108846,6 +110527,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-22",
+       "iscrizioni_al": "2026-11-06",
+       "docenti": "PIERGIOVANNI FRANCESCO FABRIZI FEDERICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-11-13",
        "ora": "14:00",
        "luogo": null,
@@ -111090,12 +112783,49 @@
        "citazione": "L. CALIFANO - F. FABRIZZI - M. RUBECHI, Guida ragionata alla Costituzione italiana, Maggioli, Rimini, 2024 (edizione blu)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "ROSA FRANCESCA CALIFANO LICIA DOMINICI ALLEGRA FURIANI RAMONA GALLI FEDERICO RUBECHI MASSIMO STEGHER GIULIASERENA TONELLI LUCA MARIA VASINO GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "ROSA FRANCESCA CALIFANO LICIA DOMINICI ALLEGRA FURIANI RAMONA GALLI FEDERICO RUBECHI MASSIMO STEGHER GIULIASERENA TONELLI LUCA MARIA VASINO GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-26",
+       "iscrizioni_al": "2027-02-05",
+       "docenti": "ROSA FRANCESCA CALIFANO LICIA DOMINICI ALLEGRA FURIANI RAMONA GALLI FEDERICO RUBECHI MASSIMO STEGHER GIULIASERENA TONELLI LUCA MARIA VASINO GIULIA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757526.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lmg-01-giurisprudenza-diritto-costituzionale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -111847,12 +113577,49 @@
        "citazione": "P.A. Samuelson, W.D. Nordhaus, C.A. Bollino, ECONOMIA, McGraw-Hill, 22^ Edizione, Capitoli 1, 2, 3, 4, 5, 6, 7, 8, 9, 18, 20, 21, 22, 23, 24, 25, 26."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "TEOBALDELLI DESIREE MINERVINI LEO FULVIO POLIDORI PAOLO ROMBALDONI ROSALBA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-11",
+       "iscrizioni_al": "2027-01-21",
+       "docenti": "TEOBALDELLI DESIREE MINERVINI LEO FULVIO POLIDORI PAOLO ROMBALDONI ROSALBA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-01",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": "TEOBALDELLI DESIREE MINERVINI LEO FULVIO POLIDORI PAOLO ROMBALDONI ROSALBA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757526.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lmg-01-giurisprudenza-economia-politica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -111893,12 +113660,49 @@
        "citazione": "Per approfondimenti o per altre impostazioni allo studio del diritto amministrativo, si possono consultare i seguenti manuali: M. D'Alberti, Lezioni di diritto amministrativo, Torino, Giappichelli, ult. ed.; D. Sorace, Diritto delle amministrazioni pubbliche: una introduzione, Bologna, Il Mulino, ult. ed; E. Casetta - F. Fracchia, Manuale di diritto amministrativo, Milano, Giuffre, ult. ed."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-30",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "GNES MATTEO ACCOTO ALESSIA TERESA DI GIOVANNI LUCA IARIA STEFANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "GNES MATTEO ACCOTO ALESSIA TERESA DI GIOVANNI LUCA IARIA STEFANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-27",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "GNES MATTEO ACCOTO ALESSIA TERESA DI GIOVANNI LUCA IARIA STEFANO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757526.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lmg-01-giurisprudenza-diritto-amministrativo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -114298,12 +116102,49 @@
        "citazione": "Tyler, R. W. (1987). The Five Most Significant Curriculum Events in the Twentieth Century. Educational Leadership, 44(4), 36-38 (disponibile su blended)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-17",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-02",
+       "iscrizioni_al": "2026-12-12",
+       "docenti": "MARTINI BERTA CATRICALA' ANGELO D'UGO ROSSELLA MARANI GIOVANNA MICHELINI MARIA CHIARA TOMBOLATO MONICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-30",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "MARTINI BERTA CATRICALA' ANGELO D'UGO ROSSELLA MARANI GIOVANNA MICHELINI MARIA CHIARA TOMBOLATO MONICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "MARTINI BERTA CATRICALA' ANGELO D'UGO ROSSELLA MARANI GIOVANNA MICHELINI MARIA CHIARA TOMBOLATO MONICA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757525.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-85-bis-scienze-della-formazione-primaria-didattica-generale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -115501,12 +117342,37 @@
        "citazione": "Baldacci M., La scuola oltre le character skills, Carocci, 2026"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "BALDACCI MASSIMO BOCCIOLESI ENRICO FIORETTI SILVIA MARANI GIOVANNA MICHELINI MARIA CHIARA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "BALDACCI MASSIMO BOCCIOLESI ENRICO FIORETTI SILVIA MARANI GIOVANNA MICHELINI MARIA CHIARA ODINI LUCA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757525.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-85-bis-scienze-della-formazione-primaria-pedagogia-generale",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -115766,12 +117632,37 @@
        "citazione": "A. Federici, M. Valentini, C. Tonini Cardinali, Il corpo educante, Aracne Editrice, Roma, 2008"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "VALENTINI MANUELA ALBANESE SABINA BECILLI GLORIA BIN VALERIA SCALBI LAURA TROIANO GIOVANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-26",
+       "iscrizioni_al": "2027-02-02",
+       "docenti": "VALENTINI MANUELA ALBANESE SABINA BECILLI GLORIA BIN VALERIA SCALBI LAURA TROIANO GIOVANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757525.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-85-bis-scienze-della-formazione-primaria-teoria-tecnica-e-didattica-dell-attivita",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -116735,12 +118626,37 @@
        "citazione": "AA. VV.., Sulla strada di una sociologia sistemico-costruttivista, DeriveApprodi, Bologna, 2027."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "MANFRE' GIORGIO COTTINI LUCIO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-01-20",
+       "docenti": "MANFRE' GIORGIO COTTINI LUCIO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757525.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-85-bis-scienze-della-formazione-primaria-sociologia-dell-educazione",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -116853,7 +118769,32 @@
        "citazione": "A. Vanoli, L'invenzione dell'Occidente, Laterza, 2024."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "CENTO MICHELE MONTESI BARBARA TONELLI ANNA",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757525.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
@@ -117424,12 +119365,37 @@
        "citazione": "Pani, R, Biolcati, R, & Sagliaschi, S. (2009). Psicologia Clinica e Psicopatologia per l'educazione e la formazione. Il Mulino"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "CIPOLLONE ELENA COLLI ANTONELLO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-04",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-20",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "CIPOLLONE ELENA COLLI ANTONELLO",
+       "note": null,
+       "fonte": "https://uniurb.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.uniurb.it/it/off/bandi/piano-degli-studi_1757525.pdf",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "id": "uniurb-lm-85-bis-scienze-della-formazione-primaria-psicologia-clinica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,

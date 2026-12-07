@@ -170,18 +170,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI PIETRAMALA PAOLAMARIA TRIPODI CATERINA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "11:30",
        "luogo": null,
@@ -189,18 +177,6 @@
        "iscrizioni_dal": "2026-11-30",
        "iscrizioni_al": "2026-12-13",
        "docenti": "MARINO GIUSEPPE COLAO VITTORIO INFANTE GENNARO MASCALI GIOVANNI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI PIETRAMALA PAOLAMARIA TRIPODI CATERINA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -2044,37 +2020,12 @@
        "citazione": "P. Marcellini, C. Sbordone, Esercitazioni di Matematica, Liguori."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CIOLLI FABIO ESPOSITO FRANCESCO MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TRIPODI CATERINA ZACCARO VINCENZO ANTONIO NATALE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-11-16",
-       "docenti": "CIOLLI FABIO ESPOSITO FRANCESCO MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TRIPODI CATERINA ZACCARO VINCENZO ANTONIO NATALE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/82978/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-27-chimica-27006081",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27006969",
@@ -2509,18 +2460,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "FLORIO EMILIA DELL'AGLIO LUCA SERPE ANNAROSA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "15:30",
        "luogo": null,
@@ -2783,25 +2722,12 @@
        "citazione": "D. Halliday, R. Resnik, K. Krane, \"Fisica 2\", Zanichelli editore"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-29",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "SINDONA ANTONIO CUPOLILLO ANNA MALARA FRANCESCO PLASTINA FRANCESCO RICCARDI PIERFRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/51558/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-27-chimica-27000121",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27002248",
@@ -7170,25 +7096,12 @@
        "citazione": "S.Sciarelli, 2024, La Gestione dell'Impresa. Tra teoria e pratica aziendale, Cedam, Padova."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "FASANO FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/52358/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-33-economia-27003008",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27008240",
@@ -7665,25 +7578,12 @@
      ],
      "url": "https://corsi.unical.it/activities/138886/",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "FASANO FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/29750/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unical-l-33-economia-27003008-a3",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27008245",
@@ -14402,37 +14302,12 @@
        "citazione": "Cambridge English for Scientists, di Tamzen Armer, Cambridge University Press."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "TING YEN-LING TERESA PARISE ROSELYN STILLO LUCIA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-17",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "TING YEN-LING TERESA PARISE ROSELYN STILLO LUCIA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/82974/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-30-fisica-28000002",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27005989",
@@ -19085,78 +18960,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "SAVAGLIO CLAUDIO FORTINO GIANCARLO GRAVINA RAFFAELE GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DODARO CARMINE CUTERI ANDREA D'AMBROSIO DONATO DE RANGO ALESSIO VITALE MICHELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-16",
        "ora": "16:00",
        "luogo": null,
@@ -19164,114 +18967,6 @@
        "iscrizioni_dal": "2026-10-03",
        "iscrizioni_al": "2026-11-14",
        "docenti": "ALFANO GIANVINCENZO GARRO ALFREDO MANDAGLIO DOMENICO MOLINARO CRISTIAN MONEA STEFANO FRANCESCO MONTEROSSO GIUSEPPINA PARISI FRANCESCO TRUBITSYNA IRINA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "ZUMPANO ESTER FLESCA SERGIO GRECO SERGIO GUZZO ANTONELLA RUGA TOMMASO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -20456,18 +20151,6 @@
        "docenti": "STRANIERO ALESSANDRA MARIA ARGENTINO ANTONIO DE PIETRO ORLANDO IAZZOLINO PAMELA VALENTI ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "SCARCELLO FRANCESCO ANGIULLI FABRIZIO FASSETTI FABIO FERRAGINA LUCA FLESCA SERGIO LONGO DAVIDE MARIO NISTICO' SIMONA PUGLIESE ANDREA TRUNFIO PAOLO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/33147/studyplans-activities/",
@@ -21042,12 +20725,61 @@
        "citazione": "M. V. D'Auria, O. Taglialatela Scafati, A. Zampella, Guida Ragionata allo Svolgimento di Esercizi di Chimica Organica, Loghia Editrice (NA), IV Ed., 2017."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "SICILIANO CARLO",
+       "note": null,
+       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "SICILIANO CARLO DI GIOIA MARIA LUISA LEGGIO ANTONELLA",
+       "note": null,
+       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-31",
+       "iscrizioni_al": "2027-02-13",
+       "docenti": "SICILIANO CARLO",
+       "note": null,
+       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-31",
+       "iscrizioni_al": "2027-02-13",
+       "docenti": "SICILIANO CARLO DI GIOIA MARIA LUISA LEGGIO ANTONELLA",
+       "note": null,
+       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/83183/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-29-informazione-scientifica-del-farmaco-e-delle-tecnologie-per-28000022",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "28000002",
@@ -25843,18 +25575,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "SCIUNZI BERARDINO ESPOSITO FRANCESCO MONTORO LUIGI MUGLIA LUIGI VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -26208,30 +25928,6 @@
        "docenti": "NICOLETTA FIORE PASQUALE CASTRIOTA MARCO GUZZI RITA MASTROBERARDINO ANNA PAGLIUSI PASQUALE",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "CAPUTO ROBERTO CASTRIOTA MARCO POLICICCHIO ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "CAPUTO ROBERTO CASTRIOTA MARCO POLICICCHIO ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/82976/studyplans-activities/",
@@ -26301,121 +25997,12 @@
      ],
      "url": "https://corsi.unical.it/activities/203006/",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-21",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-15",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-02-28",
-       "iscrizioni_al": "2027-03-10",
-       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-07",
-       "iscrizioni_al": "2027-03-20",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-22",
-       "iscrizioni_al": "2027-07-05",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-26",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/47959/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unical-l-7-ingegneria-civile-27002285",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27008554",
@@ -26626,30 +26213,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "STRAFACE SALVATORE MENDICINO GIUSEPPE SENATORE ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "STRAFACE SALVATORE MENDICINO GIUSEPPE SENATORE ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": null,
@@ -26657,18 +26220,6 @@
        "iscrizioni_dal": "2026-09-26",
        "iscrizioni_al": "2027-01-26",
        "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "STRAFACE SALVATORE MENDICINO GIUSEPPE SENATORE ALFONSO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -26693,18 +26244,6 @@
        "iscrizioni_dal": "2026-09-26",
        "iscrizioni_al": "2027-03-30",
        "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-07",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-05",
-       "docenti": "STRAFACE SALVATORE MENDICINO GIUSEPPE SENATORE ALFONSO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -26914,30 +26453,6 @@
        "iscrizioni_dal": "2026-10-22",
        "iscrizioni_al": "2026-11-05",
        "docenti": "BRUNO ROBERTO ARCURI NATALE CRISTAUDO ANTONIO FERRARO VITTORIO KALIAKATSOS DIMITRIOS",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-12",
-       "docenti": "FERRARO VITTORIO CRISTAUDO ANTONIO KALIAKATSOS DIMITRIOS NICOLETTI FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-19",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-17",
-       "docenti": "FERRARO VITTORIO CRISTAUDO ANTONIO KALIAKATSOS DIMITRIOS NICOLETTI FRANCESCO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -27325,18 +26840,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "ZINNO RAFFAELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:00",
        "luogo": null,
@@ -27344,30 +26847,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-03",
        "docenti": "GRECO FABRIZIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "ZINNO RAFFAELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-02",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-03-31",
-       "docenti": "ZINNO RAFFAELE",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -28708,42 +28187,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "11:30",
        "luogo": null,
@@ -28756,30 +28199,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DODARO CARMINE CUTERI ANDREA D'AMBROSIO DONATO DE RANGO ALESSIO VITALE MICHELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-16",
        "ora": "16:00",
        "luogo": null,
@@ -28787,114 +28206,6 @@
        "iscrizioni_dal": "2026-10-03",
        "iscrizioni_al": "2026-11-14",
        "docenti": "ALFANO GIANVINCENZO GARRO ALFREDO MANDAGLIO DOMENICO MOLINARO CRISTIAN MONEA STEFANO FRANCESCO MONTEROSSO GIUSEPPINA PARISI FRANCESCO TRUBITSYNA IRINA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "ZUMPANO ESTER FLESCA SERGIO GRECO SERGIO GUZZO ANTONELLA RUGA TOMMASO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -30317,18 +29628,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "SCIUNZI BERARDINO ESPOSITO FRANCESCO MONTORO LUIGI MUGLIA LUIGI VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -30780,42 +30079,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "11:30",
        "luogo": null,
@@ -30825,30 +30088,6 @@
        "docenti": "SAVAGLIO CLAUDIO FORTINO GIANCARLO GRAVINA RAFFAELE GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DODARO CARMINE CUTERI ANDREA D'AMBROSIO DONATO DE RANGO ALESSIO VITALE MICHELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -30876,42 +30115,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "15:00",
        "luogo": null,
@@ -30919,42 +30122,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-01-24",
        "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -31253,18 +30420,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "ARCURI NATALE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "16:00",
        "luogo": null,
@@ -31272,30 +30427,6 @@
        "iscrizioni_dal": "2026-10-22",
        "iscrizioni_al": "2026-11-05",
        "docenti": "BRUNO ROBERTO ARCURI NATALE CRISTAUDO ANTONIO FERRARO VITTORIO KALIAKATSOS DIMITRIOS",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-12",
-       "docenti": "FERRARO VITTORIO CRISTAUDO ANTONIO KALIAKATSOS DIMITRIOS NICOLETTI FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-19",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-17",
-       "docenti": "FERRARO VITTORIO CRISTAUDO ANTONIO KALIAKATSOS DIMITRIOS NICOLETTI FRANCESCO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -32027,18 +31158,6 @@
        "iscrizioni_dal": "2026-10-01",
        "iscrizioni_al": "2026-10-25",
        "docenti": "PUGLIESE PAOLO D'ALFONSO LUIGI FAMULARO DOMENICO FEDELE GIUSEPPE FRANZE' GIUSEPPE MURACA PIETRO MARIA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "FRANZE' GIUSEPPE CASTIGLIONE TERESA FAMULARO DOMENICO PERRONE DIEGO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -35669,18 +34788,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-16",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "ARGURIO PIETRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "14:30",
        "luogo": null,
@@ -35700,42 +34807,6 @@
        "iscrizioni_dal": "2026-10-30",
        "iscrizioni_al": "2026-12-13",
        "docenti": "GODBERT NICOLAS AIELLO IOLINDA MARINO NADIA PREJANO' MARIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "ARGURIO PIETRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "ARGURIO PIETRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-19",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-05",
-       "iscrizioni_al": "2027-03-18",
-       "docenti": "ARGURIO PIETRO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -35822,30 +34893,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:30",
        "luogo": null,
@@ -35855,42 +34902,6 @@
        "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "SAVAGLIO CLAUDIO FORTINO GIANCARLO GRAVINA RAFFAELE GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DODARO CARMINE CUTERI ANDREA D'AMBROSIO DONATO DE RANGO ALESSIO VITALE MICHELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -35913,102 +34924,6 @@
        "iscrizioni_dal": "2026-11-01",
        "iscrizioni_al": "2026-11-14",
        "docenti": "ZUMPANO ESTER FLESCA SERGIO GRECO SERGIO GUZZO ANTONELLA RUGA TOMMASO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -36216,18 +35131,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CAPUTI LORENZO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "15:30",
        "luogo": null,
@@ -36249,30 +35152,6 @@
        "docenti": "NICOLETTA FIORE PASQUALE CASTRIOTA MARCO GUZZI RITA MASTROBERARDINO ANNA PAGLIUSI PASQUALE",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "CAPUTO ROBERTO CASTRIOTA MARCO POLICICCHIO ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "CAPUTO ROBERTO CASTRIOTA MARCO POLICICCHIO ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/83233/studyplans-activities/",
@@ -36415,121 +35294,12 @@
        "citazione": "Adams, Calcolo Differenziale 2, Casa Editrice Ambrosiana"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-21",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-15",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-02-28",
-       "iscrizioni_al": "2027-03-10",
-       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-07",
-       "iscrizioni_al": "2027-03-20",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-22",
-       "iscrizioni_al": "2027-07-05",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-26",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/51559/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-9-ingegneria-meccanica-27002285",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27000070",
@@ -36663,18 +35433,6 @@
      "url": "https://corsi.unical.it/activities/206956/",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "ARCURI NATALE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-06",
@@ -37984,18 +36742,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-02",
        "ora": "09:00",
        "luogo": null,
@@ -38003,30 +36749,6 @@
        "iscrizioni_dal": "2026-10-18",
        "iscrizioni_al": "2026-10-31",
        "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "SAVAGLIO CLAUDIO FORTINO GIANCARLO GRAVINA RAFFAELE GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -38068,30 +36790,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "ZUMPANO ESTER FLESCA SERGIO GRECO SERGIO GUZZO ANTONELLA RUGA TOMMASO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:30",
        "luogo": null,
@@ -38104,42 +36802,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:30",
        "luogo": null,
@@ -38147,30 +36809,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-02-06",
        "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -38789,18 +37427,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-10",
        "ora": "15:00",
        "luogo": null,
@@ -38825,18 +37451,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "15:30",
        "luogo": null,
@@ -38849,30 +37463,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2027-03-30",
-       "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-07",
        "ora": "15:30",
        "luogo": null,
@@ -38880,42 +37470,6 @@
        "iscrizioni_dal": "2027-03-22",
        "iscrizioni_al": "2027-04-05",
        "docenti": "STRAFACE SALVATORE MENDICINO GIUSEPPE SENATORE ALFONSO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2027-06-08",
-       "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2027-07-13",
-       "docenti": "GAUDIO ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-26",
-       "iscrizioni_al": "2027-09-14",
-       "docenti": "GAUDIO ROBERTO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -38987,18 +37541,6 @@
        "iscrizioni_dal": "2026-09-11",
        "iscrizioni_al": "2026-10-23",
        "docenti": "ZINNO RAFFAELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "GRECO FABRIZIO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -48686,18 +47228,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "TROMBETTA ALESSANDRO ESPOSITO FRANCESCO MAROTTA CORRADO MARIANO MONTORO LUIGI MUGLIA LUIGI RIEY GIUSEPPE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -48975,25 +47505,12 @@
        "citazione": "D.C. Giancoli – Physics – Prentice Hall"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "VALENTINI FRANCESCO PAPAGNO MARCO VELTRI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/72572/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-l-35-matematica-27002034",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "28000002",
@@ -49084,42 +47601,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-21",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "09:00",
        "luogo": null,
@@ -49139,54 +47620,6 @@
        "iscrizioni_dal": "2027-02-28",
        "iscrizioni_al": "2027-03-10",
        "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-07",
-       "iscrizioni_al": "2027-03-20",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-22",
-       "iscrizioni_al": "2027-07-05",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-26",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MAURO SIMONE MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TROMBETTA ALESSANDRO VUONO DOMENICO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -52504,30 +50937,6 @@
        "docenti": "NOCE TIZIANA BEONIO-BROCCHIERI VITTORIO HAJIME CATALANO GILDA CREATINI FEDERICO ROVINELLO MARCO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "MASSARA KATIA GIORDANO ROSARIO FRANCESCO KOSTNER FRANCESCO SAPUTO ANDREA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "SAPUTO ANDREA KOSTNER FRANCESCO MASSARA KATIA SCHIPANI MARIANGELA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -60867,25 +59276,12 @@
      ],
      "url": "https://corsi.unical.it/activities/205416/",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-27",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "SORANZO ALESSANDRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/50562/studyplans-activities/",
      "verificato_il": "2026-10-17",
      "stato_libri": "da_aggiungere",
      "id": "unical-l-19-scienze-dell-educazione-27001104",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27007321",
@@ -61118,25 +59514,12 @@
      ],
      "url": "https://corsi.unical.it/activities/134370/",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-27",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "SORANZO ALESSANDRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/27752/studyplans-activities/",
      "verificato_il": "2026-10-17",
      "stato_libri": "da_aggiungere",
      "id": "unical-l-19-scienze-dell-educazione-27001104-a3",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27007578",
@@ -62699,18 +61082,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARINO GIUSEPPE COLAO VITTORIO INFANTE GENNARO MASCALI GIOVANNI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-16",
        "ora": "14:30",
        "luogo": null,
@@ -62934,66 +61305,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-27",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "SAVAGLIO CLAUDIO FORTINO GIANCARLO GRAVINA RAFFAELE GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DODARO CARMINE CUTERI ANDREA D'AMBROSIO DONATO DE RANGO ALESSIO VITALE MICHELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "15:30",
        "luogo": null,
@@ -63018,30 +61329,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "ZUMPANO ESTER FLESCA SERGIO GRECO SERGIO GUZZO ANTONELLA RUGA TOMMASO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:30",
        "luogo": null,
@@ -63054,42 +61341,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:30",
        "luogo": null,
@@ -63097,30 +61348,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-02-06",
        "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -67567,18 +65794,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "GOLEMME ATTILIO DE LUCA GIUSEPPINA NICOTERA ISABELLA OLIVIERO ROSSI CESARE TERMINE ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-11",
@@ -75361,73 +73576,12 @@
        "citazione": "Emmerson, P. 2010. Business Grammar Builder, Macmillan."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "MARCELLA VANESSA DE BARTOLO ANNA MARIA JIMENEZ JEAN MARGUERITE PIZZICONI SERGIO ROBINSON IAN MICHAEL",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "MARCELLA VANESSA DE BARTOLO ANNA MARIA JIMENEZ JEAN MARGUERITE PIZZICONI SERGIO ROBINSON IAN MICHAEL",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-02-22",
-       "iscrizioni_al": "2027-03-11",
-       "docenti": "MARCELLA VANESSA DE BARTOLO ANNA MARIA JIMENEZ JEAN MARGUERITE PIZZICONI SERGIO ROBINSON IAN MICHAEL",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-01",
-       "iscrizioni_al": "2027-06-16",
-       "docenti": "MARCELLA VANESSA DE BARTOLO ANNA MARIA JIMENEZ JEAN MARGUERITE PIZZICONI SERGIO ROBINSON IAN MICHAEL",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-06-14",
-       "iscrizioni_al": "2027-07-01",
-       "docenti": "MARCELLA VANESSA DE BARTOLO ANNA MARIA JIMENEZ JEAN MARGUERITE PIZZICONI SERGIO ROBINSON IAN MICHAEL",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/83219/studyplans-activities/",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unical-l-41-statistica-per-data-science-27003006",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27003004",
@@ -76100,25 +74254,12 @@
        "citazione": "S.Sciarelli, 2024, La Gestione dell'Impresa. Tra teoria e pratica aziendale, Cedam, Padova."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "FASANO FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/49758/studyplans-activities/",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unical-l-41-statistica-per-data-science-27003008",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27000002",
@@ -86537,73 +84678,12 @@
        "citazione": "F.M. Palombino, Introduzione al diritto internazionale, III ed., Laterza, 2024 o, in alternativa, B. Conforti e M. Iovane, Diritto internazionale, XII ed. riveduta e aggiornata, Editoriale Scientifica, 2023."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "DI TURI CLAUDIO CRISTARELLA ORISTANO MARIAIDA VECCHI FABIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "18:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "DI TURI CLAUDIO CRISTARELLA ORISTANO MARIAIDA VECCHI FABIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "DI TURI CLAUDIO CRISTARELLA ORISTANO MARIAIDA VECCHI FABIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "18:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "DI TURI CLAUDIO CRISTARELLA ORISTANO MARIAIDA VECCHI FABIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-07",
-       "ora": "18:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-17",
-       "iscrizioni_al": "2027-04-05",
-       "docenti": "DI TURI CLAUDIO CRISTARELLA ORISTANO MARIAIDA VECCHI FABIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/51962/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-lm-81-cooperazione-sviluppo-ecologia-27004026",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     }
    ],
    "curricula": [
@@ -88279,66 +86359,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE RANGO ALESSIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "GARRO ALFREDO ANGIULLI FABRIZIO GRECO SERGIO PALOPOLI LUIGI PARISI FRANCESCO PUGLIESE ANDREA SCARCELLO FRANCESCO ZUMPANO ESTER",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "SAVAGLIO CLAUDIO FORTINO GIANCARLO GRAVINA RAFFAELE GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DODARO CARMINE CUTERI ANDREA D'AMBROSIO DONATO DE RANGO ALESSIO VITALE MICHELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-07",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-16",
        "ora": "16:00",
        "luogo": null,
@@ -88346,18 +86366,6 @@
        "iscrizioni_dal": "2026-10-03",
        "iscrizioni_al": "2026-11-14",
        "docenti": "ALFANO GIANVINCENZO GARRO ALFREDO MANDAGLIO DOMENICO MOLINARO CRISTIAN MONEA STEFANO FRANCESCO MONTEROSSO GIUSEPPINA PARISI FRANCESCO TRUBITSYNA IRINA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "ZUMPANO ESTER FLESCA SERGIO GRECO SERGIO GUZZO ANTONELLA RUGA TOMMASO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -88372,18 +86380,6 @@
        "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -88399,18 +86395,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GUZZO ANTONELLA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -88423,18 +86407,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "SPATARO WILLIAM D'AMBROSIO DONATO DE RANGO ALESSIO PARISE ROBERTO RONGO ROCCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-12",
        "ora": "09:00",
        "luogo": null,
@@ -88442,18 +86414,6 @@
        "iscrizioni_dal": "2027-01-28",
        "iscrizioni_al": "2027-02-10",
        "docenti": "FAZZINGA BETTINA CESARIO EUGENIO FLESCA SERGIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "GUZZO ANTONELLA",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -137095,42 +135055,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "MAZZONE GLORIA AIELLO IOLINDA MARINO NADIA PREJANO' MARIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "MARINO NADIA AIELLO IOLINDA GODBERT NICOLAS LA DEDA MASSIMO SCARPELLI FRANCESCA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "MAZZONE GLORIA AIELLO IOLINDA MARINO NADIA PREJANO' MARIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:30",
        "luogo": null,
@@ -139742,18 +137666,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "GOLEMME ATTILIO DE LUCA GIUSEPPINA NICOTERA ISABELLA OLIVIERO ROSSI CESARE TERMINE ROBERTO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-11",
        "ora": "14:30",
        "luogo": null,
@@ -141477,30 +139389,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "CUPOLILLO ANNA CAPUTI LORENZO DE LUCA ORESTE FAZIO SALVATORE GRECO ANTONELLA MALARA FRANCESCO PLASTINA FRANCESCO SINDONA ANTONIO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CAPUTI LORENZO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-12",
@@ -146943,36 +144831,12 @@
       {
        "tipo": "appello",
        "data": "2026-11-05",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "TROMBETTA ALESSANDRO ESPOSITO FRANCESCO MAROTTA CORRADO MARIANO MONTORO LUIGI MUGLIA LUIGI RIEY GIUSEPPE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-10-21",
        "iscrizioni_al": "2026-11-03",
        "docenti": "IANDOLI FELICE ESPOSITO FRANCESCO MONTORO LUIGI RIEY GIUSEPPE SCARCELLA MARIA ANTONIETTA SCIUNZI BERARDINO SPADARO GIUSEPPE TROMBETTA ALESSANDRO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-17",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "SCIUNZI BERARDINO ESPOSITO FRANCESCO MONTORO LUIGI MUGLIA LUIGI VUONO DOMENICO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -147851,30 +145715,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-15",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-02-28",
-       "iscrizioni_al": "2027-03-10",
-       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-22",
        "ora": "09:00",
        "luogo": null,
@@ -148180,30 +146020,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-12",
-       "docenti": "FERRARO VITTORIO CRISTAUDO ANTONIO KALIAKATSOS DIMITRIOS NICOLETTI FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-19",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-11-17",
-       "docenti": "FERRARO VITTORIO CRISTAUDO ANTONIO KALIAKATSOS DIMITRIOS NICOLETTI FRANCESCO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:00",
        "luogo": null,
@@ -148429,18 +146245,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-23",
-       "docenti": "ZINNO RAFFAELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:00",
        "luogo": null,
@@ -148450,30 +146254,6 @@
        "docenti": "GRECO FABRIZIO DE MAIO UMBERTO GAETANO DANIELE LEONETTI LORENZO LONETTI PAOLO NEVONE BLASI PAOLO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "ZINNO RAFFAELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-02",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-03-31",
-       "docenti": "ZINNO RAFFAELE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/31949/studyplans-activities/",
@@ -149488,61 +147268,12 @@
        "citazione": "Berardi R. Fondamenti di Geotecnica, CittàStudi Edizioni"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-17",
-       "docenti": "ZIMMARO PAOLO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "ZIMMARO PAOLO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "ZIMMARO PAOLO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-21",
-       "iscrizioni_al": "2027-03-06",
-       "docenti": "ZIMMARO PAOLO",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/20743/studyplans-activities/",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unical-lm-4-c-u-ingegneria-edile-architettura-27000017",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27000337",
@@ -152813,37 +150544,12 @@
        "citazione": "Gimigliano, Peggion, Elementi di matematica, Milano, UTET Università, 2021."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "CIOLLI FABIO ESPOSITO FRANCESCO MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TRIPODI CATERINA ZACCARO VINCENZO ANTONIO NATALE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-11-16",
-       "docenti": "CIOLLI FABIO ESPOSITO FRANCESCO MONTORO LUIGI RIEY GIUSEPPE SCIUNZI BERARDINO TRIPODI CATERINA ZACCARO VINCENZO ANTONIO NATALE",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://storage.portale.unical.it/api/ricerca/cds/72773/studyplans-activities/",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "unical-lm-85-bis-scienze-della-formazione-primaria-27006081",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "27005416",
@@ -153533,18 +151239,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-06",
        "docenti": "FLORIO EMILIA DELL'AGLIO LUCA SERPE ANNAROSA",
-       "note": null,
-       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "CHIASELOTTI GIAMPIERO INFANTE GENNARO INFUSINO FEDERICO GIOVANNI OLIVERIO PAOLO ANTONIO",
        "note": null,
        "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }

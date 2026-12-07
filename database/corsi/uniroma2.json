@@ -45001,85 +45001,12 @@
        "citazione": "J.E. Huheey, E.A. Keiter, R.L. Keiter, Chimica Inorganica. Principi, strutture, reattività. Piccin"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": "Aula 12, Aula G2B, Macroarea di Scienze Matematiche, Fisiche e Naturali",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LEMBO ANGELO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-02",
-       "ora": "09:00",
-       "luogo": "Aula 12, Aula G2B, Macroarea di Scienze Matematiche, Fisiche e Naturali",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LEMBO ANGELO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "09:00",
-       "luogo": "Aula 12, Aula G2B, Macroarea di Scienze Matematiche, Fisiche e Naturali",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LEMBO ANGELO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-28",
-       "ora": "09:00",
-       "luogo": "Aula 12, Macroarea di Scienze Matematiche, Fisiche e Naturali",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LEMBO ANGELO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": "Aula G2B, Macroarea di Scienze Matematiche, Fisiche e Naturali",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LEMBO ANGELO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-14",
-       "ora": "09:00",
-       "luogo": "Aula 12, Macroarea di Scienze Matematiche, Fisiche e Naturali",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "LEMBO ANGELO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=1ed1e691-f328-46da-9819-1e27bfee6bb3&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-27-chimica-8068172"
     },
     {
@@ -100493,18 +100420,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, AULA C2, Aula C11, AULA C6, Macroarea di Ingegneria",
@@ -102861,12 +102776,241 @@
        "citazione": "P. Marcellini, C. Sbordone. Esercitazioni di Matematica, vol. 1 (parte I e II), Liguori"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "14:00",
+       "luogo": "AULA A1, AULA A2, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-04",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "09:00",
+       "luogo": "Aula 2, Macroarea di Ingegneria",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-24",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-26",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-18",
+       "ora": "09:00",
+       "luogo": "AULA A1, Macroarea di Ingegneria",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-24",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-25",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-09",
+       "ora": "09:00",
+       "luogo": "AULA A1, Macroarea di Ingegneria",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-15",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-16",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-03",
+       "ora": "09:00",
+       "luogo": "AULA A1, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-09",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-10",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "09:00",
+       "luogo": "AULA A1, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-23",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-24",
+       "ora": "09:00",
+       "luogo": "Aula C11, Macroarea di Ingegneria",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ISOLA TOMMASO",
+       "note": null,
+       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
+      }
+     ],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=024c46a0-fb15-42e7-a7c5-56983d27838b&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "id": "uniroma2-l-23-ingegneria-dell-edilizia-80300345"
     },
     {
@@ -102912,18 +103056,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": "AULA A1, AULA A3, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "(SECONDO ESONERO) GEOMETRIA Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello I - sessione invernale",
        "data": "2027-01-25",
        "ora": "10:00",
@@ -102937,30 +103069,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "Geometria Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": "AULA A1, AULA A3, AULA A2, Aula B2, Aula B4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "Geometria Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello II - sessione invernale",
        "data": "2027-02-16",
        "ora": "10:00",
@@ -102971,54 +103079,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/224124-Geometria"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "Geometria Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "Geometria Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "09:00",
-       "luogo": "AULA A2, AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "Geometria Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": "AULA A4, Aula B4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FLAMINI FLAMINIO",
-       "note": "Geometria Ing. Medica, Civile e Ambientale",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=024c46a0-fb15-42e7-a7c5-56983d27838b&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -105168,18 +105228,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-27",
@@ -107397,18 +107445,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-27",
@@ -109713,18 +109749,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, AULA C2, Aula C11, AULA C6, Macroarea di Ingegneria",
@@ -110283,84 +110307,11 @@
        "citazione": "Cay Horstmann, Rance D. Necaise, Concetti di Informatica e Fondamenti di Python, Maggioli Editore, 2014 Cay Horstmann, Rance D. Necaise, Concetti di Informatica e Fondamenti di Python, Maggioli Editore, 2014"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": "Aula 1, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": "AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": "AULA A2, AULA A1, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "09:00",
-       "luogo": "AULA A1, AULA A2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-03",
-       "ora": "09:00",
-       "luogo": "AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-17",
-       "ora": "09:00",
-       "luogo": "AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=9eae7fb8-0f6f-4635-9879-639d813289de&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-9-ingegneria-gestionale-80300463"
     },
     {
@@ -110603,84 +110554,11 @@
      ],
      "url": "https://uniroma2public.gomp.it/PublicData?uid=9eae7fb8-0f6f-4635-9879-639d813289de&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": "Aula 2, Aula 3, Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": "Aula B2, Aula B4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-22",
-       "ora": "09:00",
-       "luogo": "AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=9eae7fb8-0f6f-4635-9879-639d813289de&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-9-ingegneria-gestionale-8037423"
     },
     {
@@ -114341,30 +114219,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, AULA C2, Aula C11, AULA C6, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, Aula C11, AULA C2, AULA C6, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello II - sessione invernale",
        "data": "2027-02-27",
        "ora": "09:30",
@@ -114375,54 +114229,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/224149-Analisi-Matematica-I"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-08",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-20",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=42bc5bcb-62d9-48b1-b643-36987e3c8d26&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -114656,18 +114462,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MONTESPERELLI GIAMPIERO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello I - sessione invernale",
        "data": "2027-02-03",
        "ora": "09:30",
@@ -114678,18 +114472,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/223988-Fondamenti-Di-Chimica-Dei-Materiali"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MONTESPERELLI GIAMPIERO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -114706,18 +114488,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-17",
-       "ora": "09:00",
-       "luogo": "Aula C1, AULA C6, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MONTESPERELLI GIAMPIERO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello III - sessione estiva",
        "data": "2027-06-17",
        "ora": "09:30",
@@ -114728,18 +114498,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/223988-Fondamenti-Di-Chimica-Dei-Materiali"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": "Aula C1, AULA C6, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MONTESPERELLI GIAMPIERO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -114756,18 +114514,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-02",
-       "ora": "09:00",
-       "luogo": "Aula C1, AULA C2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MONTESPERELLI GIAMPIERO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello V - sessione autunnale",
        "data": "2027-09-02",
        "ora": "09:30",
@@ -114778,18 +114524,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/223988-Fondamenti-Di-Chimica-Dei-Materiali"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-15",
-       "ora": "09:00",
-       "luogo": "AULA C6, Aula 1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MONTESPERELLI GIAMPIERO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -114863,97 +114597,12 @@
        "citazione": "Mazzoldi Saggion Voci, - Problemi di Fisica Generale Meccanica Termodinamica - edizioni Cortina"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-26",
-       "ora": "09:00",
-       "luogo": "Aula B16, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": "AULA A2, AULA A4, Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, Aula B2, Aula B4, Aula C1, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MILANI ENRICO, MARINELLI MARCO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A2, AULA A4, Aula B2, Aula B4, Aula C1, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MILANI ENRICO, MARINELLI MARCO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A2, AULA A4, Aula B2, Aula B4, Aula C1, AULA A1, AULA A3, Aula B1, AULA B3, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MILANI ENRICO, MARINELLI MARCO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A2, AULA A4, Aula B2, Aula B4, Aula C1, AULA A1, AULA A3, Aula B1, AULA B3, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MILANI ENRICO, MARINELLI MARCO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "09:00",
-       "luogo": "Aula 1, AULA B3, AULA A3, AULA A1, AULA A4, AULA A2, Aula C1, Aula B4, Aula B2, Aula B1, Aula 6, Aula 4, Aula 3, Aula 2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MILANI ENRICO, MARINELLI MARCO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-16",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A4, Aula B4, Aula C1, AULA A1, AULA A3, Aula B1, AULA B3, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MILANI ENRICO, MARINELLI MARCO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=42bc5bcb-62d9-48b1-b643-36987e3c8d26&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-9-ingegneria-gestionale-1627324-80300465"
     },
     {
@@ -114983,84 +114632,11 @@
        "citazione": "Cay Horstmann, Rance D. Necaise, Concetti di Informatica e Fondamenti di Python, Maggioli Editore, 2014"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": "Aula 1, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": "AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": "AULA A2, AULA A1, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "09:00",
-       "luogo": "AULA A1, AULA A2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-03",
-       "ora": "09:00",
-       "luogo": "AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-17",
-       "ora": "09:00",
-       "luogo": "AULA A4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SALSANO STEFANO DOMENICO, BRACCIALE LORENZO",
-       "note": "Prof. Zanzotto",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=42bc5bcb-62d9-48b1-b643-36987e3c8d26&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-9-ingegneria-gestionale-1627324-80300463"
     },
     {
@@ -115077,84 +114653,11 @@
      ],
      "url": "https://uniroma2public.gomp.it/PublicData?uid=42bc5bcb-62d9-48b1-b643-36987e3c8d26&mode=CourseDetail&iso=ita&academicYear=2026",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 3, Aula 4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VIVIANI FILIPPO",
-       "note": "GEOMETRIA PER CANALI 1-2-3",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 3, Aula 4, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VIVIANI FILIPPO",
-       "note": "Prenotazione per Geometria Canale 1-2-3",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": "Aula 1, AULA A4, AULA A2, Aula 4, Aula 3, Aula 2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VIVIANI FILIPPO",
-       "note": "Prenotazione per Geometria Canale 1-2-3",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 3, Aula 4, Aula 2, AULA A1, AULA A2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VIVIANI FILIPPO",
-       "note": "Prenotazione per Geometria Canale 1-2-3",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 3, Aula 4, Aula 2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VIVIANI FILIPPO",
-       "note": "Prenotazione per Geometria Canale 1-2-3",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-24",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 3, Aula 4, Aula 2, Macroarea di Ingegneria",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VIVIANI FILIPPO",
-       "note": "Prenotazione per Geometria Canale 1-2-3",
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=42bc5bcb-62d9-48b1-b643-36987e3c8d26&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-9-ingegneria-gestionale-1627324-80300464",
      "modalita_esame": "scritto e orale"
     },
@@ -115305,85 +114808,12 @@
        "citazione": "Nigro Voci, - Problemi di Fisica Generale Elettromagnetismo e ottica - edizioni Cortina"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": "Aula 2, Aula 3, Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": "Aula B2, Aula B4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-22",
-       "ora": "09:00",
-       "luogo": "AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=42bc5bcb-62d9-48b1-b643-36987e3c8d26&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-9-ingegneria-gestionale-1627324-8037423"
     },
     {
@@ -117426,97 +116856,12 @@
        "citazione": "S. Salsa, A. Squellati: Esercizi di Matematica Vol 1, Zanichelli."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, AULA C2, Aula C11, AULA C6, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, Aula C11, AULA C2, AULA C6, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-08",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-20",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "D'APRILE TERESA CARMEN, CUTRI' ALESSANDRA",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      }
-     ],
+     "esami": [],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=669b8cad-ef01-42fc-9714-13433bba8f10&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-8-ingegneria-informatica-80300468"
     },
     {
@@ -120214,18 +119559,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, AULA C2, Aula C11, AULA C6, Macroarea di Ingegneria",
@@ -120301,7 +119634,7 @@
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "id": "uniroma2-l-9-ingegneria-meccanica-8037535",
      "codici_alternativi": [
       "80300468"
@@ -123126,18 +122459,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": "Aula 1, Aula 2, Aula 3, Aula 4, Aula 6, AULA A1, AULA A2, AULA A3, AULA A4, Aula B1, Aula B2, AULA B3, Aula B4, Aula C1, AULA C2, Aula C11, AULA C6, Macroarea di Ingegneria",
@@ -123930,30 +123251,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": "Aula 2, Aula 3, Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello VI - sessione invernale",
        "data": "2027-02-16",
        "ora": "09:00",
@@ -123980,18 +123277,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello III - sessione invernale",
        "data": "2027-06-15",
        "ora": "14:00",
@@ -124002,18 +123287,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/224561-Fisica-Generale-II"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": "09:00",
-       "luogo": "Aula 1, Aula 2, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -124043,18 +123316,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": "Aula B2, Aula B4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Appello VI - sessione invernale",
        "data": "2027-09-17",
        "ora": "14:00",
@@ -124065,18 +123326,6 @@
        "docenti": null,
        "note": "Esame Finale",
        "fonte": "https://didatticaweb.uniroma2.it/it/esami/index/insegnamento/224561-Fisica-Generale-II"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-22",
-       "ora": "09:00",
-       "luogo": "AULA A3, AULA A4, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PAOLONI STEFANO, ZAMMIT UGO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=e10d3948-530a-47ae-82d0-a4f5d1ff0b79&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -125506,18 +124755,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": "Aula B1, Macroarea di Ingegneria",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PERFETTI PAOLO",
-       "note": null,
-       "fonte": "https://easyacademy.uniroma2.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-27",
@@ -216186,7 +215423,7 @@
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=6cde03fd-8e7c-4eb7-b518-e70f43cdaea4&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "id": "uniroma2-l-35-scienze-e-tecnologie-per-i-media-8065664",
      "modalita_esame": "scritto e orale"
     },
@@ -402443,7 +401680,7 @@
      "fonte": "https://uniroma2public.gomp.it/PublicData?uid=d46754ea-5196-4bb0-8a03-1490a2814f75&mode=CourseDetail&iso=ita&academicYear=2025",
      "verificato_il": "2026-10-20",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "id": "uniroma2-lm-sc-mat-scienza-e-tecnologia-dei-materiali-8067452",
      "codici_alternativi": [
       "8068237"
@@ -461873,7 +461110,7 @@
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "id": "uniroma2-lm-4-c-u-ingegneria-edile-architettura-8037664",
      "codici_alternativi": [
       "80300386"

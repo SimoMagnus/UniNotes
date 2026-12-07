@@ -13051,7 +13051,7 @@
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale con unico voto",
      "id": "unisa-l-33-economia-e-commercio-0212400040",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "codici_alternativi": [
       "SE12400022"
      ]
@@ -110804,13 +110804,26 @@
        "citazione": "SIBILIO, M. & AIELLO, P. (2015) (A CURA DI). FORMAZIONE E RICERCA PER UNA DIDATTICA INCLUSIVA. MILANO: FRANCOANGELI."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-15",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2026-12-10",
+       "docenti": "DI TORE STEFANO",
+       "note": null,
+       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unisa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisa-l-39-scienze-del-servizio-sociale-tp12900015",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "TP12900014",

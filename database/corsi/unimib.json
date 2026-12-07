@@ -245157,12 +245157,49 @@
        "citazione": "Aa. Vv. Diritto industriale, proprietà intellettuale e concorrenza, Giappichelli, ultima edizione"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "13:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-05",
+       "docenti": "CAPRA DOMENICO ALDROVANDI PAOLO",
+       "note": null,
+       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "13:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "CAPRA DOMENICO ALDROVANDI PAOLO",
+       "note": null,
+       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-04-08",
+       "ora": "13:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-03-19",
+       "iscrizioni_al": "2027-04-05",
+       "docenti": "CAPRA DOMENICO ALDROVANDI PAOLO",
+       "note": null,
+       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://elearning.unimib.it/course/index.php?categoryid=12634",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unimib-lm-77-scienze-economico-aziendali-f7703m011",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://elearning.unimib.it/course/info.php?id=68475"
     },
     {

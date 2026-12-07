@@ -7752,18 +7752,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "SCALABRINO SIMONE",
-       "note": null,
-       "fonte": "https://unimol.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "15:00",
        "luogo": null,
@@ -15730,13 +15718,26 @@
        "citazione": "Bersani F. et al, Fisica biomedica, Piccin-Nuova Libraria, 2010."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-03",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-29",
+       "docenti": "GIOIOSA ANTONIO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unimol.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimol-l-13-scienze-biologiche-410r005",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "410R007",
@@ -23877,13 +23878,26 @@
        "citazione": "R. De Luca, F. Romeo, “Fisica in 48 ore”, 2023, EdiSES Università, Napoli - Halliday D., Resnick R., Walker J., “Fondamenti di Fisica - Meccanica, Onde, Termodinamica, Elettromagnetismo, Ottica.”, (VIII Edizione) Casa editrice Ambrosiana, Milano. - Gordon J. R., McGrew R. V., Serway R. A., Jewett J. W., “Esercizi di Fisica guida ragionata alla soluzione” (V Edizione), EdiSES Università, Napoli"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-04",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-15",
+       "iscrizioni_al": "2026-10-30",
+       "docenti": "ANGELICO RUGGERO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://apistrapi.unimol.it/uploads/420_2026_pds_c8e8ffcf81.pdf",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimol-l-25-scienze-e-tecnologie-agrarie-e-forestali-420r002",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -28470,13 +28484,62 @@
        "citazione": "I testi di riferimento sono i seguenti: 1. Cellini R. (2019) “Politica economica. Introduzione ai modelli fondamentali” III Edizione – McGrawHill, Cap. 1, 3, 6, 7, 8, 9, 10, 11, 12, 16, 17, 18, 19, 23, 24 2. De Grauwe, P., (2018) “Economia dell’unione monetaria” XI Edizione- Il Mulino, cap. 1, 2, 3 e 4 Materiale di supporto alla didattica che verrà reso disponibile durante il corso."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-10",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-21",
+       "iscrizioni_al": "2026-11-05",
+       "docenti": "RESCE GIULIANO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-01-21",
+       "docenti": "RESCE GIULIANO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-01-28",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "RESCE GIULIANO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-03-10",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-02-18",
+       "iscrizioni_al": "2027-03-05",
+       "docenti": "RESCE GIULIANO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimol.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimol-l-36-l-16-scienze-politiche-amministrazione-e-relazioni-internazionali-431011",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "431009",
@@ -59002,13 +59065,50 @@
      ],
      "url": "https://unimol.coursecatalogue.cineca.it/insegnamenti/2028/31312859/2025/10002?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-17",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-02",
+       "iscrizioni_al": "2026-11-12",
+       "docenti": "RASI FEDERICO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-11",
+       "iscrizioni_al": "2027-01-21",
+       "docenti": "RASI FEDERICO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-23",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-08",
+       "iscrizioni_al": "2027-02-18",
+       "docenti": "RASI FEDERICO",
+       "note": null,
+       "fonte": "https://unimol.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimol.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unimol-lmg-01-giurisprudenza-1430019",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "1430029",

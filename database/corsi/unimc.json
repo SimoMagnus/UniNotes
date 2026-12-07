@@ -613,13 +613,26 @@
        "citazione": "(A); Bartolini F., Bonomo B., Gagliardi A., L'Europa del Novecento. Una storia, a cura di L. Rapone; Carocci Roma; 2020; Pagine/Capitoli: pp. 15-436; 9788843099849"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-03",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-10-05",
+       "iscrizioni_al": "2026-10-25",
+       "docenti": "BARTOLINI FRANCESCO",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-1-l-15-beni-culturali-e-turismo-l21-010",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "L21R-045",
@@ -1588,13 +1601,26 @@
        "citazione": "(A); Bartolini F., Bonomo B., Gagliardi A., L'Europa del Novecento. Una storia, a cura di L. Rapone; Carocci Roma; 2020; Pagine/Capitoli: pp. 15-436; 9788843099849"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-03",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-10-05",
+       "iscrizioni_al": "2026-10-25",
+       "docenti": "BARTOLINI FRANCESCO",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-1-l-15-beni-culturali-e-turismo-l21-010-a2",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -17209,18 +17235,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "CIPOLLETTA GIORGIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "10:00",
        "luogo": null,
@@ -17245,18 +17259,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "CIPOLLETTA GIORGIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": "10:00",
        "luogo": null,
@@ -17264,30 +17266,6 @@
        "iscrizioni_dal": "2027-01-13",
        "iscrizioni_al": "2027-01-25",
        "docenti": "GODANI PAOLO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "CIPOLLETTA GIORGIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "CIPOLLETTA GIORGIO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -25349,62 +25327,13 @@
        "citazione": "(A) Sjåfjell B., Bruner C.M. (a cura di); The Cambridge Handbook of Corporate Law, Corporate Governance and Sustainability; Cambridge University Press Cambridge; 2019; Capitoli 1, 6, 14, 46, 47; 978-1108473293, 978-1108658386"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "MARASA' FLAMINIA ALEJANDRA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARASA' FLAMINIA ALEJANDRA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "MARASA' FLAMINIA ALEJANDRA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "MARASA' FLAMINIA ALEJANDRA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-14-international-european-and-comparative-legal-studies-iecols-b983",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "C10530",
@@ -27737,18 +27666,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "CRESTI ROBERTO MANCINO ANTON GIULIO ORSATI FLAVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-15",
@@ -46278,18 +46195,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "MALINCONICO EMMA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "09:00",
        "luogo": null,
@@ -46309,30 +46214,6 @@
        "iscrizioni_dal": "2026-12-23",
        "iscrizioni_al": "2027-01-05",
        "docenti": "ALESSANDRINI SABRINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MALINCONICO EMMA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "MALINCONICO EMMA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -46362,18 +46243,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MALINCONICO EMMA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-08",
        "ora": "09:00",
        "luogo": null,
@@ -46381,18 +46250,6 @@
        "iscrizioni_dal": "2027-02-21",
        "iscrizioni_al": "2027-03-06",
        "docenti": "ALESSANDRINI SABRINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-22",
-       "iscrizioni_al": "2027-03-05",
-       "docenti": "MALINCONICO EMMA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -46570,30 +46427,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-29",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "RAFFI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-03",
-       "docenti": "RAFFI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
        "luogo": null,
@@ -46618,18 +46451,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CARAVELLI FABRIZIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "10:00",
        "luogo": null,
@@ -46637,18 +46458,6 @@
        "iscrizioni_dal": "2026-12-31",
        "iscrizioni_al": "2027-01-13",
        "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "RAFFI FRANCESCA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -46673,18 +46482,6 @@
        "iscrizioni_dal": "2027-01-14",
        "iscrizioni_al": "2027-02-03",
        "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-21",
-       "iscrizioni_al": "2027-03-04",
-       "docenti": "RAFFI FRANCESCA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -47216,48 +47013,12 @@
       {
        "tipo": "appello",
        "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "FRANCESCONI ARMANDO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
        "ora": "08:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-12-07",
        "docenti": "BRIZI MIRKO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "FRANCESCONI ARMANDO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "FRANCESCONI ARMANDO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -47288,36 +47049,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-27",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "FRANCESCONI ARMANDO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
        "ora": "08:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-12",
        "iscrizioni_al": "2027-01-25",
        "docenti": "BRIZI MIRKO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-10",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-23",
-       "iscrizioni_al": "2027-03-06",
-       "docenti": "FRANCESCONI ARMANDO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -50002,30 +49739,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-29",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "ALESSANDRINI SABRINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "ALESSANDRINI SABRINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "15:00",
        "luogo": null,
@@ -50050,30 +49763,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "ALESSANDRINI SABRINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "ALESSANDRINI SABRINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "15:00",
        "luogo": null,
@@ -50081,18 +49770,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-01-22",
        "docenti": "MALINCONICO EMMA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-21",
-       "iscrizioni_al": "2027-03-06",
-       "docenti": "ALESSANDRINI SABRINA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -50149,18 +49826,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "09:30",
        "luogo": null,
@@ -50185,30 +49850,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -50216,18 +49857,6 @@
        "iscrizioni_dal": "2026-12-28",
        "iscrizioni_al": "2027-01-08",
        "docenti": "CARAVELLI FABRIZIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "PHILIP GILLIAN SUSAN",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -50245,30 +49874,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "PHILIP GILLIAN SUSAN",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-08",
        "ora": "09:30",
        "luogo": null,
@@ -50276,18 +49881,6 @@
        "iscrizioni_dal": "2027-02-21",
        "iscrizioni_al": "2027-03-04",
        "docenti": "RAFFI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-25",
-       "iscrizioni_al": "2027-03-10",
-       "docenti": "PHILIP GILLIAN SUSAN",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -64588,18 +64181,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-28",
-       "docenti": "GODANI PAOLO GIGLIONI GUIDO MARIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "16:00",
        "luogo": null,
@@ -64612,30 +64193,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GODANI PAOLO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "GODANI PAOLO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": "15:00",
        "luogo": null,
@@ -64643,18 +64200,6 @@
        "iscrizioni_dal": "2026-12-31",
        "iscrizioni_al": "2027-01-12",
        "docenti": "CIPOLLETTA GIORGIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "GODANI PAOLO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -64679,18 +64224,6 @@
        "iscrizioni_dal": "2027-01-28",
        "iscrizioni_al": "2027-02-09",
        "docenti": "CIPOLLETTA GIORGIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-24",
-       "iscrizioni_al": "2027-03-08",
-       "docenti": "GODANI PAOLO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -65319,54 +64852,6 @@
        "iscrizioni_dal": "2026-11-30",
        "iscrizioni_al": "2026-12-12",
        "docenti": "FERMANI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "BONGELLI RAMONA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2025-12-31",
-       "iscrizioni_al": "2026-01-12",
-       "docenti": "BONGELLI RAMONA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "BONGELLI RAMONA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "BONGELLI RAMONA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -67540,110 +67025,13 @@
        "citazione": "R.Bin - G.Pitruzzella, Diritto costituzionale, Giappichelli, Torino, ultima edizione"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "DI COSIMO GIOVANNI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "COSSIRI ANGELA GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "DI COSIMO GIOVANNI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "COSSIRI ANGELA GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "DI COSIMO GIOVANNI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "COSSIRI ANGELA GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "DI COSIMO GIOVANNI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-24",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "COSSIRI ANGELA GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-14-scienze-per-i-servizi-giuridici-sa02-p",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "M01-0004",
@@ -69369,18 +68757,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "OLIVELLI FILIPPO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "10:00",
        "luogo": null,
@@ -69393,18 +68769,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "OLIVELLI FILIPPO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "10:00",
        "luogo": null,
@@ -69417,18 +68781,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "OLIVELLI FILIPPO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "10:00",
        "luogo": null,
@@ -69436,18 +68788,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "OLIVELLI FILIPPO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -69503,30 +68843,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-10",
        "ora": "11:00",
        "luogo": null,
@@ -69534,18 +68850,6 @@
        "iscrizioni_dal": "2026-11-27",
        "iscrizioni_al": "2026-12-04",
        "docenti": "FRANZA GABRIELE",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CANAVESI GUIDO LUIGI",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -69564,36 +68868,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
        "ora": "11:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-22",
        "iscrizioni_al": "2027-01-29",
        "docenti": "FRANZA GABRIELE",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "CANAVESI GUIDO LUIGI",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -74232,36 +73512,12 @@
       {
        "tipo": "appello",
        "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
        "ora": "09:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-27",
        "iscrizioni_al": "2026-12-04",
        "docenti": "OLIVELLI FILIPPO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CANAVESI GUIDO LUIGI",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -74280,36 +73536,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
        "ora": "09:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-22",
        "iscrizioni_al": "2027-01-29",
        "docenti": "OLIVELLI FILIPPO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "CANAVESI GUIDO LUIGI",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -75553,30 +74785,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "SCENDONI ROBERTO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "SCENDONI ROBERTO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:30",
        "luogo": null,
@@ -75584,18 +74792,6 @@
        "iscrizioni_dal": "2027-01-01",
        "iscrizioni_al": "2027-01-08",
        "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "SCENDONI ROBERTO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -75608,18 +74804,6 @@
        "iscrizioni_dal": "2027-01-22",
        "iscrizioni_al": "2027-01-29",
        "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "SCENDONI ROBERTO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -77482,86 +76666,13 @@
        "citazione": "(A) M. Stronati, «Un’oncia di pratica». Enrico Ferri e la rivista «La Scuola Positiva», in L. Lacchè, M. Stronati (a cura di), «Una tribuna per le scienze criminali. La 'cultura' delle Riviste nel dibattito penalistico tra Otto e Novecento», Macerata, eum edizioni università macerata, 2012, pp. 97-117"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "LACCHÈ LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "MECCARELLI MASSIMO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "LACCHÈ LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "LACCHÈ LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "MECCARELLI MASSIMO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "LACCHÈ LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-14-scienze-per-i-servizi-giuridici-je16",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "D044_P",
@@ -82943,18 +82054,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-30",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "FERMANI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "10:00",
        "luogo": null,
@@ -83297,18 +82396,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "14:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "PIANAROLI ESTER",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "15:00",
        "luogo": null,
@@ -83345,18 +82432,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "14:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "PIANAROLI ESTER",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "15:00",
        "luogo": null,
@@ -83364,30 +82439,6 @@
        "iscrizioni_dal": "2027-01-22",
        "iscrizioni_al": "2027-01-29",
        "docenti": "BONIFAZI LORETTA BOCCHINI ANDREA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "14:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "PIANAROLI ESTER",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "14:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "PIANAROLI ESTER",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -103340,18 +102391,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "SCOPPOLA MARGHERITA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "16:00",
        "luogo": null,
@@ -103371,30 +102410,6 @@
        "iscrizioni_dal": "2026-12-29",
        "iscrizioni_al": "2027-01-10",
        "docenti": "ALMONTI LUDOVICA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "SCOPPOLA MARGHERITA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "SCOPPOLA MARGHERITA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -103424,18 +102439,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "SCOPPOLA MARGHERITA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-09",
        "ora": "16:00",
        "luogo": null,
@@ -103443,18 +102446,6 @@
        "iscrizioni_dal": "2027-02-23",
        "iscrizioni_al": "2027-03-07",
        "docenti": "ALMONTI LUDOVICA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-24",
-       "iscrizioni_al": "2027-03-08",
-       "docenti": "SCOPPOLA MARGHERITA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -122492,30 +121483,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "MARONGIU BUONAIUTI FABRIZIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARONGIU BUONAIUTI FABRIZIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": "09:00",
        "luogo": null,
@@ -122535,30 +121502,6 @@
        "iscrizioni_dal": "2027-01-12",
        "iscrizioni_al": "2027-01-23",
        "docenti": "SALVADEGO LAURA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "MARONGIU BUONAIUTI FABRIZIO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "MARONGIU BUONAIUTI FABRIZIO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -136506,42 +135449,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "BONIFAZI LORETTA BOCCHINI ANDREA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "BONIFAZI LORETTA BOCCHINI ANDREA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "BONIFAZI LORETTA BOCCHINI ANDREA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "14:15",
        "luogo": null,
@@ -136549,18 +135456,6 @@
        "iscrizioni_dal": "2027-01-01",
        "iscrizioni_al": "2027-01-08",
        "docenti": "PIANAROLI ESTER",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "BONIFAZI LORETTA BOCCHINI ANDREA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -136585,18 +135480,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "PIANAROLI ESTER",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "BONIFAZI LORETTA BOCCHINI ANDREA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -159004,62 +157887,13 @@
        "citazione": "(A) L. Castelfranchi Vegas, Italia e Fiandra nella pittura del Quattrocento, Milano 1983."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "COLTRINARI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "COLTRINARI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "COLTRINARI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-23",
-       "iscrizioni_al": "2027-03-08",
-       "docenti": "COLTRINARI FRANCESCA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-lm-84-storie-spazi-civilta-n395-a2",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "M34R-018",
@@ -169213,18 +168047,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -169249,18 +168071,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -169273,18 +168083,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "09:00",
        "luogo": null,
@@ -169292,18 +168090,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "SCENDONI ROBERTO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "ZAMPI MASSIMILIANO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -170816,18 +169602,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-09",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "FRANZA GABRIELE",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
@@ -170851,18 +169625,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "FRANZA GABRIELE",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -170870,18 +169632,6 @@
        "iscrizioni_dal": "2027-01-01",
        "iscrizioni_al": "2027-01-08",
        "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "FRANZA GABRIELE",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -170899,18 +169649,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "FRANZA GABRIELE",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "09:00",
        "luogo": null,
@@ -170918,18 +169656,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "CANAVESI GUIDO LUIGI",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "FRANZA GABRIELE",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -173018,18 +171744,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -173054,18 +171768,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -173078,18 +171780,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "09:00",
        "luogo": null,
@@ -173097,18 +171787,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "SCENDONI ROBERTO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "ZAMPI MASSIMILIANO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -176801,18 +175479,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -176837,18 +175503,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -176861,18 +175515,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "09:00",
        "luogo": null,
@@ -176880,18 +175522,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "SCENDONI ROBERTO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "ZAMPI MASSIMILIANO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -180002,18 +178632,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -180038,18 +178656,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -180062,18 +178668,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "ZAMPI MASSIMILIANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "09:00",
        "luogo": null,
@@ -180081,18 +178675,6 @@
        "iscrizioni_dal": "2027-02-12",
        "iscrizioni_al": "2027-02-19",
        "docenti": "SCENDONI ROBERTO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-12",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "ZAMPI MASSIMILIANO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/ListaAppelliOfferta.do"
       }

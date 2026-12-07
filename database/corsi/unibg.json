@@ -117605,30 +117605,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "PANTALONE MARTA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PANTALONE MARTA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-09-08",
        "ora": "15:00",
        "luogo": null,
@@ -117650,6 +117626,30 @@
        "docenti": "PANTALONE MARTA",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "PANTALONE MARTA",
+       "note": null,
+       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "PANTALONE MARTA",
+       "note": null,
+       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unibg.coursecatalogue.cineca.it",
@@ -117657,7 +117657,7 @@
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unibg-l-11-lingue-e-letterature-straniere-moderne-13277-mod2",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "lingua": "it",
      "gruppo_scelta": "6ab1b68c8bc67c0156dd73a1"
     },
@@ -139172,30 +139172,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "PANTALONE MARTA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "PANTALONE MARTA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-09-08",
        "ora": "15:00",
        "luogo": null,
@@ -139217,6 +139193,30 @@
        "docenti": "PANTALONE MARTA",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "PANTALONE MARTA",
+       "note": null,
+       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "PANTALONE MARTA",
+       "note": null,
+       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unibg.coursecatalogue.cineca.it",
@@ -139224,7 +139224,7 @@
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unibg-l-11-lingue-e-letterature-straniere-moderne-13277-mod2-a3",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "lingua": "it",
      "gruppo_scelta": "6ab5a9ac6d0121357347a472,6ab5a9ac6d0121357347a473,6ab5a9ac6d0121357347a474"
     },
@@ -403429,13 +403429,38 @@
      ],
      "url": "https://unibg.coursecatalogue.cineca.it/insegnamenti/2026/9272_51621_7959/2026/9272?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-24",
+       "iscrizioni_al": "2027-01-03",
+       "docenti": "SERVALLI STEFANIA",
+       "note": null,
+       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "SERVALLI STEFANIA",
+       "note": null,
+       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unibg.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unibg-lmg-01-giurisprudenza-1632620-gdf013",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "lingua": "it"
     },
     {

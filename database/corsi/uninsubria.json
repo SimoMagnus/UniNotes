@@ -18393,18 +18393,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-30",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "BRAMBILLA CARLO SANTO ASTORE MARIANNA SPANO' MARCELLO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
        "ora": "17:30",
        "luogo": null,
        "modalita": null,
@@ -21160,30 +21148,6 @@
        "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -21867,42 +21831,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "D'ALESSANDRO ASSUNTA CIRULLO CHIARA CONIGLIO DANIELA STRUGA KLAUDIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA SERATI MAURIZIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "13:30",
        "luogo": null,
@@ -21924,18 +21852,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -22695,30 +22611,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-14",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-06-14",
-       "iscrizioni_al": "2026-07-06",
-       "docenti": "D'ALESSANDRO ASSUNTA BUZIO PAOLA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": null,
        "luogo": null,
@@ -22976,18 +22868,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-04",
        "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -23762,18 +23642,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": "08:30",
        "luogo": null,
@@ -23786,18 +23654,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-28",
        "ora": "08:00",
        "luogo": null,
@@ -23807,18 +23663,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "VOLTOLIN SARA FERRIERO GIORGIO ANZANI ANNA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -28919,18 +28763,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-09",
        "ora": "09:00",
        "luogo": null,
@@ -29030,18 +28862,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA BREGONZIO GIULIA NAZZARRI FRANCESCA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-10-15",
@@ -29185,30 +29005,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "14:30",
        "luogo": null,
@@ -29283,18 +29079,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA NAZZARRI FRANCESCA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-09",
@@ -29423,42 +29207,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "D'ALESSANDRO ASSUNTA CIRULLO CHIARA CONIGLIO DANIELA STRUGA KLAUDIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA SERATI MAURIZIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "13:30",
        "luogo": null,
@@ -29480,18 +29228,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -30350,18 +30086,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -30415,30 +30139,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-14",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-06-14",
-       "iscrizioni_al": "2026-07-06",
-       "docenti": "D'ALESSANDRO ASSUNTA BUZIO PAOLA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-10-15",
@@ -30771,18 +30471,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-04",
        "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -31689,18 +31377,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BONACCORSO ALESSIA ARMENIA ELEONORA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": "08:30",
        "luogo": null,
@@ -31710,18 +31386,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BONACCORSO ALESSIA ARMENIA ELEONORA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -31901,18 +31565,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": "08:30",
        "luogo": null,
@@ -31922,18 +31574,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -32759,30 +32399,6 @@
        "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -33062,18 +32678,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-09",
        "ora": "09:00",
        "luogo": null,
@@ -33184,18 +32788,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA NAZZARRI FRANCESCA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-09",
@@ -33324,42 +32916,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "D'ALESSANDRO ASSUNTA CIRULLO CHIARA CONIGLIO DANIELA STRUGA KLAUDIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA SERATI MAURIZIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "13:30",
        "luogo": null,
@@ -33381,18 +32937,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -33818,30 +33362,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-14",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-06-14",
-       "iscrizioni_al": "2026-07-06",
-       "docenti": "D'ALESSANDRO ASSUNTA BUZIO PAOLA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": null,
        "luogo": null,
@@ -34125,18 +33645,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-04",
        "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -59211,30 +58719,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "D'ALESSANDRO ASSUNTA CIRULLO CHIARA CONIGLIO DANIELA STRUGA KLAUDIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-12",
        "ora": "08:30",
        "luogo": null,
@@ -59268,18 +58752,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -60311,30 +59783,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "14:30",
        "luogo": null,
@@ -60418,18 +59866,6 @@
        "iscrizioni_dal": "2026-09-18",
        "iscrizioni_al": "2026-10-08",
        "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-14",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-06-14",
-       "iscrizioni_al": "2026-07-06",
-       "docenti": "D'ALESSANDRO ASSUNTA BUZIO PAOLA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -61253,18 +60689,6 @@
        "docenti": "BONACCORSO ALESSIA ARMENIA ELEONORA VULTAGGIO VALERIA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "VOLTOLIN SARA ANZANI ANNA FERRIERO GIORGIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -61403,18 +60827,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "VOLTOLIN SARA FERRIERO GIORGIO ANZANI ANNA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -113338,18 +112750,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "TETTAMANTI MARINA MAURINO VITTORIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
@@ -113357,18 +112757,6 @@
        "iscrizioni_dal": "2026-11-19",
        "iscrizioni_al": "2026-12-09",
        "docenti": "ASADIDEHZIRI VAHID SPINAZZÈ ANDREA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-17",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "TETTAMANTI MARINA MAURINO VITTORIO",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -115033,18 +114421,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA NAZZARRI FRANCESCA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-09",
        "ora": "09:30",
        "luogo": null,
@@ -115183,30 +114559,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA SERATI MAURIZIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "13:30",
        "luogo": null,
@@ -115228,18 +114580,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -115655,54 +114995,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -115984,18 +115276,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-14",
        "ora": "17:00",
        "luogo": null,
@@ -116117,18 +115397,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-04",
        "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -116685,18 +115953,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": "08:30",
        "luogo": null,
@@ -116709,18 +115965,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-28",
        "ora": "08:00",
        "luogo": null,
@@ -116730,18 +115974,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "VOLTOLIN SARA FERRIERO GIORGIO ANZANI ANNA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -117516,18 +116748,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA NAZZARRI FRANCESCA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-09",
        "ora": "09:30",
        "luogo": null,
@@ -118010,42 +117230,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "D'ALESSANDRO ASSUNTA CIRULLO CHIARA CONIGLIO DANIELA STRUGA KLAUDIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA SERATI MAURIZIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-19",
        "ora": "13:30",
        "luogo": null,
@@ -118067,18 +117251,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -118179,54 +117351,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -119135,18 +118259,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CACCIANIGA ROBERTA SANSALONE PAOLA TENCONI ROBERTA VAVASSORI SILVIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -119333,18 +118445,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-04",
        "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-08",
-       "docenti": "BONACCORSO ALESSIA CARELLI ELISA SANSALONE PAOLA TENCONI ROBERTA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -120445,18 +119545,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": "08:30",
        "luogo": null,
@@ -120469,18 +119557,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BONACCORSO ALESSIA VAVASSORI SILVIA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-28",
        "ora": "08:00",
        "luogo": null,
@@ -120490,18 +119566,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "VOLTOLIN SARA FERRIERO GIORGIO ANZANI ANNA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -121149,30 +120213,6 @@
        "docenti": "ASADIDEHZIRI VAHID MARCHINI GRAZIA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "BERRETTA PATRIZIA VOLTOLIN SARA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -121395,36 +120435,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "D'ALESSANDRO ASSUNTA CIRULLO CHIARA CONIGLIO DANIELA STRUGA KLAUDIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
        "ora": "08:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-04",
        "docenti": "DI BELLA ROBERTO CUMAN SONIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-07",
-       "docenti": "BONACCORSO ALESSIA SERATI MAURIZIO",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -122885,18 +121901,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "BONACCORSO ALESSIA ARMENIA ELEONORA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-15",
        "ora": "08:30",
        "luogo": null,
@@ -122906,30 +121910,6 @@
        "docenti": null,
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BONACCORSO ALESSIA ARMENIA ELEONORA VULTAGGIO VALERIA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-29",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-04",
-       "iscrizioni_al": "2026-10-24",
-       "docenti": "VOLTOLIN SARA ANZANI ANNA FERRIERO GIORGIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
@@ -195604,18 +194584,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-09",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "BOGNI ROBERTA SAPORITI MICHELE TOSI PAOLA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
        "ora": "12:00",
        "luogo": null,
        "modalita": null,
@@ -232324,18 +231292,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-19",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ASADIDEHZIRI VAHID SPINAZZÈ ANDREA",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
        "luogo": null,
@@ -232343,18 +231299,6 @@
        "iscrizioni_dal": "2026-12-17",
        "iscrizioni_al": "2027-01-06",
        "docenti": "TETTAMANTI MARINA MAURINO VITTORIO",
-       "note": null,
-       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "ASADIDEHZIRI VAHID SPINAZZÈ ANDREA",
        "note": null,
        "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -235783,13 +234727,26 @@
        "fonte": "https://uninsubria.coursecatalogue.cineca.it/insegnamenti/2021/25858/2010/9999?coorte=2021"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2028-02-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2028-01-14",
+       "iscrizioni_al": "2028-02-03",
+       "docenti": "PICOZZI MARIO ROSSETTI CHIARA TOZZI MATTEO",
+       "note": null,
+       "fonte": "https://uninsubria.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://uninsubria.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "uninsubria-lm-46-odontoiatria-e-protesi-dentaria-sme0026",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "Dedotto dalle date del periodo didattico (05/10/2026–22/01/2027)"
     },
     {

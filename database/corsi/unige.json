@@ -38208,30 +38208,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
@@ -38244,180 +38220,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Mauro Rosestolato",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -38494,18 +38302,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "09:00",
        "luogo": null,
@@ -38525,18 +38321,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -38554,18 +38338,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-31",
        "ora": "09:00",
        "luogo": null,
@@ -38585,18 +38357,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -38626,18 +38386,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-28",
        "ora": "09:00",
        "luogo": null,
@@ -38657,18 +38405,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -38681,18 +38417,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -39140,18 +38864,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "10:00",
        "luogo": null,
@@ -39172,18 +38884,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele Granara",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -39213,18 +38913,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-01",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
@@ -39256,18 +38944,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele Granara",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -39279,30 +38955,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Fabio Tirio",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
        "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -39327,18 +38979,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Fabio Tirio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -39714,18 +39354,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Romani",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "10:00",
        "luogo": null,
@@ -39842,18 +39470,6 @@
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Romani",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -40707,30 +40323,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "11:00",
        "luogo": null,
@@ -40738,18 +40330,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Renata Dameri",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -40767,18 +40347,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-28",
        "ora": "11:00",
        "luogo": null,
@@ -40787,18 +40355,6 @@
        "iscrizioni_al": null,
        "docenti": "Renata Dameri",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-13",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -40823,30 +40379,6 @@
        "iscrizioni_al": null,
        "docenti": "Renata Dameri",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Costanza Di Fabio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
      ],
@@ -40910,42 +40442,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-11",
        "ora": "09:30",
        "luogo": null,
@@ -40953,18 +40449,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Daniele De Martini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -40982,30 +40466,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-22",
        "ora": "09:30",
        "luogo": null,
@@ -41018,30 +40478,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-08",
        "ora": "09:30",
        "luogo": null,
@@ -41050,30 +40486,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele De Martini",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-08-31",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -41097,18 +40509,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Rapallo",
        "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -43127,48 +42527,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Mauro Rosestolato",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -43186,54 +42550,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Mauro Rosestolato",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-10",
        "ora": "11:00",
        "luogo": null,
@@ -43241,30 +42557,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -43282,30 +42574,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-16",
        "ora": "11:00",
        "luogo": null,
@@ -43313,18 +42581,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Matteo Brachetta",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -43413,18 +42669,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "09:00",
        "luogo": null,
@@ -43444,18 +42688,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -43473,18 +42705,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-31",
        "ora": "09:00",
        "luogo": null,
@@ -43504,18 +42724,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -43545,18 +42753,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-28",
        "ora": "09:00",
        "luogo": null,
@@ -43576,18 +42772,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -43600,18 +42784,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-02",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Anna Bottasso",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -44059,18 +43231,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "10:00",
        "luogo": null,
@@ -44091,18 +43251,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele Granara",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -44132,18 +43280,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-01",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-01",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
@@ -44175,18 +43311,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele Granara",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -44198,30 +43322,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Fabio Tirio",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
        "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -44246,18 +43346,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Fabio Tirio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Patrizia Vipiana",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -44610,18 +43698,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
@@ -44646,36 +43722,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -44694,18 +43746,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-03",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
@@ -44718,36 +43758,12 @@
       {
        "tipo": "appello",
        "data": "2027-06-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-17",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -44785,18 +43801,6 @@
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -45750,18 +44754,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-11",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -45769,18 +44761,6 @@
        "iscrizioni_al": null,
        "docenti": "Fabio Rapallo",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -45810,18 +44790,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -45841,18 +44809,6 @@
        "iscrizioni_al": null,
        "docenti": "Fabio Rapallo",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -45888,18 +44844,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Marta Nai Ruscone",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
        "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -48519,13 +47463,110 @@
        "citazione": "M. Weber, L' etica protestante e lo spirito del capitalismo, BUR (Universale Rizzoli), Milano, 1991 (o altre edizioni)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-07",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-03",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-16",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-13",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-06",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valeria Silvia Pandolfini",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484608"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9280.html",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modulo_di": "Scienze Sociologiche",
      "id": "unige-l-snt2-educazione-professionale-abilitante-alla-professione-sanitar-121285",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "66583",
@@ -75426,13 +74467,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -79055,13 +78145,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628944-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -82684,13 +81823,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628942-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -86313,13 +85501,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628941-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -89942,13 +89179,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628939-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -93571,13 +92857,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628937-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -97200,13 +96535,62 @@
        "citazione": "“Appunti di biochimica” Catani M.V., Savini I., Guerrieri P., Avigliano L. Editore Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9276.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Biochimica e Farmacologia",
      "id": "unige-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628933-67700",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68702",
@@ -103602,18 +102986,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -107546,18 +106918,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-13",
@@ -112013,66 +111373,6 @@
        "docenti": "Alessandro Aru",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
       }
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11949.html",
@@ -116727,18 +116027,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -120503,18 +119791,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -123514,66 +122790,6 @@
        "docenti": "Alessandro Aru",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
       }
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11911.html",
@@ -127672,18 +126888,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -130759,18 +129963,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-13",
@@ -135895,66 +135087,6 @@
        "docenti": "Alessandro Aru",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
       }
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11881.html",
@@ -138895,13 +138027,50 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/95333",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-07",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Gianguido Ramis",
+       "note": "modulo Modulo 2 di Chimica; calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Gianguido Ramis",
+       "note": "modulo Modulo 2 di Chimica; calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-01",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Gianguido Ramis",
+       "note": "modulo Modulo 2 di Chimica; calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11976.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modulo_di": "Chimica e Materiali per la Meccatronica",
      "id": "unige-l-9-ingegneria-meccanica-per-l-automazione-117762",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "72381",
@@ -139036,66 +138205,6 @@
        "docenti": "Alessandro Aru",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Sandra Christine Vlasta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464052"
       }
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11976.html",
@@ -148010,18 +147119,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alessandro Aru",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464058"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-13",
@@ -181161,13 +180258,98 @@
        "citazione": "Anna Emilia Berti, Luca Surian (2022). Fondamenti di psicologia dello sviluppo e dell'educazione. La prima infanzia. Ed. Il Mulino"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-05-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Paola Viterbori",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=484606"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9282.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Propedeutica Logopedica",
      "id": "unige-l-snt2-logopedia-abilitante-alla-professione-sanitaria-di-logopedis-65475",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "65479",
@@ -260036,30 +259218,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Mauro Rosestolato",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "09:00",
        "luogo": null,
@@ -260067,30 +259225,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Mauro Rosestolato",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -260132,18 +259266,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-21",
        "ora": "09:00",
        "luogo": null,
@@ -260163,18 +259285,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -260204,18 +259314,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-08",
        "ora": "09:00",
        "luogo": null,
@@ -260223,18 +259321,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Matteo Brachetta",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Maria Laura Torrente",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       }
@@ -260300,18 +259386,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-18",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -260330,18 +259404,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -260396,18 +259458,6 @@
       {
        "tipo": "appello",
        "data": "2027-05-31",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -260432,18 +259482,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -260462,18 +259500,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -260921,18 +259947,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "10:00",
        "luogo": null,
@@ -260940,18 +259954,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Patrizia Vipiana",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -260981,30 +259983,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-01",
        "ora": "15:00",
        "luogo": null,
@@ -261025,18 +260003,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele Granara",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -261061,18 +260027,6 @@
        "iscrizioni_al": null,
        "docenti": "Patrizia Vipiana",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-30",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -261109,18 +260063,6 @@
        "iscrizioni_al": null,
        "docenti": "Daniele Granara",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Fabio Tirio",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -261638,18 +260580,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
@@ -261674,36 +260604,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -261722,18 +260628,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-03",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
@@ -261746,36 +260640,12 @@
       {
        "tipo": "appello",
        "data": "2027-06-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-17",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -261813,18 +260683,6 @@
        "iscrizioni_al": null,
        "docenti": "Luisa Piccinno",
        "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Andrea Zanini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -262022,145 +260880,12 @@
      ],
      "url": "https://corsi.unige.it/off.f/2026/ins/96328",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Marina Ravera",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      }
-     ],
+     "esami": [],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11946.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unige-l-33-scienze-economiche-e-finanziarie-60065",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "60066",
@@ -262752,18 +261477,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-11",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -262771,18 +261484,6 @@
        "iscrizioni_al": null,
        "docenti": "Fabio Rapallo",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -262812,18 +261513,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -262843,18 +261532,6 @@
        "iscrizioni_al": null,
        "docenti": "Fabio Rapallo",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
-       "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
       {
@@ -262890,18 +261567,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Marta Nai Ruscone",
-       "note": "calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele De Martini",
        "note": "calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -283671,18 +282336,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Rachele Genovese",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "08:00",
        "luogo": null,
@@ -285898,18 +284551,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "09:00",
        "luogo": null,
@@ -285917,18 +284558,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -285946,18 +284575,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-28",
        "ora": "09:00",
        "luogo": null,
@@ -285965,18 +284582,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-28",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -285994,18 +284599,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-11",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-25",
        "ora": "09:00",
        "luogo": null,
@@ -286013,18 +284606,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-25",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -286042,18 +284623,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-10",
        "ora": "09:00",
        "luogo": null,
@@ -286061,18 +284630,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Francesco Farri",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       }
@@ -314621,13 +313178,62 @@
        "citazione": "Saladin - Anatomia Umana - Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Fabio Giuseppe Ghiotto",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480683"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-02",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Fabio Giuseppe Ghiotto",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480683"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-20",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Fabio Giuseppe Ghiotto",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480683"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Fabio Giuseppe Ghiotto",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480683"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9298.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Anatomia-istologia",
      "id": "unige-l-snt4-tecniche-della-prevenzione-nell-ambiente-e-nei-luoghi-di-lav-121367",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "72719",
@@ -314740,13 +313346,98 @@
        "citazione": "R.H. Petrucci, W. S. Harwood, Chimica generale, Piccin, Padova."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-04-01",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-28",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-12",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2028-01-17",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2028-01-31",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9298.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Scienze Chimiche",
      "id": "unige-l-snt4-tecniche-della-prevenzione-nell-ambiente-e-nei-luoghi-di-lav-68213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68214",
@@ -320900,13 +319591,62 @@
        "citazione": "Catani, Savini, Guerrieri, Avigliano “Appunti di Biochimica per le lauree triennali” Editore: Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Mario Passalacqua",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=480688"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9293.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Fisiologia e Biochimica",
      "id": "unige-l-snt3-tecniche-di-laboratorio-biomedico-abilitante-alla-profession-75096",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "65464",
@@ -330064,13 +328804,74 @@
        "citazione": "M. F. Drummond et al., Metodi per la valutazione economica dei programmi sanitari, Editore Il pensiero scientifico, 2010."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-05-26",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Enrico Mazzino",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-09",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Enrico Mazzino",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Enrico Mazzino",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-14",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Enrico Mazzino",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-08",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Enrico Mazzino",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/9297.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Scienze Tecniche Applicate III",
      "id": "unige-l-snt3-tecniche-ortopediche-abilitante-alla-professione-sanitaria-d-67071",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "74362",
@@ -331201,12 +330002,97 @@
        "citazione": "Monica Farnetti, Leggere Ortese, Carocci 2025."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-17",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-23",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Alessandro Ferraro",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=466876"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11885.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unige-l-12-teorie-e-tecniche-della-mediazione-interlinguistica-55897",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "55886",
@@ -511367,18 +510253,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-18",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -511397,18 +510271,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -511463,18 +510325,6 @@
       {
        "tipo": "appello",
        "data": "2027-05-31",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -511499,18 +510349,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -511529,18 +510367,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -511630,18 +510456,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-18",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -511690,18 +510504,6 @@
       {
        "tipo": "appello",
        "data": "2027-05-31",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-31",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -511726,18 +510528,6 @@
       {
        "tipo": "appello",
        "data": "2027-06-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
@@ -511756,18 +510546,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Maurizio Conti",
-       "note": "calendario non approvato; calendario a.a. 2026/2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Luca Beltrametti",
        "note": "calendario non approvato; calendario a.a. 2026/2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=485358"
       },
@@ -524066,13 +522844,98 @@
        "citazione": "R.H. Petrucci, W. S. Harwood, Chimica generale, Piccin, Padova."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-04-01",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-28",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-12",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2028-01-17",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      },
+      {
+       "tipo": "appello",
+       "data": "2028-01-31",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Valerio Voliani",
+       "note": "calendario anno solare 2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=464529"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11906.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Chimica per i Beni Culturali (lm)",
      "id": "unige-lm-11-metodologie-per-la-conservazione-e-il-restauro-dei-beni-cult-68213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "68214",
@@ -605569,18 +604432,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "12:00",
        "luogo": null,
@@ -605602,18 +604453,6 @@
        "docenti": "Lara Trucco",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       },
       {
        "tipo": "appello",
@@ -605650,18 +604489,6 @@
        "docenti": "Daniele Granara",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       },
       {
        "tipo": "appello",
@@ -605713,18 +604540,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-05-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-01",
        "ora": "09:00",
        "luogo": null,
@@ -605758,18 +604573,6 @@
        "docenti": "Lara Trucco",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       },
       {
        "tipo": "appello",
@@ -605821,18 +604624,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-05",
        "ora": "12:00",
        "luogo": null,
@@ -605869,18 +604660,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-15",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-01",
        "ora": "12:00",
        "luogo": null,
@@ -605914,18 +604693,6 @@
        "docenti": "Lara Trucco",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Vincenzo Sciarabba",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       }
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11864.html",
@@ -606785,18 +605552,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-05-24",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Giovanni Battista Ratti",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-25",
        "ora": "09:30",
        "luogo": null,
@@ -607519,18 +606274,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": "08:30",
        "luogo": null,
@@ -607555,18 +606298,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "08:30",
        "luogo": null,
@@ -607588,18 +606319,6 @@
        "docenti": "Rossella Laurendi",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       },
       {
        "tipo": "appello",
@@ -607639,18 +606358,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-05-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-08",
        "ora": "08:30",
        "luogo": null,
@@ -607684,18 +606391,6 @@
        "docenti": "Rossella Laurendi",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       },
       {
        "tipo": "appello",
@@ -607735,18 +606430,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-06",
        "ora": "08:30",
        "luogo": null,
@@ -607783,18 +606466,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-06",
        "ora": "08:30",
        "luogo": null,
@@ -607816,18 +606487,6 @@
        "docenti": "Rossella Laurendi",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Daniele Curir",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       }
      ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11864.html",
@@ -607929,30 +606588,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Simonetta Ronco",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Simonetta Ronco",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "08:00",
        "luogo": null,
@@ -607974,18 +606609,6 @@
        "docenti": "Matteo Gargantini",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Simonetta Ronco",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
       },
       {
        "tipo": "appello",
@@ -608207,30 +606830,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -608238,18 +606837,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -608267,18 +606854,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-12",
        "ora": "09:30",
        "luogo": null,
@@ -608286,18 +606861,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -608315,18 +606878,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-11",
        "ora": "09:30",
        "luogo": null,
@@ -608334,18 +606885,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -608363,18 +606902,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-20",
        "ora": "09:30",
        "luogo": null,
@@ -608382,18 +606909,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -608813,18 +607328,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Isabel Fanlo Cortes",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:30",
        "luogo": null,
@@ -608837,18 +607340,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Isabel Fanlo Cortes",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "09:30",
        "luogo": null,
@@ -608856,18 +607347,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Realino Marra",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Isabel Fanlo Cortes",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -608916,18 +607395,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Realino Marra",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-13",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Isabel Fanlo Cortes",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -616336,36 +614803,12 @@
       {
        "tipo": "appello",
        "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -616384,36 +614827,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -616432,36 +614851,12 @@
       {
        "tipo": "appello",
        "data": "2027-06-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-11",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -616480,36 +614875,12 @@
       {
        "tipo": "appello",
        "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -641536,30 +639907,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479001"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -641567,18 +639914,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -641596,18 +639931,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-12",
        "ora": "09:30",
        "luogo": null,
@@ -641615,18 +639938,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -641644,18 +639955,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-11",
        "ora": "09:30",
        "luogo": null,
@@ -641663,18 +639962,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -641692,18 +639979,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-20",
        "ora": "09:30",
        "luogo": null,
@@ -641711,18 +639986,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Paola Ivaldi",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Ilaria Queirolo",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -646618,36 +644881,12 @@
       {
        "tipo": "appello",
        "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -646666,36 +644905,12 @@
       {
        "tipo": "appello",
        "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-05-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -646714,36 +644929,12 @@
       {
        "tipo": "appello",
        "data": "2027-06-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-11",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -646762,36 +644953,12 @@
       {
        "tipo": "appello",
        "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
        "ora": "10:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "Francesco Farri",
-       "note": "calendario anno solare 2027",
-       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "Alberto Marcheselli",
        "note": "calendario anno solare 2027",
        "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=479000"
       },
@@ -670842,13 +669009,74 @@
        "citazione": "Ganong FISIOLOGIA MEDICA Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Marco Bove",
+       "note": "calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=469503"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Marco Bove",
+       "note": "calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=469503"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-09",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Marco Bove",
+       "note": "calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=469503"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-28",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Marco Bove",
+       "note": "calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=469503"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-12",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "Marco Bove",
+       "note": "calendario a.a. 2026/2027",
+       "fonte": "https://servizionline.unige.it/web-esterni2-WS/pls/esterni.calendario_esami_prospetto.STAMPAPROSPETTOSALVATO?p_id=469503"
+      }
+     ],
      "fonte": "https://servizionline.unige.it/unige/stampa_manifesto/MF/2026/11887.html",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modulo_di": "Fisiologia Umana 2",
      "id": "unige-lm-41-medicina-e-chirurgia-61194",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "106495",

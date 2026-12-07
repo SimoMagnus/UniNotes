@@ -5514,18 +5514,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": ".",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "CORNARA GUIDO GUENZATI BARBARA TAMBURINI VIRGINIA FORMICA ANGELO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "10:00",
        "luogo": null,
@@ -5533,18 +5521,6 @@
        "iscrizioni_dal": "2027-01-02",
        "iscrizioni_al": "2027-01-29",
        "docenti": "SYLWAN AUGUSTO FELIPE GABARDI EMANUELE CARLO MARIA BARDELLINI MARA ANITA ALAIMO GAIA PELLOSO GIOVANNI",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": ".",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "CORNARA GUIDO GUENZATI BARBARA TAMBURINI VIRGINIA FORMICA ANGELO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -5987,18 +5963,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "MICONI ANDREA KOMPATSIARIS PANAGIOTIS CANNIZZARO SARA DONGHI LORENZO FERRI GIULIA BARILE NELLO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "10:00",
        "luogo": null,
@@ -6011,18 +5975,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "MICONI ANDREA KOMPATSIARIS PANAGIOTIS CANNIZZARO SARA DONGHI LORENZO FERRI GIULIA BARILE NELLO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "10:00",
        "luogo": null,
@@ -6030,18 +5982,6 @@
        "iscrizioni_dal": "2027-01-10",
        "iscrizioni_al": "2027-02-06",
        "docenti": "POLESANA MARIA ANGELA MANZATO ANNA GRAZIA BUFFO SIMONETTA RISI ELISABETTA ANICHINI MATTEO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "MICONI ANDREA KOMPATSIARIS PANAGIOTIS CANNIZZARO SARA DONGHI LORENZO FERRI GIULIA BARILE NELLO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -13515,30 +13455,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "SYLWAN AUGUSTO FELIPE GABARDI EMANUELE CARLO MARIA BARDELLINI MARA ANITA ALAIMO GAIA PELLOSO GIOVANNI",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "SYLWAN AUGUSTO FELIPE GABARDI EMANUELE CARLO MARIA BARDELLINI MARA ANITA ALAIMO GAIA PELLOSO GIOVANNI",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:00",
        "luogo": null,
@@ -13546,18 +13462,6 @@
        "iscrizioni_dal": "2026-12-26",
        "iscrizioni_al": "2027-01-22",
        "docenti": "CORNARA GUIDO GUENZATI BARBARA TAMBURINI VIRGINIA FORMICA ANGELO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "SYLWAN AUGUSTO FELIPE GABARDI EMANUELE CARLO MARIA BARDELLINI MARA ANITA ALAIMO GAIA PELLOSO GIOVANNI",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -13833,18 +13737,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "POLESANA MARIA ANGELA MANZATO ANNA GRAZIA BUFFO SIMONETTA RISI ELISABETTA ANICHINI MATTEO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": "09:00",
        "luogo": null,
@@ -13857,18 +13749,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "POLESANA MARIA ANGELA MANZATO ANNA GRAZIA BUFFO SIMONETTA RISI ELISABETTA ANICHINI MATTEO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "09:00",
        "luogo": null,
@@ -13876,18 +13756,6 @@
        "iscrizioni_dal": "2027-01-02",
        "iscrizioni_al": "2027-01-29",
        "docenti": "MICONI ANDREA KOMPATSIARIS PANAGIOTIS CANNIZZARO SARA DONGHI LORENZO FERRI GIULIA BARILE NELLO",
-       "note": null,
-       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "POLESANA MARIA ANGELA MANZATO ANNA GRAZIA BUFFO SIMONETTA RISI ELISABETTA ANICHINI MATTEO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },

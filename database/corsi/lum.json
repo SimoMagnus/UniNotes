@@ -1180,12 +1180,25 @@
        "citazione": "Editore, Torino, 2024, fino al cap. II della Parte Speciale (incluso)."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-18",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-28",
+       "iscrizioni_al": "2026-12-12",
+       "docenti": "FOLLIERI FRANCESCO OROFINO ANGELO GIUSEPPE",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.lum.it/laurea-triennale-economia-organizzazione-aziendale/",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "lum-l-18-economia-e-gestione-aziendale-diritto-pubblico",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -15753,12 +15766,109 @@
      ],
      "url": "https://www.lum.it/laurea-magistrale-medicina-chirurgia/",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-02",
+       "iscrizioni_al": "2027-01-18",
+       "docenti": "PICCA ANNA",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-16",
+       "iscrizioni_al": "2027-02-01",
+       "docenti": "PICCA ANNA",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-30",
+       "iscrizioni_al": "2027-02-15",
+       "docenti": "PICCA ANNA",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-26",
+       "iscrizioni_al": "2027-06-11",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-09",
+       "iscrizioni_al": "2027-06-25",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-13",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-23",
+       "iscrizioni_al": "2027-07-09",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-02",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-13",
+       "iscrizioni_al": "2027-08-29",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-27",
+       "iscrizioni_al": "2027-09-12",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.lum.it/laurea-magistrale-medicina-chirurgia/",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "lum-lm-41-medicina-e-chirurgia-biologia-e-genetica",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -18352,12 +18462,109 @@
      ],
      "url": "https://www.lum.it/laurea-magistrale-medicina-chirurgia/",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-02",
+       "iscrizioni_al": "2027-01-18",
+       "docenti": "PICCA ANNA",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-16",
+       "iscrizioni_al": "2027-02-01",
+       "docenti": "PICCA ANNA",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-30",
+       "iscrizioni_al": "2027-02-15",
+       "docenti": "PICCA ANNA",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-26",
+       "iscrizioni_al": "2027-06-11",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-09",
+       "iscrizioni_al": "2027-06-25",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-13",
+       "ora": "13:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-23",
+       "iscrizioni_al": "2027-07-09",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-02",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-13",
+       "iscrizioni_al": "2027-08-29",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-27",
+       "iscrizioni_al": "2027-09-12",
+       "docenti": "ACUNZO MARIO",
+       "note": null,
+       "fonte": "https://lum.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.lum.it/laurea-magistrale-medicina-chirurgia/",
      "verificato_il": "2026-12-02",
      "id": "lum-lm-41-medicina-e-chirurgia-replica-casamassima-biologia-e-genetica",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,

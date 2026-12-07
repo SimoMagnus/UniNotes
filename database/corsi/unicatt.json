@@ -40276,16 +40276,6 @@
       {
        "tipo": "appello",
        "titolo": "Economia e Gestione della Banca",
-       "data": "2027-01-11",
-       "ora": "11:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "CRESPI FABRIZIO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Economia e Gestione della Banca",
        "data": "2027-06-07",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -45472,16 +45462,6 @@
       {
        "tipo": "appello",
        "titolo": "Economia e Gestione della Banca",
-       "data": "2027-01-11",
-       "ora": "11:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "CRESPI FABRIZIO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Economia e Gestione della Banca",
        "data": "2027-06-07",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -47622,16 +47602,6 @@
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "RINALDI PIO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Istituzioni di Diritto Pubblico (diritto Dell'economia)",
-       "data": "2027-01-20",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "MASSA MICHELE",
        "note": "Straordinaria Nov / Apr",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       },
@@ -50902,63 +50872,12 @@
        "citazione": "AA VV., Manuale di diritto commerciale, a cura di Cian, Giappichelli, Torino, 2025, 6a ed.: §§ da 1 a 21; HYPERLINK \"https://librerie.unicatt.it/scheda-libro/autori-vari/manuale-di-diritto-commerciale-9788892143791-719402.html\"Acquista da VP"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Diritto Commerciale",
-       "data": "2027-01-27",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "REGOLI DUCCIO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Diritto Commerciale",
-       "data": "2027-06-09",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "VALZER AMEDEO",
-       "note": "Estiva Mag / Lug",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Diritto Commerciale",
-       "data": "2027-06-23",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "VALZER AMEDEO",
-       "note": "Estiva Mag / Lug",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Diritto Commerciale",
-       "data": "2027-07-07",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "VALZER AMEDEO",
-       "note": "Estiva Mag / Lug",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Diritto Commerciale",
-       "data": "2027-09-06",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "VALZER AMEDEO",
-       "note": "Autunnale Ago / Ott",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unicatt.it/corsi/triennale/economia-e-legislazione-d-impresa-milano/piani-di-studio-2025-26/curriculum-economia-e-legislazione-dimpresa.html",
      "verificato_il": "2026-10-19",
      "stato_libri": "completo",
      "id": "unicatt-l-18-economia-e-legislazione-d-impresa-abc618",
-     "stato_esami": "completo",
+     "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://milano.unicatt.it/polo-studenti-e-didattica-programmi-dei-corsi-orari-delle-lezioni"
     },
     {
@@ -113576,36 +113495,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
        "data": "2027-06-14",
        "ora": "09:30",
@@ -116594,91 +116483,11 @@
       {
        "tipo": "appello",
        "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Estiva anticipata Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Estiva anticipata Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Estiva anticipata Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
        "data": "2027-02-17",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "GIOSTRA CATERINA",
        "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-06-09",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Estiva Mag / Lug",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-06-23",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Estiva Mag / Lug",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Estiva Mag / Lug",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-08-25",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Autunnale Ago / Ott",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Archeologia Medievale (con Laborat.per L'elaborato Scritto)",
-       "data": "2027-09-15",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "SIRONI SIMONA",
-       "note": "Autunnale Ago / Ott",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       }
      ],
@@ -124175,36 +123984,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
        "data": "2027-06-14",
        "ora": "09:30",
@@ -128253,36 +128032,6 @@
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "FERRARI FEDERICO",
        "note": "Autunnale Ago / Ott",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       }
      ],
@@ -179717,36 +179466,6 @@
       {
        "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
        "data": "2027-06-14",
        "ora": "09:30",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -179829,36 +179548,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
       {
        "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
@@ -190985,36 +190674,6 @@
       {
        "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
        "data": "2027-06-14",
        "ora": "09:30",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -200060,36 +199719,6 @@
       {
        "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale",
        "data": "2027-06-14",
        "ora": "09:30",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -200184,36 +199813,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia Dell'arte Medievale (i Modulo)",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BUGANZA STEFANIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
       {
        "tipo": "appello",
        "titolo": "Storia Dell'arte Medievale",
@@ -268679,36 +268278,6 @@
       {
        "tipo": "appello",
        "titolo": "Marketing",
-       "data": "2027-01-21",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "COVASSI GIOVANNI",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Marketing",
-       "data": "2027-02-04",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "COVASSI GIOVANNI",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Marketing",
-       "data": "2027-02-18",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "COVASSI GIOVANNI",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Marketing",
        "data": "2027-01-18",
        "ora": "11:30",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -298143,36 +297712,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Marketing",
-       "data": "2027-01-21",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "COVASSI GIOVANNI",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Marketing",
-       "data": "2027-02-04",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "COVASSI GIOVANNI",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Marketing",
-       "data": "2027-02-18",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "COVASSI GIOVANNI",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
       {
        "tipo": "appello",
        "titolo": "Marketing",
@@ -395921,36 +395460,6 @@
       {
        "tipo": "appello",
        "titolo": "Restauro e Conservazione delle Opere D'arte",
-       "data": "2027-01-07",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "MARA SILVIO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Restauro e Conservazione delle Opere D'arte",
-       "data": "2027-01-21",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "MARA SILVIO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Restauro e Conservazione delle Opere D'arte",
-       "data": "2027-02-04",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "MARA SILVIO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Restauro e Conservazione delle Opere D'arte",
        "data": "2027-06-10",
        "ora": "09:30",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -397525,36 +397034,6 @@
        "tipo": "appello",
        "titolo": "Storia della Critica D'arte",
        "data": "2027-01-14",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "ROVETTA ALESSANDRO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Critica D'arte",
-       "data": "2027-01-28",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "ROVETTA ALESSANDRO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Critica D'arte",
-       "data": "2027-02-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "ROVETTA ALESSANDRO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Critica D'arte",
-       "data": "2027-01-14",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "BINDA LAURA",
@@ -397831,16 +397310,6 @@
       {
        "tipo": "appello",
        "titolo": "Storia della Critica D'arte (i Modulo)",
-       "data": "2027-01-14",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "ROVETTA ALESSANDRO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Critica D'arte (i Modulo)",
        "data": "2027-01-28",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -397851,31 +397320,11 @@
       {
        "tipo": "appello",
        "titolo": "Storia della Critica D'arte (i Modulo)",
-       "data": "2027-01-28",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "ROVETTA ALESSANDRO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Critica D'arte (i Modulo)",
        "data": "2027-02-11",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "BINDA LAURA",
        "note": "Estiva anticipata Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Critica D'arte (i Modulo)",
-       "data": "2027-02-11",
-       "ora": "09:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "ROVETTA ALESSANDRO",
-       "note": "Straordinaria Nov / Apr",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       },
       {
@@ -434177,26 +433626,6 @@
       {
        "tipo": "appello",
        "titolo": "Statistical Modelling",
-       "data": "2026-11-19",
-       "ora": "15:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "CASTELLETTI FEDERICO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Statistical Modelling",
-       "data": "2027-03-30",
-       "ora": "15:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "CASTELLETTI FEDERICO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Statistical Modelling",
        "data": "2027-06-28",
        "ora": "15:30",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -457626,36 +457055,6 @@
        "docenti": "GIUNIPERO ELISA MARIA",
        "note": "Autunnale Ago / Ott",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Cina Contemporanea",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": "CARDUCCI",
-       "docenti": "DE GIOVANNI PAOLO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Cina Contemporanea",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": "CARDUCCI",
-       "docenti": "DE GIOVANNI PAOLO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Cina Contemporanea",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": "CARDUCCI",
-       "docenti": "DE GIOVANNI PAOLO",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       }
      ],
      "fonte": "https://www.unicatt.it/corsi/magistrale/filologia-moderna-milano/piani-di-studio-2026-27/curriculum-scienze-storiche.html",
@@ -458893,36 +458292,6 @@
       {
        "tipo": "appello",
        "titolo": "Storia della Lingua Latina (i Modulo)",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BERTI EMANUELE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Lingua Latina (i Modulo)",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BERTI EMANUELE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Lingua Latina (i Modulo)",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "BERTI EMANUELE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Lingua Latina (i Modulo)",
        "data": "2027-06-09",
        "ora": "09:00",
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
@@ -460073,36 +459442,6 @@
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "FERRARI FEDERICO",
        "note": "Autunnale Ago / Ott",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       }
      ],
@@ -497972,36 +497311,6 @@
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "FERRARI FEDERICO",
        "note": "Autunnale Ago / Ott",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       }
      ],
@@ -631006,43 +630315,12 @@
      ],
      "url": null,
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2026-11-06",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2027-01-19",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2027-02-02",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unicatt.it/corsi/magistrale/psicologia-dello-sviluppo-e-dei-processi-di-tutela-milano/piani-di-studio-2025-26/curriculum.html",
      "verificato_il": "2026-10-19",
      "id": "unicatt-lm-51-psicologia-dello-sviluppo-e-dei-processi-di-tutela-pze885",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "PXT477",
@@ -641206,43 +640484,12 @@
      ],
      "url": null,
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2026-11-06",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2027-01-19",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2027-02-02",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unicatt.it/corsi/magistrale/psicologia-per-il-benessere-empowerment-riabilitazione-e-tecnologia-positiva-milano/piani-di-studio-2025-26/curriculum.html",
      "verificato_il": "2026-10-19",
      "id": "unicatt-lm-51-psicologia-per-il-benessere-empowerment-riabilitazione-e-tec-pze885",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "PZT514",
@@ -644187,43 +643434,12 @@
      ],
      "url": null,
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2026-11-06",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2027-01-19",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Seminario di Etica Deontologica per la Professione Psicologo",
-       "data": "2027-02-02",
-       "ora": "14:30",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "GAJ NICOLO' MARIA",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.unicatt.it/corsi/magistrale/psicologia-per-le-organizzazioni-risorse-umane-marketing-e-comunicazione-milano/piani-di-studio-2025-26/curriculum.html",
      "verificato_il": "2026-10-19",
      "id": "unicatt-lm-51-psicologia-per-le-organizzazioni-risorse-umane-marketing-e-c-pze885",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "PXT477",
@@ -650158,36 +649374,6 @@
        "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
        "docenti": "FERRARI FEDERICO",
        "note": "Autunnale Ago / Ott",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
-       "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
-      },
-      {
-       "tipo": "appello",
-       "titolo": "Storia della Teologia",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": "Largo Gemelli / Via Sant'Agnese / San Francesco",
-       "docenti": "RAININI MARCO GIUSEPPE",
-       "note": "Straordinaria Nov / Apr",
        "fonte": "https://secure.unicatt.it/didatticaweb2/ps/esami/"
       }
      ],

@@ -16542,30 +16542,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "DONATO VALERIO MAZZUCA MARCELLO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -16573,30 +16549,6 @@
        "iscrizioni_dal": "2026-09-22",
        "iscrizioni_al": "2027-01-09",
        "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "MAZZUCA MARCELLO DONATO VALERIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "GIGLIOTTI FULVIO",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -16614,30 +16566,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "DONATO VALERIO MAZZUCA MARCELLO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-13",
        "ora": "09:00",
        "luogo": null,
@@ -16645,30 +16573,6 @@
        "iscrizioni_dal": "2026-09-22",
        "iscrizioni_al": "2027-04-10",
        "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-04-12",
-       "docenti": "DONATO VALERIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-04-13",
-       "docenti": "GIGLIOTTI FULVIO",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -16686,30 +16590,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "DONATO VALERIO MAZZUCA MARCELLO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-06-06",
-       "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-05",
        "ora": "09:00",
        "luogo": null,
@@ -16717,30 +16597,6 @@
        "iscrizioni_dal": "2026-09-22",
        "iscrizioni_al": "2027-07-02",
        "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-07-03",
-       "docenti": "DONATO VALERIO MAZZUCA MARCELLO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-07-09",
-       "docenti": "GIGLIOTTI FULVIO",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -16758,30 +16614,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-09-18",
-       "docenti": "DONATO VALERIO MAZZUCA MARCELLO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-22",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-09-19",
-       "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-10-04",
        "ora": "09:00",
        "luogo": null,
@@ -16789,30 +16621,6 @@
        "iscrizioni_dal": "2026-09-22",
        "iscrizioni_al": "2027-10-01",
        "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-13",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-10-10",
-       "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2027-10-16",
-       "docenti": "MAZZUCA MARCELLO DONATO VALERIO",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -49093,12 +48901,25 @@
      ],
      "url": "https://www.medicina.unicz.it/insegnamento/508/41678",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2025-09-26",
+       "iscrizioni_al": "2026-09-28",
+       "docenti": "LAZZARO VITTORIA",
+       "note": null,
+       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.medicina.unicz.it/corso_studio/scienze_riabilitative_prof_sanitarie/insegnamenti",
      "verificato_il": "2026-12-02",
      "id": "unicz-lm-snt2-scienze-riabilitative-delle-professioni-sanitarie-1629511-lingua-inglese",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -52288,18 +52109,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-08-05",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "RIZZUTO MARIA CARLOTTA CARNOVALE PIERGIUSEPPE",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-13",
        "ora": "10:00",
        "luogo": null,
@@ -52319,18 +52128,6 @@
        "iscrizioni_dal": "2025-08-06",
        "iscrizioni_al": "2026-10-11",
        "docenti": "GIGLIOTTI FULVIO CHIARELLA MARIA LUISA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-11-28",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -52360,18 +52157,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": "10:00",
        "luogo": null,
@@ -52391,18 +52176,6 @@
        "iscrizioni_dal": "2026-09-11",
        "iscrizioni_al": "2027-01-17",
        "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -52432,18 +52205,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-04-10",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-15",
        "ora": "10:00",
        "luogo": null,
@@ -52463,18 +52224,6 @@
        "iscrizioni_dal": "2026-09-11",
        "iscrizioni_al": "2027-04-13",
        "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-06-04",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -52504,18 +52253,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-07-02",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-06",
        "ora": "10:00",
        "luogo": null,
@@ -52540,18 +52277,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-09-10",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-21",
        "ora": "10:00",
        "luogo": null,
@@ -52571,18 +52296,6 @@
        "iscrizioni_dal": "2026-09-11",
        "iscrizioni_al": "2027-09-19",
        "docenti": "GIGLIOTTI FULVIO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2027-10-01",
-       "docenti": "RIZZUTO MARIA CARLOTTA",
        "note": null,
        "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -55838,26 +55551,13 @@
      ],
      "url": "https://unicz.coursecatalogue.cineca.it/insegnamenti/2026/19353/2016/9999?coorte=2024",
      "libri": [],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-15",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-11-12",
-       "iscrizioni_al": "2026-10-12",
-       "docenti": "TIGANO VINCENZO MARIO MARCO",
-       "note": null,
-       "fonte": "https://unicz.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://unicz.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unicz-lmg-01-giurisprudenza-a001495",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A001502",

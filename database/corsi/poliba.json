@@ -4617,18 +4617,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "FLORIO GIUSEPPE",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "10:00",
        "luogo": null,
@@ -4636,18 +4624,6 @@
        "iscrizioni_dal": "2026-11-01",
        "iscrizioni_al": "2026-11-04",
        "docenti": "PUGLISI GIUSEPPE",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "FLORIO GIUSEPPE",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -4911,18 +4887,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-14",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "DE FINO MARIELLA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-02",
        "ora": "09:30",
        "luogo": null,
@@ -4930,18 +4894,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-10-28",
        "docenti": "CANTATORE ELENA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "DE FINO MARIELLA",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -5399,18 +5351,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-29",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "FRADDOSIO AGUINALDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": "16:00",
        "luogo": null,
@@ -5418,30 +5358,6 @@
        "iscrizioni_dal": "2026-10-14",
        "iscrizioni_al": "2026-10-31",
        "docenti": "DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-20",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-29",
-       "iscrizioni_al": "2026-11-19",
-       "docenti": "FRADDOSIO AGUINALDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-11",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "FRADDOSIO AGUINALDO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -6659,18 +6575,6 @@
        "docenti": "ELIA GAETANO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "BOTTIGLIERI OSVALDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
@@ -6907,18 +6811,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "08:45",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "DIAFERIO MARIELLA GRECO RITA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:00",
        "luogo": null,
@@ -6926,30 +6818,6 @@
        "iscrizioni_dal": "2026-01-16",
        "iscrizioni_al": "2026-10-30",
        "docenti": "SPADEA SAVERIO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "08:45",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "DIAFERIO MARIELLA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-03",
-       "ora": "08:45",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "DIAFERIO MARIELLA",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -10187,30 +10055,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-28",
-       "iscrizioni_al": "2026-09-27",
-       "docenti": "EVANGELISTA ALESSANDRO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-20",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BOCCACCIO ANTONIO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "10:00",
        "luogo": null,
@@ -10224,36 +10068,12 @@
       {
        "tipo": "appello",
        "data": "2026-11-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "EVANGELISTA ALESSANDRO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
        "ora": "08:30",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-27",
        "iscrizioni_al": "2026-11-26",
        "docenti": "MANGHISI VITO MODESTO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-11-23",
-       "docenti": "BOCCACCIO ANTONIO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -10699,62 +10519,13 @@
        "citazione": "K. Ogata, “Discrete-Time Control Systems”, Prentice Hall."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "FANTI MARIA PIA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "CARLI RAFFAELE MANFREDI GIOACCHINO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE CICCO LUCA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "MASCOLO SAVERIO DE CICCO LUCA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "poliba-l-9-l-8-ingegneria-dei-sistemi-aerospaziali-2159",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "2713",
@@ -12068,18 +11839,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2026-10-26",
-       "docenti": "PALUMBO GIANFRANCO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -12111,18 +11870,6 @@
        "iscrizioni_dal": "2026-11-06",
        "iscrizioni_al": "2026-11-26",
        "docenti": "BOTTIGLIONE FRANCESCO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-02",
-       "iscrizioni_al": "2026-11-23",
-       "docenti": "PALUMBO GIANFRANCO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -14270,18 +14017,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-19",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "MARZOCCA CRISTOFORO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-22",
        "ora": "09:00",
        "luogo": null,
@@ -14337,30 +14072,6 @@
        "iscrizioni_dal": "2026-10-12",
        "iscrizioni_al": "2026-11-09",
        "docenti": "DE LEONARDIS FRANCESCO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-15",
-       "docenti": "MARZOCCA CRISTOFORO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARZOCCA CRISTOFORO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -14678,62 +14389,13 @@
        "citazione": "M. Dotoli, Dispense del Corso, 2020, https://didattica.dmmm.poliba.it/course/view.php?id=25"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "FANTI MARIA PIA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "CARLI RAFFAELE MANFREDI GIOACCHINO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE CICCO LUCA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "MASCOLO SAVERIO DE CICCO LUCA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "poliba-l-8-ingegneria-dei-sistemi-medicali-2159",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "2852",
@@ -18766,18 +18428,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "TOMASELLO RICCARDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "08:30",
        "luogo": null,
@@ -19481,25 +19131,12 @@
        "citazione": "Callegari M. Fanghella P., Pellicano F., Meccanica Applicata alle Macchine, Città Studi Edizioni"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-03",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "MANTRIOTA GIACOMO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "id": "poliba-l-9-ingegneria-dellenergia-elettrica-2129",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "3057",
@@ -22019,18 +21656,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "FLORIO GIUSEPPE",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "10:00",
        "luogo": null,
@@ -22038,18 +21663,6 @@
        "iscrizioni_dal": "2026-11-01",
        "iscrizioni_al": "2026-11-04",
        "docenti": "PUGLISI GIUSEPPE",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "FLORIO GIUSEPPE",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -22228,36 +21841,12 @@
       {
        "tipo": "appello",
        "data": "2026-10-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-10",
-       "docenti": "CANTATORE ELENA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-14",
        "ora": "12:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-09-17",
        "iscrizioni_al": "2026-10-11",
        "docenti": "DE FINO MARIELLA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "CANTATORE ELENA",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -22495,30 +22084,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-09",
-       "docenti": "DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-16",
        "ora": "17:00",
        "luogo": null,
@@ -22526,54 +22091,6 @@
        "iscrizioni_dal": "2026-09-30",
        "iscrizioni_al": "2026-10-15",
        "docenti": "TRENTADUE FRANCESCO DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-29",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "FRADDOSIO AGUINALDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-20",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-29",
-       "iscrizioni_al": "2026-11-19",
-       "docenti": "FRADDOSIO AGUINALDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-11",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "FRADDOSIO AGUINALDO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -23182,18 +22699,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-01-16",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "SPADEA SAVERIO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "08:45",
        "luogo": null,
@@ -23213,18 +22718,6 @@
        "iscrizioni_dal": "2026-11-23",
        "iscrizioni_al": "2026-11-30",
        "docenti": "DIAFERIO MARIELLA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-01-16",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "SPADEA SAVERIO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -24700,18 +24193,6 @@
        "docenti": "PELLEGRINO SABRINA FRANCESCA COCLITE ALESSANDRO POLITI TIZIANO POPOLIZIO MARINA",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "POPOLIZIO MARINA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
@@ -25388,18 +24869,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "FANTI MARIA PIA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "14:30",
        "luogo": null,
@@ -25407,30 +24876,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-03",
        "docenti": "CARLI RAFFAELE MANFREDI GIOACCHINO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE CICCO LUCA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "MASCOLO SAVERIO DE CICCO LUCA",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -26181,18 +25626,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "PASSARO VITTORIO DE LEONARDIS FRANCESCO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "09:00",
        "luogo": null,
@@ -26224,18 +25657,6 @@
        "iscrizioni_dal": "2026-01-07",
        "iscrizioni_al": "2026-11-07",
        "docenti": "GIORGIO AGOSTINO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "DE LEONARDIS FRANCESCO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -28169,18 +27590,6 @@
        "docenti": "FASCIANO CORRADO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "PAPARELLA VINCENZO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
@@ -28603,18 +28012,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-20",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "BOCCACCIO ANTONIO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "10:00",
        "luogo": null,
@@ -28646,18 +28043,6 @@
        "iscrizioni_dal": "2026-10-27",
        "iscrizioni_al": "2026-11-26",
        "docenti": "MANGHISI VITO MODESTO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-11-23",
-       "docenti": "BOCCACCIO ANTONIO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -29226,18 +28611,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "PULIAFITO VITO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-11-03",
@@ -33769,18 +33142,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "CARLI RAFFAELE MANFREDI GIOACCHINO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
        "ora": "08:30",
        "luogo": null,
        "modalita": null,
@@ -34484,30 +33845,6 @@
        "iscrizioni_dal": "2026-09-18",
        "iscrizioni_al": "2026-10-28",
        "docenti": "LINO PAOLO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "MAIONE GUIDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "MAIONE GUIDO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -38392,18 +37729,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-08-28",
-       "iscrizioni_al": "2026-09-27",
-       "docenti": "EVANGELISTA ALESSANDRO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-20",
        "ora": "08:00",
        "luogo": null,
@@ -38416,42 +37741,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MANGHISI VITO MODESTO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "EVANGELISTA ALESSANDRO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-30",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "MANGHISI VITO MODESTO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-30",
        "ora": "08:00",
        "luogo": null,
@@ -38459,18 +37748,6 @@
        "iscrizioni_dal": "2026-11-08",
        "iscrizioni_al": "2026-11-23",
        "docenti": "BOCCACCIO ANTONIO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-31",
-       "iscrizioni_al": "2026-11-30",
-       "docenti": "MANGHISI VITO MODESTO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -38737,18 +38014,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-04",
-       "docenti": "PUGLISI GIUSEPPE",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "09:00",
        "luogo": null,
@@ -38756,18 +38021,6 @@
        "iscrizioni_dal": "2026-11-05",
        "iscrizioni_al": "2026-11-05",
        "docenti": "FLORIO GIUSEPPE",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "PUGLISI GIUSEPPE",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -38910,30 +38163,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "10:15",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "CARNIMEO LEONARDA DE SCISCIOLO GRAZIANO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "17:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "DE SCISCIOLO GRAZIANO MEO ANDREA",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "14:30",
        "luogo": null,
@@ -38941,18 +38170,6 @@
        "iscrizioni_dal": "2026-10-28",
        "iscrizioni_al": "2026-11-01",
        "docenti": "VERGURA SILVANO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "17:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "DE SCISCIOLO GRAZIANO MEO ANDREA",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -39171,42 +38388,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2026-10-09",
-       "docenti": "DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-16",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-10-15",
-       "docenti": "TRENTADUE FRANCESCO DE TOMMASI DOMENICO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-16",
        "ora": "15:00",
        "luogo": null,
@@ -39214,18 +38395,6 @@
        "iscrizioni_dal": "2026-05-29",
        "iscrizioni_al": "2026-10-15",
        "docenti": "FRADDOSIO AGUINALDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "DE TOMMASI DOMENICO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -39642,18 +38811,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-30",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-09",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "BOTTIGLIONE FRANCESCO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-30",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
@@ -39684,18 +38841,6 @@
        "iscrizioni_dal": "2026-06-24",
        "iscrizioni_al": "2026-11-24",
        "docenti": "LESERRI MASSIMO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-06",
-       "iscrizioni_al": "2026-11-26",
-       "docenti": "BOTTIGLIONE FRANCESCO",
        "note": null,
        "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -61928,18 +61073,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "LINO PAOLO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "09:30",
        "luogo": null,
@@ -70773,38 +69906,13 @@
        "citazione": "A. Cavallo, R. Setola, F. Vasca, La nuova guida operativa a Matlab, Simulink e Control Toolbox, Liguori Editore, 2002."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "MAIONE GUIDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-11-29",
-       "docenti": "MAIONE GUIDO",
-       "note": null,
-       "fonte": "https://poliba.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://poliba.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "poliba-lm-33-ingegneria-meccanica-2131",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "3477",

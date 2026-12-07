@@ -146143,6 +146143,30 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-12-21",
+       "ora": "08:30",
+       "luogo": "Sant'Alessandro Aula A9",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-05",
+       "iscrizioni_al": "2026-12-16",
+       "docenti": "CAPRA ANDREA",
+       "note": "ORALE LETTERATURA GRECA PRESIDENTE CAPRA ANDREA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/C20"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-07",
+       "ora": "08:30",
+       "luogo": "Studio docente",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2026-12-31",
+       "docenti": "CAPRA ANDREA",
+       "note": "ORALE LETTERATURA GRECA PRESIDENTE CAPRA ANDREA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/C20"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-05-24",
        "ora": "09:30",
        "luogo": "Aula M302, Santa Sofia",
@@ -195141,12 +195165,37 @@
        "citazione": "R. A. Serway and J. W. Jewett Jr. , Fondamenti di Fisica (Edises, 2022)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "14:30",
+       "luogo": "Aula C12 via Mangiagalli 25",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-01",
+       "iscrizioni_al": "2027-01-18",
+       "docenti": "GENONI MARCO GIOVANNI",
+       "note": "SCRITTO FISICA - PRESIDENTE GENONI MARCO GIOVANNI; Appello dell'attività G25-19 (FISICA)",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/G25"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "14:30",
+       "luogo": "Aula C11 - Via Mangiagalli 25",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2025-11-01",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "GENONI MARCO GIOVANNI",
+       "note": "SCRITTO FISICA - PRESIDENTE GENONI MARCO GIOVANNI; Appello dell'attività G25-19 (FISICA)",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/G25"
+      }
+     ],
      "fonte": "https://ppsv.cdl.unimi.it/it/insegnamenti/piano-didattico",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unimi-l-25-produzione-e-protezione-delle-piante-e-dei-sistemi-del-verde-af20270000gac-38",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "AF20270000GAC-35",
@@ -210001,6 +210050,30 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-21",
+       "ora": "08:30",
+       "luogo": "Sant'Alessandro Aula A9",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-05",
+       "iscrizioni_al": "2026-12-16",
+       "docenti": "CAPRA ANDREA",
+       "note": "ORALE LETTERATURA GRECA PRESIDENTE CAPRA ANDREA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/C20"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-07",
+       "ora": "08:30",
+       "luogo": "Studio docente",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2026-12-31",
+       "docenti": "CAPRA ANDREA",
+       "note": "ORALE LETTERATURA GRECA PRESIDENTE CAPRA ANDREA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/C20"
+      },
       {
        "tipo": "appello",
        "data": "2027-05-24",
@@ -476149,6 +476222,30 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "09:30",
+       "luogo": "Santa Sofia Aula M303",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-29",
+       "iscrizioni_al": "2026-12-09",
+       "docenti": "CANANI MARCO",
+       "note": "ORALE LETTERATURA INGLESE PRESIDENTE CANANI MARCO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/CBD"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:30",
+       "luogo": "Aula A1 - Sant'Alessandro",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "CANANI MARCO",
+       "note": "ORALE LETTERATURA INGLESE PRESIDENTE CANANI MARCO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/CBD"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-05-25",
        "ora": "09:30",
        "luogo": "Aula A3, Sant'Alessandro",
@@ -476290,6 +476387,30 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-22",
+       "ora": "14:30",
+       "luogo": "Via Festa del Perdono, Aula 517",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-06",
+       "iscrizioni_al": "2026-12-17",
+       "docenti": "NOVELLI MAURO GIACOMO",
+       "note": "ORALE LETTERATURA ITALIANA CONTEMPORANEA PRESIDENTE NOVELLI MAURO GIACOMO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/CBD"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "14:30",
+       "luogo": "Aula A4 - S.Alessandro",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2027-01-13",
+       "docenti": "NOVELLI MAURO GIACOMO",
+       "note": "ORALE LETTERATURA ITALIANA CONTEMPORANEA PRESIDENTE NOVELLI MAURO GIACOMO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/CBD"
+      },
       {
        "tipo": "appello",
        "data": "2027-05-25",
@@ -478056,6 +478177,30 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-16",
+       "ora": "08:30",
+       "luogo": "Via Festa del Perdono, Aula 517",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-02",
+       "iscrizioni_al": "2026-12-11",
+       "docenti": "BIONDI LAURA",
+       "note": "ORALE LINGUISTICA GENERALE PRESIDENTE BIONDI LAURA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/CBD"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "08:30",
+       "luogo": "Santa Sofia Aula M201",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-02",
+       "iscrizioni_al": "2027-01-15",
+       "docenti": "BIONDI LAURA",
+       "note": "ORALE LINGUISTICA GENERALE PRESIDENTE BIONDI LAURA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/CBD"
+      },
       {
        "tipo": "appello",
        "data": "2027-05-19",
@@ -502481,12 +502626,97 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/ecologia-7",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-20",
+       "iscrizioni_al": "2027-01-15",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-21",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-04",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-22",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-22",
+       "iscrizioni_al": "2027-06-18",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-06",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-23",
+       "iscrizioni_al": "2027-07-01",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-20",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-07",
+       "iscrizioni_al": "2027-07-16",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-02",
+       "ora": "09:00",
+       "luogo": "Da definire",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-21",
+       "iscrizioni_al": "2027-08-29",
+       "docenti": "BINELLI ANDREA PAOLO",
+       "note": "SCRITTO ECOLOGIA PRESIDENTE BINELLI ANDREA PAOLO (A-L); Cognomi da A a L",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/F62"
+      }
+     ],
      "fonte": "https://matematica-lm.cdl.unimi.it/it/insegnamenti/piano-didattico",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unimi-lm-40-matematica-af2027000fbq-177",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "AF2027000FBQ-222",
@@ -502707,12 +502937,97 @@
      ],
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/genetics-5",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-11",
+       "iscrizioni_al": "2027-01-16",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-21",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-03",
+       "iscrizioni_al": "2027-02-13",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-25",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-06-23",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-09",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-30",
+       "iscrizioni_al": "2027-07-07",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-07-21",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-06",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-26",
+       "iscrizioni_al": "2027-09-04",
+       "docenti": "MANTOVANI ROBERTO",
+       "note": "SCRITTO GENETICS PRESIDENTE MANTOVANI ROBERTO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/FAI"
+      }
+     ],
      "fonte": "https://matematica-lm.cdl.unimi.it/it/insegnamenti/piano-didattico",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unimi-lm-40-matematica-af2027000fbq-185",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "AF2027000FBQ-220",
@@ -580767,6 +581082,30 @@
        "docenti": "ZANNINI LUCIA",
        "note": "SCRITTO PROGETTAZIONE E GESTIONE DEI PROCESSI FORMATIVI PRESIDENTE ZANNINI LUCIA",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/D98"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto+orale",
+       "iscrizioni_dal": "2026-11-24",
+       "iscrizioni_al": "2027-01-27",
+       "docenti": "ZANNINI LUCIA",
+       "note": "SCRITTO + ORALE PROGETTAZIONE E GESTIONE DEI PROCESSI FORMATIVI PRESIDENTE ZANNINI LUCIA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/D96"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-24",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto+orale",
+       "iscrizioni_dal": "2026-11-24",
+       "iscrizioni_al": "2027-02-17",
+       "docenti": "ZANNINI LUCIA",
+       "note": "SCRITTO + ORALE PROGETTAZIONE E GESTIONE DEI PROCESSI FORMATIVI PRESIDENTE ZANNINI LUCIA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/D96"
       }
      ],
      "fonte": "https://scienzeriabilitative.cdl.unimi.it/it/insegnamenti/piano-didattico",
@@ -590932,6 +591271,30 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/letteratura-greca-10",
      "libri": [],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-21",
+       "ora": "08:30",
+       "luogo": "Sant'Alessandro Aula A9",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-05",
+       "iscrizioni_al": "2026-12-16",
+       "docenti": "CAPRA ANDREA",
+       "note": "ORALE LETTERATURA GRECA PRESIDENTE CAPRA ANDREA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/C20"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-07",
+       "ora": "08:30",
+       "luogo": "Studio docente",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-19",
+       "iscrizioni_al": "2026-12-31",
+       "docenti": "CAPRA ANDREA",
+       "note": "ORALE LETTERATURA GRECA PRESIDENTE CAPRA ANDREA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/C20"
+      },
       {
        "tipo": "appello",
        "data": "2027-05-24",
@@ -626376,6 +626739,54 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-15",
+       "ora": "09:00",
+       "luogo": "Consultare agenda web (esami)",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-30",
+       "iscrizioni_al": "2026-12-10",
+       "docenti": "ROSSI DAL POZZO FRANCESCO",
+       "note": "ORALE E-N FRANCESCO ROSSI DAL POZZO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/A12"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": "Consultare agenda web (esami)",
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "ROSSI DAL POZZO FRANCESCO",
+       "note": "ORALE E-N FRANCESCO ROSSI DAL POZZO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/A12"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "09:00",
+       "luogo": "Consultare agenda web (esami)",
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "AMALFITANO CHIARA",
+       "note": "ORALE A-D AMALFITANO CHIARA",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/A12"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:00",
+       "luogo": "Consultare agenda web (esami)",
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-02",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "ROSSI DAL POZZO FRANCESCO",
+       "note": "ORALE E-N FRANCESCO ROSSI DAL POZZO",
+       "fonte": "https://work.unimi.it/foProssimiEsami/json/A12"
+      },
       {
        "tipo": "appello",
        "data": "2027-06-08",

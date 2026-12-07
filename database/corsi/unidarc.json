@@ -309,12 +309,25 @@
      ],
      "url": "https://www.unidarc.it/materie/47494_sociologia-urbana-gsps-08-b-ex-sps-10/?anno=2027",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-15",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-01",
+       "iscrizioni_al": "2026-12-10",
+       "docenti": "GELOSI CARLO QUATTRONE GIULIANA",
+       "note": null,
+       "fonte": "https://unist.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sociologia-urbana",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,
@@ -1475,12 +1488,25 @@
      ],
      "url": "https://www.unidarc.it/materie/54793_lingua-inglese-angl-01-c-ex-l-lin-12/?anno=2027",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-01",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-01",
+       "iscrizioni_al": "2026-11-26",
+       "docenti": "LAGANÀ MASSIMO MAVILIA ROBERTO",
+       "note": null,
+       "fonte": "https://unist.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-lingua-inglese",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": null,

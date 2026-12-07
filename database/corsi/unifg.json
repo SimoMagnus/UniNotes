@@ -67578,30 +67578,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "MASSELLI GRAZIA MARIA",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "10:45",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "MASSELLI GRAZIA MARIA",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -67873,18 +67849,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "COTUGNO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "10:00",
        "luogo": null,
@@ -67909,18 +67873,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "COTUGNO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "10:00",
        "luogo": null,
@@ -67940,18 +67892,6 @@
        "iscrizioni_dal": "2027-01-27",
        "iscrizioni_al": "2027-02-07",
        "docenti": "PALUMBO GIANNI ANTONIO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "COTUGNO ANNA MARIA",
        "note": null,
        "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -67976,18 +67916,6 @@
        "iscrizioni_dal": "2027-02-18",
        "iscrizioni_al": "2027-03-01",
        "docenti": "PALUMBO GIANNI ANTONIO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-04",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-18",
-       "iscrizioni_al": "2027-03-01",
-       "docenti": "COTUGNO ANNA MARIA",
        "note": null,
        "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -81872,18 +81800,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-23",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "PERRONE CAPANO LUCIA",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": "10:00",
        "luogo": null,
@@ -83908,18 +83824,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-10-10",
-       "docenti": "BRIA JASMINE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-12",
@@ -87582,54 +87486,6 @@
        "docenti": "PERRONE CAPANO LUCIA",
        "note": null,
        "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "IACOVELLA MATTEO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "IACOVELLA MATTEO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "IACOVELLA MATTEO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-24",
-       "iscrizioni_al": "2027-03-07",
-       "docenti": "IACOVELLA MATTEO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unifg.coursecatalogue.cineca.it",
@@ -100291,18 +100147,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "MINERVINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-06",
        "ora": "11:30",
        "luogo": null,
@@ -100310,18 +100154,6 @@
        "iscrizioni_dal": "2026-09-22",
        "iscrizioni_al": "2026-10-03",
        "docenti": "PALUMBO GIANNI ANTONIO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "MINERVINI FRANCESCO SAVERIO",
        "note": null,
        "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -100352,18 +100184,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "MINERVINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
        "ora": "14:30",
        "luogo": null,
        "modalita": null,
@@ -100388,18 +100208,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "MINERVINI FRANCESCO SAVERIO",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
        "ora": "14:30",
        "luogo": null,
        "modalita": null,
@@ -100418,18 +100226,6 @@
        "iscrizioni_dal": "2027-01-28",
        "iscrizioni_al": "2027-02-08",
        "docenti": "COTUGNO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-17",
-       "iscrizioni_al": "2027-02-28",
-       "docenti": "MINERVINI FRANCESCO SAVERIO",
        "note": null,
        "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -124443,18 +124239,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "GABALLO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "13:30",
        "luogo": null,
@@ -127746,18 +127530,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-03",
-       "docenti": "MONACO SALVATORE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "11:00",
        "luogo": null,
@@ -127767,54 +127539,6 @@
        "docenti": "GABALLO GIUSEPPE",
        "note": null,
        "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "MONACO SALVATORE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "MONACO SALVATORE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "MONACO SALVATORE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-05",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-19",
-       "iscrizioni_al": "2027-03-02",
-       "docenti": "MONACO SALVATORE",
-       "note": null,
-       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unifg.coursecatalogue.cineca.it",
@@ -150022,13 +149746,98 @@
        "citazione": "Norelli, Buccelli, Fineschi. Medicina Legale e delle Assicurazioni. Piccin. padova"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-13",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-08-13",
+       "iscrizioni_al": "2026-10-07",
+       "docenti": "CIPOLLONI LUIGI ZEFFERINO ROBERTO CLEMENTE CELESTE MISCHITELLI LUIGI RUSSI VINCENZO",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-10-13",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-08-14",
+       "iscrizioni_al": "2026-10-08",
+       "docenti": "CANGELLI FRANCESCA DI FLUMERI PASQUALE PIZZULLI CRISTINA CIPOLLONI LUIGI STUFANO ANGELA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-10-14",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-08-15",
+       "iscrizioni_al": "2026-10-09",
+       "docenti": "CANGELLI FRANCESCA ASCATIGNO LEONARDO VALENTINO TONINO CIPOLLONI LUIGI STUFANO ANGELA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-10-15",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-08-01",
+       "iscrizioni_al": "2026-10-10",
+       "docenti": "ASCATIGNO LEONARDO ZEFFERINO ROBERTO CIPOLLONI LUIGI TRIPODI BRUNO ANNICCHINO PASQUALE COSENTINO GIUSEPPE",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-07",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-08",
+       "iscrizioni_al": "2026-12-02",
+       "docenti": "CIPOLLONI LUIGI CANGELLI FRANCESCA DI FLUMERI PASQUALE PIZZULLI CRISTINA STUFANO ANGELA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-09",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-10",
+       "iscrizioni_al": "2026-12-04",
+       "docenti": "CIPOLLONI LUIGI ZEFFERINO ROBERTO MISCHITELLI LUIGI CLEMENTE CELESTE RUSSI VINCENZO",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-16",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-17",
+       "iscrizioni_al": "2026-12-11",
+       "docenti": "CANGELLI FRANCESCA ASCATIGNO LEONARDO VALENTINO TONINO CIPOLLONI LUIGI STUFANO ANGELA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unifg.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unifg-l-snt3-tecniche-di-radiologia-medica-per-immagini-e-radioterapia-ab-167345",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://unifg.coursecatalogue.cineca.it/insegnamenti/2025/3186/2015/9999?coorte=2025"
     },
     {
@@ -239372,13 +239181,146 @@
      ],
      "url": "https://unifg.coursecatalogue.cineca.it/insegnamenti/2026/18829/2026/9999?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-20",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-04",
+       "iscrizioni_al": "2027-01-28",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-21",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-03-09",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-08",
+       "iscrizioni_al": "2027-03-04",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-04-16",
+       "iscrizioni_al": "2027-06-10",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-02",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-03",
+       "iscrizioni_al": "2027-06-27",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-16",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-17",
+       "iscrizioni_al": "2027-07-11",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-07",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-07-09",
+       "iscrizioni_al": "2027-09-02",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-21",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-07-23",
+       "iscrizioni_al": "2027-09-16",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-10-02",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-03",
+       "iscrizioni_al": "2027-09-27",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-12-02",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-10-03",
+       "iscrizioni_al": "2027-11-27",
+       "docenti": "MANGIERI DOMENICA",
+       "note": null,
+       "fonte": "https://unifg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unifg.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unifg-lm-41-medicina-e-chirurgia-617000",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "617017",

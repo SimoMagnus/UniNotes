@@ -14754,18 +14754,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-09-28",
-       "docenti": "AVELLA ALESSANDRA PALMIERI ALICE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-06",
        "ora": "12:00",
        "luogo": null,
@@ -15360,18 +15348,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-09-28",
        "docenti": "CORNIELLO LUIGI ARGENZIANO PASQUALE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "CIRILLO VINCENZO PALMIERI ALICE",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -16270,18 +16246,6 @@
        "iscrizioni_dal": "2026-09-16",
        "iscrizioni_al": "2026-09-30",
        "docenti": "CIRILLO VINCENZO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "PISCITELLI MANUELA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -20676,30 +20640,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "NATALINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "ROMANIELLO MARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "14:30",
        "luogo": null,
@@ -20707,30 +20647,6 @@
        "iscrizioni_dal": "2026-09-16",
        "iscrizioni_al": "2026-09-30",
        "docenti": "LUCCHESE MANUELA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "MIGNOZZI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "CIOCIA MARIA ANTONIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -20755,30 +20671,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-02",
        "docenti": "SANNINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "D'ALFONSO GIOVANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "ROMANIELLO MARIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -20796,42 +20688,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "MIGNOZZI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "LEPORE ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "NATALINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "08:30",
        "luogo": null,
@@ -20851,42 +20707,6 @@
        "iscrizioni_dal": "2026-11-23",
        "iscrizioni_al": "2026-12-07",
        "docenti": "SANNINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "FIONDELLA CLELIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "MIGNOZZI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "LEPORE ANDREA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -21653,18 +21473,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-09-25",
-       "docenti": "VERDE ROSANNA BALZANELLA ANTONIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-05",
        "ora": "14:30",
        "luogo": null,
@@ -21672,30 +21480,6 @@
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-09-28",
        "docenti": "CASTALDI LAURA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "TIBERII MARCO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "MONE DANIELA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -21713,30 +21497,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DI GIROLAMO FABRIZIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -21744,90 +21504,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-02",
        "docenti": "CASTALDI LAURA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "VERDE ROSANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "TIBERII MARCO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "PATRIARCA CAMILLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "DI GIROLAMO FABRIZIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "VERDE ROSANNA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -21845,66 +21521,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "MONE DANIELA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "PISANI LUCA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "PATRIARCA CAMILLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "11:00",
        "luogo": null,
@@ -21912,18 +21528,6 @@
        "iscrizioni_dal": "2026-11-26",
        "iscrizioni_al": "2026-12-10",
        "docenti": "SORRENTINO MARIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "LOMBARDO ROSARIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -22188,18 +21792,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-09-25",
-       "docenti": "VERDE ROSANNA BALZANELLA ANTONIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "14:30",
        "luogo": null,
@@ -22224,18 +21816,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "VERDE ROSANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "14:30",
        "luogo": null,
@@ -22255,18 +21835,6 @@
        "iscrizioni_dal": "2026-10-22",
        "iscrizioni_al": "2026-11-05",
        "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "VERDE ROSANNA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -23536,30 +23104,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "MARTINEZ MARCELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "CAMPANELLA FRANCESCO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -23572,30 +23116,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "MARTINEZ MARCELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "CAMPANELLA FRANCESCO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "09:00",
        "luogo": null,
@@ -23603,30 +23123,6 @@
        "iscrizioni_dal": "2026-11-23",
        "iscrizioni_al": "2026-12-07",
        "docenti": "BONETTI ENRICO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-11-25",
-       "docenti": "MARTINEZ MARCELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CAMPANELLA FRANCESCO",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -26172,30 +25668,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "NATALINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "ROMANIELLO MARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-07",
        "ora": "14:30",
        "luogo": null,
@@ -26203,30 +25675,6 @@
        "iscrizioni_dal": "2026-09-16",
        "iscrizioni_al": "2026-09-30",
        "docenti": "LUCCHESE MANUELA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "MIGNOZZI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "CIOCIA MARIA ANTONIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -26251,30 +25699,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-02",
        "docenti": "SANNINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "D'ALFONSO GIOVANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "ROMANIELLO MARIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -26292,42 +25716,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "MIGNOZZI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "LEPORE ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "NATALINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-14",
        "ora": "08:30",
        "luogo": null,
@@ -26347,42 +25735,6 @@
        "iscrizioni_dal": "2026-11-23",
        "iscrizioni_al": "2026-12-07",
        "docenti": "SANNINO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "FIONDELLA CLELIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "MIGNOZZI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "LEPORE ANDREA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -26993,18 +26345,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-09-25",
-       "docenti": "VERDE ROSANNA BALZANELLA ANTONIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-05",
        "ora": "14:30",
        "luogo": null,
@@ -27029,30 +26369,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DI GIROLAMO FABRIZIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "09:00",
        "luogo": null,
@@ -27060,78 +26376,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-02",
        "docenti": "CASTALDI LAURA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "VERDE ROSANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "PATRIARCA CAMILLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "DI GIROLAMO FABRIZIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "VERDE ROSANNA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -27149,54 +26393,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "PISANI LUCA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "PATRIARCA CAMILLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "11:00",
        "luogo": null,
@@ -27204,18 +26400,6 @@
        "iscrizioni_dal": "2026-11-26",
        "iscrizioni_al": "2026-12-10",
        "docenti": "SORRENTINO MARIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "LOMBARDO ROSARIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -27574,18 +26758,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-11",
-       "iscrizioni_al": "2026-09-25",
-       "docenti": "VERDE ROSANNA BALZANELLA ANTONIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-08",
        "ora": "14:30",
        "luogo": null,
@@ -27610,18 +26782,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "VERDE ROSANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-12",
        "ora": "14:30",
        "luogo": null,
@@ -27641,18 +26801,6 @@
        "iscrizioni_dal": "2026-10-22",
        "iscrizioni_al": "2026-11-05",
        "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-04",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-11-27",
-       "docenti": "VERDE ROSANNA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -37169,6 +36317,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-05",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-05",
+       "iscrizioni_al": "2026-09-28",
+       "docenti": "CAMPOBASSO CARLO PIETRO FEOLA ALESSANDRO ZANGANI PIERLUCA",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-10-20",
        "ora": "10:00",
        "luogo": null,
@@ -37178,6 +36338,18 @@
        "docenti": "LAMBERTI MONICA CAMPOBASSO CARLO PIETRO LUCCHESE MANUELA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-16",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-26",
+       "iscrizioni_al": "2026-11-09",
+       "docenti": "CAMPOBASSO CARLO PIETRO FEOLA ALESSANDRO ZANGANI PIERLUCA",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -60492,109 +59664,12 @@
        "citazione": "Bramanti M. Esercitazioni di Analisi Matematica 1 – Società editrice Esculapio"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-12",
-       "iscrizioni_al": "2026-10-04",
-       "docenti": "MAURO JMMY ALFONSO PICCIRILLO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "MAURO JMMY ALFONSO PICCIRILLO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-11",
-       "docenti": "MAURO JMMY ALFONSO PICCIRILLO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-13",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-22",
-       "iscrizioni_al": "2026-10-06",
-       "docenti": "PICCIRILLO ANNA MARIA FERONE ADELE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-13",
-       "iscrizioni_al": "2026-10-18",
-       "docenti": "PICCIRILLO ANNA MARIA FERONE ADELE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-01",
-       "iscrizioni_al": "2026-10-25",
-       "docenti": "MAURO JMMY ALFONSO PICCIRILLO ANNA MARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2026-11-02",
-       "docenti": "PICCIRILLO ANNA MARIA FERONE ADELE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-17",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-27",
-       "iscrizioni_al": "2026-11-10",
-       "docenti": "PICCIRILLO ANNA MARIA FERONE ADELE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.ingegneria.unicampania.it/images/Didattica_2026_2027/Insegnamenti_Attivi/pdf_funzionanti/CdLT_biomedica__09_07_26_nuovi_SSD.pdf",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicampania-l-8-ingegneria-biomedica-a13106",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A13008",
@@ -68345,6 +67420,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-05",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-09-15",
+       "iscrizioni_al": "2026-09-29",
+       "docenti": "ROSATO ANTONIO CIAMPI GIOVANNI",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-10-16",
        "ora": "09:00",
        "luogo": null,
@@ -68376,6 +67463,18 @@
        "iscrizioni_dal": "2026-11-23",
        "iscrizioni_al": "2026-12-17",
        "docenti": "BUONOMO BERNARDO MAURO ALESSANDRO NARDINI SERGIO",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-09",
+       "iscrizioni_al": "2026-11-10",
+       "docenti": "ROSATO ANTONIO",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -75469,30 +74568,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2026-10-02",
-       "docenti": "DE IULIO ROSARIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-16",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE IULIO ROSARIO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-01",
        "ora": "11:30",
        "luogo": null,
@@ -75500,18 +74575,6 @@
        "iscrizioni_dal": "2026-11-10",
        "iscrizioni_al": "2026-11-24",
        "docenti": "PELLICANO ASTRID MAURO GIOVANNI",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-25",
-       "docenti": "DE IULIO ROSARIO",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -97851,30 +96914,6 @@
        "docenti": "PERNICE CARLA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-10-13",
-       "docenti": "FACHECHI ALESSIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-05",
-       "iscrizioni_al": "2026-10-19",
-       "docenti": "GIOVA STEFANIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.giurisprudenza.unicampania.it/index.php?option=com_content&view=article&id=3575",
@@ -98236,25 +97275,12 @@
        "citazione": "B. Conforti, M. Iovane, Diritto internazionale, XII ED. con aggiornamenti, Napoli, 2023"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-05",
-       "docenti": "SACCUCCI ANDREA COLURCIO CLELIA INFANTE ILARIA VERTUCCIO ANTONIO VITUCCI MARIA CHIARA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.giurisprudenza.unicampania.it/index.php?option=com_content&view=article&id=3575",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicampania-l-14-scienze-dei-servizi-giuridici-a424295",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A423050",
@@ -101279,30 +100305,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2026-10-01",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-09",
        "ora": "14:00",
        "luogo": null,
@@ -101315,30 +100317,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-22",
-       "iscrizioni_al": "2026-11-05",
-       "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-04",
        "ora": "14:30",
        "luogo": null,
@@ -101346,162 +100324,6 @@
        "iscrizioni_dal": "2026-11-13",
        "iscrizioni_al": "2026-11-27",
        "docenti": "VERDE ROSANNA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:15",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CAMMINATIELLO IDA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-11-24",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "LOMBARDO ROSARIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-18",
-       "iscrizioni_al": "2027-06-01",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-08",
-       "iscrizioni_al": "2027-06-22",
-       "docenti": "D'AMBRA ANTONELLO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-29",
-       "iscrizioni_al": "2027-07-13",
-       "docenti": "D'AMBRA ANTONELLO",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -103265,54 +102087,6 @@
        "docenti": "MESSINA GIOVANNI",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "SENESE ROSALBA DE LANGE PIETER FUSCO ANGELO LANNI ANTONIA PETITO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "SENESE ROSALBA DE LANGE PIETER FUSCO ANGELO LANNI ANTONIA PETITO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "LANNI ANTONIA DE LANGE PIETER FUSCO ANGELO PETITO GIUSEPPE SENESE ROSALBA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-03",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-10",
-       "iscrizioni_al": "2027-02-24",
-       "docenti": "LANNI ANTONIA DE LANGE PIETER FUSCO ANGELO PETITO GIUSEPPE SENESE ROSALBA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://www.scienzepolitiche.unicampania.it/didattica/corsi-di-studio/scienze-del-turismo?view=article&id=801:scienze-del-turismo-a-a-2026-27&catid=10:didattica",
@@ -104302,30 +103076,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "SERPIERI ROBERTO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "SERPIERI ROBERTO MASSARO LUIGI SALLICANDRO ESTER",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-09",
        "ora": "09:30",
        "luogo": null,
@@ -104371,18 +103121,6 @@
        "docenti": "CENNAMO CLAUDIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-25",
-       "docenti": "SERPIERI ROBERTO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -104573,85 +103311,12 @@
        "citazione": "6 E. BENVENUTO. La scienza delle costruzioni e il suo sviluppo storico. Edizioni di storia e letteratura, Roma, 2010."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-05",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-14",
-       "iscrizioni_al": "2026-09-28",
-       "docenti": "CENNAMO CLAUDIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "CENNAMO CLAUDIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-12",
-       "iscrizioni_al": "2026-10-26",
-       "docenti": "CENNAMO CLAUDIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "CENNAMO CLAUDIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-06",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "CENNAMO CLAUDIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-25",
-       "docenti": "CENNAMO CLAUDIA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.architettura.unicampania.it/didattica/corsi-di-studio/scienze-e-tecniche-dell-edilizia?view=article&id=985:insegnamenti-cds-scienze-e-tecniche-dell-edilizia-a-a-2026-2027&catid=10",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicampania-l-23-scienze-e-tecniche-dell-edilizia-a0047",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A424407",
@@ -150748,6 +149413,30 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-05",
+       "ora": null,
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-09-14",
+       "iscrizioni_al": "2026-09-28",
+       "docenti": "PERNA CIRO FRASSINETI LUCA PORCIANI ELENA RINALDI MICHELE",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-09",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "PERNA CIRO FRASSINETI LUCA PORCIANI ELENA RINALDI MICHELE",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-12-14",
        "ora": null,
        "luogo": null,
@@ -167948,85 +166637,12 @@
        "citazione": "Dispense a cura del docente. Energy management, Nino Di Franco, editore Franco Angeli."
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-10-21",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-10-17",
-       "docenti": "MORRONE BIAGIO NARDINI SERGIO UNICH ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-01",
-       "iscrizioni_al": "2026-11-14",
-       "docenti": "MORRONE BIAGIO NARDINI SERGIO UNICH ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "MORRONE BIAGIO NARDINI SERGIO UNICH ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "MORRONE BIAGIO NARDINI SERGIO UNICH ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "MORRONE BIAGIO NARDINI SERGIO UNICH ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-17",
-       "iscrizioni_al": "2027-03-06",
-       "docenti": "MORRONE BIAGIO NARDINI SERGIO UNICH ANDREA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://www.ingegneria.unicampania.it/images/Didattica_2026_2027/Insegnamenti_Attivi/CdL_Magistrale_in_Ingegneria_Meccanica_28.07.2026_nuovi_SSD_11.pdf",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicampania-lm-33-ingegneria-meccanica-a19024",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "A423109",
@@ -191737,18 +190353,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-01",
-       "ora": "11:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-11-24",
-       "docenti": "PELLICANO ASTRID MAURO GIOVANNI",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-02",
        "ora": "15:00",
        "luogo": null,
@@ -192462,18 +191066,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-15",
-       "iscrizioni_al": "2026-09-29",
-       "docenti": "LEONE LJUBICA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-10-14",
        "ora": "15:00",
        "luogo": null,
@@ -192510,18 +191102,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "LEONE LJUBICA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-02",
        "ora": "12:00",
        "luogo": null,
@@ -192529,18 +191109,6 @@
        "iscrizioni_dal": "2026-11-11",
        "iscrizioni_al": "2026-11-25",
        "docenti": "CARIELLO MARTA LEONE LJUBICA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-11",
-       "iscrizioni_al": "2026-11-25",
-       "docenti": "LEONE LJUBICA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -193275,30 +191843,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-18",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-28",
-       "iscrizioni_al": "2026-11-11",
-       "docenti": "MESSINA GIOVANNI",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "MESSINA GIOVANNI",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-17",
@@ -201424,30 +199968,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-10-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "CIAMPI GIOVANNI",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-08",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-16",
-       "iscrizioni_al": "2026-09-30",
-       "docenti": "IANNACE GINO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-03",
        "ora": null,
        "luogo": null,
@@ -201455,18 +199975,6 @@
        "iscrizioni_dal": "2026-10-13",
        "iscrizioni_al": "2026-10-27",
        "docenti": "MANZO ELENA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-14",
-       "iscrizioni_al": "2026-10-28",
-       "docenti": "IANNACE GINO",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -210447,18 +208955,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-29",
-       "iscrizioni_al": "2026-10-13",
-       "docenti": "PERNICE CARLA",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "orale",
@@ -212183,12 +210679,37 @@
        "citazione": "Chimica e Propedeutica Biochimica, Piccin"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-22",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-01",
+       "iscrizioni_al": "2026-10-15",
+       "docenti": "STIUSO PAOLA BALESTRIERI MARIA LUISA D'ONOFRIO NUNZIA",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-22",
+       "iscrizioni_al": "2026-11-05",
+       "docenti": "STIUSO PAOLA BALESTRIERI MARIA LUISA D'ONOFRIO NUNZIA",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.damss.unicampania.it/didattica/cds/corsi-di-studio/insegnamenti",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unicampania-lm-41-medicina-e-chirurgia-a425666",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "A421484",
@@ -214233,6 +212754,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-16",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-25",
+       "iscrizioni_al": "2026-10-09",
+       "docenti": "BERRINO LIBERATO CAPUANO ANNALISA D'AGOSTINO BRUNO DE ANGELIS ANTONELLA LUONGO LIVIO MAIONE SABATINO RIEMMA MARIA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-10-26",
        "ora": "09:00",
        "luogo": null,
@@ -214242,6 +212775,18 @@
        "docenti": "MAIONE SABATINO D'AMICO MICHELE DE NOVELLIS VITO MATERA MARIA GABRIELLA TROTTA MARIA CONSIGLIA",
        "note": null,
        "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-17",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-27",
+       "iscrizioni_al": "2026-11-10",
+       "docenti": "BERRINO LIBERATO CAPUANO ANNALISA D'AGOSTINO BRUNO DE ANGELIS ANTONELLA LUONGO LIVIO MAIONE SABATINO RIEMMA MARIA ANTONIETTA",
+       "note": null,
+       "fonte": "https://unicampania.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",

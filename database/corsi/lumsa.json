@@ -4740,18 +4740,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "MARTUSCELLI ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-08",
        "ora": "09:00",
        "luogo": null,
@@ -4764,30 +4752,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARTUSCELLI ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "MARTUSCELLI ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "09:00",
        "luogo": null,
@@ -4795,18 +4759,6 @@
        "iscrizioni_dal": "2027-01-22",
        "iscrizioni_al": "2027-01-28",
        "docenti": "LISCIANDRA MAURIZIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "MARTUSCELLI ANTONIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -5502,18 +5454,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "LISCIANDRA MAURIZIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -5533,18 +5473,6 @@
        "iscrizioni_dal": "2027-01-17",
        "iscrizioni_al": "2027-01-23",
        "docenti": "MARTUSCELLI ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "LISCIANDRA MAURIZIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -20654,13 +20582,26 @@
        "citazione": "I. Di Dedda, Educare alla legalità. Sui sentieri della “vita buona”, AVE, Roma 2012"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "COSTA COSIMO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-l-19-scienze-dell-educazione-e-della-formazione-filedu-l19",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LABSER_L19",
@@ -23178,30 +23119,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "BECERRA MONIKA SUSANNE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "BECERRA MONIKA SUSANNE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-05",
        "ora": "08:00",
        "luogo": null,
@@ -25659,62 +25576,13 @@
        "citazione": "Antonio Staglianò, Spiritualità e Teologia: sapere critico della fede ed esistenza della Chiesa Cattolica, Marcianum, 2025"
       }
      ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-24",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "CATALANO SERGIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "CATALANO SERGIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "CATALANO SERGIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "CATALANO SERGIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      }
-     ],
+     "esami": [],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-l-20-scienze-della-comunicazione-marketing-e-digital-media-terc-l20",
-     "stato_esami": "completo"
+     "stato_esami": "da_aggiungere"
     },
     {
      "codice": "ANRICM-L20",
@@ -27040,13 +26908,26 @@
        "citazione": "Oltre ai testi già segnalati per i Frequentanti si aggiunge anche un capitolo di: P. Dalla Torre, Sognando il futuro, Rubbettino 2000 Per i frequentanti e non frequentanti verranno condivise slide integraative sulla pagina Classroom del corso. Per i non frequentanti verrà richiesto di integrare il lavoro laboratoriale con un piccolo saggio scritto"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-02",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-29",
+       "docenti": "DALLA TORRE PAOLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-l-20-scienze-della-comunicazione-marketing-e-digital-media-stymut-l20",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "STYMUT_L20",
@@ -27089,13 +26970,26 @@
        "citazione": "Oltre ai testi già segnalati per i Frequentanti si aggiunge anche un capitolo di: P. Dalla Torre, Sognando il futuro, Rubbettino 2000 Per i frequentanti e non frequentanti verranno condivise slide integraative sulla pagina Classroom del corso. Per i non frequentanti verrà richiesto di integrare il lavoro laboratoriale con un piccolo saggio scritto"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-02",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-29",
+       "docenti": "DALLA TORRE PAOLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-l-20-scienze-della-comunicazione-marketing-e-digital-media-stymut-l20-scelta",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "ATIMPSCBUS",
@@ -29970,42 +29864,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "BECERRA MONIKA SUSANNE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "BECERRA MONIKA SUSANNE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MINIATI VALENTINA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "10:30",
        "luogo": null,
@@ -31402,13 +31260,38 @@
        "citazione": "S. Boca, P. Bocchiaro, C. Scaffidi Abbate (2017). Introduzione alla psicologia sociale. Bologna: Il Mulino. A. Mucchi-Faina, M.G. Pacilli, S. Pagliaro (2012). L’influenza sociale. Bologna: Il Mulino. A. Voci (2003). Processi psicosociali nei gruppi. Bari: Laterza. Il programma è identico per studenti frequentanti e non, e i testi vanno preparati integralmente."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-03",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-30",
+       "docenti": "SCOPELLITI MASSIMILIANO ZAGREAN IOANA LIVIA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "SCOPELLITI MASSIMILIANO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-l-24-scienze-e-tecniche-psicologiche-psisoc-l24",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "TE2CRE_L24",
@@ -34999,18 +34882,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-05",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-01",
-       "docenti": "MINIATI VALENTINA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-06",
        "ora": "10:30",
        "luogo": null,
@@ -37561,13 +37432,26 @@
        "citazione": "Thaine, Craig, Cambridge Academic English Intermediate. Student’s Book, Cambridge University Press, 2012. Materiale consultabile su Google Classroom."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-06",
+       "ora": "10:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "PUGLIESE CRISTIANA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-l-36-scienze-politiche-e-studi-internazionali-ling-l36",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "TEO2L36",
@@ -38137,13 +38021,26 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/21820/2025/1?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-04",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-31",
+       "docenti": "RIZZOLLI MATTEO DE ROSA DALILA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-l-36-scienze-politiche-e-studi-internazionali-peco-l36",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "PFIN_L36",
@@ -43477,18 +43374,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "MARTINEZ SALVATORE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
        "ora": "17:00",
        "luogo": null,
        "modalita": "orale",
@@ -43519,42 +43404,6 @@
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-07",
        "docenti": "PANICO ANTONIO CASELLA PAOLA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "MARTINEZ SALVATORE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MARTINEZ SALVATORE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MARTINEZ SALVATORE",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -45082,18 +44931,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-10-31",
        "docenti": "PANICO ANTONIO CASELLA PAOLA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "PARISI ANTONINO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -60750,13 +60587,26 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/21604/2025/9999?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-07",
+       "ora": "15:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-03",
+       "docenti": "CINQUE MARIA CULCASI IRENE",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-lm-51-psicologia-clinica-gen-lmb5br",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "MOT_LMB5BR",
@@ -60842,13 +60692,26 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/21605/2025/9999?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-05",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-01",
+       "docenti": "GALLO MARCO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-lm-51-psicologia-clinica-imm-lmb5br",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "DIGSC_LM59",
@@ -60953,13 +60816,26 @@
        "citazione": "I. Di Dedda, Educare alla legalità. Sui sentieri della “vita buona”, AVE, Roma 2012"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "COSTA COSIMO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-lm-51-psicologia-clinica-fil-lmb5br",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LCON_LM51C",
@@ -61518,13 +61394,26 @@
        "citazione": "Antonio M. Persico, Manuale di neuropsichiatria infantile e dell’adolescenza. Società Editrice Universo, ultima edizione. Cap. 17-18-21-23-39-51-52-53-56-57-58."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-04",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-31",
+       "docenti": "VIGEVANO FEDERICO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-lm-51-psicologia-clinica-ninf-lm51c",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "NEUR_LM51C",
@@ -61887,6 +61776,42 @@
        "docenti": "AGRUSTI GABRIELLA",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "AGRUSTI GABRIELLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "AGRUSTI GABRIELLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-02-06",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "AGRUSTI GABRIELLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
@@ -65509,13 +65434,26 @@
        "citazione": "Antonio M. Persico, Manuale di neuropsichiatria infantile e dell’adolescenza. Società Editrice Universo, ultima edizione. Cap. 17-18-21-23-39-51-52-53-56-57-58."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-04",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-10-31",
+       "docenti": "VIGEVANO FEDERICO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-lm-51-psicologia-sociale-forense-e-delle-organizzazioni-ninf-lm51c",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "PERFM_LM91",
@@ -77642,18 +77580,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-02",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-10-29",
-       "docenti": "PIPITONE VITO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:00",
        "luogo": null,
@@ -77663,18 +77589,6 @@
        "docenti": "RIZZOLLI MATTEO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "PIPITONE VITO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -77726,18 +77640,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "PIPITONE VITO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "08:30",
        "luogo": null,
@@ -77757,18 +77659,6 @@
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-05",
        "docenti": "RIZZOLLI MATTEO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "PIPITONE VITO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -78473,30 +78363,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-24",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "EVOLA MARCO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "EVOLA MARCO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "10:00",
        "luogo": null,
@@ -78504,18 +78370,6 @@
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-08",
        "docenti": "FORTUNATO SUSANNA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "EVOLA MARCO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -78540,18 +78394,6 @@
        "iscrizioni_dal": "2027-01-30",
        "iscrizioni_al": "2027-02-06",
        "docenti": "FORTUNATO SUSANNA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "EVOLA MARCO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -79362,18 +79204,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-24",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FREZZA GIAMPAOLO CARAPEZZA FIGLIA GABRIELE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "12:00",
        "luogo": null,
@@ -79383,18 +79213,6 @@
        "docenti": "PETTA CARLO VIRGADAMO PIETRO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "FREZZA GIAMPAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -79410,18 +79228,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "FREZZA GIAMPAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": "10:00",
        "luogo": null,
@@ -79429,18 +79235,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-01-30",
        "docenti": "PETTA CARLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-06",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "FREZZA GIAMPAOLO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -79848,18 +79642,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-07",
        "ora": "09:00",
        "luogo": null,
@@ -79884,30 +79666,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -79927,18 +79685,6 @@
        "iscrizioni_dal": "2027-02-05",
        "iscrizioni_al": "2027-02-11",
        "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-07",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "ALCAMO GIUSEPPE",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -79969,18 +79715,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-07",
        "ora": "08:30",
        "luogo": null,
@@ -80005,18 +79739,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "08:30",
        "luogo": null,
@@ -80029,18 +79751,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "08:30",
        "luogo": null,
@@ -80048,18 +79758,6 @@
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-12",
        "docenti": "STAGLIANO' ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-07",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "ALCAMO GIUSEPPE",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -81959,18 +81657,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-07",
        "ora": "09:00",
        "luogo": null,
@@ -81995,30 +81681,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
@@ -82038,18 +81700,6 @@
        "iscrizioni_dal": "2027-02-05",
        "iscrizioni_al": "2027-02-11",
        "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-07",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "ALCAMO GIUSEPPE",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -85093,18 +84743,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-07",
        "ora": "08:30",
        "luogo": null,
@@ -85129,18 +84767,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "08:30",
        "luogo": null,
@@ -85153,18 +84779,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "08:30",
        "luogo": null,
@@ -85172,18 +84786,6 @@
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-12",
        "docenti": "STAGLIANO' ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-07",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "ALCAMO GIUSEPPE",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -85861,18 +85463,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-25",
-       "iscrizioni_al": "2026-10-31",
-       "docenti": "LO IACONO PIETRO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "14:00",
        "luogo": null,
@@ -85880,18 +85470,6 @@
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-08",
        "docenti": "CAVANA PAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "LO IACONO PIETRO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -85909,18 +85487,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "LO IACONO PIETRO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "14:00",
        "luogo": null,
@@ -85928,18 +85494,6 @@
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-12",
        "docenti": "CAVANA PAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-07",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "LO IACONO PIETRO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -89123,36 +88677,12 @@
       {
        "tipo": "appello",
        "data": "2027-01-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "SANTORI PAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto e orale",
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-08",
        "docenti": "RIZZOLLI MATTEO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "SANTORI PAOLO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -89177,18 +88707,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "PIPITONE VITO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "SANTORI PAOLO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -90993,18 +90511,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "10:00",
        "luogo": null,
@@ -91029,18 +90535,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:30",
        "luogo": null,
@@ -91060,30 +90554,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "DE BERTOLIS OTTAVIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -91177,18 +90647,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "FORTUNATO SUSANNA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-11-03",
        "ora": "08:30",
        "luogo": null,
        "modalita": "orale",
@@ -91212,18 +90670,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "FORTUNATO SUSANNA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "08:30",
        "luogo": null,
@@ -91231,30 +90677,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "EVOLA MARCO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "FORTUNATO SUSANNA",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-30",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "FORTUNATO SUSANNA",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -92026,30 +91448,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-07",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "STAGLIANO' ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "STAGLIANO' ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:30",
        "luogo": null,
@@ -92057,18 +91455,6 @@
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-08",
        "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "STAGLIANO' ANTONIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -92081,18 +91467,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "STAGLIANO' ANTONIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -92723,18 +92097,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "PETTA CARLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -92747,18 +92109,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "PETTA CARLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "09:00",
        "luogo": null,
@@ -92766,18 +92116,6 @@
        "iscrizioni_dal": "2027-02-06",
        "iscrizioni_al": "2027-02-12",
        "docenti": "FREZZA GIAMPAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-06",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "PETTA CARLO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -92930,18 +92268,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "10:00",
        "luogo": null,
@@ -92966,18 +92292,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:30",
        "luogo": null,
@@ -92997,30 +92311,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "DE BERTOLIS OTTAVIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "DE BERTOLIS OTTAVIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -94263,18 +93553,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-03",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-10-30",
-       "docenti": "CAVANA PAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-11-04",
        "ora": "09:00",
        "luogo": null,
@@ -94284,18 +93562,6 @@
        "docenti": "LO IACONO PIETRO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CAVANA PAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -94311,18 +93577,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "CAVANA PAOLO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "09:00",
        "luogo": null,
@@ -94330,18 +93584,6 @@
        "iscrizioni_dal": "2027-01-19",
        "iscrizioni_al": "2027-01-25",
        "docenti": "LO IACONO PIETRO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "CAVANA PAOLO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -94898,30 +94140,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-11-07",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-19",
-       "iscrizioni_al": "2026-11-03",
-       "docenti": "STAGLIANO' ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "STAGLIANO' ANTONIO",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:30",
        "luogo": null,
@@ -94929,18 +94147,6 @@
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-08",
        "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "STAGLIANO' ANTONIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -94953,18 +94159,6 @@
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-01-22",
        "docenti": "ALCAMO GIUSEPPE",
-       "note": null,
-       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "STAGLIANO' ANTONIO",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -96342,13 +95536,26 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/21604/2025/9999?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-07",
+       "ora": "15:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-03",
+       "docenti": "CINQUE MARIA CULCASI IRENE",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-lm-85-bis-scienze-della-formazione-primaria-gen-lmb5br",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LABIG-A2.2",
@@ -96425,13 +95632,26 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/21605/2025/9999?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-05",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-01",
+       "docenti": "GALLO MARCO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-lm-85-bis-scienze-della-formazione-primaria-imm-lmb5br",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "TIRDIRET1",
@@ -96664,13 +95884,26 @@
        "citazione": "I. Di Dedda, Educare alla legalità. Sui sentieri della “vita buona”, AVE, Roma 2012"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-19",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "COSTA COSIMO",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-lm-85-bis-scienze-della-formazione-primaria-fil-lmb5br",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LABATTMOTO",
@@ -97032,6 +96265,42 @@
        "docenti": "AGRUSTI GABRIELLA",
        "note": null,
        "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "AGRUSTI GABRIELLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-01-17",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "AGRUSTI GABRIELLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-02-06",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "AGRUSTI GABRIELLA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
@@ -103991,13 +103260,38 @@
        "citazione": "Durante gli incontri verranno forniti albi illustrati materiale utile agli argomenti trattati. A cura di Donatella Savio, Bambini e Gioco, Edizioni Junior, 2021"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-02",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-23",
+       "iscrizioni_al": "2026-10-29",
+       "docenti": "COSENTINO FRANCESCA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-04",
+       "docenti": "COSENTINO FRANCESCA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "lumsa-lm-85-bis-scienze-della-formazione-primaria-replica-palermo-ldgio-pa",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LPSVIL_PA",
@@ -104015,13 +103309,38 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/20938/2011/10001?coorte=2024",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-02",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-23",
+       "iscrizioni_al": "2026-10-29",
+       "docenti": "SCIFO LIDIA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-04",
+       "docenti": "SCIFO LIDIA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-lm-85-bis-scienze-della-formazione-primaria-replica-palermo-lpsvil-pa",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "DIDAMM_PA",
@@ -104124,13 +103443,38 @@
      ],
      "url": "https://lumsa.coursecatalogue.cineca.it/insegnamenti/2026/20936/2011/10001?coorte=2024",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-02",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-10-23",
+       "iscrizioni_al": "2026-10-29",
+       "docenti": "ARCURI ADRIANA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "08:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-04",
+       "docenti": "ARCURI ADRIANA",
+       "note": null,
+       "fonte": "https://lumsa.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://lumsa.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "lumsa-lm-85-bis-scienze-della-formazione-primaria-replica-palermo-ldital-pa",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LABMATE_PA",
