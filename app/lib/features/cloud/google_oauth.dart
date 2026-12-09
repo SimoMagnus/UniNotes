@@ -84,8 +84,10 @@ class GoogleOAuth extends LoopbackOAuth {
   );
 
   /// ID del client per questa piattaforma (vuoto = non incluso nella build).
+  /// Sul Mac il client iOS (stesso bundle id): accesso con la finestra del
+  /// sistema e ritorno sullo schema `com.googleusercontent.apps.…`.
   static String get builtInClientId {
-    if (Platform.isIOS) return iosClientId;
+    if (Platform.isIOS || Platform.isMacOS) return iosClientId;
     if (Platform.isAndroid) return androidClientId;
     return desktopClientId;
   }

@@ -89,8 +89,8 @@ class GoogleDriveService extends CloudDriveService {
   static LoopbackOAuth _defaultOAuth(String clientId, String secret) =>
       GoogleOAuth(
         clientId: clientId,
-        clientSecret: CloudDriveService.isMobile ? null : secret,
-        mode: CloudDriveService.isMobile
+        clientSecret: CloudDriveService.systemSignIn ? null : secret,
+        mode: CloudDriveService.systemSignIn
             ? OAuthRedirectMode.customScheme
             : OAuthRedirectMode.loopback,
         openBrowser: (u) async => (await ExternalLauncher.openUrl('$u')).ok,
@@ -253,7 +253,7 @@ class GoogleDriveService extends CloudDriveService {
   /// Picker di Google per questa piattaforma.
   DrivePicker picker() => DrivePicker(
     openBrowser: (u) async => (await ExternalLauncher.openUrl('$u')).ok,
-    mobileClientId: CloudDriveService.isMobile ? clientId : null,
+    mobileClientId: CloudDriveService.systemSignIn ? clientId : null,
   );
 
   /// Cosa fare dei file scelti nel Picker ([ids]): con `drive.file` ora

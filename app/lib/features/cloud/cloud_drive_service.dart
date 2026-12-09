@@ -300,6 +300,14 @@ abstract class CloudDriveService extends ChangeNotifier {
 
   static bool get isMobile => Platform.isAndroid || Platform.isIOS;
 
+  /// Accesso a Google Drive e OneDrive con la finestra di accesso del
+  /// sistema (`flutter_web_auth_2`: ASWebAuthenticationSession su iOS e
+  /// macOS, Custom Tabs su Android) e ritorno con lo schema dell'app. Sul Mac
+  /// l'app sandbox non ascolta su 127.0.0.1 (niente entitlement
+  /// `network.server`); Windows e Linux restano sul server locale.
+  static bool get systemSignIn =>
+      Platform.isAndroid || Platform.isIOS || Platform.isMacOS;
+
   static String _defaultDevice() {
     if (Platform.isAndroid || Platform.isIOS) return 'telefono';
     if (Platform.isMacOS) return 'Mac';

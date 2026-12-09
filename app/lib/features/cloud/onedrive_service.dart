@@ -49,7 +49,7 @@ class OneDriveService extends CloudDriveService {
       MicrosoftOAuth(
         clientId: clientId,
         tenant: tenant,
-        mode: microsoftRedirectMode(mobile: CloudDriveService.isMobile),
+        mode: microsoftRedirectMode(mobile: CloudDriveService.systemSignIn),
         openBrowser: (u) async => (await ExternalLauncher.openUrl('$u')).ok,
       );
 
