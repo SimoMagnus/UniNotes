@@ -21212,18 +21212,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "DE IUDICIBUS ALESSANDRO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:00",
        "luogo": null,
@@ -140916,18 +140904,6 @@
       {
        "tipo": "appello",
        "data": "2026-11-13",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2026-11-06",
-       "docenti": "DE IUDICIBUS ALESSANDRO",
-       "note": null,
-       "fonte": "https://unicampania.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "10:00",
        "luogo": null,
        "modalita": null,

@@ -144,3 +144,122 @@ stati applicati).
 | unicusano | 95 → 95 | 0 | 0 | 0 → 0 | 0 → 0 | 0 → 0 | 13 |
 | unisg | 369 → 369 | 0 | 0 | 0 → 0 | 0 → 0 | 0 → 0 | 1 |
 | univda | 162 → 162 | 0 | 0 | 0 → 0 | 0 → 0 | 0 → 0 | 18 |
+
+## Nome dell'appello e nome dell'insegnamento (07/12/2026)
+
+Richiesta: che il nome di ogni appello (il titolo nella fonte) corrisponda al nome
+dell'insegnamento a cui è attaccato. Controllo in sola lettura:
+`tools/db_builder/controllo_nomi_appelli.py` (cerca ogni appello del database nella fonte
+grezza per data, ora e docenti, sotto qualunque codice).
+
+### Cause trovate e corrette (nella build)
+
+1. **Date vecchie fuse con le nuove.** La build unisce gli appelli nuovi con quelli già nel
+   database: una data spostata o tolta dalla fonte restava, e a volte è la data di un altro
+   insegnamento. Esempio dell'utente: UniBas LM-9 DIS0253 «Biochimica dei processi metabolici e
+   della nutrizione» aveva l'11/12 ore 9, che nella bacheca è solo di SMF0236 «Biochimica»
+   (L-2, stesso docente); DIS0253 ha il 17/12. Regola `appelli_ancora_nella_fonte`: via un
+   appello futuro che la stessa pagina della fonte, riletta, non elenca più sotto i codici
+   dell'insegnamento (la pagina elenca ancora quel codice con altre date e arriva fino a quella
+   data) e che a quella data e ora ha sotto un altro codice, con un altro nome e almeno un
+   docente in comune. **1.760 appelli tolti.** Una data che manca e basta resta: alcune pagine
+   rilette a dicembre sono parziali (bacheca UniSa: 2 date future contro 517 nel database;
+   Campania 859 contro 2.270; Perugia, Insubria).
+2. **Un codice con più titoli.** Alcuni codici d'attività hanno appelli con nomi diversi
+   (UniTo «Iterazione (phil-01/a - Filosofia Teoretica)» con gli appelli di «Iterazione (M-FIL/02
+   - Logica e filosofia della scienza)», «Iterazione (M-FIL/04 - Estetica)», ecc.; UniRoma2
+   «Drug Analysis» con quelli di «Chimica organica III»; Polito, UniBs). Regola
+   `appelli_col_nome`: se la fonte ha sotto quel codice anche appelli col nome
+   dell'insegnamento, quelli con un altro nome vanno via, purché ne resti almeno uno col nome
+   giusto. Restano i titoli di corso integrato o modulo («(C.I.)», «Mod. B»): stesso esame.
+   **1.161 appelli tolti.** Confronto dei nomi (`nomi_simili`) tollerante ad abbreviazioni, CFU e
+   refusi (UniTo «CHMICA ORGANICA II»).
+
+Appelli 771.192 → 768.624: 2.913 tolti dalle due regole e 345 aggiunti, tutti presenti nella
+fonte (la data vecchia tolta non nasconde più quella nuova dello stesso giorno). Nessun insegnamento perso; 5 insegnamenti restano senza
+appelli futuri (UniTo «Iterazione (staa-01/b egittologia)»: la fonte ha sotto STS0654 solo appelli di
+altre iterazioni; UniBs A003487 «Controlli automatici»: le date 2027 sono di «Azionamento e
+controllo del moto»; UniRoma2 «Drug Analysis»; UniTo FAR0028; UniPr «Produzioni animali»: date di
+un'altra docente).
+
+### Casi rimasti (e perché)
+
+- **Stesso codice, un solo titolo diverso (14.174):** modulo con l'esame del corso integrato
+  (UniBs 11.954: «Biologia applicata» con «Scienze biomediche della vita»; UniBo «(C.I.)»), traduzioni
+  (Bocconi, UniSalento), nomi abbreviati (UniGe, Cattolica). È lo stesso esame: restano.
+- **Titolo generico (6.448, UniRoma2):** «Appello II - sessione invernale», non è un nome.
+- **Nome diverso rimasti (6.002):** soprattutto codici che la fonte di dicembre non elenca più
+  (date di letture precedenti, non verificabili), pagine non rilette o che non elencano più il
+  codice, appelli già passati (non si rileggono).
+- **Senza titolo confrontabile:** 41.123 appelli passati, 37.945 futuri che la fonte non ha più
+  (pagine parziali), 18.337 di fonti senza titoli (Polimi, LUM, UniCt).
+
+### La regola dei docenti del 06/12 e i nomi
+
+La regola `appelli_dei_docenti` (giro del 06/12) ha tolto 50.449 appelli fuori da Sapienza,
+Bologna e Catania: per 45.238 il titolo nella fonte è il nome dell'insegnamento (38.865 futuri).
+Sono gli appelli di un altro canale o di un altro corso con lo stesso codice e un altro docente
+(es. UniBa 002127 «Diritto penale»: in ogni corso il suo docente); restano all'insegnamento con
+quel docente. 1.068 insegnamenti sono rimasti senza appelli per questo. Tenuta: decisione
+dell'utente del 14/12/2026.
+
+### Per ateneo
+
+| Ateneo | Nome diverso prima | Tolti: data di un altro insegnamento | Tolti: titolo di un altro insegnamento | Nome diverso rimasti | Stesso codice, un solo titolo diverso: restano |
+|---|---|---|---|---|---|
+| unibs | 451 | 331 | 115 | 89 | 11954 |
+| unibo | 2531 | 289 | 161 | 2175 | 1557 |
+| unito | 2035 | 279 | 691 | 1145 | 41 |
+| uniba | 581 | 75 | 0 | 532 | 0 |
+| unipd | 201 | 98 | 5 | 147 | 153 |
+| unifi | 341 | 18 | 0 | 324 | 0 |
+| unipr | 263 | 11 | 14 | 238 | 0 |
+| uniroma1 | 250 | 253 | 0 | 67 | 0 |
+| unimi | 202 | 18 | 0 | 184 | 0 |
+| unibocconi | 0 | 0 | 0 | 0 | 198 |
+| unicampania | 125 | 2 | 0 | 123 | 49 |
+| unige | 152 | 59 | 16 | 84 | 18 |
+| unitelma | 167 | 0 | 0 | 167 | 0 |
+| unicatt | 100 | 0 | 0 | 100 | 63 |
+| polito | 17 | 0 | 142 | 11 | 93 |
+| unipv | 105 | 25 | 0 | 87 | 0 |
+| unisalento | 64 | 0 | 0 | 64 | 25 |
+| uniupo | 65 | 6 | 0 | 59 | 0 |
+| unich | 57 | 30 | 0 | 32 | 0 |
+| unica | 42 | 23 | 0 | 28 | 13 |
+| uniss | 49 | 34 | 0 | 20 | 0 |
+| unical | 42 | 0 | 0 | 42 | 0 |
+| unibg | 37 | 29 | 0 | 14 | 0 |
+| unimib | 33 | 36 | 2 | 33 | 0 |
+| unipi | 32 | 26 | 1 | 5 | 0 |
+| unina | 31 | 0 | 0 | 31 | 0 |
+| uniparthenope | 29 | 7 | 0 | 22 | 0 |
+| unisa | 29 | 12 | 0 | 22 | 0 |
+| unisi | 27 | 12 | 0 | 22 | 0 |
+| unimc | 26 | 21 | 0 | 6 | 0 |
+| units | 25 | 23 | 0 | 2 | 0 |
+| unibas | 24 | 2 | 0 | 23 | 0 |
+| unifg | 18 | 1 | 0 | 17 | 0 |
+| uniroma2 | 9 | 0 | 6 | 3 | 8 |
+| unicas | 13 | 9 | 0 | 4 | 0 |
+| unimore | 13 | 6 | 0 | 11 | 0 |
+| unive | 12 | 0 | 0 | 12 | 0 |
+| unipg | 11 | 12 | 0 | 8 | 0 |
+| unime | 9 | 0 | 0 | 9 | 0 |
+| unisob | 8 | 0 | 0 | 8 | 0 |
+| unitn | 8 | 0 | 8 | 0 | 0 |
+| univpm | 8 | 0 | 0 | 8 | 0 |
+| unimarconi | 4 | 0 | 0 | 4 | 0 |
+| unirc | 4 | 4 | 0 | 0 | 0 |
+| uniurb | 4 | 0 | 0 | 4 | 0 |
+| lum | 3 | 0 | 0 | 3 | 0 |
+| unife | 3 | 2 | 0 | 1 | 0 |
+| unicam | 2 | 0 | 0 | 2 | 0 |
+| unistrapg | 0 | 0 | 0 | 0 | 2 |
+| unistrasi | 2 | 0 | 0 | 2 | 0 |
+| unite | 2 | 0 | 0 | 2 | 0 |
+| univda | 2 | 0 | 0 | 2 | 0 |
+| univr | 2 | 2 | 0 | 2 | 0 |
+| unilink | 1 | 0 | 0 | 1 | 0 |
+| uniud | 1 | 0 | 0 | 1 | 0 |
+| unisr | 0 | 5 | 0 | 0 | 0 |

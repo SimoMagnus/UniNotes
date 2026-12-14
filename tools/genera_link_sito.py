@@ -67,12 +67,14 @@ PULSANTI = [
     ("Community", "Server Discord", "Aule studio, spazi per regione, fuorisede, Erasmus, svago", "discord", "discord"),
     ("Community", "Gruppo Telegram", "Assistenza, idee, studio e vita universitaria", "telegram", "telegram"),
     ("Community", "Il tuo ateneo su Telegram", "Un argomento per ogni regione", "telegram-atenei", "telegram"),
-    ("Novità", "Canale Telegram", "Nuove versioni e aggiornamenti dei dati", "telegram-canale", "telegram"),
+    # 14/12/2026: tolta la sezione «Novità» (canale Telegram); i social sono caselle come YouTube e Community
+    ("Social", "TikTok", "Video brevi su studio e app", "tiktok", "tiktok"),
+    ("Social", "Instagram", "Reel, storie e post", "instagram", "instagram"),
+    ("Social", "Facebook", "La pagina di UniNotes", "facebook", "facebook"),
 ]
-# YouTube ha la sua sezione in PULSANTI, qui non si ripete. Dal 06/12/2026 nella pagina solo YouTube, Telegram,
-# Discord e come social TikTok, Instagram e Facebook: i link corti di Reddit, WhatsApp, Threads e X restano in GO
-# (indirizzi già pubblicati), ma non compaiono più
-SOCIAL = [("TikTok", "tiktok"), ("Instagram", "instagram"), ("Facebook", "facebook")]
+# Dal 06/12/2026 nella pagina solo YouTube, Telegram, Discord e come social TikTok, Instagram e Facebook: i link
+# corti di Reddit, WhatsApp, Threads, X e del canale Telegram restano in GO (indirizzi già pubblicati), ma non
+# compaiono più
 CONTATTI = [
     ("Assistenza", "uninotes-supporto@googlegroups.com"),
     ("Sponsor e collab", "uninotes-partner.stem084@passinbox.com"),
@@ -135,10 +137,6 @@ def aggregatore() -> str:
     blocchi = "\n".join(
         f'<section aria-label="{html.escape(s)}"><h2>{html.escape(s)}</h2>\n' + "\n".join(v) + "\n</section>"
         for s, v in sezioni.items())
-    social = "\n".join(
-        f'<a href="../go/{go}/" {NUOVA} aria-label="UniNotes su {html.escape(n)}" title="{html.escape(n)}">'
-        f'{icona(go)}</a>'
-        for n, go in SOCIAL)
     contatti = "\n".join(
         f'<div><dt>{html.escape(e)}</dt><dd><a href="mailto:{m}">{m}</a></dd></div>' for e, m in CONTATTI)
     return f"""<!doctype html>
@@ -190,7 +188,7 @@ def aggregatore() -> str:
   .scarica {{ display: flex; align-items: center; justify-content: center; min-height: 52px; margin: 20px 0 8px;
              border-radius: 26px; background: linear-gradient(180deg, #FFB064 0%, #FF8A1F 52%, #E86F08 100%);
              color: #2a1300; font-weight: 700; font-size: 1.05rem; text-decoration: none; }}
-  .scarica:focus-visible, .voce:focus-visible, .social a:focus-visible {{ outline: 3px solid #7DD3FC; outline-offset: 3px; }}
+  .scarica:focus-visible, .voce:focus-visible {{ outline: 3px solid #7DD3FC; outline-offset: 3px; }}
   .sotto {{ text-align: center; color: var(--muted); font-size: .9rem; margin: 0 0 8px; }}
   h2 {{ font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 28px 0 10px; }}
   .voce {{ display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 10px 16px; margin-bottom: 10px;
@@ -199,11 +197,6 @@ def aggregatore() -> str:
   .voce svg {{ width: 26px; height: 26px; fill: currentColor; flex: none; color: #CFE6FF; }}
   .voce span {{ display: flex; flex-direction: column; }}
   .voce small {{ color: var(--text2); font-size: .88rem; }}
-  .social {{ display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }}
-  .social a {{ width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%;
-              background: var(--card); border: 1px solid var(--line); color: #CFE6FF; }}
-  .social a:hover {{ border-color: rgba(125,211,252,.55); }}
-  .social svg {{ width: 22px; height: 22px; fill: currentColor; }}
   .altri {{ display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }}
   .altri a {{ color: var(--text2); min-height: 32px; display: inline-flex; align-items: center; gap: 8px; }}
   .altri svg {{ width: 18px; height: 18px; fill: currentColor; }}
@@ -226,11 +219,6 @@ def aggregatore() -> str:
 <a class="scarica" href="../go/download/" {NUOVA}>Scarica l'app</a>
 <p class="sotto">Windows, macOS, Android e iPhone · senza account e senza pubblicità</p>
 {blocchi}
-<section aria-label="Social"><h2>Social</h2>
-<nav class="social">
-{social}
-</nav>
-</section>
 <section aria-label="Progetto"><h2>Progetto</h2>
 <nav class="altri">
 <a href="../go/faq/" {NUOVA}>{icona("faq")}Domande frequenti</a>

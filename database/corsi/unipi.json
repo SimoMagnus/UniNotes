@@ -18720,18 +18720,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-17",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "CASSARINO ALESSANDRO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
@@ -18744,35 +18732,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-14",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "CASSARINO ALESSANDRO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-07",
        "iscrizioni_al": "2027-01-12",
-       "docenti": "CASSARINO ALESSANDRO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-04",
-       "iscrizioni_al": "2027-02-09",
        "docenti": "CASSARINO ALESSANDRO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
@@ -18871,18 +18835,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-12-09",
        "iscrizioni_al": "2026-12-14",
-       "docenti": "PEDONE MICHELE",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-10",
        "docenti": "PEDONE MICHELE",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
@@ -20001,18 +19953,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-02-02",
        "iscrizioni_al": "2027-02-07",
-       "docenti": "VENAFRO EMMA",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-30",
-       "iscrizioni_al": "2027-04-04",
        "docenti": "VENAFRO EMMA",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=396"
@@ -23101,18 +23041,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "TARCHI ROLANDO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": "10:00",
        "luogo": null,
@@ -23131,18 +23059,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-03",
-       "docenti": "TARCHI ROLANDO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-06",
        "docenti": "TARCHI ROLANDO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
@@ -24182,18 +24098,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-02-02",
        "iscrizioni_al": "2027-02-07",
-       "docenti": "VENAFRO EMMA",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-30",
-       "iscrizioni_al": "2027-04-04",
        "docenti": "VENAFRO EMMA",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
@@ -143774,18 +143678,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": "SRB1",
@@ -206993,18 +206885,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": "SRB1",
@@ -208576,18 +208456,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2026-12-15",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
        "docenti": "FABIANI FABIO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
@@ -212418,18 +212286,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": "SRB1",
@@ -214813,18 +214669,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2026-12-15",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
        "docenti": "FABIANI FABIO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
@@ -220727,18 +220571,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2026-12-15",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
        "docenti": "FABIANI FABIO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
@@ -236591,18 +236423,6 @@
        "iscrizioni_al": "2027-01-12",
        "docenti": "PISTELLI LAURA",
        "note": "ANNOTARE SEMPRE I MODULI per cui vi iscrivete Obbligatorio Superare per primo il modulo di Fisiologia vegetale (ESAME ORALE) Possibilità di sostenere entrambi i moduli in unico appello",
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=11&cid=165"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "PISTELLI LAURA",
-       "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=11&cid=165"
       },
       {
@@ -281289,18 +281109,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": "SRB1",
@@ -282618,18 +282426,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2026-12-15",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
        "docenti": "FABIANI FABIO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
@@ -292177,18 +291973,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2026-12-15",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
        "docenti": "FABIANI FABIO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
@@ -360277,18 +360061,6 @@
        "iscrizioni_al": "2026-10-28",
        "docenti": "DAL MONTE MASSIMO",
        "note": "La sede dell'esame varrà resa nota dopo la chiusura delle iscrizioni.",
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=9&cid=455"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-03",
-       "docenti": "DAL MONTE MASSIMO",
-       "note": "L'aula dove si terrà l'esame verrà resa nota dopo la chiusura delle iscrizioni",
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=9&cid=455"
       },
       {
@@ -467439,18 +467211,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "15:30",
-       "luogo": "Via Santa Maria 67",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-05",
-       "docenti": "DENISE ANNE FILMER",
-       "note": "Bring a device to give your presentation",
-       "fonte": "https://esami.unipi.it/elencoappelli.php?from=sappelli&cds=WSS-LM"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "12:00",
        "luogo": "Aula B2, Polo PIagge",
@@ -569951,18 +569711,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": "Polo Universitario Sistemi Logistici - Livorno",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "FARINA ALESSANDRO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=17&cid=442"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": "09:00",
        "luogo": "Polo Universitario Sistemi Logistici - Livorno",
@@ -647779,18 +647527,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-07",
        "iscrizioni_al": "2026-12-15",
-       "docenti": "FABIANI FABIO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:00",
-       "luogo": "PAO C1",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-08",
-       "iscrizioni_al": "2026-12-16",
        "docenti": "FABIANI FABIO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=18&cid=86"
@@ -728514,18 +728250,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2026-12-15",
-       "docenti": "CASSARINO ALESSANDRO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=410"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
        "ora": "15:00",
        "luogo": null,
        "modalita": null,
@@ -728562,18 +728286,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "CASSARINO ALESSANDRO",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=410"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
        "ora": "11:00",
        "luogo": null,
        "modalita": null,
@@ -728604,18 +728316,6 @@
        "iscrizioni_dal": "2027-02-02",
        "iscrizioni_al": "2027-02-07",
        "docenti": "TERRENI CLAUDIA",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=410"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-04",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "CASSARINO ALESSANDRO",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=410"
       },
@@ -740750,18 +740450,6 @@
       {
        "tipo": "appello",
        "data": "2027-04-06",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-30",
-       "iscrizioni_al": "2027-04-04",
-       "docenti": "VENAFRO EMMA",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
        "ora": "16:00",
        "luogo": null,
        "modalita": null,
@@ -749158,18 +748846,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-02-02",
        "iscrizioni_al": "2027-02-07",
-       "docenti": "VENAFRO EMMA",
-       "note": null,
-       "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "17:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-30",
-       "iscrizioni_al": "2027-04-04",
        "docenti": "VENAFRO EMMA",
        "note": null,
        "fonte": "https://esami.unipi.it/calendariodipcds.php?did=5&cid=109"

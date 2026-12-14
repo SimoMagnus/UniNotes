@@ -174,16 +174,23 @@ const _esplora = Formato('esplora', Size(360, 3600), 1.2, 'android');
 /// Samsung Galaxy A55 (1080×2340 a 450 dpi → 384×832 dp): solo a richiesta.
 const _a55 = Formato('a55', Size(384, 832), 2.8125, 'android');
 
-// Formati richiesti dagli store (16/11/2026):
-// - Google Play: lato lungo al massimo il doppio del corto → 1080×2160;
+// Formati richiesti dagli store (16/11/2026, risoluzioni alzate il 07/12/2026):
+// - Google Play: lato lungo al massimo il doppio del corto → 1440×2880 (2K);
 // - App Store, iPhone 6,9": 1320×2868 (l'iPad 13" è già «tablet», 2048×2732);
 // - Mac App Store: 2880×1800 (il Microsoft Store usa «desktop», 1920×1080).
-const _play = Formato('play_telefono', Size(360, 720), 3, 'android');
+const _play = Formato('play_telefono', Size(360, 720), 4, 'android');
 const _iphone = Formato('iphone', Size(440, 956), 3, 'ios');
 const _mac = Formato('mac', Size(1440, 900), 2, 'macos');
 // Google Play, tablet da 7" e 10": solo 16:9 o 9:16, lati tra 1080 e 3840 → 2560×1440
 const _playTablet = Formato('play_tablet', Size(1280, 720), 2, 'android');
-const _formatiStore = [_play, _iphone, _mac, _playTablet];
+// Google Play, Chromebook: stessa interfaccia di «desktop» a 2560×1440 (2K)
+const _playChromebook = Formato(
+  'play_chromebook',
+  Size(1920, 1080),
+  4 / 3,
+  'windows',
+);
+const _formatiStore = [_play, _iphone, _mac, _playTablet, _playChromebook];
 
 // ------------------------------------------------------------- contesto
 
@@ -700,6 +707,13 @@ List<Scena> _scene(Formato f) {
   const perFormato = <String, Set<String>>{
     'tablet': {'oggi', 'esami', 'studio_argomenti', 'libri'},
     'desktop': {'oggi', 'esami', 'lezione', 'appunti', 'studio_statistiche'},
+    'play_chromebook': {
+      'oggi',
+      'esami',
+      'lezione',
+      'appunti',
+      'studio_statistiche',
+    },
     'play_telefono': telefonoStore,
     'iphone': telefonoStore,
     'mac': {'oggi', 'esami', 'lezione', 'appunti', 'studio_statistiche'},
@@ -1100,9 +1114,15 @@ Widget _cartelloLogo(
               child: RawImage(image: logo, fit: BoxFit.contain),
             ),
             SizedBox(height: grande ? 40 : 30),
-            Text(
-              'UniNotes',
-              style: st(grande ? 104 : 72, FontWeight.w700, Colors.white),
+            // sempre su una riga (a 360 dp logici 72 pt sfioravano il bordo)
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                'UniNotes',
+                maxLines: 1,
+                softWrap: false,
+                style: st(grande ? 104 : 72, FontWeight.w700, Colors.white),
+              ),
             ),
             SizedBox(height: grande ? 14 : 10),
             Text(
@@ -1241,7 +1261,13 @@ Future<ui.Image> _caricaLogo(WidgetTester t) async {
 
 /// PC ripreso a 1280x720 logici con fattore 1,5 (= 1920x1080): l'interfaccia
 /// si legge meglio in un video che a 1920x1080 con fattore 1.
-const _desktopVideo = Formato('desktop', Size(1280, 720), 1.5, 'windows');
+/// UNINOTES_VIDEO_DPR=2 → 2560x1440 (video di Google Play/YouTube in 2K).
+final _desktopVideo = Formato(
+  'desktop',
+  const Size(1280, 720),
+  double.tryParse(Platform.environment['UNINOTES_VIDEO_DPR'] ?? '') ?? 1.5,
+  'windows',
+);
 
 Formato get _formatoVideo => switch (_videoFormato) {
   'iphone' => _iphone,

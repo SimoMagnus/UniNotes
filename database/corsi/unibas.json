@@ -38661,18 +38661,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-12-29",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "ROSSANO ROCCO",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-17",
        "ora": "09:00",
        "luogo": null,
@@ -57247,18 +57235,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-25",
        "iscrizioni_al": "2026-12-07",
-       "docenti": "NUZZO VITALE",
-       "note": null,
-       "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "NUZZO VITALE",
        "note": null,
        "fonte": "https://unibas.esse3.cineca.it/Guide/PaginaListaAppelli.do"

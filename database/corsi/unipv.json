@@ -7186,6 +7186,30 @@
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
+       "tipo": "appello",
+       "data": "2026-11-09",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-20",
+       "iscrizioni_al": "2026-11-04",
+       "docenti": "LARIZZA CRISTIANA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-30",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-10",
+       "iscrizioni_al": "2026-11-25",
+       "docenti": "LARIZZA CRISTIANA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
        "tipo": "prova_in_itinere",
        "data": "2027-01-19",
        "ora": "09:00",
@@ -32048,35 +32072,11 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -63313,6 +63313,18 @@
        "docenti": "FERRETTI MARIA SANTA GARBARINO MARIA CARLA GERMAGNOLI FABIO MONTOMOLI CRISTINA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-18",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-28",
+       "iscrizioni_al": "2026-12-15",
+       "docenti": "FERRETTI MARIA SANTA GARBARINO MARIA CARLA GERMAGNOLI FABIO MONTOMOLI CRISTINA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unipv.coursecatalogue.cineca.it",
@@ -65623,35 +65635,11 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -80685,6 +80673,18 @@
       },
       {
        "tipo": "prova_in_itinere",
+       "data": "2026-12-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-20",
+       "iscrizioni_al": "2026-12-06",
+       "docenti": "RUGIERO GIORGIO LORIA MANUELA VOLPI LUCA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "prova_in_itinere",
        "data": "2027-02-04",
        "ora": "09:30",
        "luogo": null,
@@ -81056,6 +81056,18 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-03",
        "iscrizioni_al": "2026-09-19",
+       "docenti": "NORIS PATRIZIA CORNACCHIA MARIANGELA POLITI PIERLUIGI SALETTA SILVIA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "prova_in_itinere",
+       "data": "2026-12-16",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-26",
+       "iscrizioni_al": "2026-12-12",
        "docenti": "NORIS PATRIZIA CORNACCHIA MARIANGELA POLITI PIERLUIGI SALETTA SILVIA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -124769,6 +124781,30 @@
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
+       "tipo": "appello",
+       "data": "2026-11-09",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-20",
+       "iscrizioni_al": "2026-11-04",
+       "docenti": "LARIZZA CRISTIANA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-30",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-10",
+       "iscrizioni_al": "2026-11-25",
+       "docenti": "LARIZZA CRISTIANA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
        "tipo": "prova_in_itinere",
        "data": "2027-01-19",
        "ora": "09:00",
@@ -164871,18 +164907,6 @@
       },
       {
        "tipo": "prova_in_itinere",
-       "data": "2026-12-10",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "CORRADINI MIRIAM LECCE SERENA NAZZARI SARAH POLITI PIERLUIGI",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
        "data": "2026-12-15",
        "ora": "14:00",
        "luogo": null,
@@ -193167,6 +193191,18 @@
        "iscrizioni_dal": "2026-12-26",
        "iscrizioni_al": "2027-01-13",
        "docenti": "SWEET LOUISE FRANCES",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "BENDELLI GIULIANA BERTIE VITRY",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -234079,18 +234115,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CANEPARI MONICA COLOSIO MARTA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-16",
        "ora": "13:00",
        "luogo": null,
@@ -239774,18 +239798,6 @@
        "iscrizioni_dal": "2026-11-20",
        "iscrizioni_al": "2026-12-08",
        "docenti": "CANEPARI MONICA PORCELLI SIMONE",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CANEPARI MONICA COLOSIO MARTA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -284102,35 +284114,11 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -293450,13 +293438,26 @@
        "citazione": "Trattato sulla conoscenza dell'istochimica ed immunoistochimica medica. Con cenni storici. Autore Palma Minutillo, III edizione uscita marzo 2024, editore Ducale, Pavia."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-09-30",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-10",
+       "iscrizioni_al": "2026-09-28",
+       "docenti": "PIROLINI LAURA MARIA MINUTILLO PALMA",
+       "note": null,
+       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unipv.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unipv-l-snt3-tecniche-di-laboratorio-biomedico-abilitante-alla-profession-503741",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "504204",
@@ -296042,35 +296043,11 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -302022,35 +301999,11 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-14",
        "ora": "11:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-12-10",
-       "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-16",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "RAMOS RICARDO LUIS CARANTE MARIO PIETRO DELLABIANCA ANTONIO FASSINA GIOVANNI FERRIGNO ANDREA TAVAZZI GUIDO TOSI SILVANA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -337762,18 +337715,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-23",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-03",
-       "iscrizioni_al": "2027-02-21",
-       "docenti": "RAIMONDI ELENA MARIA CLOTILDE RAVEANE ALESSANDRO SEMINO ORNELLA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-24",
        "ora": "09:00",
        "luogo": null,
@@ -351101,18 +351042,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-12-29",
        "iscrizioni_al": "2027-01-13",
-       "docenti": "GUIDETTI GIANNI FRANCESCO IADAROLA PAOLO",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-14",
        "docenti": "GUIDETTI GIANNI FRANCESCO IADAROLA PAOLO",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -677952,18 +677881,6 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "CASASCO ANDREA CECCARELLI GABRIELE CUSELLA DE ANGELIS MARIA GABRIELLA ICARO CORNAGLIA ANTONIA MICHELETTI PIERO MONTI MANUELA OMES CLAUDIA RIVA FEDERICA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-15",
        "ora": "16:00",
        "luogo": null,
        "modalita": null,
@@ -680549,18 +680466,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-08-22",
        "iscrizioni_al": "2026-09-09",
-       "docenti": "GENTILINI DAVIDE BERTUCCIO PAOLA GARBARINO MARIA CARLA MAZZARELLO PAOLO ANGELO",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-09",
        "docenti": "GENTILINI DAVIDE BERTUCCIO PAOLA GARBARINO MARIA CARLA MAZZARELLO PAOLO ANGELO",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -684865,18 +684770,6 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PREDA LORENZO AGUSTONI FRANCESCO BORTOLOTTO CHANDRA ORLANDI ESTER PEDRAZZOLI PAOLO PICHIECCHIO ANNA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
@@ -687813,18 +687706,6 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-18",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-28",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "LENTI MARCO VINCENZO CARTESEGNA STEFANO CORONELLI MAURIZIO MARIA MELAZZINI FEDERICA NORIS PATRIZIA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-18",
        "ora": "14:00",
        "luogo": null,
        "modalita": "orale",
@@ -689291,18 +689172,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-21",
        "iscrizioni_al": "2026-12-09",
-       "docenti": "COBIANCHI LORENZO ALESSIANI MARIO ANSALONI LUCA NATOLI SILVIA TAVAZZI GUIDO",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-14",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "COBIANCHI LORENZO ALESSIANI MARIO ANSALONI LUCA NATOLI SILVIA TAVAZZI GUIDO",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -693981,18 +693850,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "BOTTINELLI ROBERTO BORTOLOTTO CHANDRA CICILIOT STEFANO LEFKIMMIATIS KONSTANTINOS PERI ANDREA PORCELLI SIMONE SOMMI PATRIZIA SUNDBERG CHRIS WAYNE TURNER DANIEL COLIN",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
        "ora": "13:30",
        "luogo": null,
        "modalita": "scritto e orale",
@@ -695881,18 +695738,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-10",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "INZANI FREDIANO SOCRATE LUCIONI MARCO VANOLI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
        "ora": "09:30",
        "luogo": null,
        "modalita": null,
@@ -696281,18 +696126,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-11-13",
        "iscrizioni_al": "2026-12-01",
-       "docenti": "BRUNETTI ENRICO MONTI MARIA CRISTINA PETERSEN JORGEN ESKILD ZUCCARO VALENTINA",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "BRUNETTI ENRICO MONTI MARIA CRISTINA PETERSEN JORGEN ESKILD ZUCCARO VALENTINA",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -698670,18 +698503,6 @@
       {
        "tipo": "prova_in_itinere",
        "data": "2026-12-15",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "BUGATTI SERENA BRAZZELLI VALERIA PERFETTI VITTORIO SAKELLARIOU GARIFALLIA TOMASINI CARLO FRANCESCO",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
@@ -699859,18 +699680,6 @@
        "iscrizioni_dal": "2026-11-21",
        "iscrizioni_al": "2026-12-09",
        "docenti": "ALESSIANI MARIO DI PIETRO SANTI METCALFE DAVID NATOLI SILVIA PERLINI STEFANO PIETRABISSA ANDREA TAVAZZI GUIDO",
-       "note": null,
-       "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-12-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "ALESSIANI MARIO DI PIETRO SANTI NATOLI SILVIA PERLINI STEFANO PIETRABISSA ANDREA TAVAZZI GUIDO",
        "note": null,
        "fonte": "https://unipv.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },

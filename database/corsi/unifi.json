@@ -22626,18 +22626,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "08:00",
        "luogo": null,
@@ -22657,18 +22645,6 @@
        "iscrizioni_dal": "2026-12-28",
        "iscrizioni_al": "2027-01-07",
        "docenti": "GIANNELLI MATTEO MOBILIO GIUSEPPE LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -22746,18 +22722,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "08:00",
        "luogo": null,
@@ -22813,18 +22777,6 @@
        "iscrizioni_dal": "2027-05-24",
        "iscrizioni_al": "2027-06-03",
        "docenti": "GIANNELLI MATTEO MOBILIO GIUSEPPE LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-06-03",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -29535,18 +29487,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "08:00",
        "luogo": null,
@@ -29566,18 +29506,6 @@
        "iscrizioni_dal": "2026-12-28",
        "iscrizioni_al": "2027-01-07",
        "docenti": "GIANNELLI MATTEO MOBILIO GIUSEPPE LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -29655,18 +29583,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "08:00",
        "luogo": null,
@@ -29722,18 +29638,6 @@
        "iscrizioni_dal": "2027-05-24",
        "iscrizioni_al": "2027-06-03",
        "docenti": "GIANNELLI MATTEO MOBILIO GIUSEPPE LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-06-03",
-       "docenti": "MOBILIO GIUSEPPE GIANNELLI MATTEO LONGO ERIK LOTITO PIER FRANCESCO MASCIOTTA COSTANZA SANCHINI FRANCESCO",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -77761,18 +77665,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-05",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-01",
-       "docenti": "CINTI FABIO MARINAI SIMONE",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-12",
        "ora": "09:00",
        "luogo": null,
@@ -116314,18 +116206,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "BISCONTI LUCA CAROCCIA MARCO FRANCA MATTEO GIOVANNARDI GIANMARCO LAZZARONI GIULIANO POGGIOLINI LAURA",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:30",
        "luogo": null,
@@ -116333,18 +116213,6 @@
        "iscrizioni_dal": "2027-01-13",
        "iscrizioni_al": "2027-01-20",
        "docenti": "FRANCA MATTEO BISCONTI LUCA CAROCCIA MARCO GIOVANNARDI GIANMARCO POGGIOLINI LAURA",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "CAROCCIA MARCO BISCONTI LUCA FRANCA MATTEO GIOVANNARDI GIANMARCO POGGIOLINI LAURA",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -116369,18 +116237,6 @@
        "iscrizioni_dal": "2027-01-27",
        "iscrizioni_al": "2027-02-06",
        "docenti": "FRANCA MATTEO BISCONTI LUCA CAROCCIA MARCO GIOVANNARDI GIANMARCO POGGIOLINI LAURA",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "BISCONTI LUCA CAROCCIA MARCO FRANCA MATTEO GIOVANNARDI GIANMARCO LAZZARONI GIULIANO POGGIOLINI LAURA",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -156447,18 +156303,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-24",
        "iscrizioni_al": "2027-01-03",
-       "docenti": "ARRIGHI ROBERTO DEL VIVA MARIA DE VITO GIUSEPPE",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-07",
        "docenti": "ARRIGHI ROBERTO DEL VIVA MARIA DE VITO GIUSEPPE",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -291139,18 +290983,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "TONARELLI ANNALISA",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "08:00",
        "luogo": null,
@@ -414913,18 +414745,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "CHIAROMONTE WILLIAM",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "09:00",
        "luogo": null,
@@ -415359,18 +415179,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-15",
        "iscrizioni_al": "2027-01-25",
-       "docenti": "MENESINI ERSILIA",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "MENESINI ERSILIA",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -541437,18 +541245,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-29",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "BAMBI FEDERIGO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
        "luogo": null,
@@ -546845,18 +546641,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-11-27",
        "iscrizioni_al": "2026-12-07",
-       "docenti": "BAMBI FEDERIGO",
-       "note": null,
-       "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-29",
-       "iscrizioni_al": "2026-12-10",
        "docenti": "BAMBI FEDERIGO",
        "note": null,
        "fonte": "https://unifi.esse3.cineca.it/Guide/PaginaListaAppelli.do"

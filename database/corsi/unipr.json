@@ -22947,6 +22947,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-26",
+       "iscrizioni_al": "2027-01-26",
+       "docenti": "CASNATI ALESSANDRO MANICARDI ALEX VOLPI STEFANO",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -22977,6 +22989,30 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-17",
        "iscrizioni_al": "2027-02-17",
+       "docenti": "CASNATI ALESSANDRO MANICARDI ALEX VOLPI STEFANO",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-24",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-22",
+       "iscrizioni_al": "2027-02-22",
+       "docenti": "CASNATI ALESSANDRO MANICARDI ALEX VOLPI STEFANO",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-16",
+       "iscrizioni_al": "2027-06-12",
        "docenti": "CASNATI ALESSANDRO MANICARDI ALEX VOLPI STEFANO",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -24959,6 +24995,18 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-06-17",
        "iscrizioni_al": "2027-06-23",
+       "docenti": "SANSONE FRANCESCO BIGI FRANCA CASNATI ALESSANDRO SECCHI ANDREA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-02",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-02",
+       "iscrizioni_al": "2027-06-29",
        "docenti": "SANSONE FRANCESCO BIGI FRANCA CASNATI ALESSANDRO SECCHI ANDREA",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -33789,12 +33837,25 @@
        "citazione": "O. LODDO (2023) Intersemiotic Legal Translation. Heidelberg: Springer (cap. 1-2-3)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-19",
+       "ora": "09:30",
+       "luogo": "Aula A2, Centro - Plesso D'Azeglio",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "ILLIANO FRANCESCA",
+       "note": null,
+       "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      }
+     ],
      "fonte": "https://corsi.unipr.it/it/cdl-clsm/insegnamenti-e-piano-degli-studi",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipr-l-11-civilta-e-lingue-straniere-moderne-1005978",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "15032",
@@ -56434,6 +56495,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-27",
+       "iscrizioni_al": "2027-06-09",
+       "docenti": "NICOLODI LORENZO ZEDDA MICHELA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-21",
        "ora": "12:30",
        "luogo": null,
@@ -56470,6 +56543,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-24",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-06-10",
+       "iscrizioni_al": "2027-06-23",
+       "docenti": "NICOLODI LORENZO ZEDDA MICHELA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-12",
        "ora": "12:30",
        "luogo": null,
@@ -56501,6 +56586,18 @@
        "iscrizioni_dal": "2027-06-13",
        "iscrizioni_al": "2027-07-10",
        "docenti": "BILIOTTI LEONARDO TARDINI NICOLETTA ZEDDA MICHELA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-15",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-07-14",
+       "docenti": "NICOLODI LORENZO ZEDDA MICHELA",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -76132,12 +76229,49 @@
        "citazione": "S. Dignen, J. Newbrook, B2 First Formula Exam Trainer and Interactive eBook (with key, digital resources and App), Pearson"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "DAL PALU' ALESSANDRO SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "DAL PALU' ALESSANDRO SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "DAL PALU' ALESSANDRO SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://corsi.unipr.it/it/cdl-info/insegnamenti-e-piano-degli-studi",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipr-l-31-informatica-1010779",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "00405",
@@ -86697,6 +86831,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-15",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -86745,6 +86891,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-07",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -86790,6 +86948,18 @@
        "docenti": "SCOTT-MONKHOUSE ANILA RUTH",
        "note": null,
        "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://corsi.unipr.it/it/cdl-intinf/insegnamenti-e-piano-degli-studi",
@@ -102553,6 +102723,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-15",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -102601,6 +102783,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-07",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -102646,6 +102840,18 @@
        "docenti": "SCOTT-MONKHOUSE ANILA RUTH",
        "note": null,
        "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://corsi.unipr.it/it/cdl-iiet/insegnamenti-e-piano-degli-studi",
@@ -112436,6 +112642,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-27",
+       "iscrizioni_al": "2027-06-09",
+       "docenti": "NICOLODI LORENZO ZEDDA MICHELA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-21",
        "ora": "12:30",
        "luogo": null,
@@ -112472,6 +112690,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-24",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-06-10",
+       "iscrizioni_al": "2027-06-23",
+       "docenti": "NICOLODI LORENZO ZEDDA MICHELA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-12",
        "ora": "12:30",
        "luogo": null,
@@ -112503,6 +112733,18 @@
        "iscrizioni_dal": "2027-06-13",
        "iscrizioni_al": "2027-07-10",
        "docenti": "BILIOTTI LEONARDO TARDINI NICOLETTA ZEDDA MICHELA",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-15",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-07-14",
+       "docenti": "NICOLODI LORENZO ZEDDA MICHELA",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -152892,6 +153134,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "DIECI GIORGIO FERRARI ROBERTO RIVETTI CLAUDIO",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-19",
        "ora": "09:00",
        "luogo": null,
@@ -153055,6 +153309,18 @@
        "iscrizioni_dal": "2027-08-08",
        "iscrizioni_al": "2027-09-05",
        "docenti": "RAMONI ROBERTO GROLLI STEFANO MEZZADRI FRANCESCO",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-17",
+       "iscrizioni_al": "2027-09-13",
+       "docenti": "DIECI GIORGIO FERRARI ROBERTO RIVETTI CLAUDIO",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -156167,6 +156433,18 @@
        "docenti": "GHERARDI LAURA D'APICE CLELIA MAESTRI GIANLUCA",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-10-27",
+       "ora": "09:00",
+       "luogo": "Aula E, Centro - Sede Centrale",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "SARLI ANNAVITTORIA",
+       "note": null,
+       "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -159914,18 +160192,6 @@
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-31",
        "docenti": "CAGNETTI FILIPPO COSCIA ALESSANDRA",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-24",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "PETRONIO CARLO TARDINI NICOLETTA",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -178111,18 +178377,6 @@
       {
        "tipo": "appello",
        "data": "2026-10-21",
-       "ora": "14:30",
-       "luogo": "Aula Informatica E, Campus - Aule delle Scienze",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CHIANCONE BENEDETTA",
-       "note": null,
-       "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-10-21",
        "ora": "08:30",
        "luogo": null,
        "modalita": "scritto",
@@ -178131,18 +178385,6 @@
        "docenti": "MARTUZZI FRANCESCA BEGHE' DEBORAH CHIANCONE BENEDETTA FORMAGGIONI PAOLO",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2026-10-21",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2026-10-14",
-       "docenti": "MARTUZZI FRANCESCA BEGHE' DEBORAH CHIANCONE BENEDETTA FORMAGGIONI PAOLO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -178165,150 +178407,6 @@
        "iscrizioni_dal": "2026-09-28",
        "iscrizioni_al": "2026-10-21",
        "docenti": "MARTUZZI FRANCESCA BEGHE' DEBORAH CHIANCONE BENEDETTA FORMAGGIONI PAOLO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-01-20",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-02-03",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-02-18",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-03-17",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-15",
-       "iscrizioni_al": "2027-03-10",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-04-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-15",
-       "iscrizioni_al": "2027-04-07",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-05-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-04-19",
-       "iscrizioni_al": "2027-05-12",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-06-09",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-10",
-       "iscrizioni_al": "2027-06-02",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-06-23",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-24",
-       "iscrizioni_al": "2027-06-16",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-07-19",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-19",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-09-07",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-08",
-       "iscrizioni_al": "2027-08-31",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-09-21",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-22",
-       "iscrizioni_al": "2027-09-14",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-10-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-09-13",
-       "iscrizioni_al": "2027-10-06",
-       "docenti": "CHIANCONE BENEDETTA BEGHE' DEBORAH FORMAGGIONI PAOLO FRANCESCHI PIERO",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -292133,6 +292231,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-15",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -292181,6 +292291,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-07",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -292226,6 +292348,18 @@
        "docenti": "SCOTT-MONKHOUSE ANILA RUTH",
        "note": null,
        "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://corsi.unipr.it/it/cdlm-ie/insegnamenti-e-piano-degli-studi",
@@ -295437,6 +295571,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-15",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -295485,6 +295631,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-07",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -295530,6 +295688,18 @@
        "docenti": "SCOTT-MONKHOUSE ANILA RUTH",
        "note": null,
        "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://corsi.unipr.it/it/cdlm-ig/insegnamenti-e-piano-degli-studi",
@@ -299175,6 +299345,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-15",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -299223,6 +299405,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-07",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -299268,6 +299462,18 @@
        "docenti": "SCOTT-MONKHOUSE ANILA RUTH",
        "note": null,
        "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://corsi.unipr.it/it/cdlm-ii/insegnamenti-e-piano-degli-studi",
@@ -306396,6 +306602,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-15",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -306444,6 +306662,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-07",
        "ora": "08:30",
        "luogo": "Aula A, Aula G, Campus - Sede Didattica di Ingegneria",
@@ -306489,6 +306719,18 @@
        "docenti": "SCOTT-MONKHOUSE ANILA RUTH",
        "note": null,
        "fonte": "https://agendastudenti.unipr.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "SPAGNOLI ANDREA SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://corsi.unipr.it/it/cdlm-im/insegnamenti-e-piano-degli-studi",
@@ -371732,12 +371974,49 @@
        "citazione": "S. Dignen, J. Newbrook, B2 First Formula Exam Trainer and Interactive eBook (with key, digital resources and App), Pearson"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-02-03",
+       "docenti": "DAL PALU' ALESSANDRO SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-29",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "DAL PALU' ALESSANDRO SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-10",
+       "iscrizioni_al": "2027-09-07",
+       "docenti": "DAL PALU' ALESSANDRO SCOTT-MONKHOUSE ANILA RUTH",
+       "note": null,
+       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://corsi.unipr.it/it/cdlm-info/insegnamenti-e-piano-degli-studi",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "id": "unipr-lm-18-scienze-informatiche-1010779",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "1009065",
@@ -393523,18 +393802,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "10:00",
        "luogo": null,
@@ -393542,114 +393809,6 @@
        "iscrizioni_dal": "2026-11-18",
        "iscrizioni_al": "2026-12-11",
        "docenti": "ARCARI MARIA LUISA CARUBBI CECILIA CONDELLO GIANCARLO GOBBI GIULIANA MICHELONI CRISTINA POZZI GIULIA PRESTA VALENTINA",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-03-28",
-       "iscrizioni_al": "2027-04-08",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-23",
-       "iscrizioni_al": "2027-06-03",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-24",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-09",
-       "iscrizioni_al": "2027-06-20",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-06-24",
-       "iscrizioni_al": "2027-07-05",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-26",
-       "iscrizioni_al": "2027-09-06",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
-       "note": null,
-       "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-10-24",
-       "iscrizioni_al": "2027-11-04",
-       "docenti": "ARCARI MARIA LUISA DI CESARE GIUSEPPE FERRONI FRANCESCA ZICCARELLI SETTIMIO",
        "note": null,
        "fonte": "https://unipr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }

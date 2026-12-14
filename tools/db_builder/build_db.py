@@ -29,6 +29,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from difflib import SequenceMatcher
 from datetime import date, datetime, timezone
 
 import periodi_dedotti
@@ -322,6 +323,127 @@ def appelli_dei_docenti(i: dict, out: list[dict], altri_corsi: list[set], stesso
             conta["docente_altro_insegnamento"] += 1
             continue
         tenuti.append(e)
+    return tenuti
+
+
+def _ora(o) -> str:
+    m = re.match(r"(\d{1,2})[:.](\d{2})", str(o or ""))
+    return f"{int(m.group(1)):02d}:{m.group(2)}" if m else ""
+
+
+def _pagina(u: str | None) -> str:
+    return re.split(r"[?#]", _chiave_url(u), maxsplit=1)[0]
+
+
+_PAROLE_VUOTE = {"di", "e", "ed", "del", "della", "delle", "dei", "degli", "dello", "il", "la", "le", "lo", "gli",
+                 "in", "per", "con", "al", "alla", "alle", "da", "su", "the", "of", "and", "to", "for", "mod",
+                 "modulo", "corso", "integrato", "canale", "parte", "elementi", "lab", "laboratorio", "insegnamento",
+                 "esame", "prova", "scritto", "orale", "cfu"}
+# titolo dell'appello di un corso integrato o di un suo modulo: nome diverso, stesso esame
+_CORSO_INTEGRATO = re.compile(r"\b(c i|i c|corso integrato|integrated course|modulo|mod|module)\b")
+
+
+def _parole_nome(s: str) -> set[str]:
+    return {w for w in norm(s or "").split() if w not in _PAROLE_VUOTE and len(w) > 2 and not w.isdigit()}
+
+
+def nomi_simili(a: str, b: str) -> bool:
+    """Stesso insegnamento a meno di abbreviazioni, CFU, numeri, parole vuote e refusi
+    (UniTo «CHMICA ORGANICA II»)."""
+    na, nb = norm(a or ""), norm(b or "")
+    if na == nb or (len(na) > 4 and na in nb) or (len(nb) > 4 and nb in na):
+        return True
+    if SequenceMatcher(None, na, nb).ratio() >= 0.85:
+        return True
+    pa, pb = _parole_nome(a), _parole_nome(b)
+    return bool(pa and pb) and len(pa & pb) / min(len(pa), len(pb)) >= 0.6
+
+
+class FontiAppelli:
+    """Gli appelli della fonte appena riletta, per controllare quelli già nel database (la build li
+    fonde con i nuovi: senza controllo resta anche una data spostata o tolta dalla fonte, che a
+    volte è quella di un altro insegnamento; es. UniBas DIS0253 «Biochimica dei processi
+    metabolici» con l'11/12, che nella bacheca è solo di SMF0236 «Biochimica»)."""
+
+    def __init__(self, app: dict[str, list]):
+        self.slot: dict[str, set] = defaultdict(set)  # codice -> {(data, ora)}
+        self.giorni: dict[str, set] = defaultdict(set)  # codice -> {data}
+        self.titoli: dict[tuple, set] = defaultdict(set)  # (codice, data, ora) -> titoli
+        self.varianti: dict[str, set] = defaultdict(set)  # codice -> titoli
+        self.orizzonte: dict[str, str] = {}  # pagina della fonte -> ultima data che elenca
+        self.codici_pagina: dict[str, set] = defaultdict(set)  # pagina della fonte -> codici che elenca
+        self.per_ora: dict[tuple, list] = defaultdict(list)  # (data, ora) -> [(codice, titolo, docenti)]
+        for cod, lst in app.items():
+            for e in lst:
+                d, o = e.get("data") or "", _ora(e.get("ora"))
+                self.slot[cod].add((d, o))
+                self.per_ora[(d, o)].append((cod, e.get("titolo") or "", persone(e.get("docenti"))))
+                self.giorni[cod].add(d)
+                if e.get("titolo"):
+                    self.titoli[(cod, d, o)].add(e["titolo"])
+                    self.varianti[cod].add(e["titolo"])
+                for pag in list(e.get("pagine") or []) + [e.get("fonte")]:
+                    p = _pagina(pag)
+                    if p and d > self.orizzonte.get(p, ""):
+                        self.orizzonte[p] = d
+                    if p:
+                        self.codici_pagina[p].add(cod)
+
+    def elenca(self, codici: set[str], e: dict) -> bool:
+        d, o = e.get("data") or "", _ora(e.get("ora"))
+        return any((d, o) in self.slot.get(x, ()) or (not o and d in self.giorni.get(x, ()))
+                   or (o and (d, "") in self.slot.get(x, ())) for x in codici)
+
+    def titoli_di(self, codici: set[str], e: dict) -> set[str]:
+        d, o = e.get("data") or "", _ora(e.get("ora"))
+        return set().union(*(self.titoli.get((x, d, o), set()) for x in codici)) if codici else set()
+
+
+def appelli_ancora_nella_fonte(nome: str, codici: set[str], esami: list[dict], fonte: FontiAppelli, oggi: str,
+                               conta: Counter) -> list[dict]:
+    """Via gli appelli futuri già nel database che la fonte, riletta, non elenca più sotto i codici
+    dell'insegnamento e che a quella data e ora ha sotto un altro codice, con il nome di un altro
+    insegnamento e almeno un docente in comune: la data di un altro insegnamento. Solo se la
+    stessa pagina (bacheca Esse3, pagina degli esami del corso) elenca ancora quel codice con altre
+    date e arriva almeno fino a quella data. Una data che manca e basta resta: alcune pagine
+    rilette a dicembre 2026 sono parziali (UniSa, Campania, Perugia)."""
+    codici = {x for x in codici if x in fonte.slot}
+    if not codici:
+        return esami
+    out = []
+    for e in esami:
+        d, p = e.get("data") or "", _pagina(e.get("fonte"))
+        fino = fonte.orizzonte.get(p)
+        if fino and oggi <= d <= fino and codici & fonte.codici_pagina[p] and not fonte.elenca(codici, e):
+            pe = persone(e.get("docenti"))
+            if any(x[0] not in codici and x[1] and not nomi_simili(x[1], nome) and pe & x[2]
+                   for x in fonte.per_ora.get((d, _ora(e.get("ora"))), ())):
+                conta["data_di_altro_insegnamento"] += 1
+                continue
+        out.append(e)
+    return out
+
+
+def appelli_col_nome(i: dict, codici: set[str], esami: list[dict], fonte: FontiAppelli,
+                     conta: Counter) -> list[dict]:
+    """Via gli appelli che nella fonte hanno il nome di un altro insegnamento con lo stesso codice
+    (un codice con più titoli: es. UniTo «Iterazione (phil-01/a - Filosofia Teoretica)» con gli
+    appelli di «Iterazione (M-FIL/02 - Logica e filosofia della scienza)»), solo se la fonte ha
+    sotto quel codice anche appelli col nome di questo insegnamento e a questo ne resta almeno
+    uno. Restano i titoli di un corso integrato o di un modulo («(C.I.)», «Mod. B»): stesso esame."""
+    nome = i.get("nome") or ""
+    if not esami or not any(nomi_simili(t, nome) for x in codici for t in fonte.varianti.get(x, ())):
+        return esami
+    tenuti, tolti = [], 0
+    for e in esami:
+        tt = fonte.titoli_di(codici, e)
+        if tt and not any(nomi_simili(t, nome) or _CORSO_INTEGRATO.search(norm(t)) for t in tt):
+            tolti += 1
+            continue
+        tenuti.append(e)
+    if not tolti or not any(any(nomi_simili(t, nome) for t in fonte.titoli_di(codici, e)) for e in tenuti):
+        return esami
+    conta["titolo_altro_insegnamento"] += tolti
     return tenuti
 
 
@@ -625,6 +747,7 @@ def main() -> None:
                 i.get("docenti") for i in c.get("insegnamenti") or [])))
 
         pagine = PagineCorsi(corsi)
+        fonte_app = FontiAppelli(app)
         docenti_per_codice: dict[str, list[tuple[int, str, set]]] = defaultdict(list)
         for c in corsi:
             for i in ([] if _copia(c) else c.get("insegnamenti") or []):
@@ -651,6 +774,10 @@ def main() -> None:
                         cand = []
                     if len(cand) == 1:
                         cod = cand[0]
+                codici_f = ({cod, i.get("codice")} | set(i.get("codici_alternativi") or [])) - {None, ""}
+                if i.get("esami"):
+                    i["esami"] = appelli_ancora_nella_fonte(i.get("nome") or "", codici_f, i["esami"], fonte_app, oggi,
+                                                            tolti)
                 nuovi = [e for e in app.get(cod, []) if (e.get("data") or "") >= oggi[:4]]
                 if cod and cod != (i.get("codice") or "") and i.get("docenti"):
                     # preso per nome: solo gli appelli dei suoi docenti (lo stesso codice della bacheca
@@ -675,6 +802,7 @@ def main() -> None:
                     altri = [(cid, p) for x in codici_i for (k, cid, p) in docenti_per_codice.get(x, []) if k != id(i)]
                     i["esami"] = appelli_dei_docenti(i, i["esami"], [p for cid, p in altri if cid != c["id"]],
                                                      [p for cid, p in altri if cid == c["id"]], tolti)
+                    i["esami"] = appelli_col_nome(i, codici_f, i["esami"], fonte_app, tolti)
                 if not i.get("esami") and i.get("stato_esami") == "completo":
                     i["stato_esami"] = "da_aggiungere"
             c["insegnamenti"] = merge_insegnamenti([], c.get("insegnamenti") or [])

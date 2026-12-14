@@ -31,6 +31,9 @@ definitions:
       # da togliere o alzare se una build con questo numero è già su App Store Connect.
       # 153-156: ad hoc di diagnosi e correzione del microfono su iPhone; poi tutte le piattaforme
       UNINOTES_BUILD: "156"
+      # suffisso del numero di build del Mac App Store (N.<suffisso>): 156.2 = accesso a Drive/OneDrive
+      # con la finestra di sistema, senza l'entitlement network.server
+      MAC_BUILD_SUFFIX: "2"
     flutter: 3.47.5
     xcode: latest
   script:
@@ -257,11 +260,13 @@ workflows:
       - name: Progetto Xcode con versione e opzioni dell'App Store
         script: |
           #!/usr/bin/env bash
+          [ -n "${GOOGLE_IOS_CLIENT_ID:-}" ] || { echo "GOOGLE_IOS_CLIENT_ID vuoto: sul Mac Google Drive non funzionerebbe"; exit 1; }
           flutter build macos --release --config-only \
-            "--build-name=$APP_VERSION" "--build-number=$APP_BUILD.1" \
+            "--build-name=$APP_VERSION" "--build-number=$APP_BUILD.$MAC_BUILD_SUFFIX" \
             "--dart-define=APP_VERSION=$APP_VERSION" --dart-define=STORE=appstore --dart-define=DONATIONS=none \
             "--dart-define=APPSTORE_ID=$APPSTORE_ID" "--dart-define=MS_CLIENT_ID=${MS_CLIENT_ID:-}" \
             "--dart-define=GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" \
+            "--dart-define=GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID" \
             "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" \
             "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
       # Firma locale «-»: gli entitlement della sandbox restano nell'archivio senza certificati;
@@ -285,9 +290,9 @@ workflows:
             echo "$k = $(/usr/libexec/PlistBuddy -c "Print :$k" "$plist" 2> /dev/null || echo '(assente)')"
           done
           codesign -d --entitlements - "$app"
-          if [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" != "$APP_BUILD.1" ] \
+          if [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" != "$APP_BUILD.$MAC_BUILD_SUFFIX" ] \
             || [ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" != "$APP_VERSION" ]; then
-            echo "versione o numero di build dell'archivio diversi da $APP_VERSION ($APP_BUILD.1)"
+            echo "versione o numero di build dell'archivio diversi da $APP_VERSION ($APP_BUILD.$MAC_BUILD_SUFFIX)"
             exit 1
           fi
           [ -f "$app/Contents/Resources/PrivacyInfo.xcprivacy" ] \
@@ -299,7 +304,7 @@ workflows:
           #!/usr/bin/env bash
           set -euo pipefail
           pkg=$(ls "$RUNNER_TEMP"/asc/macos/*.pkg | head -n 1)
-          bash tool/app_store_connect.sh carica "$pkg" macos io.github.simomagnus.universitynotes "$APP_VERSION" "$APP_BUILD.1"
+          bash tool/app_store_connect.sh carica "$pkg" macos io.github.simomagnus.universitynotes "$APP_VERSION" "$APP_BUILD.$MAC_BUILD_SUFFIX"
     artifacts:
       - /tmp/uninotes/asc/macos/*.pkg
 
@@ -325,6 +330,7 @@ workflows:
             --dart-define=CODE_URL=https://github.com/SimoMagnus/UniNotes \
             "--dart-define=MS_CLIENT_ID=${MS_CLIENT_ID:-}" \
             "--dart-define=GOOGLE_CLIENT_ID=$GOOGLE_CLIENT_ID" "--dart-define=GOOGLE_CLIENT_SECRET=$GOOGLE_CLIENT_SECRET" \
+            "--dart-define=GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID" \
             "--dart-define=GOOGLE_PICKER_API_KEY=$GOOGLE_PICKER_API_KEY" \
             "--dart-define=GOOGLE_CLOUD_PROJECT_NUMBER=$GOOGLE_CLOUD_PROJECT_NUMBER"
       - name: Modelli dentro UniNotes.app e firma (Developer ID se c'è il certificato)

@@ -14211,12 +14211,48 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-11",
+       "iscrizioni_al": "2027-06-08",
+       "docenti": "DI FEBO ELISA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-24",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-05-25",
        "iscrizioni_al": "2027-06-22",
+       "docenti": "DI FEBO ELISA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-15",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-07-13",
+       "docenti": "DI FEBO ELISA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-17",
+       "iscrizioni_al": "2027-09-14",
        "docenti": "DI FEBO ELISA",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -16397,12 +16433,48 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-11",
+       "iscrizioni_al": "2027-06-08",
+       "docenti": "DI FEBO ELISA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-24",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-05-25",
        "iscrizioni_al": "2027-06-22",
+       "docenti": "DI FEBO ELISA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-15",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-07-13",
+       "docenti": "DI FEBO ELISA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-17",
+       "iscrizioni_al": "2027-09-14",
        "docenti": "DI FEBO ELISA",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -31880,18 +31952,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-14",
-       "iscrizioni_al": "2026-12-12",
-       "docenti": "CECI FEDERICA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-16",
        "ora": "11:00",
        "luogo": null,
@@ -37916,6 +37976,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-15",
+       "iscrizioni_al": "2027-01-12",
+       "docenti": "ANGELONE MARCO",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-26",
+       "docenti": "ANGELONE MARCO",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-11",
        "ora": "09:00",
        "luogo": null,
@@ -37923,6 +38007,18 @@
        "iscrizioni_dal": "2027-01-12",
        "iscrizioni_al": "2027-02-09",
        "docenti": "CAROTA LISIA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-02-15",
+       "docenti": "ANGELONE MARCO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -37952,6 +38048,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-24",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-25",
+       "iscrizioni_al": "2027-06-22",
+       "docenti": "ANGELONE MARCO",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-08",
        "ora": "09:00",
        "luogo": null,
@@ -37964,6 +38072,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-15",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-07-13",
+       "docenti": "ANGELONE MARCO",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-09",
        "ora": "09:00",
        "luogo": null,
@@ -37971,6 +38091,18 @@
        "iscrizioni_dal": "2027-08-10",
        "iscrizioni_al": "2027-09-07",
        "docenti": "CAROTA LISIA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-08-17",
+       "iscrizioni_al": "2027-09-14",
+       "docenti": "ANGELONE MARCO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
       }
@@ -44317,18 +44449,6 @@
        "iscrizioni_dal": "2026-12-22",
        "iscrizioni_al": "2027-01-19",
        "docenti": "MONTECCHIANI SOFIA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "MONTECCHIANI SOFIA LATTANZI GIORGIA COSTANTINO VINCENZA",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -67121,36 +67241,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "MARZETTI LAURA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "1900-01-01",
        "iscrizioni_al": "2027-01-17",
-       "docenti": "MARZETTI LAURA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-26",
        "docenti": "MARZETTI LAURA",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -73316,6 +73412,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2026-11-16",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-14",
+       "iscrizioni_al": "2026-11-14",
+       "docenti": "MONTELPARE SERGIO ZAZZINI PAOLO",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-11-17",
        "ora": "09:30",
        "luogo": null,
@@ -75475,36 +75583,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "ORTOLANO PIERLUIGI",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "10:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-02-13",
-       "docenti": "ORTOLANO PIERLUIGI",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-14",
        "docenti": "ORTOLANO PIERLUIGI",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -81989,36 +82073,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "ORTOLANO PIERLUIGI",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "10:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-02-13",
-       "docenti": "ORTOLANO PIERLUIGI",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-14",
        "docenti": "ORTOLANO PIERLUIGI",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -88492,36 +88552,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "ORTOLANO PIERLUIGI",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "10:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-16",
        "iscrizioni_al": "2027-02-13",
-       "docenti": "ORTOLANO PIERLUIGI",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-02-14",
        "docenti": "ORTOLANO PIERLUIGI",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -107526,18 +107562,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "CIANCI ELEONORA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:30",
        "luogo": null,
@@ -115399,18 +115423,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "CIANCI ELEONORA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:30",
        "luogo": null,
@@ -115636,18 +115648,6 @@
        "iscrizioni_dal": "2026-09-01",
        "iscrizioni_al": "2026-09-29",
        "docenti": "CIANCI ELEONORA DI PAOLO MARIA CONCETTA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "CIANCI ELEONORA",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -166933,6 +166933,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-20",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-21",
+       "iscrizioni_al": "2026-11-18",
+       "docenti": "DIMPFLMEIER FABIANA GIANCRISTOFARO LIA",
+       "note": null,
+       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:30",
        "luogo": null,
@@ -167255,18 +167267,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-16",
        "iscrizioni_al": "2026-10-14",
-       "docenti": "GARISTA PATRIZIA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "GARISTA PATRIZIA",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -203102,18 +203102,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "PAGLIAROLI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "10:00",
        "luogo": null,
@@ -204411,18 +204399,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-12-21",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "PAGLIAROLI ALESSANDRO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-19",
        "docenti": "PAGLIAROLI ALESSANDRO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -208059,35 +208035,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "BIONDI SAMUELE",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
        "ora": "15:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-12-14",
        "iscrizioni_al": "2027-01-11",
-       "docenti": "BIONDI SAMUELE",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-25",
        "docenti": "BIONDI SAMUELE",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -261246,36 +261198,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-16",
-       "docenti": "FERRARI FABRIZIO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "15:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-12-20",
        "iscrizioni_al": "2027-01-17",
-       "docenti": "FERRARI FABRIZIO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-06",
        "docenti": "FERRARI FABRIZIO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -286760,35 +286688,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "CAVALLERI MATTEO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-12-20",
        "iscrizioni_al": "2027-01-13",
-       "docenti": "CAVALLERI MATTEO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-27",
        "docenti": "CAVALLERI MATTEO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -290740,18 +290644,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-12-13",
        "iscrizioni_al": "2027-01-10",
-       "docenti": "COMMITTERI GIORGIA BALDASSARRE ANTONELLO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-24",
        "docenti": "COMMITTERI GIORGIA BALDASSARRE ANTONELLO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -296786,18 +296678,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "VALENTINI CRISTIANA",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": null,
        "luogo": null,
@@ -301814,18 +301694,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "CICHELLI ANGELO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-22",
@@ -309865,35 +309733,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "CAVALLERI MATTEO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "09:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-12-20",
        "iscrizioni_al": "2027-01-13",
-       "docenti": "CAVALLERI MATTEO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-27",
        "docenti": "CAVALLERI MATTEO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -336779,36 +336623,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "VISKOVIC ALBERTO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "09:30",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-02",
        "iscrizioni_al": "2027-01-31",
-       "docenti": "VISKOVIC ALBERTO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-10",
        "docenti": "VISKOVIC ALBERTO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -336857,18 +336677,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-05-16",
        "iscrizioni_al": "2027-06-13",
-       "docenti": "VISKOVIC ALBERTO",
-       "note": null,
-       "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-29",
-       "iscrizioni_al": "2027-06-26",
        "docenti": "VISKOVIC ALBERTO",
        "note": null,
        "fonte": "https://unich.esse3.cineca.it/ListaAppelliOfferta.do"

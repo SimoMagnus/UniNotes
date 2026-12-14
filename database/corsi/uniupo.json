@@ -5830,18 +5830,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "ARTIZZU FLAVIA BOCCALERI ENRICO GABANO ELISABETTA CARNIATO FABIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "10:00",
        "luogo": null,
@@ -5861,18 +5849,6 @@
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-02-09",
        "docenti": "GABANO ELISABETTA BOCCALERI ENRICO CARNIATO FABIO",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "ARTIZZU FLAVIA BOCCALERI ENRICO GABANO ELISABETTA CARNIATO FABIO",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
       },
@@ -10208,18 +10184,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-08-04",
        "iscrizioni_al": "2027-08-25",
-       "docenti": "ARTIZZU FLAVIA GATTI GIORGIO GIANOTTI VALENTINA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-08-04",
-       "iscrizioni_al": "2027-09-01",
        "docenti": "ARTIZZU FLAVIA GATTI GIORGIO GIANOTTI VALENTINA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
@@ -45795,18 +45759,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-19",
-       "docenti": "FERRERO ENRICO AINA CARMEN FAGGIANO FABRIZIO LOMBARDI ROBERTA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-02-02",
        "docenti": "FERRERO ENRICO AINA CARMEN FAGGIANO FABRIZIO LOMBARDI ROBERTA",
        "note": null,
        "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
@@ -134930,30 +134882,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "COISSON JEAN DANIEL GAMALERO ELISA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "13:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "COISSON JEAN DANIEL BORDIGA MATTEO GAMALERO ELISA",
-       "note": null,
-       "fonte": "https://www.studenti.uniupo.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-04",

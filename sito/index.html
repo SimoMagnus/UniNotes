@@ -99,6 +99,22 @@
     border: 1px solid rgba(255,255,255,.14); color: var(--text);
   }
   .btn-sec:hover { border-color: rgba(125,211,252,.55); }
+  /* badge ufficiali degli store (file in badge/, nessuna immagine esterna) */
+  .badge { display: inline-flex; align-self: flex-start; line-height: 0; border-radius: 9px; }
+  .badge img { display: block; height: 44px; width: auto; }
+  .badge-play img { height: 66px; margin: -11px -11px; } /* il PNG di Google ha il margine attorno al badge */
+  .badge:focus-visible { outline: 2px solid var(--c5); outline-offset: 3px; }
+  .badge:hover img { filter: brightness(1.12); }
+  .primary .badge { align-self: center; }
+  .os { justify-content: space-between; min-height: 132px; }
+  .os .badge { align-self: center; margin-top: 8px; }
+  .badge-gh { align-items: center; gap: 8px; height: 44px; padding: 0 14px 0 10px; line-height: 1;
+    background: #000; border: 1px solid #A6A6A6; border-radius: 8px; color: #fff; text-decoration: none;
+    font: 600 19px/1 -apple-system, "Segoe UI", "IBM Plex Sans", sans-serif; letter-spacing: -.01em; }
+  .os .badge-gh .logo { width: 26px; height: 26px; fill: #fff; color: #fff; filter: none; }
+  .badge-gh span { display: flex; flex-direction: column; gap: 2px; }
+  .badge-gh small { font-size: 10px; font-weight: 400; letter-spacing: 0; }
+  .badge-gh:hover { filter: brightness(1.25); }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
   /* card interne: stesso materiale attenuato, senza faretto */
@@ -200,29 +216,23 @@
   <section class="card" id="piattaforme" aria-labelledby="tutte">
     <p class="titolo" id="tutte">Tutte le versioni</p>
     <div class="grid">
-      <article class="os" data-os="windows">
+      <article class="os" data-os="windows" data-req="Windows 10 o 11 a 64 bit">
         <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>Windows <span class="qui">· questo dispositivo</span></h3>
-        <p class="req">Windows 10 o 11 a 64 bit, senza permessi di amministratore</p>
-        <a class="btn btn-sec" href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/download/UniNotes-windows.zip">Scarica per Windows (.zip)</a>
-        <p class="alt">Il modello per il testo dal vivo (circa 475 MB) si scarica alla prima registrazione · <a href="#guida-windows">guida</a></p>
-        <p class="alt">Anche sul Microsoft Store, quando disponibile.</p>
+        <a class="badge" href="https://apps.microsoft.com/detail/9N6WNK34HLF8" target="_blank" rel="noopener"><img src="badge/microsoft-store.svg" alt="Scarica da Microsoft Store" width="161" height="44"></a>
       </article>
-      <article class="os" data-os="macos">
+      <article class="os" data-os="macos" data-req="macOS 12 o successivo, Intel o Apple Silicon">
         <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9s-1.9-.9-3.2-.8C6.5 7.2 5 8.2 4.1 9.7c-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.4-4.1zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>macOS <span class="qui">· questo dispositivo</span></h3>
-        <p class="req">macOS 12 o successivo, Intel o Apple Silicon</p>
-        <p class="alt">La versione per Mac arriva a breve.</p>
+        <a class="badge badge-gh" href="https://github.com/SimoMagnus/UniNotes/releases/latest" target="_blank" rel="noopener" aria-label="Scarica da GitHub (file .dmg per Mac)"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span><small>Scarica da</small>GitHub</span></a>
       </article>
-      <article class="os" data-os="android">
+      <article class="os" data-os="android" data-req="Android 7.0 o successivo">
         <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.5 19.3 6.6a.4.4 0 0 0-.7-.4l-1.7 3A10.4 10.4 0 0 0 12 8.2c-1.8 0-3.4.4-4.9 1L5.4 6.2a.4.4 0 1 0-.7.4l1.7 2.9C3.6 11 1.7 13.9 1.4 17.3h21.2c-.3-3.4-2.2-6.3-5-7.8zM7.2 14.6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm9.6 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>Android <span class="qui">· questo dispositivo</span></h3>
-        <p class="req">Android 7.0 o successivo</p>
-        <a class="btn btn-sec" href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/download/UniNotes-android.apk">Scarica .apk</a>
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=io.github.simomagnus.universitynotes" target="_blank" rel="noopener"><img src="badge/google-play.png" alt="Disponibile su Google Play" width="170" height="66"></a>
       </article>
-      <article class="os" data-os="ios">
+      <article class="os" data-os="ios" data-req="iOS e iPadOS 15.6 o successivo">
         <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5zm5 14.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8z"/></svg>iPhone e iPad <span class="qui">· questo dispositivo</span></h3>
-        <p class="req">La versione per iPhone e iPad arriva a breve.</p>
+        <a class="badge" href="https://apps.apple.com/app/id6827167809" target="_blank" rel="noopener"><img src="badge/app-store.svg" alt="Scarica su App Store" width="120" height="40"></a>
       </article>
     </div>
-    <p class="nota">Per Android e Windows, quando l'app sarà negli store (Google Play e Microsoft Store), basterà cercare «UniNotes»; la versione per Windows resta anche su questa pagina.</p>
   </section>
 
   <section class="card" aria-labelledby="come">
@@ -230,33 +240,35 @@
     <details id="guida-windows">
       <summary>Windows</summary>
       <ol>
-        <li>Apri il file .zip scaricato, scegli <b>Estrai tutto</b> e indica una cartella stabile (per esempio Documenti), non i Download.</li>
-        <li>Nella cartella <code>UniNotes</code> avvia <code>uninotes.exe</code>. Se compare «Windows ha protetto il PC», scegli <b>Ulteriori informazioni → Esegui comunque</b>: l'app non è ancora firmata.</li>
-        <li>Per comodità: tasto destro su <code>uninotes.exe</code> → <b>Invia a → Desktop (crea collegamento)</b>.</li>
-        <li>Per aggiornare, estrai il nuovo .zip al posto della cartella vecchia: i dati restano, perché sono salvati altrove (Documenti\UniNotes e %APPDATA%\UniNotes).</li>
-        <li>Microsoft Store (quando disponibile): cerca «UniNotes» nello Store e scegli <b>Installa</b>; gli aggiornamenti arrivano dallo Store.</li>
-        <li>Se manca un file come <code>MSVCP140.dll</code>, installa il «Microsoft Visual C++ Redistributable x64» dal sito Microsoft.</li>
+        <li>Tocca il pulsante <b>Scarica da Microsoft Store</b>: si apre lo Store sulla pagina di UniNotes (oppure cerca «UniNotes» nello Store).</li>
+        <li>Scegli <b>Installa</b>: UniNotes compare nel menu Start.</li>
+        <li>Gli aggiornamenti arrivano dallo Store, da soli.</li>
+        <li>Il modello per il testo dal vivo (circa 475 MB) si scarica alla prima registrazione.</li>
       </ol>
     </details>
     <details id="guida-macos">
       <summary>macOS</summary>
       <ol>
-        <li>La versione per Mac arriva a breve: questa pagina verrà aggiornata con il file da scaricare e la guida.</li>
+        <li>Scarica il file <code>UniNotes-macos.dmg</code> (circa 770 MB, contiene già i modelli per la trascrizione) e aprilo.</li>
+        <li>Trascina <b>UniNotes</b> nella cartella <b>Applicazioni</b>, poi avviala da lì (o dal Launchpad).</li>
+        <li>L'app è firmata e verificata da Apple: si apre senza avvisi. Alla prima registrazione macOS chiede il permesso per il microfono.</li>
+        <li>Per aggiornare, scarica il nuovo .dmg e trascina UniNotes in Applicazioni sostituendo quella vecchia: i dati restano.</li>
       </ol>
     </details>
     <details id="guida-android">
       <summary>Android</summary>
       <ol>
-        <li>Scarica il file .apk dal telefono e toccalo.</li>
-        <li>Consenti l'installazione da questa fonte quando Android lo chiede, poi tocca <b>Installa</b>.</li>
-        <li>Per aggiornare, installa il nuovo .apk sopra quello vecchio: i dati restano.</li>
-        <li>Il pulsante scarica la versione per quasi tutti i telefoni (64 bit). Telefoni vecchi a 32 bit: <a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/download/UniNotes-android-32bit.apk">versione 32 bit</a>; Chromebook ed emulatori: <a href="https://pub-5b09d580b7214ec2a26c327206b88545.r2.dev/download/UniNotes-android-x86_64.apk">versione x86_64</a>.</li>
+        <li>Tocca <b>Disponibile su Google Play</b> (oppure cerca «UniNotes» nel Play Store) e poi <b>Installa</b>.</li>
+        <li>Alla prima registrazione l'app chiede il permesso per il microfono e per le notifiche.</li>
+        <li>Gli aggiornamenti arrivano dal Play Store.</li>
       </ol>
     </details>
     <details id="guida-ios">
       <summary>iPhone e iPad</summary>
       <ol>
-        <li>La versione per iPhone e iPad arriva a breve: questa pagina verrà aggiornata quando sarà disponibile.</li>
+        <li>Tocca <b>Scarica su App Store</b> (oppure cerca «UniNotes» nell'App Store) e poi <b>Ottieni</b>.</li>
+        <li>Alla prima registrazione l'app chiede il permesso per il microfono e per il riconoscimento vocale.</li>
+        <li>Gli aggiornamenti arrivano dall'App Store.</li>
       </ol>
     </details>
   </section>
@@ -264,7 +276,7 @@
   <footer>
     <p class="piede-intro">
       UniNotes è gratuita e senza pubblicità.<br>
-      Codice pubblico con licenza <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial</a> (nuovo indirizzo del codice in arrivo).
+      <a href="https://github.com/SimoMagnus/UniNotes">Codice pubblico su GitHub</a> con licenza <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial</a>.
     </p>
     <nav class="piede-link" aria-label="Pagine del sito">
       <a href="faq.html">Domande frequenti</a>
@@ -295,10 +307,14 @@
     card.classList.add("attuale");
     var nomi = { windows: "Windows", macos: "macOS", android: "Android", ios: "iPhone e iPad" };
     document.getElementById("nome-os").textContent = nomi[os];
-    document.getElementById("desc-os").textContent = card.querySelector(".req").textContent;
+    document.getElementById("desc-os").textContent = card.dataset.req;
     var btn = document.getElementById("btn-os");
+    var badge = card.querySelector("a.badge");
     var link = card.querySelector("a.btn");
-    if (link) {
+    if (badge) {
+      // badge ufficiale dello store al posto del pulsante arancione
+      btn.replaceWith(badge.cloneNode(true));
+    } else if (link) {
       btn.href = link.href;
       btn.textContent = link.textContent;
     }

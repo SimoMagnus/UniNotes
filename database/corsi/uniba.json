@@ -846,18 +846,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -26229,18 +26217,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -36355,6 +36331,30 @@
        "docenti": "DELL'ATTI GABRIELE CASTELLI VALERIA COCOLA MASSIMILIANO D'ALONZO CLAUDIO DE FRANCESCA GIUSEPPE GIANNELLI GIANVITO MELE BARBARA PATRONI GRIFFI UGO SPORTA CAPUTI FRANCESCO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "PATRONI GRIFFI UGO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-10",
+       "iscrizioni_al": "2027-02-13",
+       "docenti": "PATRONI GRIFFI UGO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uniba.coursecatalogue.cineca.it",
@@ -40728,30 +40728,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-25",
        "ora": "09:00",
        "luogo": null,
@@ -40794,18 +40770,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-07-01",
        "iscrizioni_al": "2027-07-10",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-03",
        "docenti": "CARRERA LETIZIA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -46386,30 +46350,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-25",
        "ora": "09:00",
        "luogo": null,
@@ -46452,18 +46392,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-07-01",
        "iscrizioni_al": "2027-07-10",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-03",
        "docenti": "CARRERA LETIZIA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -62173,18 +62101,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -79142,18 +79058,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -83989,18 +83893,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -89622,18 +89514,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -101499,18 +101379,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -104495,6 +104363,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-03-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-15",
+       "iscrizioni_al": "2027-03-15",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-04-09",
        "ora": "15:00",
        "luogo": null,
@@ -104514,6 +104394,18 @@
        "iscrizioni_dal": "2027-05-20",
        "iscrizioni_al": "2027-05-30",
        "docenti": "TAMMA ROBERTO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-24",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-24",
+       "iscrizioni_al": "2027-06-21",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -104543,6 +104435,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-22",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-21",
+       "iscrizioni_al": "2027-07-19",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-10",
        "ora": "15:00",
        "luogo": null,
@@ -104555,6 +104459,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-16",
+       "iscrizioni_al": "2027-09-13",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-10-22",
        "ora": "15:00",
        "luogo": null,
@@ -104562,6 +104478,18 @@
        "iscrizioni_dal": "2027-10-05",
        "iscrizioni_al": "2027-10-17",
        "docenti": "TAMMA ROBERTO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-12-16",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-11-15",
+       "iscrizioni_al": "2027-12-13",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -106010,18 +105938,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -112097,18 +112013,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -117592,18 +117496,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -122631,18 +122523,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -129922,18 +129802,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -190489,18 +190357,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -192361,18 +192217,6 @@
        "iscrizioni_dal": "2027-01-10",
        "iscrizioni_al": "2027-01-18",
        "docenti": "FIORELLA MARIA LUISA MASTROPIERRO ATANASIO MOSCARA LORENZA QUARANTA NICOLA ANTONIO ADOLFO SABLONE SARA TEOTONICO VITTORIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "FIORELLA MARIA LUISA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -211065,18 +210909,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -211799,18 +211631,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2026-12-07",
        "docenti": "SALONNA IGNAZIO D'ABBICCO DARIO FAIENZA MARIA FELICIA MILELLA MICHELE PISANI ANTONIO ROSARIO QUARANTA NICOLA ANTONIO ADOLFO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "BOSCIA FRANCESCO FERRARESE FILIPPO NOTARNICOLA ANGELA PIAZZOLLA GIUSEPPINA PISANI ANTONIO ROSARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -214041,6 +213861,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-03-18",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-15",
+       "iscrizioni_al": "2027-03-15",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-04-09",
        "ora": "15:00",
        "luogo": null,
@@ -214060,6 +213892,18 @@
        "iscrizioni_dal": "2027-05-20",
        "iscrizioni_al": "2027-05-30",
        "docenti": "TAMMA ROBERTO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-24",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-24",
+       "iscrizioni_al": "2027-06-21",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -214089,6 +213933,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-22",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-21",
+       "iscrizioni_al": "2027-07-19",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-10",
        "ora": "15:00",
        "luogo": null,
@@ -214101,6 +213957,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-09-16",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-08-16",
+       "iscrizioni_al": "2027-09-13",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-10-22",
        "ora": "15:00",
        "luogo": null,
@@ -214108,6 +213976,18 @@
        "iscrizioni_dal": "2027-10-05",
        "iscrizioni_al": "2027-10-17",
        "docenti": "TAMMA ROBERTO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-12-16",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-11-15",
+       "iscrizioni_al": "2027-12-13",
+       "docenti": "GIROLAMO FRANCESCO DIFONZO MARCELLO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -215494,18 +215374,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -239572,18 +239440,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-09-30",
        "iscrizioni_al": "2026-10-09",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "NALIN EGERIA GERVASI MARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -285534,18 +285390,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-08",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "SCHETTINI EVELIA LAMADDALENA NICOLA RICCI GIOVANNI FRANCESCO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "09:30",
        "luogo": null,
@@ -286380,18 +286224,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2026-11-30",
-       "docenti": "SCHETTINI EVELIA LAMADDALENA NICOLA RICCI GIOVANNI FRANCESCO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-08",
-       "iscrizioni_al": "2027-01-14",
        "docenti": "SCHETTINI EVELIA LAMADDALENA NICOLA RICCI GIOVANNI FRANCESCO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -301035,18 +300867,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "NAGLIERI GIUSEPPE DELL'ATTI LUCA DICOSOLA MARIA MARTINO PAMELA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -302005,18 +301825,6 @@
        "docenti": "PARDOLESI PAOLO BITETTO ANNA DICOSOLA MARIA GENOVESE AMARILLIDE NAGLIERI GIUSEPPE SILVESTRI PAOLA MARTINO PAMELA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PARDOLESI PAOLO BITETTO ANNA DICOSOLA MARIA GENOVESE AMARILLIDE NAGLIERI GIUSEPPE SILVESTRI PAOLA MARTINO PAMELA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -312857,6 +312665,18 @@
        "docenti": "MITAROTONDO LAURA CHIANTERA PATRICIA DE CANDIA NICOLA DAVIDE DI PUMPO MARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-18",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2026-12-13",
+       "docenti": "MITAROTONDO LAURA CHIANTERA PATRICIA DE CANDIA NICOLA DAVIDE DI PUMPO MARIO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uniba.coursecatalogue.cineca.it",
@@ -312994,18 +312814,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-09-30",
        "iscrizioni_al": "2026-10-09",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "NALIN EGERIA GERVASI MARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -315490,18 +315298,6 @@
        "docenti": "CARELLA MARIA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CARELLA MARIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -318773,18 +318569,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -319120,6 +318904,18 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-12-10",
        "docenti": "PELLICANI MICHELA CAMILLA CARBONARA MONICA CARELLA MARIA CROCETTA CORRADO IAQUINTA MASSIMO PACE ROBERTA PALUMBO ROBERTO ANTONELLO PATERNO ANNA ROTONDO ANTONELLA",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "08:30",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-01",
+       "iscrizioni_al": "2026-12-11",
+       "docenti": "PACE ROBERTA CARELLA MARIA PATERNO ANNA SIMMINI LUCIA VENERE GIUSEPPE",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -322217,18 +322013,6 @@
        "docenti": "CARELLA MARIA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-30",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "CARELLA MARIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -326314,6 +326098,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "GUARINI COSIMO PIETRO GRIMALDI LUCA TEOTONICO VITTORIO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -328544,6 +328340,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-07",
+       "docenti": "GUARINI COSIMO PIETRO GRIMALDI LUCA TEOTONICO VITTORIO",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": null,
@@ -330688,30 +330496,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-13",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-05-25",
        "ora": "09:00",
        "luogo": null,
@@ -330754,18 +330538,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-07-01",
        "iscrizioni_al": "2027-07-10",
-       "docenti": "CARRERA LETIZIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-03",
        "docenti": "CARRERA LETIZIA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -335204,18 +334976,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "NERI NICOLA IMPERATO FEDERICO MILANO ROSARIO MONZALI LUCIANO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
        "ora": "09:30",
        "luogo": null,
        "modalita": "orale",
@@ -337182,6 +336942,18 @@
        "docenti": "PONTRELLI PAOLA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-09",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-06",
+       "iscrizioni_al": "2026-12-06",
+       "docenti": "BENAGIANO VINCENZO RIZZI ANNA VIRGINTINO DANIELA",
+       "note": null,
+       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uniba.coursecatalogue.cineca.it",
@@ -339355,18 +339127,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "RAMPINO ANTONIO LA TEGOLA ORNELLA LOZUPONE MADIA MATERA EMILIA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-10",
@@ -341840,18 +341600,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -342656,18 +342404,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2026-12-07",
        "docenti": "SALONNA IGNAZIO D'ABBICCO DARIO FAIENZA MARIA FELICIA MILELLA MICHELE PISANI ANTONIO ROSARIO QUARANTA NICOLA ANTONIO ADOLFO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "BOSCIA FRANCESCO FERRARESE FILIPPO NOTARNICOLA ANGELA PIAZZOLLA GIUSEPPINA PISANI ANTONIO ROSARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -346270,18 +346006,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -347196,18 +346920,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2026-12-07",
        "docenti": "SALONNA IGNAZIO D'ABBICCO DARIO FAIENZA MARIA FELICIA MILELLA MICHELE PISANI ANTONIO ROSARIO QUARANTA NICOLA ANTONIO ADOLFO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "08:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "BOSCIA FRANCESCO FERRARESE FILIPPO NOTARNICOLA ANGELA PIAZZOLLA GIUSEPPINA PISANI ANTONIO ROSARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -350198,18 +349910,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -354875,18 +354575,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -358403,18 +358091,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -363330,18 +363006,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
        "ora": "12:30",
        "luogo": null,
        "modalita": "orale",
@@ -367178,18 +366842,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -372416,18 +372068,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -423580,18 +423220,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "LUCHENA GIOVANNI CAVALIERE STEFANIA RODIO NICO LORENZO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
@@ -505925,18 +505553,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -524558,18 +524174,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -544759,18 +544363,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -599123,18 +598715,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -617732,18 +617312,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -626690,18 +626258,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -629139,18 +628695,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "NAGLIERI GIUSEPPE DELL'ATTI LUCA DICOSOLA MARIA MARTINO PAMELA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -630140,18 +629684,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "PARDOLESI PAOLO ALTAMURA FRANCESCA BITETTO ANNA DICOSOLA MARIA FABIANO LAURA GENOVESE AMARILLIDE MARTINO PAMELA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -630431,18 +629963,6 @@
        "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -634790,18 +634310,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -636766,18 +636274,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "PARDOLESI PAOLO ALTAMURA FRANCESCA BITETTO ANNA DICOSOLA MARIA FABIANO LAURA GENOVESE AMARILLIDE MARTINO PAMELA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -636982,18 +636478,6 @@
        "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -641054,18 +640538,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "PARDOLESI PAOLO ALTAMURA FRANCESCA BITETTO ANNA DICOSOLA MARIA FABIANO LAURA GENOVESE AMARILLIDE MARTINO PAMELA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:30",
        "luogo": null,
@@ -641270,18 +640742,6 @@
        "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -641743,18 +641203,6 @@
        "docenti": "NAGLIERI GIUSEPPE DELL'ATTI LUCA DICOSOLA MARIA MARTINO PAMELA TORRE ALESSANDRO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "NAGLIERI GIUSEPPE DELL'ATTI LUCA DICOSOLA MARIA MARTINO PAMELA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -645151,18 +644599,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-09-30",
        "iscrizioni_al": "2026-10-09",
-       "docenti": "NALIN EGERIA GERVASI MARIO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "NALIN EGERIA GERVASI MARIO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -654112,18 +653548,6 @@
        "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-13",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MARTINO PAMELA BITETTO ANNA DELL'ATTI LUCA DICOSOLA MARIA FABIANO LAURA NAGLIERI GIUSEPPE PARDOLESI PAOLO PERCHINUNNO FRANCESCO SILVESTRI PAOLA TORRE ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -670032,18 +669456,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "BOSCIA FRANCESCO ALESSIO GIOVANNI COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO MURRI ALESSANDRA QUARANTA NICOLA ANTONIO ADOLFO SALONNA IGNAZIO SBORGIA LUIGI",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "14:00",
        "luogo": null,
@@ -670147,30 +669559,6 @@
        "iscrizioni_dal": "2027-03-15",
        "iscrizioni_al": "2027-03-30",
        "docenti": "BOSCIA FRANCESCO ALESSIO GIOVANNI COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO QUARANTA NICOLA ANTONIO ADOLFO SBORGIA LUIGI",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-06",
-       "docenti": "QUARANTA NICOLA ANTONIO ADOLFO ALESSIO GIOVANNI BOSCIA FRANCESCO COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO MURRI ALESSANDRA SALONNA IGNAZIO SBORGIA LUIGI",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-06",
-       "docenti": "BOSCIA FRANCESCO ALESSIO GIOVANNI COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO QUARANTA NICOLA ANTONIO ADOLFO SALONNA IGNAZIO SBORGIA LUIGI",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -677896,18 +677284,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "MOSCHETTA ANTONIO CRUDELE LUCILLA CUSTODERO CARLO PRETE MARCELLA RESTA NICOLETTA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
        "ora": "15:00",
        "luogo": null,
        "modalita": "orale",
@@ -683841,18 +683217,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "BOSCIA FRANCESCO ALESSIO GIOVANNI COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO MURRI ALESSANDRA QUARANTA NICOLA ANTONIO ADOLFO SALONNA IGNAZIO SBORGIA LUIGI",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "14:00",
        "luogo": null,
@@ -683956,30 +683320,6 @@
        "iscrizioni_dal": "2027-03-15",
        "iscrizioni_al": "2027-03-30",
        "docenti": "BOSCIA FRANCESCO ALESSIO GIOVANNI COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO QUARANTA NICOLA ANTONIO ADOLFO SBORGIA LUIGI",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-06",
-       "docenti": "QUARANTA NICOLA ANTONIO ADOLFO ALESSIO GIOVANNI BOSCIA FRANCESCO COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO MURRI ALESSANDRA SALONNA IGNAZIO SBORGIA LUIGI",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-14",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-06",
-       "docenti": "BOSCIA FRANCESCO ALESSIO GIOVANNI COPELLI CHIARA CORSALINI MASSIMO FIORELLA MARIA LUISA INCHINGOLO FRANCESCO QUARANTA NICOLA ANTONIO ADOLFO SALONNA IGNAZIO SBORGIA LUIGI",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -694349,18 +693689,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-15",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "CHIRONNA MARIA DE GIGLIO OSVALDA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
        "ora": "15:00",
        "luogo": null,
        "modalita": "scritto",
@@ -695643,18 +694971,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-25",
-       "docenti": "CHIRONNA MARIA DE GIGLIO OSVALDA MOSCA ADRIANA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-12-09",
        "docenti": "CHIRONNA MARIA DE GIGLIO OSVALDA MOSCA ADRIANA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -701346,18 +700662,6 @@
        "iscrizioni_dal": "2026-12-11",
        "iscrizioni_al": "2026-12-14",
        "docenti": "CARDELLICCHIO MONICA DIBENEDETTO FRANCESCO GUALANO ATTILIO LATTARULO PIO POLLICE ROBERTO PULITO MARINELLA",
-       "note": null,
-       "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "16:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "GENTILE ANNAMARIA CAVINO GIOVANNA PANEBIANCO ANNUNZIATA",
        "note": null,
        "fonte": "https://uniba.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },

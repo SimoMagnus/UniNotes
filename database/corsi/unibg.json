@@ -10507,18 +10507,6 @@
        "docenti": "NARDELLI CARLA VITALI SEBASTIANO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "NARDELLI CARLA VITALI SEBASTIANO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "stato_libri": "completo",
@@ -15839,35 +15827,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "BRUGNOLI ALBERTO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-27",
        "iscrizioni_al": "2027-01-06",
-       "docenti": "BRUGNOLI ALBERTO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-27",
        "docenti": "BRUGNOLI ALBERTO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -15988,35 +15952,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "BRUGNOLI ALBERTO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-27",
        "iscrizioni_al": "2027-01-06",
-       "docenti": "BRUGNOLI ALBERTO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-27",
        "docenti": "BRUGNOLI ALBERTO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -25859,18 +25799,6 @@
        "docenti": "NARDELLI CARLA VITALI SEBASTIANO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "NARDELLI CARLA VITALI SEBASTIANO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "stato_libri": "completo",
@@ -27884,35 +27812,11 @@
       {
        "tipo": "appello",
        "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "BRUGNOLI ALBERTO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
        "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-27",
        "iscrizioni_al": "2027-01-06",
-       "docenti": "BRUGNOLI ALBERTO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-17",
-       "iscrizioni_al": "2027-01-27",
        "docenti": "BRUGNOLI ALBERTO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -28134,36 +28038,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-04",
        "iscrizioni_al": "2027-01-14",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
        "docenti": "MORIGGIA VITTORIO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -96900,30 +96780,6 @@
        "docenti": "SCIROCCO GIOVANNI ANGELO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "BARCELLA PAOLO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "BARCELLA PAOLO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "stato_libri": "da_aggiungere",
@@ -119396,18 +119252,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "BOUGLEUX ELENA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "14:00",
        "luogo": null,
@@ -119415,18 +119259,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-02-03",
        "docenti": "VIANELLO RITA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "BOUGLEUX ELENA",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -141268,18 +141100,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "BOUGLEUX ELENA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "14:00",
        "luogo": null,
@@ -141287,18 +141107,6 @@
        "iscrizioni_dal": "2027-01-24",
        "iscrizioni_al": "2027-02-03",
        "docenti": "VIANELLO RITA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "BOUGLEUX ELENA",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -188579,18 +188387,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -192026,36 +191822,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-04",
        "iscrizioni_al": "2027-01-14",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
        "docenti": "MORIGGIA VITTORIO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -229677,18 +229449,6 @@
        "docenti": "SIGNORINI ELENA",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "SIGNORINI ELENA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unibg.coursecatalogue.cineca.it",
@@ -231537,18 +231297,6 @@
        "docenti": "SIGNORINI ELENA",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-02-04",
-       "docenti": "SIGNORINI ELENA",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unibg.coursecatalogue.cineca.it",
@@ -232089,36 +231837,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-04",
        "iscrizioni_al": "2027-01-14",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
        "docenti": "MORIGGIA VITTORIO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -235012,18 +234736,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -237164,36 +236876,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-04",
        "iscrizioni_al": "2027-01-14",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
        "docenti": "MORIGGIA VITTORIO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -314874,18 +314562,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
@@ -318369,36 +318045,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-04",
        "iscrizioni_al": "2027-01-14",
-       "docenti": "MORIGGIA VITTORIO",
-       "note": null,
-       "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "16:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-28",
        "docenti": "MORIGGIA VITTORIO",
        "note": null,
        "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do"

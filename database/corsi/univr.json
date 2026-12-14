@@ -5765,18 +5765,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "ROMANELLI MARIA BOMBIERI CRISTINA TRABETTI ELISABETTA",
-       "note": null,
-       "fonte": "https://univr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
        "ora": "09:30",
        "luogo": null,
        "modalita": "scritto e orale",
@@ -8460,12 +8448,25 @@
        "citazione": "Angelo Guerraggio, Matematica, Pearson, 2023"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-07",
+       "iscrizioni_al": "2026-11-02",
+       "docenti": "ROVEDA ALBERTO",
+       "note": null,
+       "fonte": "https://univr.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://www.corsi.univr.it/?ent=cs&id=1290&menu=studiare&tab=Insegnamenti&lang=it",
      "verificato_il": "2026-10-20",
      "id": "univr-l-18-economia-aziendale-e-management-10266",
      "stato_libri": "completo",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "4S008950",
@@ -166636,18 +166637,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "ROMANELLI MARIA BOMBIERI CRISTINA TRABETTI ELISABETTA",
-       "note": null,
-       "fonte": "https://univr.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-14",

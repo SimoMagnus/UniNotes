@@ -17896,18 +17896,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "MASTRONARDI MANUELA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-12",
        "ora": "09:00",
        "luogo": null,
@@ -96340,32 +96328,8 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "FERNANDELLI MARCO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "FERNANDELLI MARCO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-11",
@@ -96662,18 +96626,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-17",
        "iscrizioni_al": "2026-11-18",
-       "docenti": "MAINARDIS FULVIA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-06",
        "docenti": "MAINARDIS FULVIA",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -102665,32 +102617,8 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "FERNANDELLI MARCO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "FERNANDELLI MARCO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-11",
@@ -103239,18 +103167,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-17",
        "iscrizioni_al": "2026-11-18",
-       "docenti": "MAINARDIS FULVIA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-06",
        "docenti": "MAINARDIS FULVIA",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -128224,18 +128140,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-14",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "FOSCHI LAURA CARLOTTA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
        "ora": "14:15",
        "luogo": null,
        "modalita": "scritto",
@@ -149133,18 +149037,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "PASCALE GIUSEPPE",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": "10:00",
        "luogo": null,
@@ -149201,18 +149093,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-10",
-       "docenti": "PASCALE GIUSEPPE",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-17",
        "docenti": "PASCALE GIUSEPPE",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -152376,18 +152256,6 @@
        "docenti": "ZULIANELLO MATTIA",
        "note": null,
        "fonte": "https://orari.units.it/agendaweb/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "12:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-02",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "ZULIANELLO MATTIA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",
@@ -165605,18 +165473,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-13",
        "docenti": "MARENGO LUISA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-08",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "MEULA FRANCESCA",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -180433,18 +180289,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "ADAMI GIANPIERO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "11:00",
        "luogo": null,
@@ -181699,18 +181543,6 @@
        "modalita": "scritto e orale",
        "iscrizioni_dal": "2026-12-16",
        "iscrizioni_al": "2027-01-08",
-       "docenti": "ADAMI GIANPIERO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-15",
        "docenti": "ADAMI GIANPIERO",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -183747,18 +183579,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "ADAMI GIANPIERO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": "11:00",
        "luogo": null,
@@ -185437,18 +185257,6 @@
        "modalita": "scritto e orale",
        "iscrizioni_dal": "2026-12-16",
        "iscrizioni_al": "2027-01-08",
-       "docenti": "ADAMI GIANPIERO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-16",
-       "iscrizioni_al": "2027-01-15",
        "docenti": "ADAMI GIANPIERO",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -200225,18 +200033,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-10",
-       "docenti": "PASCALE GIUSEPPE",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-17",
        "docenti": "PASCALE GIUSEPPE",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -339389,18 +339185,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-07",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "ZENAROLLA ANNA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:30",
        "luogo": null,
@@ -346321,18 +346105,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "PANI LAURA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -352963,18 +352735,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-06",
        "iscrizioni_al": "2027-01-05",
-       "docenti": "PANI LAURA",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-02-01",
        "docenti": "PANI LAURA",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -378329,18 +378089,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "ZAMPIERI DANIELE",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": "09:30",
        "luogo": null,
@@ -396228,18 +395976,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-28",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "STOCCO GABRIELE",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "09:00",
        "luogo": null,
@@ -402723,18 +402459,6 @@
        "iscrizioni_dal": "2026-09-21",
        "iscrizioni_al": "2026-09-30",
        "docenti": "LUCANGELO UMBERTO",
-       "note": null,
-       "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-04-07",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "STOCCO GABRIELE",
        "note": null,
        "fonte": "https://units.esse3.cineca.it/ListaAppelliOfferta.do"
       },

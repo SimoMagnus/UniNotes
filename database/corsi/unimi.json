@@ -2827,18 +2827,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:30",
-       "luogo": "saletta lettura zootecnia spra c23",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "ZUCALI MADDALENA ENRICA",
-       "note": "ORALE SOSTENIBILITA' E VALORIZZAZIONE DELL'ALLEVAMENTO DI OVICAPRINI, BUFALI E CAMELIDI - PRESIDENTE ZUCALI MADDALENA ENRICA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G31"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:30",
        "luogo": "saletta lettura zootecnia spra c23",
@@ -244318,30 +244306,6 @@
        "docenti": "CAPPA CAROLA",
        "note": "prova in itinere TECNOLOGIE E PROCESSI DELLA RISTORAZIONE E DISTRIBUZIONE DEGLI ALIMENTI - PRESIDENTE GIOVANELLI GABRIELLA",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/G35"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:30",
-       "luogo": "da  definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "GIOVANELLI GABRIELLA",
-       "note": "SCRITTO TECNOLOGIE E PROCESSI DELLA RISTORAZIONE E DISTRIBUZIONE DEGLI ALIMENTI - PRESIDENTE GIOVANELLI GABRIELLA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G35"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "09:30",
-       "luogo": "da definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "GIOVANELLI GABRIELLA",
-       "note": "SCRITTO TECNOLOGIE E PROCESSI DELLA RISTORAZIONE E DISTRIBUZIONE DEGLI ALIMENTI - PRESIDENTE GIOVANELLI GABRIELLA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G35"
       }
      ],
      "fonte": "https://risda.cdl.unimi.it/it/insegnamenti/piano-didattico",
@@ -251698,18 +251662,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:00",
-       "luogo": "Da definirsi",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "CAPPA CAROLA",
-       "note": "SCRITTO SOFT SKILLS PER L'INDUSTRIA ALIMENTARE - PRESIDENTE CAPPA CAROLA (immatricolati al primo anno nell'a.a. 2025/2026)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/GAF"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "09:30",
        "luogo": "Da definirsi",
@@ -253797,18 +253749,6 @@
        "iscrizioni_al": "2027-01-06",
        "docenti": "CAPPA CAROLA",
        "note": "prova in itinere SCRITTO SOFT SKILLS PER L'INDUSTRIA ALIMENTARE - PRESIDENTE CAPPA CAROLA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G33"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:00",
-       "luogo": "Da definirsi",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-10-07",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "CAPPA CAROLA",
-       "note": "SCRITTO SOFT SKILLS PER L'INDUSTRIA ALIMENTARE - PRESIDENTE CAPPA CAROLA",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/G33"
       },
       {
@@ -335389,36 +335329,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": null,
-       "luogo": "Da definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-02",
-       "iscrizioni_al": "2027-06-13",
-       "docenti": "BERTONI DANILO",
-       "note": "SCRITTO ECONOMIA E POLITICA AMBIENTALE - PRESIDENTE BERTONI DANILO",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G24"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-18",
        "ora": null,
        "luogo": "Da definire",
        "modalita": "scritto",
        "iscrizioni_dal": "2027-05-02",
        "iscrizioni_al": "2027-06-10",
-       "docenti": "BERTONI DANILO",
-       "note": "SCRITTO ECONOMIA E POLITICA AMBIENTALE - PRESIDENTE BERTONI DANILO",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G24"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": null,
-       "luogo": "Da definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-06-01",
-       "iscrizioni_al": "2027-07-04",
        "docenti": "BERTONI DANILO",
        "note": "SCRITTO ECONOMIA E POLITICA AMBIENTALE - PRESIDENTE BERTONI DANILO",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/G24"
@@ -335443,18 +335359,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-07-01",
        "iscrizioni_al": "2027-09-03",
-       "docenti": "BERTONI DANILO",
-       "note": "SCRITTO ECONOMIA E POLITICA AMBIENTALE - PRESIDENTE BERTONI DANILO",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/G24"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-14",
-       "ora": null,
-       "luogo": "Da definire",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-07-01",
-       "iscrizioni_al": "2027-09-12",
        "docenti": "BERTONI DANILO",
        "note": "SCRITTO ECONOMIA E POLITICA AMBIENTALE - PRESIDENTE BERTONI DANILO",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/G24"
@@ -342294,18 +342198,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-10-03",
        "iscrizioni_al": "2026-10-15",
-       "docenti": "DEL BO CHIARA FERNANDA MARIA",
-       "note": "SCRITTO ECONOMIA E POLITICA REGIONALE DELL'UNIONE EUROPEA PRESIDENTE DEL BO CHIARA FERNANDA MARIA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/BBD"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "10:30",
-       "luogo": "Aula 23 [Conservatorio (Edificio 1)]",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-21",
-       "iscrizioni_al": "2026-12-03",
        "docenti": "DEL BO CHIARA FERNANDA MARIA",
        "note": "SCRITTO ECONOMIA E POLITICA REGIONALE DELL'UNIONE EUROPEA PRESIDENTE DEL BO CHIARA FERNANDA MARIA",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/BBD"
@@ -351782,30 +351674,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "11:00",
-       "luogo": "UFFICIO DOCENTE su appuntamento",
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-31",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "GARIBOLDI LEONARDO",
-       "note": "ORALE DIDATTICA E STORIA DELLA FISICA PRESIDENTE GARIBOLDI LEONARDO; Appello dell'attività FBM-17 (DIDATTICA E STORIA DELLA FISICA)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBM"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "11:00",
-       "luogo": "UFFICIO DOCENTE su appuntamento",
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-10-31",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "GARIBOLDI LEONARDO",
-       "note": "ORALE DIDATTICA E STORIA DELLA FISICA PRESIDENTE GARIBOLDI LEONARDO; Appello dell'attività FBM-17 (DIDATTICA E STORIA DELLA FISICA)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBM"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-21",
        "ora": "11:00",
        "luogo": "Ufficio docente",
@@ -352030,18 +351898,6 @@
      "url": "https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/etica-ambientale-0",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": "Santa Sofia Aula M101",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-26",
-       "iscrizioni_al": "2026-12-02",
-       "docenti": "MORMINO GIANFRANCO",
-       "note": "ORALE ETICA AMBIENTALE PRESIDENTE MORMINO GIANFRANCO; Appello dell'attività FBM-14 (ETICA AMBIENTALE)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBM"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-18",
@@ -417786,30 +417642,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "10:30",
-       "luogo": "Da definire; sarà data comunicazione agli iscritti",
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-11-24",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MAROTTA ANNA MARIA",
-       "note": "SCRITTO SOLID EARTH GEOPHYSICS PRESIDENTE MAROTTA ANNA MARIA; Appello dell'attività FBK-25 (SOLID EARTH GEOPHYSICS)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBK"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "10:30",
-       "luogo": "Da definire; sarà data comunicazione agli iscritti",
-       "modalita": "orale",
-       "iscrizioni_dal": "2025-11-24",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "MAROTTA ANNA MARIA",
-       "note": "SCRITTO SOLID EARTH GEOPHYSICS PRESIDENTE MAROTTA ANNA MARIA; Appello dell'attività FBK-25 (SOLID EARTH GEOPHYSICS)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBK"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-25",
        "ora": "14:30",
        "luogo": "Da definire; sarà data comunicazione agli iscritti",
@@ -434527,18 +434359,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-02-01",
        "iscrizioni_al": "2027-03-17",
-       "docenti": "RICCOBENE ELVINIA MARIA",
-       "note": "SCRITTO SPECIFICA E VERIFICA DI SISTEMI CRITICI PRESIDENTE RICCOBENE ELVINIA MARIA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBA"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-23",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-05-01",
-       "iscrizioni_al": "2027-06-16",
        "docenti": "RICCOBENE ELVINIA MARIA",
        "note": "SCRITTO SPECIFICA E VERIFICA DI SISTEMI CRITICI PRESIDENTE RICCOBENE ELVINIA MARIA",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/FBA"
@@ -508979,18 +508799,6 @@
      ],
      "esami": [
       {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:30",
-       "luogo": "Aula 22 - Conservatorio (Edificio 1)",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-02",
-       "docenti": "RAGNI CHIARA",
-       "note": "ORALE EUROPEAN AND INTERNATIONAL MIGRATION LAW PRESIDENTE RAGNI CHIARA",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/BBM"
-      },
-      {
        "tipo": "prova_in_itinere",
        "data": "2026-12-09",
        "ora": "08:30",
@@ -541504,18 +541312,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-10-01",
        "iscrizioni_al": "2026-10-29",
-       "docenti": "SATTIN SARA",
-       "note": "SCRITTO APPROCCI E METODOLOGIE DELLA CHEMICAL BIOLOGY PRESIDENTE SATTIN SARA; Appello dell'attività FBC-6 (APPROCCI E METODOLOGIE DELLA CHEMICAL BIOLOGY)",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/FBC"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-15",
        "docenti": "SATTIN SARA",
        "note": "SCRITTO APPROCCI E METODOLOGIE DELLA CHEMICAL BIOLOGY PRESIDENTE SATTIN SARA; Appello dell'attività FBC-6 (APPROCCI E METODOLOGIE DELLA CHEMICAL BIOLOGY)",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/FBC"
@@ -619418,18 +619214,6 @@
        "iscrizioni_al": "2027-01-23",
        "docenti": "POLISSI ALESSANDRA",
        "note": "SCRITTO MICROBIOLOGIA APPLICATA, VIROLOGIA E PRINCIPI DI IGIENE PRESIDENTE POLISSI ALESSANDRA - Cognomi M-Z; Cognomi da M a Z",
-       "fonte": "https://work.unimi.it/foProssimiEsami/json/ECA"
-      },
-      {
-       "tipo": "prova_in_itinere",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": "TBD",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "MARTORANA ALESSANDRA MARIA",
-       "note": "In Itinere SCRITTO MICROBIOLOGIA APPLICATA e VIROLOGIA  PRESIDENTE MARTORANA ALESSANDRA MARIA - Cognomi A-L; Cognomi da A a L",
        "fonte": "https://work.unimi.it/foProssimiEsami/json/ECA"
       },
       {

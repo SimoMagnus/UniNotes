@@ -11536,6 +11536,18 @@
        "docenti": "MILAZZO ANTONINO ALESSANDRO MARIA CAMBRIA CARLA CUSMA' PICCIONE ALESSANDRO MARRA ILARIA MARIA SCALISI SOFIA SCIUTO GIOVANNA MARIA",
        "note": null,
        "fonte": "https://unime.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-25",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-11",
+       "iscrizioni_al": "2026-11-23",
+       "docenti": "MILAZZO ANTONINO ALESSANDRO MARIA CUSMA' PICCIONE ALESSANDRO CAMBRIA CARLA SCIUTO GIOVANNA MARIA",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unime.coursecatalogue.cineca.it",
@@ -11708,13 +11720,26 @@
        "citazione": "T. MARTINES, Diritto Costituzionale, XVI edizione interamente riveduta da G. Silvestri, Giuffrè, Milano, 2022, pagg. 33-753 escluse le parti del testo scritte in piccolo (540 pagg. in totale)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-25",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-11",
+       "iscrizioni_al": "2026-11-23",
+       "docenti": "SORRENTI GIUSEPPA QUATTROCCHI MARIA LETTERIA",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unime.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unime-l-14-consulente-del-lavoro-e-scienze-dei-servizi-giuridici-1410",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "5969",
@@ -30734,13 +30759,26 @@
        "citazione": "P.Mazzoldi, M.Nigro, C.Voci: “Elementi di Fisica-Meccanica, Termodinamica” , EdiSes."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-25",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-10",
+       "iscrizioni_al": "2026-11-22",
+       "docenti": "MAGAZU' SALVATORE CACCAMO MARIA TERESA CORSARO CARMELO WANDERLINGH ULDERICO",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unime.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unime-l-30-fisica-2494",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "6316",
@@ -137547,6 +137585,18 @@
        "docenti": "MARTINES FRANCESCO DONATO LETTERIO LUPO ANTONIETTA PERGOLIZZI LAURA PRUDENTE VALENTINA TIGANO FABRIZIO",
        "note": null,
        "fonte": "https://unime.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-27",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-11",
+       "iscrizioni_al": "2026-11-25",
+       "docenti": "LUPO ANTONIETTA SICILIANO FRANCESCO BERLINGO' VITTORIA CALDARERA ADA DIMASI LIDIA LAZZARO ANNA ROMEO ANNA",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unime.coursecatalogue.cineca.it",
@@ -210350,13 +210400,26 @@
        "citazione": "GIUSEPPE VALLAR, COSTANZA PAPAGNO (a cura di) Manuale di riabilitazione neuropsicologica"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-24",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-09",
+       "iscrizioni_al": "2026-11-21",
+       "docenti": "MASSIMINO SIMONA PORTO CARMELO MARIA VICARIO CARMELO MARIO",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unime.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unime-lm-51-psicologia-e-neuroscienze-cognitive-4449",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "A005369",
@@ -230624,6 +230687,18 @@
      "url": "https://unime.coursecatalogue.cineca.it/insegnamenti/2026/5351/2025/1?coorte=2025",
      "libri": [],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-24",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-09",
+       "iscrizioni_al": "2026-11-21",
+       "docenti": "GANGEMI AMELIA CARDELLA VALENTINA",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
       {
        "tipo": "appello",
        "data": "2027-01-12",
@@ -263027,6 +263102,18 @@
        "docenti": "SCAFFIDI RUNCHELLA LIVIO DISTEFANO MARCELLA COLAVECCHIO GIULIA",
        "note": null,
        "fonte": "https://unime.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-24",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-08",
+       "iscrizioni_al": "2026-11-21",
+       "docenti": "PERRINI FRANCESCA COLAVECCHIO GIULIA MESSINA MICHELE MUSMECI DANIELE SEBASTIANO PITRONE ANNA",
+       "note": null,
+       "fonte": "https://unime.esse3.cineca.it/ListaAppelliOfferta.do"
       },
       {
        "tipo": "appello",

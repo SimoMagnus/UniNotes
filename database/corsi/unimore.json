@@ -49202,18 +49202,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2027-01-03",
-       "docenti": "CARINCI GIOIA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "08:00",
        "luogo": null,
@@ -49281,18 +49269,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-28",
        "docenti": "MANFREDINI MARIA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "CARINCI GIOIA",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -206626,18 +206602,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "MANSERVISI SILVIA",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-16",
        "ora": "15:00",
        "luogo": null,
@@ -207466,18 +207430,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-10",
-       "docenti": "GUCCIONE ALESSANDRO VALERIO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "09:00",
        "luogo": null,
@@ -207485,18 +207437,6 @@
        "iscrizioni_dal": "2026-12-29",
        "iscrizioni_al": "2027-01-13",
        "docenti": "ROCCHI ETTORE",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "GUCCIONE ALESSANDRO VALERIO",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -207520,18 +207460,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-13",
-       "docenti": "GUCCIONE ALESSANDRO VALERIO",
-       "note": null,
-       "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-30",
-       "iscrizioni_al": "2027-02-14",
        "docenti": "GUCCIONE ALESSANDRO VALERIO",
        "note": null,
        "fonte": "https://unimore.esse3.cineca.it/Guide/PaginaListaAppelli.do"

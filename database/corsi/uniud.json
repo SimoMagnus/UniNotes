@@ -66432,12 +66432,37 @@
        "citazione": "Proposti ad ogni singolo evento"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-03-15",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-13",
+       "iscrizioni_al": "2027-03-11",
+       "docenti": "ACHIL ILLARJ FABRIS STEFANO VENTURINI MARGHERITA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-03-29",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-27",
+       "iscrizioni_al": "2027-03-25",
+       "docenti": "ACHIL ILLARJ FABRIS STEFANO VENTURINI MARGHERITA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://uniud.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "id": "uniud-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-mm1488",
      "stato_libri": "completo",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "modalita_esame": "orale"
     },
     {
@@ -66456,12 +66481,37 @@
      ],
      "url": "https://uniud.coursecatalogue.cineca.it/insegnamenti/2026/18001/2011/9999?coorte=2024",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-03-15",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-13",
+       "iscrizioni_al": "2027-03-11",
+       "docenti": "ACHIL ILLARJ FABRIS STEFANO VENTURINI MARGHERITA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-03-29",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-02-27",
+       "iscrizioni_al": "2027-03-25",
+       "docenti": "ACHIL ILLARJ FABRIS STEFANO VENTURINI MARGHERITA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://uniud.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-03",
      "id": "uniud-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-mm1678",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "modalita_esame": "orale"
     },
     {
@@ -395667,6 +395717,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-12-17",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-26",
+       "iscrizioni_al": "2026-12-14",
+       "docenti": "BERGAMINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "14:00",
        "luogo": null,
@@ -395676,6 +395738,18 @@
        "docenti": "BERGAMINI ELISABETTA",
        "note": null,
        "fonte": "https://uniud.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "BERGAMINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uniud.coursecatalogue.cineca.it",
@@ -396208,6 +396282,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-12-17",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-26",
+       "iscrizioni_al": "2026-12-14",
+       "docenti": "BERGAMINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-12",
        "ora": "14:00",
        "luogo": null,
@@ -396217,6 +396303,18 @@
        "docenti": "BERGAMINI ELISABETTA",
        "note": null,
        "fonte": "https://uniud.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-01-05",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "BERGAMINI ELISABETTA",
+       "note": null,
+       "fonte": "https://uniud.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://uniud.coursecatalogue.cineca.it",

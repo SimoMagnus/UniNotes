@@ -3008,18 +3008,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-20",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "TANZILLI GAETANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34178/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-26",
        "ora": null,
        "luogo": null,
@@ -14301,18 +14289,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "GIOFFREDA ANNA, BIANCONI DANIELE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33528/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": null,
        "luogo": null,
@@ -16484,18 +16460,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "KOESTERS GENSINI SABINE ELISABETH",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33532/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": null,
        "luogo": null,
@@ -17123,18 +17087,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-16",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "BARNI MONICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33532/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
@@ -17747,18 +17699,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-30",
        "iscrizioni_al": "2026-11-14",
-       "docenti": "KOESTERS GENSINI SABINE ELISABETH",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33532/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-22",
        "docenti": "KOESTERS GENSINI SABINE ELISABETH",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33532/attendance/exams"
@@ -22304,18 +22244,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-23",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "LOMBARDO CARMELO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33615/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-08",
        "ora": null,
        "luogo": null,
@@ -26534,18 +26462,6 @@
        "iscrizioni_dal": "2021-11-19",
        "iscrizioni_al": "2026-10-05",
        "docenti": "BINOTTO MARCO, PERUZZI GAIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33616/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-11-01",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "PERUZZI GAIA, BINOTTO MARCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33616/attendance/exams"
       },
@@ -34427,18 +34343,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-25",
        "iscrizioni_al": "2026-10-05",
-       "docenti": "FABBRICOTTI ALBERTA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33619/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-02",
        "docenti": "FABBRICOTTI ALBERTA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33619/attendance/exams"
@@ -43319,18 +43223,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "GIUSTI ANNA MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/31333/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": null,
        "luogo": null,
@@ -43806,18 +43698,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-05",
-       "iscrizioni_al": "2026-12-19",
-       "docenti": "GIANNETTA ELISA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/31333/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-18",
@@ -57234,18 +57114,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-05",
        "iscrizioni_al": "2026-11-02",
-       "docenti": "LEONCINI BARTOLI ANTONELLA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34175/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2027-01-07",
        "docenti": "LEONCINI BARTOLI ANTONELLA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/34175/attendance/exams"
@@ -77783,18 +77651,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "BANINI TIZIANA",
-       "note": "Appello dell'attività 10620663 (GEOGRAFIE CULTURALI) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": null,
        "luogo": null,
@@ -79544,18 +79400,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-15",
        "iscrizioni_al": "2026-11-03",
-       "docenti": "VALENTINI ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2027-01-02",
        "docenti": "VALENTINI ANTONIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
@@ -82650,18 +82494,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "MUSARRA ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": null,
        "luogo": null,
@@ -82674,30 +82506,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "MUSARRA ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-10",
-       "iscrizioni_al": "2027-03-28",
-       "docenti": "MUSARRA ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-13",
        "ora": null,
        "luogo": null,
@@ -82705,18 +82513,6 @@
        "iscrizioni_dal": "2027-03-30",
        "iscrizioni_al": "2027-04-05",
        "docenti": "VENEZIANI ENRICO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-15",
-       "iscrizioni_al": "2027-05-28",
-       "docenti": "MUSARRA ANTONIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
       },
@@ -82746,18 +82542,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-02",
-       "iscrizioni_al": "2027-06-15",
-       "docenti": "MUSARRA ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-06",
        "ora": null,
        "luogo": null,
@@ -82765,18 +82549,6 @@
        "iscrizioni_dal": "2027-06-22",
        "iscrizioni_al": "2027-06-28",
        "docenti": "VENEZIANI ENRICO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-26",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "MUSARRA ANTONIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
       },
@@ -82794,18 +82566,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-01",
-       "iscrizioni_al": "2027-08-31",
-       "docenti": "MUSARRA ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-20",
        "ora": null,
        "luogo": null,
@@ -82818,18 +82578,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-15",
-       "iscrizioni_al": "2027-09-12",
-       "docenti": "MUSARRA ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-11-02",
        "ora": null,
        "luogo": null,
@@ -82837,18 +82585,6 @@
        "iscrizioni_dal": "2027-10-19",
        "iscrizioni_al": "2027-10-25",
        "docenti": "VENEZIANI ENRICO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-15",
-       "iscrizioni_al": "2027-11-05",
-       "docenti": "MUSARRA ANTONIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
       },
@@ -85518,18 +85254,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2027-01-03",
-       "docenti": "TOMMASI FRANCESCO VALERIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": null,
        "luogo": null,
@@ -85537,18 +85261,6 @@
        "iscrizioni_dal": "2026-12-23",
        "iscrizioni_al": "2027-01-07",
        "docenti": "LICATA GIOVANNI",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "TOMMASI FRANCESCO VALERIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
       },
@@ -85573,18 +85285,6 @@
        "iscrizioni_dal": "2027-01-21",
        "iscrizioni_al": "2027-02-09",
        "docenti": "LICATA GIOVANNI",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "TOMMASI FRANCESCO VALERIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33525/attendance/exams"
       },
@@ -116910,30 +116610,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "ROSSINI FRANCESCO LIVIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33428/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "ROSSINI FRANCESCO LIVIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33428/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-12",
        "ora": null,
        "luogo": null,
@@ -120714,18 +120390,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "PIRAS GIUSEPPE, PASTORE LORENZO MARIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33428/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": null,
        "luogo": null,
@@ -123431,18 +123095,6 @@
        "iscrizioni_dal": "2027-01-07",
        "iscrizioni_al": "2027-01-17",
        "docenti": "MONTANARI DARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-10-23",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "SPAGNOLI FEDERICA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
       },
@@ -127435,18 +127087,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "ZAPPA FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": null,
        "luogo": null,
@@ -128102,30 +127742,6 @@
        "modalita": null,
        "iscrizioni_dal": "2025-03-02",
        "iscrizioni_al": "2026-10-31",
-       "docenti": "CASALIN FEDERICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-03-02",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "CASALIN FEDERICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-03-02",
-       "iscrizioni_al": "2027-01-25",
        "docenti": "CASALIN FEDERICA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
@@ -129980,18 +129596,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-20",
        "iscrizioni_al": "2026-11-01",
-       "docenti": "TORRI DAVIDE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2027-01-02",
        "docenti": "TORRI DAVIDE",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33537/attendance/exams"
@@ -135530,18 +135134,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-02-16",
-       "docenti": "VOZZA IOLE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/29992/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-03-23",
        "docenti": "VOZZA IOLE",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/29992/attendance/exams"
@@ -155253,18 +154845,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "PICCIONI MARIA GRAZIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/29971/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-17",
        "ora": null,
        "luogo": null,
@@ -158055,18 +157635,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-06",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "DE LUCA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/29972/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-04",
@@ -163637,18 +163205,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "LONGANO ANNA MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/29859/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-16",
        "ora": null,
        "luogo": null,
@@ -164427,18 +163983,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2027-01-04",
-       "docenti": "CARONNA ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/29859/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-25",
@@ -211757,18 +211301,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2027-07-05",
-       "docenti": "PUGNALETTO MARINA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33471/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-14",
        "ora": null,
        "luogo": null,
@@ -211998,18 +211530,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-25",
        "iscrizioni_al": "2027-06-02",
-       "docenti": "MICHELI LEONARDO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33471/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2027-07-04",
        "docenti": "MICHELI LEONARDO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33471/attendance/exams"
@@ -253780,18 +253300,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": null,
        "luogo": null,
@@ -253799,18 +253307,6 @@
        "iscrizioni_dal": "2027-01-17",
        "iscrizioni_al": "2027-01-17",
        "docenti": "CUCCHIARELLI ANDREA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
       },
@@ -253828,18 +253324,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": null,
        "luogo": null,
@@ -253847,18 +253331,6 @@
        "iscrizioni_dal": "2027-02-17",
        "iscrizioni_al": "2027-02-17",
        "docenti": "CUCCHIARELLI ANDREA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-18",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
       },
@@ -253900,18 +253372,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-22",
-       "iscrizioni_al": "2027-07-17",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-24",
        "ora": null,
        "luogo": null,
@@ -253936,18 +253396,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-09",
-       "iscrizioni_al": "2027-09-04",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-22",
        "ora": null,
        "luogo": null,
@@ -253960,18 +253408,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-23",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-18",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-11-10",
        "ora": null,
        "luogo": null,
@@ -253979,30 +253415,6 @@
        "iscrizioni_dal": "2027-11-09",
        "iscrizioni_al": "2027-11-09",
        "docenti": "CUCCHIARELLI ANDREA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-11",
-       "iscrizioni_al": "2027-11-06",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-13",
-       "iscrizioni_al": "2028-01-08",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33529/attendance/exams"
       },
@@ -263109,18 +262521,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "MORRI RICCARDO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": null,
        "luogo": null,
@@ -265100,30 +264500,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": null,
        "luogo": null,
@@ -265131,114 +264507,6 @@
        "iscrizioni_dal": "2027-01-30",
        "iscrizioni_al": "2027-02-06",
        "docenti": "LA BUA GIUSEPPE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-22",
-       "iscrizioni_al": "2027-04-18",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-10",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-10",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-01",
-       "iscrizioni_al": "2027-06-26",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-22",
-       "iscrizioni_al": "2027-07-17",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-09",
-       "iscrizioni_al": "2027-09-04",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-23",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-18",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-11",
-       "iscrizioni_al": "2027-11-06",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-13",
-       "iscrizioni_al": "2028-01-08",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33530/attendance/exams"
       }
@@ -274141,18 +273409,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": null,
        "luogo": null,
@@ -274165,18 +273421,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": null,
        "luogo": null,
@@ -274184,18 +273428,6 @@
        "iscrizioni_dal": "2026-11-28",
        "iscrizioni_al": "2027-01-23",
        "docenti": "DE RENZO FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "ROCCAFORTE MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       },
@@ -274220,54 +273452,6 @@
        "iscrizioni_dal": "2026-11-28",
        "iscrizioni_al": "2027-02-11",
        "docenti": "DE RENZO FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-04-03",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-04",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-06-01",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-07-01",
-       "docenti": "ROCCAFORTE MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       }
@@ -275062,18 +274246,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "BENVENUTO MARIA CARMELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": null,
        "luogo": null,
@@ -275200,18 +274372,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-05",
        "docenti": "POMPEO FLAVIA, BENVENUTO MARIA CARMELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "BENVENUTO MARIA CARMELA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       },
@@ -278009,18 +277169,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -278028,30 +277176,6 @@
        "iscrizioni_dal": "2027-01-08",
        "iscrizioni_al": "2027-01-18",
        "docenti": "ROSELLINI MICHELA, SPANGENBERG YANES ELENA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-11",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       },
@@ -278141,18 +277265,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-22",
-       "iscrizioni_al": "2027-07-17",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-07",
        "ora": null,
        "luogo": null,
@@ -278160,18 +277272,6 @@
        "iscrizioni_dal": "2027-08-21",
        "iscrizioni_al": "2027-08-31",
        "docenti": "ROSELLINI MICHELA, SPANGENBERG YANES ELENA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-09",
-       "iscrizioni_al": "2027-09-04",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       },
@@ -278189,18 +277289,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-23",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-23",
-       "iscrizioni_al": "2027-09-18",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-11-09",
        "ora": null,
        "luogo": null,
@@ -278213,18 +277301,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-11-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-11",
-       "iscrizioni_al": "2027-11-06",
-       "docenti": "URSINI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2028-01-11",
        "ora": null,
        "luogo": null,
@@ -278232,18 +277308,6 @@
        "iscrizioni_dal": "2027-12-23",
        "iscrizioni_al": "2028-01-03",
        "docenti": "ROSELLINI MICHELA, SPANGENBERG YANES ELENA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-13",
-       "iscrizioni_al": "2028-01-08",
-       "docenti": "URSINI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       }
@@ -279329,18 +278393,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-14",
        "ora": null,
        "luogo": null,
@@ -279353,18 +278405,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": null,
        "luogo": null,
@@ -279372,18 +278412,6 @@
        "iscrizioni_dal": "2026-11-28",
        "iscrizioni_al": "2027-01-23",
        "docenti": "DE RENZO FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "ROCCAFORTE MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       },
@@ -279408,54 +278436,6 @@
        "iscrizioni_dal": "2026-11-28",
        "iscrizioni_al": "2027-02-11",
        "docenti": "DE RENZO FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-04-03",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-04",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-06-01",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-06-05",
-       "docenti": "ROCCAFORTE MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-07-01",
-       "docenti": "ROCCAFORTE MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       }
@@ -280200,18 +279180,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "DONATI GEMMA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": null,
        "luogo": null,
@@ -280583,30 +279551,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "DONATI GEMMA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "CAMPANELLI MAURIZIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-03",
        "ora": null,
        "luogo": null,
@@ -280893,18 +279837,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "CAMPANELLI MAURIZIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": null,
        "luogo": null,
@@ -281092,18 +280024,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "BENVENUTO MARIA CARMELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": null,
        "luogo": null,
@@ -281230,18 +280150,6 @@
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-05",
        "docenti": "POMPEO FLAVIA, BENVENUTO MARIA CARMELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "BENVENUTO MARIA CARMELA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33531/attendance/exams"
       },
@@ -305709,18 +304617,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "SIMONETTI PAOLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33533/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -306068,18 +304964,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "SIMONETTI PAOLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33533/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -306233,18 +305117,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "TOMAZZOLI GAIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33533/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-01",
@@ -316416,18 +315288,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "SIMONETTI PAOLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33533/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -317131,18 +315991,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-18",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "TOMAZZOLI GAIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33533/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-01",
@@ -323400,18 +322248,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "BARBARO ADA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": null,
        "luogo": null,
@@ -329450,18 +328286,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-07-21",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "TALEBIAN SEDEHI KAMELIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": null,
        "luogo": null,
@@ -329954,18 +328778,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-01-29",
        "iscrizioni_al": "2026-10-25",
-       "docenti": "BARBARO ADA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-29",
-       "iscrizioni_al": "2027-01-05",
        "docenti": "BARBARO ADA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
@@ -331342,30 +330154,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-16",
        "iscrizioni_al": "2026-11-15",
-       "docenti": "CAPEZZONE LEONARDO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-10",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "CAPEZZONE LEONARDO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-24",
        "docenti": "CAPEZZONE LEONARDO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33534/attendance/exams"
@@ -347523,30 +346311,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2026-12-31",
-       "docenti": "STANISCIA BARBARA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "ROMAGNOLI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-21",
        "ora": null,
        "luogo": null,
@@ -347554,18 +346318,6 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-01-15",
        "docenti": "PAVIA DAVIDE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "ROMAGNOLI LUCA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
       },
@@ -348139,18 +346891,6 @@
        "iscrizioni_dal": "2026-12-25",
        "iscrizioni_al": "2027-01-09",
        "docenti": "MARTINEZ CARLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "SIMONETTI PAOLO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
       },
@@ -351110,30 +349850,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-17",
-       "docenti": "WARDLE MARY LOUISE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-03-25",
-       "iscrizioni_al": "2027-04-11",
-       "docenti": "WARDLE MARY LOUISE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-13",
        "ora": null,
        "luogo": null,
@@ -351158,18 +349874,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-14",
-       "docenti": "WARDLE MARY LOUISE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-13",
        "ora": null,
        "luogo": null,
@@ -351182,18 +349886,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-25",
-       "iscrizioni_al": "2027-07-13",
-       "docenti": "WARDLE MARY LOUISE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-08",
        "ora": null,
        "luogo": null,
@@ -351201,18 +349893,6 @@
        "iscrizioni_dal": "2027-08-08",
        "iscrizioni_al": "2027-09-01",
        "docenti": "DORE MARGHERITA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-25",
-       "iscrizioni_al": "2027-09-13",
-       "docenti": "WARDLE MARY LOUISE",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
       },
@@ -352827,42 +351507,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "BERNARDO ANGELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "SAGGIORO ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "BERNARDO ANGELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": null,
        "luogo": null,
@@ -353151,6 +351795,18 @@
        "iscrizioni_dal": "2026-07-17",
        "iscrizioni_al": "2027-01-08",
        "docenti": "CRISTOFALO AGOSTINO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "FORTUNATO CECILIA, GIUDICI CRISTINA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
       },
@@ -356172,18 +354828,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-05-04",
-       "iscrizioni_al": "2026-12-30",
-       "docenti": "LOMBARDO CARMELO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-11",
        "ora": null,
        "luogo": null,
@@ -357038,42 +355682,6 @@
        "iscrizioni_dal": "2024-10-31",
        "iscrizioni_al": "2026-11-08",
        "docenti": "BOTTA SERGIO, SAGGIORO ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "BERNARDO ANGELA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "SAGGIORO ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "BERNARDO ANGELA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33535/attendance/exams"
       },
@@ -364536,18 +363144,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-11-17",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "DI IORIO ROMOLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/30016/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-02",
@@ -374259,18 +372855,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "GARZARELLI GIAMPAOLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33617/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-08",
        "ora": null,
        "luogo": null,
@@ -374680,18 +373264,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-11-09",
        "iscrizioni_al": "2027-01-07",
-       "docenti": "GARCEA MAURA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33617/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2027-01-22",
        "docenti": "GARCEA MAURA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33617/attendance/exams"
@@ -382241,18 +380813,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-10",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CARAFA PAOLO",
-       "note": "Appello dell'attività 1031621 (ARCHEOLOGIA E STORIA DELL'ARTE GRECA E ROMANA) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": null,
        "luogo": null,
@@ -387133,6 +385693,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-09",
+       "iscrizioni_al": "2027-06-09",
+       "docenti": "CUCCHIARELLI ANDREA, URSINI FRANCESCO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-01",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-30",
+       "iscrizioni_al": "2027-06-30",
+       "docenti": "CUCCHIARELLI ANDREA, URSINI FRANCESCO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-24",
        "ora": null,
        "luogo": null,
@@ -390348,18 +388932,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-11-02",
        "iscrizioni_al": "2026-11-10",
-       "docenti": "IUSO ANNA MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-14",
        "docenti": "IUSO ANNA MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
@@ -394959,6 +393531,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-10",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-09",
+       "iscrizioni_al": "2027-06-09",
+       "docenti": "CUCCHIARELLI ANDREA, URSINI FRANCESCO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-01",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-30",
+       "iscrizioni_al": "2027-06-30",
+       "docenti": "CUCCHIARELLI ANDREA, URSINI FRANCESCO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-24",
        "ora": null,
        "luogo": null,
@@ -395434,6 +394030,18 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-18",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "TOMAZZOLI GAIA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33521/attendance/exams"
+      },
       {
        "tipo": "appello",
        "data": "2027-02-01",
@@ -415112,18 +413720,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "MARTIRE DARIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-11",
        "ora": null,
        "luogo": null,
@@ -415131,18 +413727,6 @@
        "iscrizioni_dal": "2027-01-15",
        "iscrizioni_al": "2027-02-07",
        "docenti": "MARIANTONI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-02",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-24",
-       "iscrizioni_al": "2027-02-28",
-       "docenti": "MARTIRE DARIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
       },
@@ -415160,18 +413744,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-05-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-18",
-       "iscrizioni_al": "2027-05-23",
-       "docenti": "MARTIRE DARIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-10",
        "ora": null,
        "luogo": null,
@@ -415184,18 +413756,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-08",
-       "iscrizioni_al": "2027-06-13",
-       "docenti": "MARTIRE DARIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-24",
        "ora": null,
        "luogo": null,
@@ -415203,18 +413763,6 @@
        "iscrizioni_dal": "2027-06-11",
        "iscrizioni_al": "2027-06-20",
        "docenti": "MARIANTONI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-29",
-       "iscrizioni_al": "2027-07-04",
-       "docenti": "MARTIRE DARIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
       },
@@ -415244,18 +413792,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-10",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-09-02",
-       "iscrizioni_al": "2027-09-08",
-       "docenti": "MARTIRE DARIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-23",
        "ora": null,
        "luogo": null,
@@ -415263,18 +413799,6 @@
        "iscrizioni_dal": "2027-09-10",
        "iscrizioni_al": "2027-09-21",
        "docenti": "MARIANTONI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-05",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-09-28",
-       "iscrizioni_al": "2027-10-03",
-       "docenti": "MARTIRE DARIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
       },
@@ -415577,18 +414101,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-04-14",
-       "iscrizioni_al": "2027-04-21",
-       "docenti": "BIANCHI MARIA TERESA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-04",
        "ora": null,
        "luogo": null,
@@ -415601,18 +414113,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-01",
-       "iscrizioni_al": "2027-06-08",
-       "docenti": "BIANCHI MARIA TERESA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-22",
        "ora": null,
        "luogo": null,
@@ -415620,18 +414120,6 @@
        "iscrizioni_dal": "2026-10-14",
        "iscrizioni_al": "2027-06-18",
        "docenti": "SAMPIERI SARA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-29",
-       "iscrizioni_al": "2027-07-06",
-       "docenti": "BIANCHI MARIA TERESA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
       },
@@ -415680,18 +414168,6 @@
        "iscrizioni_dal": "2026-10-10",
        "iscrizioni_al": "2027-09-17",
        "docenti": "SAMPIERI SARA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-10-27",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-10-13",
-       "iscrizioni_al": "2027-10-20",
-       "docenti": "BIANCHI MARIA TERESA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
       },
@@ -423425,18 +421901,6 @@
        "docenti": "MARTINEZ DE CARNERO CALZADA FERNANDO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-16",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-28",
-       "iscrizioni_al": "2027-02-15",
-       "docenti": "RAMAZZOTTI MARCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/exams"
       }
      ],
      "fonte": "https://corsidilaurea.uniroma1.it/it/course/33536/attendance/lessons-plan",
@@ -429714,18 +428178,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-01-13",
        "iscrizioni_al": "2027-04-11",
-       "docenti": "CLEMENTE CAROLA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33427/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-31",
-       "iscrizioni_al": "2027-06-06",
        "docenti": "CLEMENTE CAROLA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33427/attendance/exams"
@@ -437875,18 +436327,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "CARUSO ADA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33524/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -439812,18 +438252,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "PULVIRENTI CHIARA MARIA, CIGLIONI LAURA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33524/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-08",
        "ora": null,
        "luogo": null,
@@ -441689,18 +440117,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-14",
        "iscrizioni_al": "2026-10-25",
-       "docenti": "CALABRESE MARIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33524/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-06",
        "docenti": "CALABRESE MARIO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33524/attendance/exams"
@@ -447479,18 +445895,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "LANDI ROBERTA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33620/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": null,
        "luogo": null,
@@ -451512,18 +449916,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-07",
-       "docenti": "MORRI RICCARDO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33527/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-06",
        "docenti": "MORRI RICCARDO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33527/attendance/exams"
@@ -455928,18 +454320,6 @@
      "url": "https://corsidilaurea.uniroma1.it/it/course/33458/attendance/lesson/cfec1e08-1101-4484-b82a-62a81b7cce9d/2/2/baa944f1-6725-45bd-aff7-734d7c1d8ee4",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-12",
-       "docenti": "SILVESTRI ROMANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33458/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-03-17",
@@ -463638,18 +462018,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-17",
-       "iscrizioni_al": "2027-01-18",
-       "docenti": "PUPPO GABRIELLA ANNA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33593/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-22",
        "ora": null,
        "luogo": null,
@@ -468205,48 +466573,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-02-10",
-       "docenti": "PACELLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-05",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-28",
-       "iscrizioni_al": "2027-04-01",
-       "docenti": "PACELLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-06",
        "ora": null,
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-02-28",
        "iscrizioni_al": "2027-04-01",
-       "docenti": "PACELLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-10",
-       "iscrizioni_al": "2027-06-10",
        "docenti": "PACELLA ALESSANDRO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
@@ -468277,36 +466609,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-09-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-10",
-       "iscrizioni_al": "2027-09-07",
-       "docenti": "PACELLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-16",
        "ora": null,
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-08-10",
        "iscrizioni_al": "2027-09-07",
-       "docenti": "PACELLA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-11-03",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-09-28",
-       "iscrizioni_al": "2027-11-02",
        "docenti": "PACELLA ALESSANDRO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33590/attendance/exams"
@@ -471625,42 +469933,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARCI TITO",
-       "note": "Appello dell'attività 1022531 (SOCIOLOGIA GENERALE) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "IANNONE ROBERTA",
-       "note": "Appello dell'attività 1022531 (SOCIOLOGIA GENERALE) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MARCI TITO",
-       "note": "Appello dell'attività 1022531 (SOCIOLOGIA GENERALE) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-03",
        "ora": null,
        "luogo": null,
@@ -473733,54 +472005,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "CARAVALE GIULIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "CECCANTI STEFANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "CECCANTI STEFANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "CARAVALE GIULIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-08",
        "ora": null,
        "luogo": null,
@@ -474028,30 +472252,6 @@
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-10",
        "docenti": "MARCHETTI MARIA CRISTINA, PUTINI ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "MARCHETTI MARIA CRISTINA, PUTINI ANTONIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "PUTINI ANTONIO, MARCHETTI MARIA CRISTINA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33618/attendance/exams"
       },
@@ -501840,18 +500040,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-04-07",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "LETTIERI GAETANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -501859,18 +500047,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-20",
        "docenti": "CANELLA TESSA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-04-07",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "LETTIERI GAETANO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
       },
@@ -508724,30 +506900,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-04-07",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "LETTIERI GAETANO, FALLICA MARIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-02",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "FALLICA MARIA, LETTIERI GAETANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": null,
        "luogo": null,
@@ -513574,18 +511726,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "GIOFFREDA ANNA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": null,
        "luogo": null,
@@ -513902,18 +512042,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-03-25",
        "iscrizioni_al": "2026-10-26",
-       "docenti": "GHIGNOLI ANTONELLA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-11",
        "docenti": "GHIGNOLI ANTONELLA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33538/attendance/exams"
@@ -521447,18 +519575,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "TADDEI ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33522/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": null,
        "luogo": null,
@@ -527802,18 +525918,6 @@
        "iscrizioni_dal": "2026-11-16",
        "iscrizioni_al": "2027-01-08",
        "docenti": "CANELLA TESSA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33522/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-04-07",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "LETTIERI GAETANO, BERNO FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33522/attendance/exams"
       },
@@ -538236,18 +536340,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "BERLANGIERI MARIA GRAZIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33523/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
        "ora": null,
        "luogo": null,
        "modalita": null,
@@ -562650,18 +560742,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-10-23",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "MEGIORNI FRANCESCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/29998/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": null,
        "luogo": null,
@@ -579331,18 +577411,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-10-19",
-       "iscrizioni_al": "2027-06-19",
-       "docenti": "MASI ALESSIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33594/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-23",
        "ora": null,
        "luogo": null,
@@ -589670,18 +587738,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "MARCONI MATTEO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33628/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-11",
        "ora": null,
        "luogo": null,
@@ -590351,30 +588407,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "ROSSI NOEMI",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33628/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-02",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "ROSSI NOEMI",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33628/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-01",
        "ora": null,
        "luogo": null,
@@ -590476,18 +588508,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-06",
-       "docenti": "FABRIZZI FEDERICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33628/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-13",
        "docenti": "FABRIZZI FEDERICA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33628/attendance/exams"
@@ -603412,18 +601432,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "LO MONACO ANNALISA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": null,
        "luogo": null,
@@ -603586,18 +601594,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-11-02",
        "iscrizioni_al": "2026-11-09",
-       "docenti": "LO MONACO ANNALISA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-11",
        "docenti": "LO MONACO ANNALISA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
@@ -608205,18 +606201,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-15",
        "iscrizioni_al": "2026-11-03",
-       "docenti": "DI LERNIA SAVINO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-10",
        "docenti": "DI LERNIA SAVINO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
@@ -614726,6 +612710,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-28",
+       "iscrizioni_al": "2027-01-25",
+       "docenti": "RAMAZZOTTI MARCO, TEN ALESSANDRA, JAIA ALESSANDRO MARIA, EBANISTA LAURA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-01",
        "ora": null,
        "luogo": null,
@@ -614769,6 +612765,18 @@
        "iscrizioni_dal": "2026-12-27",
        "iscrizioni_al": "2027-02-03",
        "docenti": "RECCHIA GIULIA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-05-10",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "JAIA ALESSANDRO MARIA, EBANISTA LAURA, RAMAZZOTTI MARCO, TEN ALESSANDRA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -615056,6 +613064,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-28",
+       "iscrizioni_al": "2027-01-25",
+       "docenti": "RAMAZZOTTI MARCO, JAIA ALESSANDRO MARIA, EBANISTA LAURA, TEN ALESSANDRA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-01",
        "ora": null,
        "luogo": null,
@@ -615099,6 +613119,18 @@
        "iscrizioni_dal": "2026-12-27",
        "iscrizioni_al": "2027-02-03",
        "docenti": "RECCHIA GIULIA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": "TEN ALESSANDRA, EBANISTA LAURA, JAIA ALESSANDRO MARIA, RAMAZZOTTI MARCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -615386,6 +613418,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2025-11-20",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "EBANISTA LAURA, TEN ALESSANDRA, JAIA ALESSANDRO MARIA, RAMAZZOTTI MARCO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-01",
        "ora": null,
        "luogo": null,
@@ -615429,6 +613473,18 @@
        "iscrizioni_dal": "2026-12-27",
        "iscrizioni_al": "2027-02-03",
        "docenti": "RECCHIA GIULIA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-05-10",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": "JAIA ALESSANDRO MARIA, RAMAZZOTTI MARCO, TEN ALESSANDRA, EBANISTA LAURA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -615675,6 +613731,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2025-12-10",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "CARAFA PAOLO, D'ALESSIO MARIA TERESA, BORGIA EMANUELA, VACATELLO FEDERICA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
@@ -615718,6 +613786,18 @@
        "iscrizioni_dal": "2026-11-25",
        "iscrizioni_al": "2027-04-10",
        "docenti": "VACATELLO FEDERICA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-07",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-08",
+       "iscrizioni_al": "2027-06-05",
+       "docenti": "BORGIA EMANUELA, VACATELLO FEDERICA, MICHETTI LAURA MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -615796,6 +613876,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "VACATELLO FEDERICA, BORGIA EMANUELA, CARAFA PAOLO, D'ALESSIO MARIA TERESA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
@@ -615839,6 +613931,18 @@
        "iscrizioni_dal": "2026-11-25",
        "iscrizioni_al": "2027-04-10",
        "docenti": "VACATELLO FEDERICA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-07",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-10",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "MICHETTI LAURA MARIA, BORGIA EMANUELA, VACATELLO FEDERICA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -615930,6 +614034,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2025-12-10",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "CARAFA PAOLO, BORGIA EMANUELA, VACATELLO FEDERICA, D'ALESSIO MARIA TERESA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
@@ -615973,6 +614089,18 @@
        "iscrizioni_dal": "2026-11-25",
        "iscrizioni_al": "2027-04-10",
        "docenti": "VACATELLO FEDERICA",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-07",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-08",
+       "iscrizioni_al": "2027-06-05",
+       "docenti": "BORGIA EMANUELA, VACATELLO FEDERICA, MICHETTI LAURA MARIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -618088,18 +616216,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-11-02",
        "iscrizioni_al": "2026-11-09",
-       "docenti": "LO MONACO ANNALISA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-11",
        "docenti": "LO MONACO ANNALISA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
@@ -621292,18 +619408,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-15",
        "iscrizioni_al": "2026-11-03",
-       "docenti": "DI LERNIA SAVINO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-15",
-       "iscrizioni_al": "2027-01-10",
        "docenti": "DI LERNIA SAVINO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
@@ -626125,6 +624229,18 @@
        "iscrizioni_dal": "2026-11-24",
        "iscrizioni_al": "2027-01-26",
        "docenti": "TERRIBILI GIANFILIPPO",
+       "note": null,
+       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-21",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "BAIS MARCO, VANZETTI ALESSANDRO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33540/attendance/exams"
       },
@@ -640714,18 +638830,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "ERCOLINO MARIA GRAZIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33411/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-22",
        "ora": null,
        "luogo": null,
@@ -643365,30 +641469,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-01-13",
        "iscrizioni_al": "2027-01-13",
-       "docenti": "BIANCHINI CARLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33430/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-27",
-       "docenti": "BIANCHINI CARLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33430/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-02-10",
        "docenti": "BIANCHINI CARLO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33430/attendance/exams"
@@ -668215,18 +666295,6 @@
        "docenti": "DI ANGELANTONIO SILVIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33459/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2028-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-12-01",
-       "iscrizioni_al": "2028-01-05",
-       "docenti": "DI ANGELANTONIO SILVIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33459/attendance/exams"
       }
      ],
      "fonte": "https://corsidilaurea.uniroma1.it/it/course/33459/attendance/lessons-plan",
@@ -682206,18 +680274,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-07",
-       "docenti": "MARRANI ANDREA GIACOMO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33605/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-14",
        "docenti": "MARRANI ANDREA GIACOMO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33605/attendance/exams"
@@ -739830,18 +737886,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "DI CLEMENTE ANNALISA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33625/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-15",
        "ora": null,
        "luogo": null,
@@ -752148,18 +750192,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-03-25",
        "iscrizioni_al": "2026-10-26",
-       "docenti": "GHIGNOLI ANTONELLA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33546/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-11",
        "docenti": "GHIGNOLI ANTONELLA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33546/attendance/exams"
@@ -765059,18 +763091,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "PELEGGI ROBERTA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33468/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": null,
        "luogo": null,
@@ -776407,18 +774427,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "ECCA GIULIA",
-       "note": "Appello dell'attività 1026351 (TEMI DI LINGUA E LETTERATURA GRECA) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34183/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-13",
        "ora": null,
        "luogo": null,
@@ -776443,18 +774451,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "ECCA GIULIA",
-       "note": "Appello dell'attività 1026351 (TEMI DI LINGUA E LETTERATURA GRECA) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34183/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-04",
        "ora": null,
        "luogo": null,
@@ -776463,18 +774459,6 @@
        "iscrizioni_al": "2027-02-02",
        "docenti": "NICOLAI MASTROFRANCESCO ROBERTO",
        "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34183/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-15",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "ECCA GIULIA",
-       "note": "Appello dell'attività 1026351 (TEMI DI LINGUA E LETTERATURA GRECA) dello stesso corso",
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/34183/attendance/exams"
       },
       {
@@ -785394,30 +783378,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "SINOPOLI FRANCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33544/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-21",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "SINOPOLI FRANCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33544/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-15",
@@ -807785,18 +805745,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-04",
-       "docenti": "BANINI TIZIANA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33555/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-13",
        "docenti": "BANINI TIZIANA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33555/attendance/exams"
@@ -836400,18 +834348,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-29",
-       "docenti": "AMOROSI ANGELO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33434/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": null,
        "luogo": null,
@@ -859768,18 +857704,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-09",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "FALVO MARIA CARMEN",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33492/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-17",
        "ora": null,
        "luogo": null,
@@ -865759,18 +863683,6 @@
      "url": "https://corsidilaurea.uniroma1.it/it/course/33492/attendance/lesson/f9c4144f-9ff5-46b6-b1c4-9cd1764f2ef3/2/2/365bdf09-8aaa-450f-974f-f253f481ced7/12d242d7-ac34-4424-9c95-8ef4d17905ef",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-02",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "CAMPI TOMMASO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33492/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-03-10",
@@ -922703,18 +920615,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "BETTARINI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -925128,48 +923028,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-16",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "BARNI MONICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-20",
-       "docenti": "BARNI MONICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-30",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-25",
-       "iscrizioni_al": "2027-01-28",
-       "docenti": "BARNI MONICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-08",
-       "iscrizioni_al": "2027-02-11",
        "docenti": "BARNI MONICA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
@@ -925504,18 +923368,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-30",
        "iscrizioni_al": "2026-11-14",
-       "docenti": "KOESTERS GENSINI SABINE ELISABETH",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-22",
        "docenti": "KOESTERS GENSINI SABINE ELISABETH",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
@@ -929063,18 +926915,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-04",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "BETTARINI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -930512,18 +928352,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-30",
        "iscrizioni_al": "2026-11-14",
-       "docenti": "KOESTERS GENSINI SABINE ELISABETH",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-22",
        "docenti": "KOESTERS GENSINI SABINE ELISABETH",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33550/attendance/exams"
@@ -954421,18 +952249,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-07-21",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "TALEBIAN SEDEHI KAMELIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34187/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": null,
        "luogo": null,
@@ -959281,18 +957097,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-06",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "IPPOLITI MATTIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
@@ -961126,18 +958930,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "MARCUCCI ANDREA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": null,
        "luogo": null,
@@ -962167,18 +959959,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-27",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "VANZETTI ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": null,
        "luogo": null,
@@ -962186,18 +959966,6 @@
        "iscrizioni_dal": "2026-11-25",
        "iscrizioni_al": "2027-02-06",
        "docenti": "VACATELLO FEDERICA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-27",
-       "iscrizioni_al": "2027-02-21",
-       "docenti": "VANZETTI ALESSANDRO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
       },
@@ -964996,18 +962764,6 @@
        "iscrizioni_dal": "2026-10-15",
        "iscrizioni_al": "2027-01-08",
        "docenti": "ECCA GIULIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "MARCUCCI ANDREA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33542/attendance/exams"
       },
@@ -978569,18 +976325,6 @@
        "iscrizioni_dal": "2026-12-10",
        "iscrizioni_al": "2027-01-02",
        "docenti": "MARTINO VALENTINA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33626/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-05",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "MAZZA BARBARA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33626/attendance/exams"
       },
@@ -996514,18 +994258,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-13",
-       "iscrizioni_al": "2027-01-03",
-       "docenti": "PALMIERI MARCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33631/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-15",
        "ora": null,
        "luogo": null,
@@ -1011083,18 +1008815,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "BATINTI ALBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33624/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-16",
        "ora": null,
        "luogo": null,
@@ -1012499,18 +1010219,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-19",
-       "docenti": "BORIA EDOARDO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33624/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-13",
        "docenti": "BORIA EDOARDO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33624/attendance/exams"
@@ -1014999,18 +1012707,6 @@
        "modalita": null,
        "iscrizioni_dal": "2025-09-11",
        "iscrizioni_al": "2026-12-08",
-       "docenti": "CONSIGLIO CHIARA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33469/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-09-11",
-       "iscrizioni_al": "2027-01-13",
        "docenti": "CONSIGLIO CHIARA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33469/attendance/exams"
@@ -1023872,30 +1021568,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "MARCI TITO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MARCI TITO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-10",
        "ora": null,
        "luogo": null,
@@ -1024066,18 +1021738,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-03",
-       "docenti": "D'URSO PIERPAOLO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-01",
        "docenti": "D'URSO PIERPAOLO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
@@ -1025027,30 +1022687,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "PICIACCHIA PAOLA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "PICIACCHIA PAOLA",
-       "note": "Appello dell'attività 10611836 (ORDINAMENTI COSTITUZIONALI E SICUREZZA PUBBLICA) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-07",
        "ora": null,
        "luogo": null,
@@ -1025480,30 +1023116,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "NATALIZIA GABRIELE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "NATALIZIA GABRIELE",
-       "note": "Appello dell'attività 10606601 (SICUREZZA E POLITICA INTERNAZIONALE) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-01",
        "ora": null,
        "luogo": null,
@@ -1025792,30 +1023404,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-10",
-       "docenti": "MORO GIOVANNI",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-14",
-       "iscrizioni_al": "2027-01-05",
-       "docenti": "MORO GIOVANNI",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-06",
-       "iscrizioni_al": "2027-01-19",
        "docenti": "MORO GIOVANNI",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33627/attendance/exams"
@@ -1034065,18 +1031653,6 @@
        "modalita": null,
        "iscrizioni_dal": "2024-10-14",
        "iscrizioni_al": "2026-10-09",
-       "docenti": "MARINI LUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33629/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-16",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2024-10-14",
-       "iscrizioni_al": "2027-01-06",
        "docenti": "MARINI LUCA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33629/attendance/exams"
@@ -1050577,18 +1048153,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-02-17",
-       "docenti": "ERCOLINO MARIA GRAZIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33601/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-22",
        "ora": null,
        "luogo": null,
@@ -1054832,18 +1052396,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-18",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "ALEMA' GIOVANNI SEBASTIANO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34307/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": null,
        "luogo": null,
@@ -1057077,18 +1054629,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-01-12",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "ESPOSITO GIANLUCA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/34309/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-11",
@@ -1076373,30 +1073913,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "PINCHERLE MARIA CATERINA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33549/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-19",
-       "docenti": "FELICI MARIA SERENA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33549/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": null,
        "luogo": null,
@@ -1082984,18 +1080500,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-05",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "SPOSETTI PATRIZIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33584/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-13",
@@ -1093697,18 +1091201,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "GIOFFREDA ANNA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33557/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": null,
        "luogo": null,
@@ -1094156,18 +1091648,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-03-25",
        "iscrizioni_al": "2026-10-26",
-       "docenti": "GHIGNOLI ANTONELLA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33557/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2027-01-11",
        "docenti": "GHIGNOLI ANTONELLA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33557/attendance/exams"
@@ -1099229,18 +1096709,6 @@
        "iscrizioni_dal": "2025-12-14",
        "iscrizioni_al": "2026-10-30",
        "docenti": "BIANCONI DANIELE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33557/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-07",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-20",
-       "iscrizioni_al": "2027-01-01",
-       "docenti": "GIOFFREDA ANNA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33557/attendance/exams"
       },
@@ -1108014,18 +1105482,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-11-16",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "MINUZ ANDREA",
-       "note": "Appello dell'attività 10592924 (SCREENWRITING) dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33554/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-12",
        "ora": null,
        "luogo": null,
@@ -1112373,18 +1109829,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-19",
        "iscrizioni_al": "2026-11-03",
-       "docenti": "OTRANTO EDOARDO",
-       "note": "Appello dell'attività 10620824 (MODELLI STATISTICI PER LA SOSTENIBILITA') dello stesso corso",
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33632/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-09",
        "docenti": "OTRANTO EDOARDO",
        "note": "Appello dell'attività 10620824 (MODELLI STATISTICI PER LA SOSTENIBILITA') dello stesso corso",
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33632/attendance/exams"
@@ -1119994,18 +1117438,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-06-20",
        "iscrizioni_al": "2027-07-08",
-       "docenti": "VARRIALE ROBERTA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33517/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-06",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-08-15",
-       "iscrizioni_al": "2027-09-02",
        "docenti": "VARRIALE ROBERTA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33517/attendance/exams"
@@ -1138169,18 +1135601,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "DI MARCANTONIO MICHELE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33443/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": null,
        "luogo": null,
@@ -1139730,18 +1137150,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-07",
-       "docenti": "DI MARCANTONIO MICHELE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33443/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": null,
        "luogo": null,
@@ -1139953,18 +1137361,6 @@
        "modalita": null,
        "iscrizioni_dal": "2027-06-11",
        "iscrizioni_al": "2027-07-01",
-       "docenti": "PACILEO FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33443/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-09",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-07-10",
-       "iscrizioni_al": "2027-09-02",
        "docenti": "PACILEO FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33443/attendance/exams"
@@ -1186817,18 +1184213,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2025-12-02",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "POCE GIOVANNA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33451/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": null,
        "luogo": null,
@@ -1187675,18 +1185059,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-20",
        "iscrizioni_al": "2026-11-04",
-       "docenti": "CARAFA MARIA, PETRALITO STEFANIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33451/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-20",
-       "iscrizioni_al": "2026-12-09",
        "docenti": "CARAFA MARIA, PETRALITO STEFANIA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33451/attendance/exams"
@@ -1205643,18 +1203015,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-28",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "BRONZO PASQUALE",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33465/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-28",
        "ora": null,
        "luogo": null,
@@ -1215002,18 +1212362,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-13",
        "iscrizioni_al": "2027-07-05",
-       "docenti": "PUGNALETTO MARINA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33470/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-09-13",
-       "iscrizioni_al": "2027-07-10",
        "docenti": "PUGNALETTO MARINA",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33470/attendance/exams"
@@ -1227296,18 +1224644,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-01",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "SCIARRA ALESSANDRO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33559/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-10",
        "ora": null,
        "luogo": null,
@@ -1229119,18 +1226455,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-29",
-       "iscrizioni_al": "2027-02-08",
-       "docenti": "MUSCARITOLI MAURIZIO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33559/attendance/exams"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-12",
@@ -1257150,30 +1254474,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": null,
        "luogo": null,
@@ -1257222,18 +1254522,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-05-24",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-02",
-       "iscrizioni_al": "2027-05-18",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-03",
        "ora": null,
        "luogo": null,
@@ -1257246,18 +1254534,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-07",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-05",
        "ora": null,
        "luogo": null,
@@ -1257265,18 +1254541,6 @@
        "iscrizioni_dal": "2026-09-01",
        "iscrizioni_al": "2027-07-01",
        "docenti": "BASILI STEFANIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-15",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "CANGEMI ROBERTO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
       },
@@ -1258100,30 +1255364,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-20",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-02-01",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-23",
        "ora": null,
        "luogo": null,
@@ -1258172,18 +1255412,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-05-24",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-02",
-       "iscrizioni_al": "2027-05-18",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-03",
        "ora": null,
        "luogo": null,
@@ -1258196,18 +1255424,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-05-25",
-       "iscrizioni_al": "2027-06-07",
-       "docenti": "CANGEMI ROBERTO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-05",
        "ora": null,
        "luogo": null,
@@ -1258215,18 +1255431,6 @@
        "iscrizioni_dal": "2026-09-01",
        "iscrizioni_al": "2027-07-01",
        "docenti": "BASILI STEFANIA",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-19",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-06-15",
-       "iscrizioni_al": "2027-07-12",
-       "docenti": "CANGEMI ROBERTO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/33562/attendance/exams"
       },
@@ -1274143,18 +1271347,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-28",
        "iscrizioni_al": "2026-11-01",
-       "docenti": "GUIZZI FRANCESCO",
-       "note": null,
-       "fonte": "https://corsidilaurea.uniroma1.it/it/course/30040/attendance/exams"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": null,
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-12-30",
-       "iscrizioni_al": "2027-01-03",
        "docenti": "GUIZZI FRANCESCO",
        "note": null,
        "fonte": "https://corsidilaurea.uniroma1.it/it/course/30040/attendance/exams"

@@ -21920,6 +21920,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-09",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-09-09",
+       "iscrizioni_al": "2026-10-02",
+       "docenti": "SANTINI CARLO",
+       "note": null,
+       "fonte": "https://unicam.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "10:00",
        "luogo": null,

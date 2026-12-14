@@ -47601,6 +47601,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-01-03",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": "PIETRAMALA PAOLAMARIA CIANCIARUSO FILOMENA INFANTE GENNARO MUGLIA LUIGI",
+       "note": null,
+       "fonte": "https://unical.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-10",
        "ora": "09:00",
        "luogo": null,

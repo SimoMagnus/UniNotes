@@ -6366,6 +6366,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-06",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-09-15",
+       "iscrizioni_al": "2026-10-02",
+       "docenti": "PROVVISIERO GIOVANNI",
+       "note": null,
+       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-11-10",
        "ora": "11:00",
        "luogo": null,
@@ -6375,6 +6387,18 @@
        "docenti": "PROVVISIERO GIOVANNI",
        "note": null,
        "fonte": "https://unite.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-01",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-11",
+       "iscrizioni_al": "2026-11-27",
+       "docenti": "PROVVISIERO GIOVANNI",
+       "note": null,
+       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
@@ -8451,13 +8475,26 @@
        "citazione": "PEZZINI I., TERRACCIANO B. (a cura), La moda tra senso e cambiamento. Teorie, oggetti, spazi, Meltemi, Milano, 2020 (3 saggi a scelta dello studente)"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-11",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-11",
+       "iscrizioni_al": "2026-11-09",
+       "docenti": "BOERO MARIANNA",
+       "note": null,
+       "fonte": "https://unite.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "fonte": "https://unite.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-02",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unite-l-3-discipline-delle-arti-della-musica-e-dello-spettacolo-4095",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "A000535",

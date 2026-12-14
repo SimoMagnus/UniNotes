@@ -298999,30 +298999,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "10:30",
-       "luogo": "Aula 006 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "IRIMIAS ANNA RITA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "14:00",
-       "luogo": "Laboratorio mutlimediale 2 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "IRIMIAS ANNA RITA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "09:00",
        "luogo": null,
@@ -299032,18 +299008,6 @@
        "docenti": "PALESTINI CÉSPEDES STEFANO EMILIO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "14:00",
-       "luogo": "Aula 002 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "IRIMIAS ANNA RITA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
@@ -299292,18 +299256,6 @@
        "docenti": "IRIMIAS ANNA RITA",
        "note": null,
        "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "PALESTINI CÉSPEDES STEFANO EMILIO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -302571,30 +302523,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "10:30",
-       "luogo": "Aula 006 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "IRIMIAS ANNA RITA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "14:00",
-       "luogo": "Laboratorio mutlimediale 2 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "IRIMIAS ANNA RITA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "09:00",
        "luogo": null,
@@ -302604,18 +302532,6 @@
        "docenti": "PALESTINI CÉSPEDES STEFANO EMILIO",
        "note": null,
        "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "14:00",
-       "luogo": "Aula 002 (Via T. Gar)",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "IRIMIAS ANNA RITA",
-       "note": null,
-       "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unitn.coursecatalogue.cineca.it",
@@ -302665,18 +302581,6 @@
        "docenti": "IRIMIAS ANNA RITA",
        "note": null,
        "fonte": "https://easyacademy.unitn.it/AgendaStudentiUnitn/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "PALESTINI CÉSPEDES STEFANO EMILIO",
-       "note": null,
-       "fonte": "https://unitn.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",

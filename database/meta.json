@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "anno_accademico": "2026/27",
- "versione": "2026.12.06.4",
- "generato_il": "2026-12-06T20:47:58Z",
+ "versione": "2026.12.07",
+ "generato_il": "2026-12-07T09:28:48Z",
  "atenei": {
   "hunimed": {
    "corsi": 15,
@@ -208,11 +208,11 @@
    "corsi": 23,
    "insegnamenti": 845,
    "libri": 2,
-   "esami": 3542,
+   "esami": 3537,
    "file": "corsi/unisr.json",
-   "sha256": "7aa3a236d7a6383f5dec08dd66b4aa646830a463185c5fad768a1326de7499ed",
+   "sha256": "315f5bd1a8173efc9fd267833dda318d00874b56c5e49db0e0d5f3ba91b9e7aa",
    "per_corso": "per_corso/unisr/indice.json",
-   "sha256_per_corso": "5d8085ed45d18697e5d07bd474f057fb3d502452bc50ea47f7e42a84be1e33fb"
+   "sha256_per_corso": "0034ffc6c378d1774c76a1f4c7744e96421eb4305f46499bf409913c01a27f15"
   },
   "casd": {
    "corsi": 0,
@@ -328,11 +328,11 @@
    "corsi": 57,
    "insegnamenti": 5490,
    "libri": 15605,
-   "esami": 12813,
+   "esami": 12671,
    "file": "corsi/polito.json",
-   "sha256": "8c31a99e45c0465152395f53e24bcddc503659dae1161eb4a5f351934899912b",
+   "sha256": "4b0772e424ab567385953a4e831653887d8a1c72483904f5fa126af36cb70008",
    "per_corso": "per_corso/polito/indice.json",
-   "sha256_per_corso": "75e8012b052ad243f98df018c557e23e448a2ebda1281d54ada8eed230527859"
+   "sha256_per_corso": "fcd05417a7bc4e13afcfc2e4f364ab0e3fe5565fc09726c341dacc213b82d2c4"
   },
   "unimol": {
    "corsi": 44,
@@ -348,11 +348,11 @@
    "corsi": 54,
    "insegnamenti": 2213,
    "libri": 4829,
-   "esami": 10640,
+   "esami": 10634,
    "file": "corsi/uniupo.json",
-   "sha256": "47253b69aae4db1eec52cd5f1e6fb01463d085dd233533bbf30a20425f82cb3b",
+   "sha256": "71e9c17872b1b1e79aa4c8bb13851ea5474a1afc27f749f82bb099e21e85fb11",
    "per_corso": "per_corso/uniupo/indice.json",
-   "sha256_per_corso": "da3c5c44d7ee19e510ea1a635a97cad532d9733d820acd8d68449d5e5441bd0a"
+   "sha256_per_corso": "62399d17cb5fb243e37c451038d658ac7f87b917dd31aa05293dffa1adc11c71"
   },
   "unisalento": {
    "corsi": 78,
@@ -378,31 +378,31 @@
    "corsi": 49,
    "insegnamenti": 2387,
    "libri": 6625,
-   "esami": 7376,
+   "esami": 7451,
    "file": "corsi/uninsubria.json",
-   "sha256": "33912a8a3280de46299b211d77f93366d827a694fd7bc50105c717131d188604",
+   "sha256": "12768a0cc03e0d7daa6bacd0ea71bfe89b9aa81a08a66d7b70471000256f07a8",
    "per_corso": "per_corso/uninsubria/indice.json",
-   "sha256_per_corso": "256f0f9655ff0a9c1867539a5bb0b450324be8817c796ac9aa46f2eecc403e5c"
+   "sha256_per_corso": "5538d518e79e3ce73e3cfffad878191e3d45eb97ae9243ee21ec4d3aa092b5fa"
   },
   "unibas": {
    "corsi": 36,
    "insegnamenti": 1205,
    "libri": 2859,
-   "esami": 1382,
+   "esami": 1380,
    "file": "corsi/unibas.json",
-   "sha256": "4c2b779fdcc7ef7d6cf61f6d38fb88bdf87a17931275490d943a021ac6266d2a",
+   "sha256": "d1954ae42c6bbcab003314368df23e472087379de689e92c299c96b7de3844ea",
    "per_corso": "per_corso/unibas/indice.json",
-   "sha256_per_corso": "407dcbcab37fa294554c4fdf3eab136d5c1890fea184ac1738f3fc2d46d7570c"
+   "sha256_per_corso": "7d9e3b4073e7a47e3be583a87f8ce0eea2bb925b94c95adaa7e1ccacbb4e1ca5"
   },
   "unicampania": {
    "corsi": 92,
    "insegnamenti": 3018,
    "libri": 6354,
-   "esami": 6550,
+   "esami": 6548,
    "file": "corsi/unicampania.json",
-   "sha256": "c8ecb7afa39adb1602264a2582203fd9d0ddf0ae07db514f2fd780dd30614864",
+   "sha256": "09d867696398e8cf3ab2582d6c1fd4ae6e33d4e21dfb5319b13595ebd0095d87",
    "per_corso": "per_corso/unicampania/indice.json",
-   "sha256_per_corso": "207d79fee4b7d55a3c6b93ee3cb7a2c6db61a77720f4810136853af633061876"
+   "sha256_per_corso": "a24e56d2fd8d88630fc16c21e7e6b510f8156da2bb6e043b6d69d9e07460b9ec"
   },
   "unitus": {
    "corsi": 44,
@@ -428,71 +428,71 @@
    "corsi": 157,
    "insegnamenti": 7067,
    "libri": 12719,
-   "esami": 31721,
+   "esami": 31663,
    "file": "corsi/uniba.json",
-   "sha256": "befa38d650ce2576d726ce436477a1b010e6878db71c00f4d10d58942316100a",
+   "sha256": "1a95e42a560c602bd2d38fb94280ea9c1b522f4dbd2ee4fda76b0662fb4cc94e",
    "per_corso": "per_corso/uniba/indice.json",
-   "sha256_per_corso": "e642152d858b708d0f35a75a1c75cd03fbb0310ec0d80f781952e10670298c2f"
+   "sha256_per_corso": "b561c25b8e447201335641f8f1bc07a12ee577a457a9271430a4d48a3612216b"
   },
   "unibg": {
    "corsi": 56,
    "insegnamenti": 3632,
    "libri": 13762,
-   "esami": 11096,
+   "esami": 11067,
    "file": "corsi/unibg.json",
-   "sha256": "4f2c6ce2ee40a98d65a134794097f7b5d613349eadb840ea8e028784de6ab342",
+   "sha256": "fe495cf3c676447d6cf88ceeca71d520b696c5edb21caca3d6cf38a8114599b7",
    "per_corso": "per_corso/unibg/indice.json",
-   "sha256_per_corso": "eeae3f47c1e29096068795d092607edf0e0053396637f53d963d980e8e4b7db0"
+   "sha256_per_corso": "fa15f0976e18fe9eef5f0248cf2978090ef9196630f50141448019e94794c330"
   },
   "unibo": {
    "corsi": 256,
    "insegnamenti": 15917,
    "libri": 60478,
-   "esami": 33223,
+   "esami": 32773,
    "file": "corsi/unibo.json",
-   "sha256": "da06a13c9cb89ad00ae9343a6d3c6bba63431676ff2f076a0312458171a775a5",
+   "sha256": "42a4c2a2a29e211f4c8e7d29441a967a254c52063ea42efe021f417387ed82a2",
    "per_corso": "per_corso/unibo/indice.json",
-   "sha256_per_corso": "44c4958b63a3bc13c7f051392c571927c2deecff5abb99e33a37619a5ba8134a"
+   "sha256_per_corso": "4367aa7ddc581a39ddc1667799527da6d8ade0a4a76847b2ad4a026baba1a182"
   },
   "unibs": {
    "corsi": 69,
    "insegnamenti": 4806,
    "libri": 10882,
-   "esami": 23454,
+   "esami": 23018,
    "file": "corsi/unibs.json",
-   "sha256": "6f152a0aa81cd431a32563aa400983a15e648ce067a5a1320635f1cd4de11148",
+   "sha256": "72b8ad6e51f5b8cc94f4522358fb64501ebf4cb2cc8725df599b6eef98ea6669",
    "per_corso": "per_corso/unibs/indice.json",
-   "sha256_per_corso": "5196aefa4fed8e736b7dd82c9f0ec653a2a73cfea160d037a086ad393e89e1f5"
+   "sha256_per_corso": "d5c9af7c1301107df2eb3e16ed0b5dae4fc2bd451a877a50e07c7f6a748228ef"
   },
   "unica": {
    "corsi": 103,
    "insegnamenti": 3745,
    "libri": 11757,
-   "esami": 21769,
+   "esami": 21753,
    "file": "corsi/unica.json",
-   "sha256": "bffd26aa57fa040418664174cbb7e5923a840dfe312758c1ed09b710412a88b4",
+   "sha256": "c790ec21c7d290921809e15d0d44220698ecb5fef7d7096a83ddf8abb81dccc2",
    "per_corso": "per_corso/unica/indice.json",
-   "sha256_per_corso": "d1ce191310bf79e85a88563ff355503f904421ae2d4dbe6685eb13b8364e9f2a"
+   "sha256_per_corso": "b86a0bdfe836e86b962fcee6143d5f1dc81bed45a6e47ea1c63ef78fefd4219b"
   },
   "unicam": {
    "corsi": 33,
    "insegnamenti": 1109,
    "libri": 1746,
-   "esami": 5565,
+   "esami": 5566,
    "file": "corsi/unicam.json",
-   "sha256": "f799299bdccd3951ef9905bffe8c8e324587181a0a7c1af75ab4c3a40ff0c407",
+   "sha256": "eafd11af5c5c3f74470814e0e2d6db75f303df6dc15f6acd625deae554127d54",
    "per_corso": "per_corso/unicam/indice.json",
-   "sha256_per_corso": "28f634f97230d2a2d6755443e9ef3e746d6da5b0dcd57e34ba68b763c89780cf"
+   "sha256_per_corso": "e1cbf15febd841569aeaf6cf6f38a4b46b5b82aba3206a8ebc9a61f4dfb608d0"
   },
   "unicas": {
    "corsi": 38,
    "insegnamenti": 1642,
    "libri": 3108,
-   "esami": 3059,
+   "esami": 3051,
    "file": "corsi/unicas.json",
-   "sha256": "a8d5affe340b40659ecf3c9b355cc70907706d39b902de0c9bb65aecdcd20734",
+   "sha256": "c705f6ad90ab18daf15f093334d12bc6535474cf0bae68884da3c59fbb26072e",
    "per_corso": "per_corso/unicas/indice.json",
-   "sha256_per_corso": "2853d398ddbf29754d370584a5cf74eb51ab68a604e027be31a56b47a23bc636"
+   "sha256_per_corso": "9270ec10ecc3f68cf42b141469de0f1515bbea2b94e6f2b6b01a9c0b05960f15"
   },
   "unict": {
    "corsi": 115,
@@ -518,111 +518,111 @@
    "corsi": 77,
    "insegnamenti": 3131,
    "libri": 9514,
-   "esami": 14514,
+   "esami": 14498,
    "file": "corsi/unich.json",
-   "sha256": "e8f34ede40ef88108dfe8d0a675979a2538b49f2aadc9b2deb27d9255f10c4b1",
+   "sha256": "eb3e8d993f306f94b600c87e214043df6430bce8433856e97691e05109a1eaee",
    "per_corso": "per_corso/unich/indice.json",
-   "sha256_per_corso": "91c795b198d5bbfeb3bfb6bde0f52d37dce5cae8953936dee91ae9324b62b3b2"
+   "sha256_per_corso": "2b2e4405cd2b62902b8c506efd596df82ea4f65f47b05d657e37962cc6fb934d"
   },
   "unife": {
    "corsi": 73,
    "insegnamenti": 3728,
    "libri": 8369,
-   "esami": 23244,
+   "esami": 23320,
    "file": "corsi/unife.json",
-   "sha256": "3eb21bfd09af441a926e96f1202d914a945dcd1c1edac41f40ad5965c6599673",
+   "sha256": "cc96c75f3bdc603f8b3ed33777af5263b16c370647a9fc0ca7dc906fbf719d9a",
    "per_corso": "per_corso/unife/indice.json",
-   "sha256_per_corso": "7bf39de5d3d6bf373190a952ae0ac2da0ad5a3f93935ac61217d6bbb0d5848b5"
+   "sha256_per_corso": "0b8b3c0b9582bd53a78f5363617388b97f2548816f0ec3ae4513bc2f89e7453d"
   },
   "unifi": {
    "corsi": 152,
    "insegnamenti": 5770,
    "libri": 17535,
-   "esami": 16846,
+   "esami": 16828,
    "file": "corsi/unifi.json",
-   "sha256": "25857e3b953c79df45c430b3dc9ecc3fcd6d1dca2c3e95fb91ec7a497677bab7",
+   "sha256": "ef5314be88c3251851f0972ffb5e203f58c9716064c199aca13d2a1ff441ae49",
    "per_corso": "per_corso/unifi/indice.json",
-   "sha256_per_corso": "2e4d164df593b26cc2905e62f2cb15f7a06e1bb80150b65b3b67b8b08dae4db6"
+   "sha256_per_corso": "ad813b40f664d931cacf98198fffdedc456e5b0b83fd30c8a6318b2b24b92393"
   },
   "unifg": {
    "corsi": 56,
    "insegnamenti": 3038,
    "libri": 3283,
-   "esami": 11526,
+   "esami": 11525,
    "file": "corsi/unifg.json",
-   "sha256": "ba622f840e7c96b6622fc23f8d922c6658d5a6622fce8ce47d7e32405569be6b",
+   "sha256": "24e9cb4f6b79ca5a38f86cf4ba2e2ad147f0f4c1da53f70d0ad4f16ec6a66040",
    "per_corso": "per_corso/unifg/indice.json",
-   "sha256_per_corso": "03f1c88a7dcd266a8a36949e973bde0d208b8f02b7edd8f765bf653af8b819f9"
+   "sha256_per_corso": "3d731545a3025680f28df278c2a957e9c6beaf651fcacdabf2d85c9de00de38b"
   },
   "unige": {
    "corsi": 148,
    "insegnamenti": 8395,
    "libri": 18773,
-   "esami": 22501,
+   "esami": 22429,
    "file": "corsi/unige.json",
-   "sha256": "5873e9c17af9370ac3ce343ac407f2b0922d60053dbac2b23c5bc80c78a6dfda",
+   "sha256": "68cec22acd7bc969d54a8bcabe4f7b2910a353f4693801f354406f52b9e8a59c",
    "per_corso": "per_corso/unige/indice.json",
-   "sha256_per_corso": "d8d9b3c4fd0dc5377e3b870d92306287b0c577fb015c6da48ee9c8a68e8c991f"
+   "sha256_per_corso": "79efb386d0ac3862cc8b6b78ae732df0f287b7b07448aff8ce3fc158925314e1"
   },
   "unimc": {
    "corsi": 37,
    "insegnamenti": 1797,
    "libri": 5304,
-   "esami": 6106,
+   "esami": 6093,
    "file": "corsi/unimc.json",
-   "sha256": "a0600d163fb967a686d24e2f78a352449c28122652906d31e45f986380ce0f18",
+   "sha256": "45ffd58fed0881821485668b51792580e769854b5e87e118b86a076b37554e3f",
    "per_corso": "per_corso/unimc/indice.json",
-   "sha256_per_corso": "5a89ecd2764e1a1096dd9aad098885626164856603814a9f9784416aeabef7bb"
+   "sha256_per_corso": "bfabe11f98d631d828ebc09863ae9fc9de9944b2869714a002021bccfe04a11b"
   },
   "unime": {
    "corsi": 108,
    "insegnamenti": 4231,
    "libri": 8760,
-   "esami": 7223,
+   "esami": 7230,
    "file": "corsi/unime.json",
-   "sha256": "c13a19a04ed93f404516abbf38abf664a87dea91f84978b99643622def552f26",
+   "sha256": "ed8545deb41a7be59705e02d699a5173bb150c4c9e943ed93ab39dd96ee28e4c",
    "per_corso": "per_corso/unime/indice.json",
-   "sha256_per_corso": "854f7a4e98c2e1e6cf2eed7041a1235925c31347b47baf24f63f0a9e4647b4ab"
+   "sha256_per_corso": "cd68cca359a98f1a5f2ec1c26a5660e3570572c427680b9135cf7862c135d589"
   },
   "unimib": {
    "corsi": 88,
    "insegnamenti": 2987,
    "libri": 8341,
-   "esami": 11050,
+   "esami": 11013,
    "file": "corsi/unimib.json",
-   "sha256": "533a2e74d795b026f423e8bc6bfcdaffdde60db3302f0fcb6cc9d850037b5ea3",
+   "sha256": "f3c13069616cb532e422d5460336b30673a8d6a3fc97c077273e217cb2707535",
    "per_corso": "per_corso/unimib/indice.json",
-   "sha256_per_corso": "b527769349eb6e5b6a94acc116ac78c66d686b1cb7fa61a4d3a75a64f0dea3eb"
+   "sha256_per_corso": "4a63f215d753815dc9736b278318dfabe74e417ca136be6781cb2c39857a2e3f"
   },
   "unimi": {
    "corsi": 175,
    "insegnamenti": 7536,
    "libri": 16241,
-   "esami": 26698,
+   "esami": 26680,
    "file": "corsi/unimi.json",
-   "sha256": "ee9105b79d134774c05c0df44546a66672ae6c5bd657dbf6a39819e5363168ed",
+   "sha256": "2634008916b721f85ae3f5f529c34c387055c6ad10579f29fd8e6c7f8223b8db",
    "per_corso": "per_corso/unimi/indice.json",
-   "sha256_per_corso": "be30380e04e26873b7c9edca6f9a498b75fea2042c85cd087817aee343cf3890"
+   "sha256_per_corso": "0e5ade7f33716b88cb2f91e1f4b8a93e0d49b392eee7a8e972e398f8cf684ed5"
   },
   "unimore": {
    "corsi": 96,
    "insegnamenti": 3121,
    "libri": 4993,
-   "esami": 7342,
+   "esami": 7336,
    "file": "corsi/unimore.json",
-   "sha256": "93d0417ba87738553e092882327600b52b1d3ce08cc79567a53876015e2526c4",
+   "sha256": "72f688dcd2bc0d9c04cbaf49fd26e085b50ac08d47135fc071d271dd2beea065",
    "per_corso": "per_corso/unimore/indice.json",
-   "sha256_per_corso": "ec39f8b0cc82a359acb4c7acdb622d5ab08270c6b09cc121be14770d66aacc87"
+   "sha256_per_corso": "3f37ffb31d1579985251c97d7494804cf0e9a12df9417c7bb39a5245190f8369"
   },
   "unipd": {
    "corsi": 236,
    "insegnamenti": 9270,
    "libri": 23379,
-   "esami": 29519,
+   "esami": 29441,
    "file": "corsi/unipd.json",
-   "sha256": "072ab0cc775ca1399e26705c4ce0b0199ba1b859308569bf4fb6d206bc9a7ee8",
+   "sha256": "9dd3e8ffe4634b3df2adc287527bfc950e4ad0f63bfe0110bcc542950317d407",
    "per_corso": "per_corso/unipd/indice.json",
-   "sha256_per_corso": "3bce1afae3db587b602e035427d55bdfd9c7099bef952a84dcceae4502c3a675"
+   "sha256_per_corso": "c00d9855894245f3c6406d04c5d0614febae60abdc0774f1bc61a85b49511eea"
   },
   "unipa": {
    "corsi": 188,
@@ -638,51 +638,51 @@
    "corsi": 107,
    "insegnamenti": 4011,
    "libri": 7533,
-   "esami": 22187,
+   "esami": 22200,
    "file": "corsi/unipr.json",
-   "sha256": "14ff7800d3235d001756bc6cd7c2c9b7e7c803ab05c5823e36b9bbbbf94519d8",
+   "sha256": "637ac519f1f076d0dd346e63d67c9db34e328864b9f70544c132b64071a2c5ce",
    "per_corso": "per_corso/unipr/indice.json",
-   "sha256_per_corso": "860eeae3a6bbe00bd6997b49c2b7e55f972fb49a9eb273942faa20b5f2d96048"
+   "sha256_per_corso": "2dd8f373502c19ce4663bc0e0b0c7ab3432c606b70c60e7739106b14f1940969"
   },
   "unipv": {
    "corsi": 104,
    "insegnamenti": 5367,
    "libri": 14810,
-   "esami": 32706,
+   "esami": 32690,
    "file": "corsi/unipv.json",
-   "sha256": "20b74707c6b47207cf0fe6a6d18079bf01876321ec2db5364089d124889fdb0d",
+   "sha256": "89a2a68e0e512cf8f3649332b48271cdf373de57101baa52ffd1657f7457a457",
    "per_corso": "per_corso/unipv/indice.json",
-   "sha256_per_corso": "f10d3f4e8467381d8d031c47b00d85697966db051ec9e13826f82355ce453088"
+   "sha256_per_corso": "d13ff21cb342cc29997b0a451985955d5ddeb8710056bb6d1d682ba84a42bf75"
   },
   "unipg": {
    "corsi": 100,
    "insegnamenti": 3477,
    "libri": 8008,
-   "esami": 9297,
+   "esami": 9289,
    "file": "corsi/unipg.json",
-   "sha256": "1a4e91241b29accfc6d5765968cc6c568d18c09eb22ade5399c956d0df929f93",
+   "sha256": "1f286bf0d8c612edc24d5f9dd6929b49e14e165e234509db6c8e9f98af8c0a6e",
    "per_corso": "per_corso/unipg/indice.json",
-   "sha256_per_corso": "e0f9f48ce46e9c7fd2af2bd70d0dbbff254d278a1e557a8ee8c936e8a0f0133a"
+   "sha256_per_corso": "35b49c5d43e07f8fea2803f23429967e1ccd6e50b88b516359cc28ce4ef3b2a7"
   },
   "unipi": {
    "corsi": 156,
    "insegnamenti": 8673,
    "libri": 25163,
-   "esami": 21347,
+   "esami": 21320,
    "file": "corsi/unipi.json",
-   "sha256": "b040a33d6db26fb8b7540dd0ce682d50416eaa841752b5d09e88590d2cc595e6",
+   "sha256": "150b3cd75a5e9342fbeaddee87ebae47d5a5bd298319eecea4f55d2dfff33875",
    "per_corso": "per_corso/unipi/indice.json",
-   "sha256_per_corso": "24dc7916a0d88dd70768373537592371433aa59f726ebb29ffa6fe33fe39da36"
+   "sha256_per_corso": "61f5748d6dd67938e33f44dbc2cce343f94ed54d89064c5eab04d149788166c9"
   },
   "unirc": {
    "corsi": 26,
    "insegnamenti": 1050,
    "libri": 2684,
-   "esami": 5981,
+   "esami": 5977,
    "file": "corsi/unirc.json",
-   "sha256": "6f0c0431a1d2c247d2e6843b65e21f7d30474cb416bea99fa933eb435ce3281d",
+   "sha256": "900ff4ebc5d7ab1ad5d7c57d2fa53a54957de8e8c0a2f738aa833e3b9118486e",
    "per_corso": "per_corso/unirc/indice.json",
-   "sha256_per_corso": "a5c5dabec17ff6056c51cf45f654ea632f2bbe4e7bc7b3656a3becdf3395896d"
+   "sha256_per_corso": "3e572abb67a8e43c354205502db307157ecbe81316b13991a69bc08b33909b17"
   },
   "uniroma3": {
    "corsi": 86,
@@ -708,101 +708,101 @@
    "corsi": 312,
    "insegnamenti": 11372,
    "libri": 37326,
-   "esami": 46388,
+   "esami": 46154,
    "file": "corsi/uniroma1.json",
-   "sha256": "b4b64a6a2b234b1dab73665bcd77c9d052adda8ea885fff44071897844c9bc29",
+   "sha256": "26c589e50578ac4b44772ce5cc6764ccff23def06414363922bd231717a4f3e1",
    "per_corso": "per_corso/uniroma1/indice.json",
-   "sha256_per_corso": "84f926385e3e4731176c818b83151b4244855ee70e2858fae767e4beaa53c767"
+   "sha256_per_corso": "281405f28ea153cda4dad6e1b084ea21efafb630a8a186fdbc29c4b3bd44ae19"
   },
   "uniroma2": {
    "corsi": 123,
    "insegnamenti": 6831,
    "libri": 18646,
-   "esami": 7637,
+   "esami": 7631,
    "file": "corsi/uniroma2.json",
-   "sha256": "051e0faa89e90dd8f340eda251c6619e50366763bd3ffc33430f132403ffd75a",
+   "sha256": "c293a4a20d163f8412a37dda489a9767645d914cdaa2d633496dd0025acee105",
    "per_corso": "per_corso/uniroma2/indice.json",
-   "sha256_per_corso": "08d66933350a2f7d420bf42034a59900cb69d1f0daf25672d0a84b38ff91c932"
+   "sha256_per_corso": "0ee9e2ce85275a20cde569fc064cbc83988bbde59941de81edf4f3ee4d21411c"
   },
   "unisa": {
    "corsi": 102,
    "insegnamenti": 4271,
    "libri": 9492,
-   "esami": 9691,
+   "esami": 9679,
    "file": "corsi/unisa.json",
-   "sha256": "0a7c3486a87df3aabc248fcc6ac517180f2305801dd2a4659bba9997e69ec226",
+   "sha256": "250a472130779e1a0155580e94913261cd14c5c895873b452b7e26a32521717f",
    "per_corso": "per_corso/unisa/indice.json",
-   "sha256_per_corso": "0bd9c6b1421da7f8cba64cf62cfe5b28d653319c325d66e86b8bd8a6549d15e3"
+   "sha256_per_corso": "54f594e5c1c9243df9ca8a6b727bd3dbc8d1811ad82f8dbe4030d36ce2e3dce1"
   },
   "uniss": {
    "corsi": 78,
    "insegnamenti": 2456,
    "libri": 6191,
-   "esami": 12979,
+   "esami": 12947,
    "file": "corsi/uniss.json",
-   "sha256": "697c56ec678b38d3cf6871c06dd12202092b38d8438392405c7099335f395800",
+   "sha256": "496c5c30df362a0972c0f86b44d8e39ae123b2916c40d27370306424f934c924",
    "per_corso": "per_corso/uniss/indice.json",
-   "sha256_per_corso": "43e1177e640c72434869efc2f36cd19fb210cd645772833ffd256b25048fa59e"
+   "sha256_per_corso": "e3a6e6b2641ff87001d7e73fd245818adff09597dcb79e22e0506d98a40ecf6b"
   },
   "unisi": {
    "corsi": 80,
    "insegnamenti": 3580,
    "libri": 7509,
-   "esami": 10316,
+   "esami": 10304,
    "file": "corsi/unisi.json",
-   "sha256": "050114816d2bcbc09dafa486be985d6f8c5b89cfed2b10701426800d150f288c",
+   "sha256": "8f0ab85d71e39716b44bfe334f37b9422502ab82a424249feddc0592abcd4316",
    "per_corso": "per_corso/unisi/indice.json",
-   "sha256_per_corso": "2ad838fe311a9c37fac41d854974559bde3eace2ee5a23d540b8c3bd741276d5"
+   "sha256_per_corso": "ab25714e09f40b4dcf690ad042d0d56211fc715efa4e16cced794a20c68193a6"
   },
   "unite": {
    "corsi": 26,
    "insegnamenti": 1000,
    "libri": 2476,
-   "esami": 1658,
+   "esami": 1661,
    "file": "corsi/unite.json",
-   "sha256": "a54c8c1bef598e9900b4b8af4f111e7957c2b27e433a40b5040505969fba87bd",
+   "sha256": "81018b89191eebc4b838e95576bf971c5f48bfe92a0921d1bbdb2162df2c10e0",
    "per_corso": "per_corso/unite/indice.json",
-   "sha256_per_corso": "6009e0aa485ceee4e71d42381c38dcc5c49edbc4eed808d0758c608442e317b9"
+   "sha256_per_corso": "9797211fe5c0d4dbe59d8bff9c2fd2e4416ec609f90bfce5a7204bcadcbef5fc"
   },
   "unito": {
    "corsi": 193,
    "insegnamenti": 9910,
    "libri": 35599,
-   "esami": 53939,
+   "esami": 52982,
    "file": "corsi/unito.json",
-   "sha256": "563c568e3b70305c6f0f7d782c5d85fa18f1761500efb8f2e7134b6ab26f6ae6",
+   "sha256": "4229493ff14d06c71489f562d5411bd44d49446c15b6b43d126cf534b658b467",
    "per_corso": "per_corso/unito/indice.json",
-   "sha256_per_corso": "def3fb8b783dd90a6a6cfc3d268b4883e7a268e17b218acc81568b60add21961"
+   "sha256_per_corso": "f10a9247283f38754416540aa227983dc46067b98e6776e33077758a96e80e1c"
   },
   "unitn": {
    "corsi": 84,
    "insegnamenti": 3777,
    "libri": 19889,
-   "esami": 7236,
+   "esami": 7228,
    "file": "corsi/unitn.json",
-   "sha256": "f33fc3b46f0c9c4e2e55422f80f41c7f9a9b70f73deb544f3622317d4623558b",
+   "sha256": "7b0e3225cd17ef722144a9db181cea41292c0d1a47a39c81ba8b34a2256a4d75",
    "per_corso": "per_corso/unitn/indice.json",
-   "sha256_per_corso": "2007ed006eeae05060fd8e9d3f97b6648ddc836c376196b31f4e21378ad48618"
+   "sha256_per_corso": "38a8460d303f62d99485e1ecc0f4ba8f558a46121ffb5d020d09a75e2646e932"
   },
   "units": {
    "corsi": 80,
    "insegnamenti": 4214,
    "libri": 12798,
-   "esami": 12341,
+   "esami": 12318,
    "file": "corsi/units.json",
-   "sha256": "38aa4de88b8749a5487737391ad8812e38e8391daa2c7f27265c7dfe05c97819",
+   "sha256": "20d71f249b46d60e790eff9e2b8dc9f9b0b15a94c2ab60701b3d299070705000",
    "per_corso": "per_corso/units/indice.json",
-   "sha256_per_corso": "a46d3b3a8839b0927fa16233069372428b62f7829fd58b1f0705e281291484f8"
+   "sha256_per_corso": "f980b46dcfe283e7be59aabfe656af1f2e83c31a32a6965b46e52802e6ba3594"
   },
   "uniud": {
    "corsi": 75,
    "insegnamenti": 3632,
    "libri": 10964,
-   "esami": 15634,
+   "esami": 15642,
    "file": "corsi/uniud.json",
-   "sha256": "c5c33808cb3033251143a8f5c2905b34f6530e5771d304af8efea024e0af524b",
+   "sha256": "fb50d309e852643dc4727d98713a268b065b129088e392ddc7688c50869a9623",
    "per_corso": "per_corso/uniud/indice.json",
-   "sha256_per_corso": "88e26f68071194a03c0fb0037223a1d3092501757ab5a9b9b00a2752e537555c"
+   "sha256_per_corso": "810b9ff958a150d54c4516701c67aa85889bcc6f4d62c0925d199ef383ce4683"
   },
   "uniurb": {
    "corsi": 43,
@@ -828,11 +828,11 @@
    "corsi": 92,
    "insegnamenti": 3299,
    "libri": 4686,
-   "esami": 4288,
+   "esami": 4287,
    "file": "corsi/univr.json",
-   "sha256": "86cfa59bc5f5143e9dbf86d6da63870281eb7e941bf8a0c2c750f55c16e2dea2",
+   "sha256": "cdd256b175382b7fa06ae187f06410a77e36f6edbf263ec892deea5126316d61",
    "per_corso": "per_corso/univr/indice.json",
-   "sha256_per_corso": "36c2850545cb359c4397e8a58c23afa9c87cad06006ef8f990243f2710072fb1"
+   "sha256_per_corso": "3a0572d26fbd546671154cb232c10a39ae4a8e51e73655d6c796b171976da563"
   },
   "unina": {
    "corsi": 182,
@@ -858,21 +858,21 @@
    "corsi": 39,
    "insegnamenti": 1212,
    "libri": 2174,
-   "esami": 5537,
+   "esami": 5530,
    "file": "corsi/uniparthenope.json",
-   "sha256": "2012b76382141c477cf21009ce229df6d1453665c29a8bce175955db1949b8cd",
+   "sha256": "84961a4d4cc0d3d2394c1c1dfa7a6f4caf9d9e0966fa27a93e062139bf5cfc9a",
    "per_corso": "per_corso/uniparthenope/indice.json",
-   "sha256_per_corso": "d903391e32b7cfeb056a9f61c276af5a9cbbe3b0addc4c78c4667651c6d8a050"
+   "sha256_per_corso": "2849a4ab033f118181d998222870a45c7c47268ae8ffd7136daa09adb80c870d"
   },
   "unical": {
    "corsi": 84,
    "insegnamenti": 2294,
    "libri": 5235,
-   "esami": 3291,
+   "esami": 3292,
    "file": "corsi/unical.json",
-   "sha256": "2a6752f7a1c1939de07066e72aaf1236d3c45e411284eb6e7244e62f5d7ab829",
+   "sha256": "4a8ef173aa82324a9bc827c668a090d84365d9ec6d2fc5e37eb5d49d3dc89907",
    "per_corso": "per_corso/unical/indice.json",
-   "sha256_per_corso": "63689341af672ba11656731d770c15558a8b87550fa7560445b6e9e863c7b31e"
+   "sha256_per_corso": "26f37a9e32bca6c0adce80f0bc6fbb7371230dd86a3378322cc8912cfd375c3f"
   },
   "iuav": {
    "corsi": 16,
@@ -908,11 +908,11 @@
    "corsi": 72,
    "insegnamenti": 3128,
    "libri": 3621,
-   "esami": 10515,
+   "esami": 10523,
    "file": "corsi/univpm.json",
-   "sha256": "16c23558c70e1f1efd36d491f50bfe06716d8f758c042d59aeef1e22f00f53fb",
+   "sha256": "0ad8ed3e25fcecad1da60b062c33b32a80704f3e98771b29d0b4094c32dcc31c",
    "per_corso": "per_corso/univpm/indice.json",
-   "sha256_per_corso": "feac4f538758421301f1522847527107f1db3fd21ba2978e7015d594646b50f8"
+   "sha256_per_corso": "e219fd1024af225c37067cd72e8f8684a1500ae38dbc77a1bbe03c9b04d5a7bc"
   },
   "uniecampus": {
    "corsi": 26,

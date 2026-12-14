@@ -2018,18 +2018,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "10:00",
-       "luogo": "LAB311 (U3) [LIB - Laboratori Informatici d'Ateneo]",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-05",
-       "iscrizioni_al": "2027-02-01",
-       "docenti": "ORLANDI IVAN TISI RENATA ANITA COLOMBO SONIA PELIZZOLA MATTIA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "11:00",
        "luogo": null,
@@ -75226,18 +75214,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-12",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "GIOVANZANA STEFANO BIANCOFIORE NICOLA FARIOLI MARTA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
        "ora": "13:00",
        "luogo": "LAB910 (U9a) [LIB - Laboratori Informatici d'Ateneo]",
        "modalita": null,
@@ -75246,18 +75222,6 @@
        "docenti": "GIOVANZANA STEFANO",
        "note": null,
        "fonte": "https://gestioneorari.didattica.unimib.it/PortaleStudentiUnimib/index.php?view=easytest&_lang=it&include=et_cdl"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "GIOVANZANA STEFANO BIANCOFIORE NICOLA FARIOLI MARTA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -75364,30 +75328,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-07",
-       "docenti": "NIGROTTI GABRIELE FERRARA STEFANO GJETJA FREDI",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "09:30",
-       "luogo": "Studio del docente",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "NIGROTTI GABRIELE FERRARA STEFANO GJETJA FREDI",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "09:30",
-       "luogo": "Studio del docente",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-02-14",
        "docenti": "NIGROTTI GABRIELE FERRARA STEFANO GJETJA FREDI",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -82584,18 +82524,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-23",
        "iscrizioni_al": "2027-02-19",
-       "docenti": "DI GENNARO PATRIZIA FRANZETTI ANDREA ZAMPOLLI JESSICA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "14:00",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-22",
        "docenti": "DI GENNARO PATRIZIA FRANZETTI ANDREA ZAMPOLLI JESSICA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -102906,18 +102834,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "08:30",
-       "luogo": "U9-04 con Podio [KOINE' ex U9]",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "TAGINI ANGELA PRUNAS ANTONIO SANTONA ALESSANDRA MARIA ROBERTA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-30",
        "ora": "08:30",
        "luogo": "aula virtuale",
@@ -106006,18 +105922,6 @@
        "iscrizioni_dal": "2027-01-02",
        "iscrizioni_al": "2027-01-29",
        "docenti": "GRECO CLAUDIO COSENTINO UGO RENATO BONATI LAURA TRIFILETTI VANIRA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-08",
-       "ora": "09:30",
-       "luogo": "U3-05 con Podio [BIOS ex U3]",
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-01-09",
-       "iscrizioni_al": "2027-02-05",
-       "docenti": "BONATI LAURA COSENTINO UGO RENATO GRECO CLAUDIO TRIFILETTI VANIRA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -115368,18 +115272,6 @@
        "iscrizioni_dal": "2027-01-21",
        "iscrizioni_al": "2027-02-07",
        "docenti": "RESTELLI ENRICO RINO SABBIONI MICOL SEMEGHINI DANILO SPOLAORE PIERGIUSEPPE",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "SPOLAORE PIERGIUSEPPE SEMEGHINI DANILO ARRIGONI ALESSANDRO RESTELLI ENRICO RINO SABBIONI MICOL",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -130714,18 +130606,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "DINES NICHOLAS GRÜNING BARBARA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "14:30",
        "luogo": "U6-01b con Podio [AGORA' ex U6]",
@@ -130745,18 +130625,6 @@
        "iscrizioni_dal": "2027-01-26",
        "iscrizioni_al": "2027-02-14",
        "docenti": "GHISLENI GIANMAURIZIO ARGENTIN GIANLUCA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-14",
-       "docenti": "DINES NICHOLAS GRÜNING BARBARA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -132199,18 +132067,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-13",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GHIGLIETTI ANDREA SOLARO NADIA TARANTINO GIULIA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-01",
        "ora": "10:30",
        "luogo": "aula da definire",
@@ -132223,48 +132079,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-22",
-       "iscrizioni_al": "2027-02-02",
-       "docenti": "SOLARO NADIA GHIGLIETTI ANDREA TARANTINO GIULIA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-09",
-       "ora": "14:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "GHIGLIETTI ANDREA SOLARO NADIA TARANTINO GIULIA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-15",
        "ora": "10:30",
        "luogo": "aula da definire",
        "modalita": "scritto",
        "iscrizioni_dal": "2027-02-01",
        "iscrizioni_al": "2027-02-12",
-       "docenti": "SOLARO NADIA GHIGLIETTI ANDREA TARANTINO GIULIA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-16",
        "docenti": "SOLARO NADIA GHIGLIETTI ANDREA TARANTINO GIULIA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -132533,30 +132353,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "14:30",
-       "luogo": "U7-17 [CIVITAS ex U7]",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-10-29",
-       "iscrizioni_al": "2026-11-09",
-       "docenti": "AMATI VIVIANA RIMOLDI STEFANIA MARIA LORENZA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-26",
-       "ora": "10:00",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-12",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "AMATI VIVIANA RIMOLDI STEFANIA MARIA LORENZA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": "09:00",
        "luogo": "aula da definire",
@@ -132576,18 +132372,6 @@
        "iscrizioni_dal": "2027-02-02",
        "iscrizioni_al": "2027-02-13",
        "docenti": "TERZERA LAURA AMATI VIVIANA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-19",
-       "ora": "14:00",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-02-05",
-       "iscrizioni_al": "2027-02-16",
-       "docenti": "AMATI VIVIANA RIMOLDI STEFANIA MARIA LORENZA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -156783,18 +156567,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "BAJONI DANIELE PRATI ENRICO",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:00",
        "luogo": "L'esame si terrà presso l'Università di Pavia",
@@ -156802,18 +156574,6 @@
        "iscrizioni_dal": "2026-12-23",
        "iscrizioni_al": "2027-01-15",
        "docenti": "BISIO ALESSANDRO BAJONI DANIELE",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-11",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "BAJONI DANIELE PRATI ENRICO",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -156838,18 +156598,6 @@
        "iscrizioni_dal": "2027-01-26",
        "iscrizioni_al": "2027-02-18",
        "docenti": "BISIO ALESSANDRO BAJONI DANIELE",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-26",
-       "ora": "10:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-19",
-       "docenti": "BAJONI DANIELE PRATI ENRICO",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -179045,18 +178793,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-12",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-09",
-       "docenti": "DE CAPITANI LUCIO",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "08:30",
        "luogo": "LAB908 (U9a) [LIB - Laboratori Informatici d'Ateneo]",
@@ -179069,18 +178805,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-30",
-       "docenti": "DE CAPITANI LUCIO",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-05",
        "ora": "08:30",
        "luogo": "aula da definire",
@@ -179088,18 +178812,6 @@
        "iscrizioni_dal": "2027-03-19",
        "iscrizioni_al": "2027-04-02",
        "docenti": "CAZZARO MANUELA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-06",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-03-19",
-       "iscrizioni_al": "2027-04-03",
-       "docenti": "DE CAPITANI LUCIO",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -179518,18 +179230,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "NATALE PIERGIOVANNA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "08:30",
        "luogo": "U1-03 con Podio [ATLAS ex U1]",
@@ -179554,18 +179254,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-03",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2026-12-23",
-       "iscrizioni_al": "2027-01-31",
-       "docenti": "NATALE PIERGIOVANNA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-08",
        "ora": "13:30",
        "luogo": "aula da definire",
@@ -179573,18 +179261,6 @@
        "iscrizioni_dal": "2027-03-19",
        "iscrizioni_al": "2027-04-05",
        "docenti": "CASSESE GIANLUCA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-04-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto e orale",
-       "iscrizioni_dal": "2027-03-19",
-       "iscrizioni_al": "2027-04-06",
-       "docenti": "NATALE PIERGIOVANNA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -189433,18 +189109,6 @@
        "iscrizioni_dal": "2026-12-22",
        "iscrizioni_al": "2027-01-08",
        "docenti": "",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-11",
-       "ora": "09:30",
-       "luogo": "aula virtuale",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-22",
-       "iscrizioni_al": "2027-01-08",
-       "docenti": "PAOLETTI FRANCESCO GIOVANNI",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -235981,30 +235645,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "10:30",
-       "luogo": "U9-03 [KOINE' ex U9]",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-25",
-       "docenti": "MANFREDI NORBERTO BEVERINA LUCA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "10:30",
-       "luogo": "aula da definire",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-26",
-       "iscrizioni_al": "2027-02-22",
-       "docenti": "MANFREDI NORBERTO BEVERINA LUCA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-04-22",
        "ora": "10:30",
        "luogo": null,
@@ -242562,30 +242202,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-17",
        "iscrizioni_al": "2026-11-13",
-       "docenti": "MAGGI VALTER ALBANI SAMUEL DELMONTE BARBARA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "14:00",
-       "luogo": "Studio del docente",
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-22",
-       "docenti": "MAGGI VALTER ALBANI SAMUEL DELMONTE BARBARA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-22",
-       "ora": "14:00",
-       "luogo": "Studio del docente",
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-19",
        "docenti": "MAGGI VALTER ALBANI SAMUEL DELMONTE BARBARA",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -263587,18 +263203,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "14:30",
-       "luogo": "U7-11 con Podio [CIVITAS ex U7]",
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-12",
-       "docenti": "COLLEONI MATTEO MUGNANO SILVIA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "14:30",
        "luogo": "&#8203;studio del docente - U7 III piano aula 3072",
@@ -267354,18 +266958,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-31",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "PURPURA LUCA RESTELLI ENRICO RINO SEMEGHINI DANILO",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "09:30",
        "luogo": "aula virtuale",
        "modalita": "orale",
@@ -267432,18 +267024,6 @@
        "iscrizioni_dal": "2027-01-21",
        "iscrizioni_al": "2027-02-07",
        "docenti": "SPOLAORE PIERGIUSEPPE SEMEGHINI DANILO ARRIGONI ALESSANDRO RESTELLI ENRICO RINO SABBIONI MICOL",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "PURPURA LUCA RESTELLI ENRICO RINO SEMEGHINI DANILO",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -268064,18 +267644,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-24",
-       "docenti": "GOZZI MATTEO DANOVI FILIPPO",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
        "ora": "08:30",
        "luogo": "aula virtuale",
        "modalita": "orale",
@@ -268142,18 +267710,6 @@
        "iscrizioni_dal": "2027-01-21",
        "iscrizioni_al": "2027-02-07",
        "docenti": "VILLA ALBERTO FERRARIS FEDERICO MARUFFI RITA VANZ MARIA CRISTINA",
-       "note": null,
-       "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "GOZZI MATTEO DANOVI FILIPPO",
        "note": null,
        "fonte": "https://unimib.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },

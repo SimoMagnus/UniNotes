@@ -6897,18 +6897,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "16:00",
        "luogo": null,
@@ -6927,18 +6915,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -12831,6 +12807,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-05",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-09-17",
+       "iscrizioni_al": "2026-10-02",
+       "docenti": "ANTOCI ANGELO RUSSU PAOLO",
+       "note": null,
+       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "10:00",
        "luogo": null,
@@ -13137,6 +13125,18 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-05",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-09-17",
+       "iscrizioni_al": "2026-10-02",
+       "docenti": "ANTOCI ANGELO RUSSU PAOLO",
+       "note": null,
+       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
       {
        "tipo": "appello",
        "data": "2027-01-25",
@@ -48422,36 +48422,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -51524,18 +51500,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-19",
-       "docenti": "DEPALMAS ANNA BULLA CLAUDIO FADDA NOEMI FUNDONI GIOVANNA TEATINI ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-09",
        "docenti": "DEPALMAS ANNA BULLA CLAUDIO FADDA NOEMI FUNDONI GIOVANNA TEATINI ALESSANDRO",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -58955,36 +58919,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -63262,36 +63202,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -90284,36 +90200,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -91385,18 +91277,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "16:00",
        "luogo": null,
@@ -91415,18 +91295,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -92855,36 +92723,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA FERRI GIOVANNA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -95869,18 +95713,6 @@
        "iscrizioni_dal": "2026-09-06",
        "iscrizioni_al": "2026-10-04",
        "docenti": "COMENALE PINTO MICHELE MARIA LAMON MARCELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PRUNEDDU GIOVANNI COMENALE PINTO MICHELE MARIA LAMON MARCELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -99698,18 +99530,6 @@
        "iscrizioni_dal": "2026-09-06",
        "iscrizioni_al": "2026-10-04",
        "docenti": "COMENALE PINTO MICHELE MARIA LAMON MARCELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PRUNEDDU GIOVANNI COMENALE PINTO MICHELE MARIA LAMON MARCELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -107486,18 +107306,6 @@
        "iscrizioni_dal": "2026-11-18",
        "iscrizioni_al": "2026-12-14",
        "docenti": "GUERRINI VALENTINA PANDOLFI LUISA PRUNERI FABIO",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "12:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-17",
-       "docenti": "GUERRINI VALENTINA MASCIA MARIA LIDIA PRUNERI FABIO",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -129451,18 +129259,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PRUNEDDU GIOVANNI COMENALE PINTO MICHELE MARIA LAMON MARCELLA MASALA LAURA MARIA SPERANZA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "08:30",
        "luogo": null,
@@ -137954,18 +137750,6 @@
        "iscrizioni_dal": "2026-09-06",
        "iscrizioni_al": "2026-10-04",
        "docenti": "COMENALE PINTO MICHELE MARIA LAMON MARCELLA MASALA LAURA MARIA SPERANZA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PRUNEDDU GIOVANNI COMENALE PINTO MICHELE MARIA LAMON MARCELLA MASALA LAURA MARIA SPERANZA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -148735,18 +148519,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-09",
-       "docenti": "DEPALMAS ANNA BULLA CLAUDIO FADDA NOEMI FUNDONI GIOVANNA TEATINI ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "09:00",
        "luogo": null,
@@ -151387,18 +151159,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-06",
        "iscrizioni_al": "2027-01-19",
-       "docenti": "DEPALMAS ANNA BULLA CLAUDIO FADDA NOEMI FUNDONI GIOVANNA TEATINI ALESSANDRO",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-27",
-       "iscrizioni_al": "2027-02-09",
        "docenti": "DEPALMAS ANNA BULLA CLAUDIO FADDA NOEMI FUNDONI GIOVANNA TEATINI ALESSANDRO",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -206430,36 +206190,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "CAMARDA ANTONELLA ALTEA GIULIANA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -206599,36 +206335,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -208168,36 +207880,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-31",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -210212,36 +209900,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-08",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-24",
-       "iscrizioni_al": "2027-01-06",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
        "iscrizioni_dal": "2027-01-05",
        "iscrizioni_al": "2027-01-18",
-       "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-18",
-       "iscrizioni_al": "2027-01-31",
        "docenti": "ALTEA GIULIANA CAMARDA ANTONELLA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -253989,18 +253653,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "BANDIERA PASQUALE MOLICOTTI PAOLA PEANA ALESSANDRA TIZIANA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -258744,18 +258396,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-11-12",
        "iscrizioni_al": "2027-01-02",
-       "docenti": "BANDIERA PASQUALE MOLICOTTI PAOLA PEANA ALESSANDRA TIZIANA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2027-01-21",
-       "iscrizioni_al": "2027-02-03",
        "docenti": "BANDIERA PASQUALE MOLICOTTI PAOLA PEANA ALESSANDRA TIZIANA",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -268631,18 +268271,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "08:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "PRUNEDDU GIOVANNI COMENALE PINTO MICHELE MARIA LAMON MARCELLA",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "08:30",
        "luogo": null,
@@ -269353,18 +268981,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-09-21",
        "iscrizioni_al": "2026-10-19",
-       "docenti": "SERRA MARIA LUISA CAMPUS MARCO GIOVANNI VULLO ENZO",
-       "note": null,
-       "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "15:30",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-14",
        "docenti": "SERRA MARIA LUISA CAMPUS MARCO GIOVANNI VULLO ENZO",
        "note": null,
        "fonte": "https://uniss.esse3.cineca.it/ListaAppelliOfferta.do"

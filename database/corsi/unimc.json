@@ -18407,36 +18407,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "PIEROSARA SILVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-03",
        "iscrizioni_al": "2027-01-15",
-       "docenti": "PIEROSARA SILVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-26",
        "docenti": "PIEROSARA SILVIA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -22247,36 +22223,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "PIEROSARA SILVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-03",
        "iscrizioni_al": "2027-01-15",
-       "docenti": "PIEROSARA SILVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-26",
        "docenti": "PIEROSARA SILVIA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -30204,18 +30156,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "MESCHINI MICHELA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "15:00",
        "luogo": null,
@@ -30508,18 +30448,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "MARTELLINI MANUELA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-09",
@@ -35154,18 +35082,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-10",
-       "iscrizioni_al": "2027-01-23",
-       "docenti": "MESCHINI MICHELA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "15:00",
        "luogo": null,
@@ -35238,18 +35154,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "MARTELLINI MANUELA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-09",
@@ -45159,18 +45063,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-01",
-       "iscrizioni_al": "2026-12-14",
-       "docenti": "LAROCCA GIUSEPPINA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-17",
@@ -67025,13 +66917,62 @@
        "citazione": "R.Bin - G.Pitruzzella, Diritto costituzionale, Giappichelli, Torino, ultima edizione"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-09",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2026-12-04",
+       "docenti": "BENELLI FILIPPO",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-01",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "BENELLI FILIPPO",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-22",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "BENELLI FILIPPO",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-24",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-12",
+       "iscrizioni_al": "2027-02-19",
+       "docenti": "BENELLI FILIPPO",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-14-scienze-per-i-servizi-giuridici-sa02-p",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "M01-0004",
@@ -76666,13 +76607,62 @@
        "citazione": "(A) M. Stronati, «Un’oncia di pratica». Enrico Ferri e la rivista «La Scuola Positiva», in L. Lacchè, M. Stronati (a cura di), «Una tribuna per le scienze criminali. La 'cultura' delle Riviste nel dibattito penalistico tra Otto e Novecento», Macerata, eum edizioni università macerata, 2012, pp. 97-117"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-12-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-27",
+       "iscrizioni_al": "2026-12-04",
+       "docenti": "STRONATI MONICA",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-01",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "STRONATI MONICA",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-03",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-01-22",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "STRONATI MONICA",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-23",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-02-12",
+       "iscrizioni_al": "2027-02-19",
+       "docenti": "STRONATI MONICA",
+       "note": null,
+       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unimc.coursecatalogue.cineca.it",
      "verificato_il": "2026-12-04",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unimc-l-14-scienze-per-i-servizi-giuridici-je16",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "D044_P",
@@ -78695,18 +78685,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2026-12-13",
-       "docenti": "SALVADEGO LAURA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-13",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-29",
-       "iscrizioni_al": "2027-01-09",
        "docenti": "SALVADEGO LAURA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -80943,36 +80921,12 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-03",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "PIEROSARA SILVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-03",
        "iscrizioni_al": "2027-01-15",
-       "docenti": "PIEROSARA SILVIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-26",
        "docenti": "PIEROSARA SILVIA",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -109188,18 +109142,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "MARTELLINI MANUELA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-10",
        "ora": "10:00",
        "luogo": null,
@@ -111280,18 +111222,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CIOTTI MARIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
        "ora": "14:00",
        "luogo": null,
        "modalita": "orale",
@@ -112567,18 +112497,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "MARTELLINI MANUELA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-10",
@@ -131999,18 +131917,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-26",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "SERNANI PAOLO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -132053,18 +131959,6 @@
        "iscrizioni_dal": "2026-12-31",
        "iscrizioni_al": "2027-01-12",
        "docenti": "CAPACCIOLI STEFANO",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-14",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "SERNANI PAOLO",
        "note": null,
        "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -150107,18 +150001,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CIOTTI MARIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
        "ora": "14:00",
        "luogo": null,
        "modalita": "orale",
@@ -150715,18 +150597,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CIOTTI MARIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-09",
@@ -157563,18 +157433,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CIOTTI MARIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
        "ora": "14:00",
        "luogo": null,
        "modalita": "orale",
@@ -158047,18 +157905,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CIOTTI MARIA",
-       "note": null,
-       "fonte": "https://unimc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-09",

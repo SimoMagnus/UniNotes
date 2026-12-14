@@ -76390,18 +76390,6 @@
        "docenti": "SERRITELLA ANTONIA",
        "note": null,
        "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-07",
-       "docenti": "SERRITELLA ANTONIA",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unisa.coursecatalogue.cineca.it",
@@ -76509,18 +76497,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-21",
        "iscrizioni_al": "2027-02-06",
-       "docenti": "SERRITELLA ANTONIA",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-12",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-23",
-       "iscrizioni_al": "2027-02-07",
        "docenti": "SERRITELLA ANTONIA",
        "note": null,
        "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -78982,48 +78958,12 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-08",
        "ora": "09:00",
        "luogo": null,
        "modalita": "orale",
        "iscrizioni_dal": "2026-12-21",
        "iscrizioni_al": "2027-01-03",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-15",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-10",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-16",
-       "iscrizioni_al": "2027-01-27",
        "docenti": "SALERNO VINCENZO",
        "note": null,
        "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -86801,18 +86741,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:30",
        "luogo": null,
@@ -87863,18 +87791,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-15",
@@ -185005,18 +184921,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-15",
        "ora": "09:00",
        "luogo": null,
@@ -232617,18 +232521,6 @@
        "docenti": "AMODIO TERESA",
        "note": null,
        "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "AMODIO TERESA",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unisa.coursecatalogue.cineca.it",
@@ -232712,18 +232604,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-15",
        "iscrizioni_al": "2027-02-04",
-       "docenti": "AMODIO TERESA",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-02-06",
        "docenti": "AMODIO TERESA",
        "note": null,
        "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -238351,18 +238231,6 @@
        "docenti": "AMODIO TERESA",
        "note": null,
        "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-01-15",
-       "iscrizioni_al": "2027-02-06",
-       "docenti": "AMODIO TERESA",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://unisa.coursecatalogue.cineca.it",
@@ -239118,18 +238986,6 @@
      "url": "https://unisa.coursecatalogue.cineca.it/insegnamenti/2026/523399/2025/10003?coorte=2025",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-23",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "SALERNO VINCENZO",
-       "note": null,
-       "fonte": "https://unisa.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-15",

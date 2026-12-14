@@ -5211,6 +5211,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-08-30",
+       "ora": "08:30",
+       "luogo": "AULA L [COMPLESSO MALDURA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FERRONI GIOVANNI",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-13",
        "ora": "08:30",
        "luogo": "AULA I [COMPLESSO MALDURA]",
@@ -19651,18 +19663,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "08:00",
-       "luogo": "1B, 1C [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MOGNATO MADDALENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "14:00",
        "luogo": "0A, 0H [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
@@ -19699,30 +19699,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "12:00",
-       "luogo": "1B, 1C [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MOGNATO MADDALENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-18",
-       "ora": "08:00",
-       "luogo": "1B [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MOGNATO MADDALENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-21",
        "ora": "09:00",
        "luogo": "0F [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
@@ -19735,18 +19711,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-02",
-       "ora": "10:00",
-       "luogo": "1B [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MOGNATO MADDALENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-05",
        "ora": "09:00",
        "luogo": "0G [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
@@ -19754,18 +19718,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "VEZZI ALESSANDRO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-03",
-       "ora": "10:00",
-       "luogo": "1B [COMPLESSO DIDATTICO DI BIOMEDICINA FIORE DI BOTTA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MOGNATO MADDALENA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -36754,6 +36706,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-21",
+       "ora": "09:30",
+       "luogo": "INFORMATICA [CENTRO INTERCHIMICO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "BADOCCO DENIS, FRASCONI MARCO, CAPPELLIN LUCA",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2026-10-26",
        "ora": "15:30",
        "luogo": null,
@@ -37245,18 +37209,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "STELLA RENATO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-14",
-       "ora": "11:00",
-       "luogo": "AULA H [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MAGAUDDA PAOLO",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -77719,6 +77671,18 @@
       {
        "tipo": "appello",
        "data": "2027-06-22",
+       "ora": "09:00",
+       "luogo": "Campagnola 2 [COMPLESSO DIDATTICO CAMPAGNOLA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FRANCIA ENRICO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-07",
        "ora": "09:00",
        "luogo": "Campagnola 2 [COMPLESSO DIDATTICO CAMPAGNOLA]",
        "modalita": null,
@@ -138387,6 +138351,30 @@
        "docenti": "BARUMERLI ROBERTO, GERONAZZO MICHELE",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "09:00",
+       "luogo": "VM13 lab., VM14 lab., VM10 lab. [NUOVO VIALE MARGHERITA - VICENZA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "BARUMERLI ROBERTO, GERONAZZO MICHELE",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "09:00",
+       "luogo": "VM13 lab., VM14 lab., VM10 lab. [NUOVO VIALE MARGHERITA - VICENZA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "BARUMERLI ROBERTO, GERONAZZO MICHELE",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unipd.coursecatalogue.cineca.it",
@@ -140082,18 +140070,6 @@
        "data": "2027-01-28",
        "ora": "14:30",
        "luogo": "VM7, VM8, VM9 [NUOVO VIALE MARGHERITA - VICENZA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "QUARESIMIN MARINO, CARRARO PAOLO ANDREA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "14:30",
-       "luogo": "VM8 [NUOVO VIALE MARGHERITA - VICENZA]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -148368,6 +148344,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": "14:30",
+       "luogo": "VM8, VM9 [NUOVO VIALE MARGHERITA - VICENZA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "BAGGIO GIACOMO, TICOZZI FRANCESCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "09:30",
        "luogo": "VM9 [NUOVO VIALE MARGHERITA - VICENZA]",
@@ -148465,18 +148453,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-28",
-       "ora": "14:30",
-       "luogo": "VM7, VM8, VM9 [NUOVO VIALE MARGHERITA - VICENZA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MARAGONI LUCIO, PONTEFISSO ALESSANDRO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-02-15",
@@ -148924,18 +148900,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-09",
-       "ora": "15:00",
-       "luogo": "VM7 [NUOVO VIALE MARGHERITA - VICENZA]",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "TOAZZA RICCARDO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
        "ora": "15:00",
        "luogo": "VM7 [NUOVO VIALE MARGHERITA - VICENZA]",
        "modalita": "scritto",
@@ -151530,6 +151494,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-19",
+       "ora": "14:30",
+       "luogo": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "LUCCHINI FRANCESCO, MARCONATO NICOLO'",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "09:30",
        "luogo": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
@@ -151537,6 +151513,42 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": null,
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "10:30",
+       "luogo": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "LUCCHINI FRANCESCO, MARCONATO NICOLO'",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-17",
+       "ora": "14:30",
+       "luogo": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "LUCCHINI FRANCESCO, MARCONATO NICOLO'",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-09",
+       "ora": "10:30",
+       "luogo": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "LUCCHINI FRANCESCO, MARCONATO NICOLO'",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }
@@ -153437,6 +153449,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "14:30",
+       "luogo": "H2, H3 [HUB]",
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-01",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "ZANELLI LORENZO, DI SIA PAOLO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-17",
        "ora": "14:30",
        "luogo": "H4 [HUB]",
@@ -155247,6 +155271,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "14:00",
+       "luogo": "N, M [COMPLESSO INGEGNERIA VIA MARZOLO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "GIUSTERI GIULIO GIUSEPPE, FAVRETTI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "10:30",
        "luogo": "M2 [COMPLESSO INGEGNERIA MECCANICA]",
@@ -155266,6 +155302,18 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "FAVRETTI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "14:00",
+       "luogo": "N, M [COMPLESSO INGEGNERIA VIA MARZOLO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "GIUSTERI GIULIO GIUSEPPE, FAVRETTI MARCO",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -155295,6 +155343,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-02",
+       "ora": "14:00",
+       "luogo": "N [COMPLESSO INGEGNERIA VIA MARZOLO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "GIUSTERI GIULIO GIUSEPPE, FAVRETTI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-13",
        "ora": "12:30",
        "luogo": "M2 [COMPLESSO INGEGNERIA MECCANICA]",
@@ -155302,6 +155362,18 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "PINZARI GABRIELLA",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-17",
+       "ora": "14:00",
+       "luogo": "N [COMPLESSO INGEGNERIA VIA MARZOLO]",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "GIUSTERI GIULIO GIUSEPPE, FAVRETTI MARCO",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }
@@ -171358,6 +171430,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-08-30",
+       "ora": "08:30",
+       "luogo": "AULA L [COMPLESSO MALDURA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FERRONI GIOVANNI",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-03",
        "ora": "08:30",
        "luogo": "Campagnola 3 [COMPLESSO DIDATTICO CAMPAGNOLA]",
@@ -184995,36 +185079,12 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "13 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-30",
        "iscrizioni_al": "2027-01-25",
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
        "docenti": "FIN MONICA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
@@ -185043,18 +185103,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-25",
        "ora": "08:30",
        "luogo": "13 [COMPLESSO BEATO PELLEGRINO]",
@@ -185067,33 +185115,9 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-09",
        "ora": "08:30",
        "luogo": "13 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -211475,18 +211499,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
-       "ora": "09:30",
-       "luogo": "1C150 [TORRE ARCHIMEDE]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FASSO' FRANCESCO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-20",
@@ -247914,30 +247926,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "16:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "14:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "12:30",
        "luogo": "Campagnola 4 [COMPLESSO DIDATTICO CAMPAGNOLA]",
@@ -247969,54 +247957,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "TASSONI SERENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "14:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "16:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "14:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "12:00",
-       "luogo": "A (platea) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -248094,18 +248034,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "14:00",
-       "luogo": "3I [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-08",
        "ora": "15:30",
        "luogo": "3I [PSICOLOGIA 2]",
@@ -248113,18 +248041,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "TASSONI SERENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "14:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -248149,30 +248065,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "FALCO ALESSANDRA, GIRARDI DAMIANO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": "3H [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "15:00",
-       "luogo": "2D [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }
@@ -297827,6 +297719,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "13:30",
+       "luogo": "2D [PSICOLOGIA 2]",
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-24",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "VALENZA ELOISA, LUNGHI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-14",
        "ora": "08:30",
        "luogo": "4N, 4T [PSICOLOGIA 2]",
@@ -297846,6 +297750,18 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "LEO IRENE, LUNGHI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "13:30",
+       "luogo": "A (platea) [PSICOLOGIA 3]",
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "VALENZA ELOISA, LUNGHI MARCO",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -297899,6 +297815,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-04",
+       "ora": "09:00",
+       "luogo": "B (galleria) [PSICOLOGIA 3]",
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-15",
+       "iscrizioni_al": "2027-05-31",
+       "docenti": "VALENZA ELOISA, LUNGHI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-05",
+       "ora": "09:30",
+       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-15",
+       "iscrizioni_al": "2027-07-01",
+       "docenti": "VALENZA ELOISA, LUNGHI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-06",
        "ora": "09:30",
        "luogo": "3I [PSICOLOGIA 2]",
@@ -297930,6 +297870,18 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "LEO IRENE, LUNGHI MARCO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-08-26",
+       "ora": "08:30",
+       "luogo": "3I [PSICOLOGIA 2]",
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-06",
+       "iscrizioni_al": "2027-08-22",
+       "docenti": "VALENZA ELOISA, LUNGHI MARCO",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -311818,42 +311770,6 @@
       {
        "tipo": "appello",
        "data": "2027-02-01",
-       "ora": "10:30",
-       "luogo": "8 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "NERESINI FEDERICO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "10:30",
-       "luogo": "8 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "NERESINI FEDERICO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "10:30",
-       "luogo": "8 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "NERESINI FEDERICO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-08-30",
        "ora": "10:30",
        "luogo": "8 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
@@ -332676,6 +332592,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-08-30",
+       "ora": "08:30",
+       "luogo": "AULA L [COMPLESSO MALDURA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FERRONI GIOVANNI",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-03",
        "ora": "08:30",
        "luogo": "Campagnola 3 [COMPLESSO DIDATTICO CAMPAGNOLA]",
@@ -340332,6 +340260,18 @@
        "data": "2027-06-30",
        "ora": "08:30",
        "luogo": "SALA SCATTOLA [COMPLESSO MALDURA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FERRONI GIOVANNI",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-08-30",
+       "ora": "08:30",
+       "luogo": "AULA L [COMPLESSO MALDURA]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -445906,42 +445846,6 @@
        "docenti": "FERRO NICOLA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-17",
-       "ora": "08:30",
-       "luogo": "Ce [POLO DIDATTICO DI VIA GRADENIGO]",
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FERRO NICOLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-05",
-       "ora": "13:00",
-       "luogo": "Ce [POLO DIDATTICO DI VIA GRADENIGO]",
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FERRO NICOLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-08-25",
-       "ora": "13:00",
-       "luogo": "Ce [POLO DIDATTICO DI VIA GRADENIGO]",
-       "modalita": "scritto+orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FERRO NICOLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unipd.coursecatalogue.cineca.it",
@@ -455968,33 +455872,9 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "11 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -461113,30 +460993,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "08:30",
-       "luogo": "SALA SEMINARI [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MURAT ZULEIKA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "08:30",
-       "luogo": "SALA SEMINARI [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MURAT ZULEIKA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-06-17",
@@ -475089,18 +474945,6 @@
       {
        "tipo": "appello",
        "data": "2027-07-07",
-       "ora": "08:30",
-       "luogo": "H [COMPLESSO INGEGNERIA VIA MARZOLO]",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FABRIS MASSIMO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
        "ora": "11:00",
        "luogo": "H [COMPLESSO INGEGNERIA VIA MARZOLO]",
        "modalita": "orale",
@@ -487067,33 +486911,9 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "11 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -492767,36 +492587,12 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "13 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": "orale",
        "iscrizioni_dal": "2026-11-30",
        "iscrizioni_al": "2027-01-25",
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
        "docenti": "FIN MONICA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
@@ -492815,18 +492611,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-25",
        "ora": "08:30",
        "luogo": "13 [COMPLESSO BEATO PELLEGRINO]",
@@ -492839,33 +492623,9 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-09",
        "ora": "08:30",
        "luogo": "13 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FIN MONICA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-01",
-       "ora": "08:30",
-       "luogo": "14 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -496351,33 +496111,9 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "11 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -502009,18 +501745,6 @@
        "data": "2027-06-16",
        "ora": "08:30",
        "luogo": "3 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PIVA MARIKA, BETTONI ANNA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-29",
-       "ora": "08:30",
-       "luogo": "7 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -531682,18 +531406,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-19",
-       "ora": "08:30",
-       "luogo": "H [COMPLESSO INGEGNERIA VIA MARZOLO]",
-       "modalita": "orale",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "FABRIS MASSIMO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
        "ora": "11:00",
        "luogo": "H [COMPLESSO INGEGNERIA VIA MARZOLO]",
        "modalita": "orale",
@@ -545780,18 +545492,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "16:00",
-       "luogo": "H6, H7, H10 [HUB]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "ROSATI GIULIO, BOSCHETTI GIOVANNI",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "08:30",
        "luogo": "M9 [COMPLESSO INGEGNERIA MECCANICA]",
@@ -554620,30 +554320,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "14:00",
-       "luogo": "AULA M [COMPLESSO LIVIANO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "COPPOLA ALESSANDRA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:00",
-       "luogo": "AULA M [COMPLESSO LIVIANO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "COPPOLA ALESSANDRA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-01",
        "ora": "08:30",
        "luogo": "AULA A [COMPLESSO LIVIANO]",
@@ -556329,18 +556005,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "FILM CAPITANIATO [PALAZZO DEL CAPITANIO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GULLINO SILVIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "5 CAPITANIATO [PALAZZO DEL CAPITANIO]",
@@ -556348,18 +556012,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "SALIS RITA MARIA GAVINA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "08:30",
-       "luogo": "FILM CAPITANIATO [PALAZZO DEL CAPITANIO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GULLINO SILVIA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -564073,33 +563725,9 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "11 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -573279,18 +572907,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-29",
-       "ora": "08:30",
-       "luogo": "7 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PIVA MARIKA, BETTONI ANNA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-13",
        "ora": "08:30",
        "luogo": "7 [COMPLESSO BEATO PELLEGRINO]",
@@ -578689,18 +578305,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-22",
-       "ora": "14:30",
-       "luogo": "LAB 3E [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CASTELLO ERIK",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
        "ora": "08:30",
        "luogo": "LAB 3E [CENTRO LINGUISTICO DI ATENEO (CLA)]",
        "modalita": null,
@@ -578718,18 +578322,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2027-01-28",
-       "docenti": "CASTELLO ERIK",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "14:30",
-       "luogo": "LAB 3E [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
        "docenti": "CASTELLO ERIK",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
@@ -596836,33 +596428,9 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "AULA G [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CUTINI SIMONE",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": "09:00",
        "luogo": "CAL2 [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CUTINI SIMONE",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-04",
-       "ora": "08:30",
-       "luogo": "AULA G [COMPLESSO MALDURA]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -596884,18 +596452,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-06-17",
-       "ora": "08:30",
-       "luogo": "CAL1 [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CUTINI SIMONE",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-30",
        "ora": "14:30",
        "luogo": "CAL2 [COMPLESSO MALDURA]",
@@ -596908,33 +596464,9 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-01",
-       "ora": "08:30",
-       "luogo": "CAL1 [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CUTINI SIMONE",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-08-25",
        "ora": "09:00",
        "luogo": "CAL2 [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "CUTINI SIMONE",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-03",
-       "ora": "08:30",
-       "luogo": "AULA G [COMPLESSO MALDURA]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -606474,30 +606006,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "16:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "14:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:30",
        "luogo": "H207 [CENSER - CUBO - ROVIGO]",
@@ -606529,54 +606037,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "TASSONI SERENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "14:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "16:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "14:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "12:00",
-       "luogo": "A (platea) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -606642,18 +606102,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "14:00",
-       "luogo": "3I [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-08",
        "ora": "15:30",
        "luogo": "3I [PSICOLOGIA 2]",
@@ -606666,18 +606114,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "14:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-08-26",
        "ora": "15:30",
        "luogo": "4M [PSICOLOGIA 2]",
@@ -606685,30 +606121,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "SUITNER CATERINA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": "3H [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "15:00",
-       "luogo": "2D [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -611015,18 +610427,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": "AULA DIDATTICA [PALAZZO GRASSI - CHIOGGIA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "VEZZI ALESSANDRO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-25",
@@ -617031,66 +616431,6 @@
        "ora": "09:00",
        "luogo": "LABTA [TORRE ARCHIMEDE]",
        "modalita": "altro",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MARETTO STEFANO, FACHINI MARCO, POLCI MARIA LETIZIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "13:30",
-       "luogo": "LABTA [TORRE ARCHIMEDE]",
-       "modalita": "altro",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MARETTO STEFANO, FACHINI MARCO, POLCI MARIA LETIZIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-05",
-       "ora": "08:30",
-       "luogo": "4T [PSICOLOGIA 2]",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MARETTO STEFANO, FACHINI MARCO, POLCI MARIA LETIZIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "11:00",
-       "luogo": "4R [PSICOLOGIA 2]",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MARETTO STEFANO, FACHINI MARCO, POLCI MARIA LETIZIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-08",
-       "ora": "10:00",
-       "luogo": "4R [PSICOLOGIA 2]",
-       "modalita": "scritto",
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MARETTO STEFANO, FACHINI MARCO, POLCI MARIA LETIZIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-14",
-       "ora": "10:00",
-       "luogo": "4R [PSICOLOGIA 2]",
-       "modalita": "scritto",
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "MARETTO STEFANO, FACHINI MARCO, POLCI MARIA LETIZIA",
@@ -698784,30 +698124,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "14:00",
-       "luogo": "AULA M [COMPLESSO LIVIANO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "COPPOLA ALESSANDRA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:00",
-       "luogo": "AULA M [COMPLESSO LIVIANO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "COPPOLA ALESSANDRA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-09-01",
        "ora": "08:30",
        "luogo": "AULA A [COMPLESSO LIVIANO]",
@@ -704580,57 +703896,9 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "14:30",
-       "luogo": "1 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BERTOCCI DAVIDE, MERLIN STELLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "14:30",
-       "luogo": "1 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BERTOCCI DAVIDE, MERLIN STELLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-22",
-       "ora": "14:30",
-       "luogo": "1 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BERTOCCI DAVIDE, MERLIN STELLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-24",
        "ora": "14:30",
        "luogo": "7 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "BERTOCCI DAVIDE, MERLIN STELLA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "14:30",
-       "luogo": "1 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -719937,33 +719205,9 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-21",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "08:30",
        "luogo": "11 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SELMI ELISABETTA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-11",
-       "ora": "08:30",
-       "luogo": "5 [COMPLESSO BEATO PELLEGRINO]",
        "modalita": null,
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
@@ -750439,42 +749683,6 @@
        "docenti": "SCHETTINI LAURA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-21",
-       "ora": "09:00",
-       "luogo": "AIS5 [PALAZZO EX ECA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SCHETTINI LAURA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-07",
-       "ora": "09:00",
-       "luogo": "AIS5 [PALAZZO EX ECA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SCHETTINI LAURA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "09:00",
-       "luogo": "AIS5 [PALAZZO EX ECA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "SCHETTINI LAURA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unipd.coursecatalogue.cineca.it",
@@ -758979,18 +758187,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "10:30",
-       "luogo": "8 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "NERESINI FEDERICO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-29",
        "ora": "14:30",
        "luogo": "AULA B [COMPLESSO MALDURA]",
@@ -758998,18 +758194,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "GIARDULLO PAOLO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-01",
-       "ora": "10:30",
-       "luogo": "8 [COMPLESSO BEATO PELLEGRINO]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "NERESINI FEDERICO",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -764061,6 +763245,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-07",
+       "ora": "09:00",
+       "luogo": "Campagnola 2 [COMPLESSO DIDATTICO CAMPAGNOLA]",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FRANCIA ENRICO",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-01",
        "ora": "09:00",
        "luogo": "Campagnola 2 [COMPLESSO DIDATTICO CAMPAGNOLA]",
@@ -764850,30 +764046,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-29",
-       "ora": "08:30",
-       "luogo": "SALA SEMINARI [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MURAT ZULEIKA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-15",
-       "ora": "08:30",
-       "luogo": "SALA SEMINARI [COMPLESSO MALDURA]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "MURAT ZULEIKA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
       {
        "tipo": "appello",
        "data": "2027-06-17",
@@ -814929,6 +814101,18 @@
       {
        "tipo": "appello",
        "data": "2027-01-15",
+       "ora": "09:00",
+       "luogo": "E [PALAZZO CENTRALE BO]",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MARZARO PATRIZIA",
+       "note": null,
+       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
        "ora": "09:00",
        "luogo": "E [PALAZZO CENTRALE BO]",
        "modalita": "orale",
@@ -873718,30 +872902,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "16:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-22",
-       "ora": "14:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "12:30",
        "luogo": "Campagnola 4 [COMPLESSO DIDATTICO CAMPAGNOLA]",
@@ -873773,54 +872933,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "TASSONI SERENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "14:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-18",
-       "ora": "16:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-07",
-       "ora": "14:00",
-       "luogo": "T3 [CENTRO LINGUISTICO DI ATENEO (CLA)]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "12:00",
-       "luogo": "A (platea) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -873898,18 +873010,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-07-06",
-       "ora": "14:00",
-       "luogo": "3I [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-07-08",
        "ora": "15:30",
        "luogo": "3I [PSICOLOGIA 2]",
@@ -873917,18 +873017,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "TASSONI SERENA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-07-09",
-       "ora": "14:00",
-       "luogo": "B (galleria) [PSICOLOGIA 3]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -873953,30 +873041,6 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "FALCO ALESSANDRA, GIRARDI DAMIANO",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-07",
-       "ora": "10:00",
-       "luogo": "3H [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "PLUCHINO PATRIK, ORSO VALERIA",
-       "note": null,
-       "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-09-08",
-       "ora": "15:00",
-       "luogo": "2D [PSICOLOGIA 2]",
-       "modalita": null,
-       "iscrizioni_dal": null,
-       "iscrizioni_al": null,
-       "docenti": "GAMBERINI LUCIANO, MENGHINI LUCA",
        "note": null,
        "fonte": "https://agendastudentiunipd.easystaff.it/index.php?view=easytest&include=et_cdl&_lang=it"
       }

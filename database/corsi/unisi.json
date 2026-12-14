@@ -4756,18 +4756,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "BARONE VIRGINIA",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
        "ora": "08:00",
        "luogo": null,
        "modalita": "scritto",
@@ -56491,18 +56479,6 @@
        "iscrizioni_dal": "2027-01-07",
        "iscrizioni_al": "2027-01-21",
        "docenti": "PERNI STEFANO",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-26",
-       "docenti": "BARONE VIRGINIA",
        "note": null,
        "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -148737,18 +148713,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-23",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-03",
-       "iscrizioni_al": "2026-12-17",
-       "docenti": "CAFFARELLI CARLA",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-15",
        "ora": "09:00",
        "luogo": null,
@@ -148761,18 +148725,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-27",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-07",
-       "iscrizioni_al": "2027-01-21",
-       "docenti": "CAFFARELLI CARLA",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-03",
        "ora": "14:00",
        "luogo": null,
@@ -148780,30 +148732,6 @@
        "iscrizioni_dal": "2027-01-01",
        "iscrizioni_al": "2027-01-28",
        "docenti": "LOPEZ POLLAN RODRIGO ANTONIO",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-17",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-28",
-       "iscrizioni_al": "2027-02-11",
-       "docenti": "CAFFARELLI CARLA",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-24",
-       "ora": "13:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-04",
-       "iscrizioni_al": "2027-03-18",
-       "docenti": "CAFFARELLI CARLA",
        "note": null,
        "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -152781,18 +152709,6 @@
        "iscrizioni_dal": "2026-12-01",
        "iscrizioni_al": "2026-12-20",
        "docenti": "CARTOCCI ALESSANDRA",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-02",
-       "iscrizioni_al": "2026-12-18",
-       "docenti": "FERRETTI FABIO",
        "note": null,
        "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -261536,18 +261452,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-27",
-       "iscrizioni_al": "2027-01-11",
-       "docenti": "CARRARO FABIO",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-21",
        "ora": "10:00",
        "luogo": null,
@@ -261560,18 +261464,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-02-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-01-19",
-       "iscrizioni_al": "2027-02-03",
-       "docenti": "CARRARO FABIO",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-18",
        "ora": "10:00",
        "luogo": null,
@@ -261579,30 +261471,6 @@
        "iscrizioni_dal": "2027-01-29",
        "iscrizioni_al": "2027-02-17",
        "docenti": "MANFREDINI DANIELE",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-02-03",
-       "iscrizioni_al": "2027-02-18",
-       "docenti": "CARRARO FABIO",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-03-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2027-03-03",
-       "iscrizioni_al": "2027-03-18",
-       "docenti": "CARRARO FABIO",
        "note": null,
        "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -295533,18 +295401,6 @@
        "iscrizioni_dal": "2026-11-27",
        "iscrizioni_al": "2026-12-09",
        "docenti": "CASTAGNA MARIA GRAZIA",
-       "note": null,
-       "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-17",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-27",
-       "iscrizioni_al": "2026-12-16",
-       "docenti": "ADANI GIAN LUIGI",
        "note": null,
        "fonte": "https://unisi.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },

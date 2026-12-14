@@ -14747,6 +14747,42 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-10-23",
+       "ora": "09:00",
+       "luogo": "aula da definire",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANNAS ANDREA",
+       "note": null,
+       "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-11-20",
+       "ora": "09:00",
+       "luogo": "aula da definire",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANNAS ANDREA",
+       "note": null,
+       "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-16",
+       "ora": "09:00",
+       "luogo": "aula da definire",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANNAS ANDREA",
+       "note": null,
+       "fonte": "https://unica.easystaff.it/AgendaWeb/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
        "luogo": "Aula 17, Sa Duchessa - Corpo Centrale",
@@ -22442,18 +22478,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-01",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "CARUGATI LAURA CANNAS RITA COLUCCIA ELISABETTA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
        "ora": "15:30",
        "luogo": null,
        "modalita": null,
@@ -23350,18 +23374,6 @@
        "modalita": null,
        "iscrizioni_dal": "2026-10-11",
        "iscrizioni_al": "2026-11-21",
-       "docenti": "COIANA ALESSANDRA FAIS ANTONELLA FEIGUIN FABIAN MARCELO MANCONI BARBARA PINTUS FRANCESCA PADIGLIA ALESSANDRA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-25",
-       "iscrizioni_al": "2026-12-07",
        "docenti": "COIANA ALESSANDRA FAIS ANTONELLA FEIGUIN FABIAN MARCELO MANCONI BARBARA PINTUS FRANCESCA PADIGLIA ALESSANDRA",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -40340,18 +40352,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-09-29",
        "iscrizioni_al": "2026-10-29",
-       "docenti": "LUTZU MARCO FRANCESCO MACCHIARELLA IGNAZIO",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-09",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-03",
-       "iscrizioni_al": "2026-12-03",
        "docenti": "LUTZU MARCO FRANCESCO MACCHIARELLA IGNAZIO",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -74530,18 +74530,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-22",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-22",
-       "iscrizioni_al": "2026-12-20",
-       "docenti": "BACCHIS MANOLA AMBU FEDERICA PILERI JESSICA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
        "ora": "18:00",
        "luogo": null,
        "modalita": null,
@@ -80602,6 +80590,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-26",
+       "docenti": "SULANAS FABIANO VEDOVELLI CRISTINA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "15:30",
        "luogo": null,
@@ -80609,6 +80609,30 @@
        "iscrizioni_dal": "2027-01-09",
        "iscrizioni_al": "2027-02-06",
        "docenti": "SPADA ENRICA SULANAS FABIANO",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-17",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-18",
+       "iscrizioni_al": "2027-02-15",
+       "docenti": "SULANAS FABIANO VEDOVELLI CRISTINA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-03-30",
+       "ora": "15:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-28",
+       "iscrizioni_al": "2027-03-28",
+       "docenti": "SULANAS FABIANO VEDOVELLI CRISTINA",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
       },
@@ -87106,6 +87130,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2026-12-15",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-15",
+       "iscrizioni_al": "2026-12-13",
+       "docenti": "DESSI' ANGELICA CAULI LUCIANA CROBU DAMIANA D'ALTERIO MAURIZIO NICOLA",
+       "note": null,
+       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "12:00",
        "luogo": null,
@@ -91759,18 +91795,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-20",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-21",
-       "iscrizioni_al": "2027-01-15",
-       "docenti": "MARCHESI MICHELE ATZORI MAURIZIO",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-20",
        "ora": "15:00",
        "luogo": null,
        "modalita": "orale",
@@ -91800,18 +91824,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-17",
        "iscrizioni_al": "2027-02-11",
-       "docenti": "MARCHESI MICHELE ATZORI MAURIZIO",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-06-08",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-09",
-       "iscrizioni_al": "2027-06-03",
        "docenti": "MARCHESI MICHELE ATZORI MAURIZIO",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -92890,18 +92902,6 @@
      "url": "https://unica.coursecatalogue.cineca.it/insegnamenti/2026/21312/2026/9999?coorte=2026",
      "libri": [],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-19",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-20",
-       "iscrizioni_al": "2027-01-14",
-       "docenti": "KHORRAMI CHOKAMI AMIR MUSIO MONICA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-19",
@@ -178151,18 +178151,6 @@
       {
        "tipo": "appello",
        "data": "2027-01-25",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-12-26",
-       "iscrizioni_al": "2027-01-20",
-       "docenti": "KHORRAMI CHOKAMI AMIR LERA DANIELA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-01-25",
        "ora": "10:00",
        "luogo": null,
        "modalita": "scritto",
@@ -203307,18 +203295,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-12-04",
-       "docenti": "FANARI RACHELE FADDA ROBERTA FASTAME MARIA CHIARA PEDDITZI MARIA LUISA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "09:00",
        "luogo": "Aula Magna Capitini, Sa Duchessa - Corpo Aggiunto",
@@ -212776,18 +212752,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-12-22",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-22",
-       "iscrizioni_al": "2026-12-20",
-       "docenti": "BACCHIS MANOLA LOVISELLI ANDREA MEREU ALESSANDRA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2026-12-22",
@@ -222281,18 +222245,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-09-23",
        "iscrizioni_al": "2026-10-27",
-       "docenti": "USALA CRISTIAN ERVAS FRANCESCA PORCU MARIANO",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-16",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-10",
-       "iscrizioni_al": "2026-12-10",
        "docenti": "USALA CRISTIAN ERVAS FRANCESCA PORCU MARIANO",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -289130,18 +289082,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "CICCOLONE SIMONE GROSSO GIULIA ISABELLA MARRA ANTONIETTA PANI GIUSEPPINA PINTO IMMACOLATA PUDDU NICOLETTA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "09:30",
        "luogo": null,
@@ -316989,18 +316929,6 @@
       }
      ],
      "esami": [
-      {
-       "tipo": "appello",
-       "data": "2027-01-18",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-12-19",
-       "iscrizioni_al": "2027-01-13",
-       "docenti": "PODDA ALESSANDRO SEBASTIAN POMPIANU LIVIO",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
       {
        "tipo": "appello",
        "data": "2027-01-18",
@@ -348003,18 +347931,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "CICCOLONE SIMONE GROSSO GIULIA ISABELLA MARRA ANTONIETTA PANI GIUSEPPINA PINTO IMMACOLATA PUDDU NICOLETTA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-21",
        "ora": "09:30",
        "luogo": null,
@@ -355624,18 +355540,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-08-27",
        "iscrizioni_al": "2026-09-26",
-       "docenti": "BACHIS FRANCESCO COSSU TATIANA MARIA ANTONIA ONNIS BENEDETTA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-18",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-12",
-       "iscrizioni_al": "2026-12-12",
        "docenti": "BACHIS FRANCESCO COSSU TATIANA MARIA ANTONIA ONNIS BENEDETTA",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -398375,18 +398279,6 @@
       {
        "tipo": "appello",
        "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-24",
-       "iscrizioni_al": "2026-12-11",
-       "docenti": "COSTA GIULIA SIMOLA NICOLA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
        "ora": "14:00",
        "luogo": null,
        "modalita": null,
@@ -412721,18 +412613,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-12-08",
-       "docenti": "USAI NICOLETTA PALA ANDREA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2026-12-18",
        "ora": "09:00",
        "luogo": null,
@@ -415062,18 +414942,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-14",
        "iscrizioni_al": "2026-11-13",
-       "docenti": "USAI NICOLETTA SALIS MAURO",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "USAI NICOLETTA SALIS MAURO",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -427867,18 +427735,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "09:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-09",
-       "iscrizioni_al": "2026-12-09",
-       "docenti": "FADDA BIANCA PERGOLA ANDREA RAPETTI MARIANGELA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-03-18",
        "ora": "09:00",
        "luogo": "Studio del docente",
@@ -430221,18 +430077,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-10-04",
        "iscrizioni_al": "2026-11-03",
-       "docenti": "SALICE GIAMPAOLO CARBONI GIOMMARIA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "SALICE GIAMPAOLO CARBONI GIOMMARIA",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -432639,18 +432483,6 @@
        "modalita": "orale",
        "iscrizioni_dal": "2026-09-13",
        "iscrizioni_al": "2026-10-13",
-       "docenti": "CICCOLONE SIMONE GROSSO GIULIA ISABELLA MARRA ANTONIETTA PANI GIUSEPPINA PINTO IMMACOLATA PUDDU NICOLETTA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-14",
-       "ora": "09:30",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2026-11-08",
-       "iscrizioni_al": "2026-12-08",
        "docenti": "CICCOLONE SIMONE GROSSO GIULIA ISABELLA MARRA ANTONIETTA PANI GIUSEPPINA PINTO IMMACOLATA PUDDU NICOLETTA",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
@@ -490233,18 +490065,6 @@
       },
       {
        "tipo": "appello",
-       "data": "2026-12-15",
-       "ora": "15:00",
-       "luogo": null,
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-15",
-       "iscrizioni_al": "2026-12-13",
-       "docenti": "FLORIS ALBERTO LANZOLLA GIULIA MUSU MARIO ONALI SARA SCUTERI ANGELO VELLUZZI FERNANDA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-02-02",
        "ora": "17:00",
        "luogo": null,
@@ -491889,18 +491709,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-09-09",
        "iscrizioni_al": "2026-10-09",
-       "docenti": "FANARI RACHELE FADDA ROBERTA FASTAME MARIA CHIARA PEDDITZI MARIA LUISA",
-       "note": null,
-       "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-10",
-       "ora": "11:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-11-04",
-       "iscrizioni_al": "2026-12-04",
        "docenti": "FANARI RACHELE FADDA ROBERTA FASTAME MARIA CHIARA PEDDITZI MARIA LUISA",
        "note": null,
        "fonte": "https://unica.esse3.cineca.it/ListaAppelliOfferta.do"

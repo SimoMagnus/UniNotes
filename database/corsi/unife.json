@@ -3417,6 +3417,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-07-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-03-01",
+       "iscrizioni_al": "2027-06-29",
+       "docenti": "BORGATTI MONICA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-07-16",
        "ora": "09:00",
        "luogo": null,
@@ -13256,6 +13268,18 @@
        "docenti": "SCHIFANO SEBASTIANO",
        "note": null,
        "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": "INFO3 (ex aula F7)  (29 PC), Polo Scientifico Tecnologico - corpo F",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "SCHIFANO SEBASTIANO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
@@ -14667,6 +14691,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": "Aula C2, Complesso Machiavelli - Pal. Manfredini",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CORLI ANDREA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "10:00",
        "luogo": null,
@@ -14715,7 +14751,31 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "09:00",
+       "luogo": "Aula B1, Complesso Machiavelli - Pal. Manfredini",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CORLI ANDREA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-22",
+       "ora": "09:00",
+       "luogo": "Aula B2, Complesso Machiavelli - Pal. Manfredini",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CORLI ANDREA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-13",
        "ora": "09:00",
        "luogo": "Aula B2, Complesso Machiavelli - Pal. Manfredini",
        "modalita": "scritto",
@@ -44033,6 +44093,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": "Aula 08, Polo Scientifico Tecnologico (Cattedrale)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "FOSCHI DAMIANO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-19",
        "ora": "09:15",
        "luogo": null,
@@ -49019,13 +49091,50 @@
        "citazione": "R. Murphy, English Grammar in Use. A self-study reference and practice book for intermediate learners of English. 5th edition. Cambridge University Press (2019). ISBN: 9781108457651"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-04-12",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-09-05",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unife-l-snt2-fisioterapia-abilitante-alla-professione-sanitaria-di-fisiot-178213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "86521",
@@ -54723,8 +54832,45 @@
       }
      ],
      "stato_libri": "completo",
-     "esami": [],
-     "stato_esami": "da_aggiungere",
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-04-12",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-09-05",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
+     "stato_esami": "completo",
      "modalita_esame": "orale"
     },
     {
@@ -63954,6 +64100,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-31",
+       "iscrizioni_al": "2027-06-10",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-14",
        "ora": "09:00",
        "luogo": null,
@@ -64059,6 +64217,18 @@
        "docenti": "VERONESI CARLO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-07-22",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -78476,6 +78646,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-06",
+       "docenti": "TAMISARI MELISSA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-18",
        "ora": "08:00",
        "luogo": null,
@@ -79018,6 +79200,18 @@
        "modalita": "orale",
        "iscrizioni_dal": "2027-01-22",
        "iscrizioni_al": "2027-02-22",
+       "docenti": "LOSS CRISTINA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-26",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-10",
+       "iscrizioni_al": "2027-02-25",
        "docenti": "LOSS CRISTINA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -79752,6 +79946,18 @@
        "docenti": "VERONESI CARLO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-07-22",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -82328,6 +82534,18 @@
        "docenti": "CARUSO GAETANO CARCOFORO PAOLO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-09",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-06-09",
+       "iscrizioni_al": "2027-07-08",
+       "docenti": "CARUSO GAETANO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -98744,6 +98962,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "09:00",
+       "luogo": "Aula A8, Polo degli Adelardi",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -98756,6 +98986,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": "Aula A8, Polo degli Adelardi",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-11",
        "ora": "14:00",
        "luogo": null,
@@ -98765,6 +99007,42 @@
        "docenti": "RUBINI LAURETTA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": "Sala 8, Notorious presso Darsena City",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-28",
+       "ora": "09:00",
+       "luogo": "Sala 8, Notorious presso Darsena City",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-21",
+       "ora": "09:00",
+       "luogo": "Sala 8, Notorious presso Darsena City",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -105594,6 +105872,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "09:00",
+       "luogo": "Aula A8, Polo degli Adelardi",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-08",
        "ora": "09:00",
        "luogo": null,
@@ -105606,6 +105896,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": "Aula A8, Polo degli Adelardi",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-11",
        "ora": "14:00",
        "luogo": null,
@@ -105615,6 +105917,42 @@
        "docenti": "RUBINI LAURETTA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": "Sala 8, Notorious presso Darsena City",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-28",
+       "ora": "09:00",
+       "luogo": "Sala 8, Notorious presso Darsena City",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-21",
+       "ora": "09:00",
+       "luogo": "Sala 8, Notorious presso Darsena City",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "POLLIO CHIARA, RUBINI LAURETTA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       },
       {
        "tipo": "appello",
@@ -133585,13 +133923,50 @@
        "citazione": "R. Murphy, English Grammar in Use. A self-study reference and practice book for intermediate learners of English. 5th edition. Cambridge University Press (2019). ISBN: 9781108457651"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-04-12",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-09-05",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unife-l-snt2-logopedia-abilitante-alla-professione-sanitaria-di-logopedis-178213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "53112",
@@ -148529,13 +148904,50 @@
        "citazione": "R. Murphy, English Grammar in Use. A self-study reference and practice book for intermediate learners of English. 5th edition. Cambridge University Press (2019). ISBN: 9781108457651"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-04-12",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-09-05",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unife-l-snt2-ortottica-ed-assistenza-oftalmologica-abilitante-alla-profes-178213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "53112",
@@ -149971,6 +150383,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-14",
+       "iscrizioni_al": "2027-02-24",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-26",
        "ora": "08:00",
        "luogo": null,
@@ -150100,6 +150524,18 @@
        "docenti": "MURA MARCO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-19",
+       "iscrizioni_al": "2027-06-29",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -150268,6 +150704,18 @@
        "docenti": "MURA MARCO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-30",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-31",
+       "iscrizioni_al": "2027-09-29",
+       "docenti": "MURA MARCO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
@@ -155015,6 +155463,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-31",
+       "iscrizioni_al": "2027-06-10",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-14",
        "ora": "09:00",
        "luogo": null,
@@ -155120,6 +155580,18 @@
        "docenti": "VERONESI CARLO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-07-22",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -162936,6 +163408,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-17",
+       "ora": "11:00",
+       "luogo": "Aula F6 (chiostro), Chiostro di Santa Maria delle Grazie",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
        "luogo": "Laboratorio di Informatica grande (64 PC), Polo Scientifico Tecnologico (Cattedrale)",
@@ -162943,6 +163427,42 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "RISPOLI GIORGIO, PAVAN BARBARA, BENEDUSI MASCIA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "14:30",
+       "luogo": "NIB - Acquario, Nuovi Istituti Biologici (Mammut)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "14:30",
+       "luogo": "NIB - Acquario, Nuovi Istituti Biologici (Mammut)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "14:30",
+       "luogo": "NIB - Acquario, Nuovi Istituti Biologici (Mammut)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
        "note": null,
        "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       },
@@ -171183,6 +171703,18 @@
        "docenti": "CASTALDELLI GIUSEPPE, TAMBURINI ELENA, LANZONI MATTIA, GAGLIO MATTIAS, SOANA ELISA, GAVIOLI ANNA",
        "note": null,
        "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-09",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-05-23",
+       "iscrizioni_al": "2027-06-03",
+       "docenti": "GAVIOLI ANNA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -193918,6 +194450,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-06",
+       "iscrizioni_al": "2027-06-05",
+       "docenti": "PUGIOTTO ANDREA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-17",
        "ora": "09:00",
        "luogo": null,
@@ -196071,6 +196615,18 @@
        "docenti": "AVIO ALBERTO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-07-01",
+       "iscrizioni_al": "2027-07-11",
+       "docenti": "AVIO ALBERTO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -200760,6 +201316,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "13:00",
+       "luogo": "Aula A6, Polo degli Adelardi",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "10:00",
        "luogo": null,
@@ -200769,6 +201337,54 @@
        "docenti": "LOLLI ANDREA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "13:00",
+       "luogo": "Aula A3, Polo degli Adelardi",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-23",
+       "ora": "13:00",
+       "luogo": "Aula A2, Polo degli Adelardi",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-07",
+       "ora": "15:00",
+       "luogo": "Aula A2, Polo degli Adelardi",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-19",
+       "ora": "14:00",
+       "luogo": "Aula A5, Polo degli Adelardi",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
@@ -203174,13 +203790,50 @@
        "citazione": "R. Murphy, English Grammar in Use. A self-study reference and practice book for intermediate learners of English. 5th edition. Cambridge University Press (2019). ISBN: 9781108457651"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-04-12",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-09-05",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unife-l-22-scienze-motorie-178213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "65965",
@@ -210390,13 +211043,50 @@
        "citazione": "R. Murphy, English Grammar in Use. A self-study reference and practice book for intermediate learners of English. 5th edition. Cambridge University Press (2019). ISBN: 9781108457651"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-14",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-04-12",
+       "iscrizioni_al": "2027-06-06",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-13",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-07-12",
+       "iscrizioni_al": "2027-09-05",
+       "docenti": "RUZZA CHIARA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unife-l-snt2-tecnica-della-riabilitazione-psichiatrica-abilitante-alla-pr-178213",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "53112",
@@ -211465,6 +212155,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-02-25",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-02-14",
+       "iscrizioni_al": "2027-02-24",
+       "docenti": "VERONESI CARLO",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-03",
        "ora": "16:00",
        "luogo": null,
@@ -211568,6 +212270,18 @@
        "iscrizioni_dal": "2027-05-20",
        "iscrizioni_al": "2027-06-21",
        "docenti": "PAPO DAVID",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-19",
+       "iscrizioni_al": "2027-06-29",
+       "docenti": "VERONESI CARLO",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -231418,18 +232132,6 @@
        "modalita": "scritto",
        "iscrizioni_dal": "2026-09-25",
        "iscrizioni_al": "2027-01-06",
-       "docenti": "MAMOLINI ELISABETTA",
-       "note": null,
-       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
-       "data": "2027-02-02",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "scritto",
-       "iscrizioni_dal": "2026-09-25",
-       "iscrizioni_al": "2027-02-01",
        "docenti": "MAMOLINI ELISABETTA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -355523,18 +356225,6 @@
      "esami": [
       {
        "tipo": "appello",
-       "data": "2027-06-09",
-       "ora": "10:00",
-       "luogo": null,
-       "modalita": "orale",
-       "iscrizioni_dal": "2027-05-10",
-       "iscrizioni_al": "2027-06-08",
-       "docenti": "STEFANI MARCO",
-       "note": null,
-       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-      },
-      {
-       "tipo": "appello",
        "data": "2027-06-10",
        "ora": "14:30",
        "luogo": null,
@@ -372089,6 +372779,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-06",
+       "iscrizioni_al": "2027-06-05",
+       "docenti": "PUGIOTTO ANDREA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-17",
        "ora": "09:00",
        "luogo": null,
@@ -380506,6 +381208,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "13:00",
+       "luogo": "Aula A6, Polo degli Adelardi",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "10:00",
        "luogo": null,
@@ -380515,6 +381229,54 @@
        "docenti": "LOLLI ANDREA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "13:00",
+       "luogo": "Aula A3, Polo degli Adelardi",
+       "modalita": "orale",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-23",
+       "ora": "13:00",
+       "luogo": "Aula A2, Polo degli Adelardi",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-07",
+       "ora": "15:00",
+       "luogo": "Aula A2, Polo degli Adelardi",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-19",
+       "ora": "14:00",
+       "luogo": "Aula A5, Polo degli Adelardi",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "MASTURZI SABRINA, LOLLI ANDREA, TOMASI TANIA",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       }
      ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
@@ -393701,6 +394463,102 @@
        "docenti": "DE CRISTOFARO GIOVANNI",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-26",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-08",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-09",
+       "iscrizioni_al": "2027-02-05",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-07",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-08",
+       "iscrizioni_al": "2027-06-04",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-05-22",
+       "iscrizioni_al": "2027-06-18",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-06-12",
+       "iscrizioni_al": "2027-07-09",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-06",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-07",
+       "iscrizioni_al": "2027-09-03",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-20",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-08-21",
+       "iscrizioni_al": "2027-09-17",
+       "docenti": "DE CRISTOFARO GIOVANNI",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://unife.coursecatalogue.cineca.it",
@@ -404947,6 +405805,18 @@
        "docenti": "BORELLI SILVIA",
        "note": null,
        "fonte": "https://unife.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-03",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-04",
+       "iscrizioni_al": "2027-06-02",
+       "docenti": "BORELLI SILVIA",
+       "note": null,
+       "fonte": "https://unife.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
       {
        "tipo": "appello",
@@ -472709,6 +473579,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2026-11-17",
+       "ora": "11:00",
+       "luogo": "Aula F6 (chiostro), Chiostro di Santa Maria delle Grazie",
+       "modalita": "scritto",
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
        "luogo": "Laboratorio di Informatica grande (64 PC), Polo Scientifico Tecnologico (Cattedrale)",
@@ -472716,6 +473598,42 @@
        "iscrizioni_dal": null,
        "iscrizioni_al": null,
        "docenti": "RISPOLI GIORGIO, PAVAN BARBARA, BENEDUSI MASCIA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "14:30",
+       "luogo": "NIB - Acquario, Nuovi Istituti Biologici (Mammut)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-29",
+       "ora": "14:30",
+       "luogo": "NIB - Acquario, Nuovi Istituti Biologici (Mammut)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
+       "note": null,
+       "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "14:30",
+       "luogo": "NIB - Acquario, Nuovi Istituti Biologici (Mammut)",
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "CANELLA RITA, PAVAN BARBARA, PIGNATELLI ANGELA, CAPSONI SIMONA, GRECO PIERPAOLO",
        "note": null,
        "fonte": "https://aule.unife.it/AgendaStudenti/index.php?view=easytest&include=et_cdl&_lang=it"
       },
