@@ -126,10 +126,11 @@ python tools/db_builder/build_db.py && python tools/db_builder/sync_assets.py
 ## Licenza
 
 [PolyForm Noncommercial 1.0.0](LICENSE): chiunque può scaricare, usare, copiare,
-modificare e ridistribuire gratuitamente l'app, anche in versioni proprie, a
-condizione di citare l'autore originale (Simo-Magnus) e la fonte
+modificare e ridistribuire l'app, anche in versioni proprie, a
+condizione di citare l'autore originale (SimoMagnus), la fonte
 (<https://github.com/SimoMagnus/UniNotes>), mantenendo le righe «Required Notice»
-del file LICENSE. UniNotes non può essere venduto né usato a scopo commerciale, in
+del file LICENSE e il programma gratuito. 
+UniNotes non può essere venduto né usato a scopo commerciale, in
 nessuna forma.
 
 Il **database** dei corsi (cartella `database/`) ha invece la licenza
