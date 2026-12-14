@@ -42,7 +42,7 @@ GO = {
     "telegram-atenei": "https://t.me/uninotes_atenei",
     "whatsapp": "https://whatsapp.com/channel/0029VbDunIXGehETlRnd6t1E",
     "reddit": "https://www.reddit.com/r/UniNotes",
-    "instagram": "https://www.instagram.com/uninotes_app/",
+    "instagram": "https://www.instagram.com/uninotes.app/",
     "tiktok": "https://www.tiktok.com/@uninotes_app",
     "youtube": "https://www.youtube.com/@UniNotes-app",
     "threads": "https://www.threads.com/@uninotes_app",
