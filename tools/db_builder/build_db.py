@@ -270,7 +270,7 @@ class PagineCorsi:
     def __init__(self, corsi: list[dict]):
         pref: dict[str, set[str]] = defaultdict(set)
         for c in corsi:
-            for k in ("url", "url_catalogo"):
+            for k in ("url", "url_catalogo", "url_esami"):  # url_esami: pagina degli appelli (unict)
                 p = _chiave_url(c.get(k))
                 if "/" in p:  # (solo il dominio non basta: è il sito di tutto l'ateneo o del dipartimento)
                     pref[p].add(c["id"])
@@ -725,6 +725,8 @@ def main() -> None:
                     target[k] = cc[k]
             if cc.get("url"):
                 target["url_catalogo"] = cc["url"]
+            if cc.get("url_esami"):  # pagina degli appelli del corso (unict_appelli)
+                target["url_esami"] = cc["url_esami"]
             if cc.get("ammissione"):  # requisiti di accesso (OFA, test, inglese): il più recente vale
                 target["ammissione"] = cc["ammissione"]
             ins = assegna_id(target["id"], cc.get("insegnamenti", []))
