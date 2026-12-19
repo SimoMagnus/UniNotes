@@ -14,12 +14,8 @@ void main() {
   setUp(() async {
     s = AppServices(await AppDatabase.openInMemory());
     n = Nudges(s);
-    Nudges.codeUrl = 'https://example.org/uninotes';
   });
-  tearDown(() {
-    Nudges.codeUrl = '';
-    return s.database.close();
-  });
+  tearDown(() => s.database.close());
 
   Future<void> opens(int k, DateTime at) async {
     for (var i = 0; i < k; i++) {
@@ -27,23 +23,18 @@ void main() {
     }
   }
 
-  test('recensione: non subito, poi in un momento positivo', () async {
-    await opens(12, t0);
-    expect(await n.current(now: t0.add(const Duration(days: 3))), isNull);
-    // 15 giorni: serve un esame superato da poco (o 30 giorni d'uso)
-    final day15 = t0.add(const Duration(days: 15));
-    expect(await n.current(now: day15), isNull);
+  // dalla 2026.12.6 la recensione passa solo dalla finestra ufficiale dello
+  // store (store_review_test.dart): nella Home nessun invito a recensire,
+  // nemmeno dopo un esame superato e 40 giorni d'uso
+  test('nella Home nessun invito alla recensione', () async {
+    await opens(20, t0);
+    final day40 = t0.add(const Duration(days: 40));
     final c = await s.courses.insert(const Course(name: 'Analisi'));
     await s.exams.insert(
-      Exam(courseId: c, status: ExamStatus.passed, grade: 28, date: day15),
+      Exam(courseId: c, status: ExamStatus.passed, grade: 28, date: day40),
     );
-    expect(await n.current(now: day15), NudgeKind.review);
-    // «Più tardi»: 60 giorni
-    await n.later(NudgeKind.review, now: day15);
-    expect(await n.current(now: day15.add(const Duration(days: 10))), isNull);
-    // «No, grazie»: mai più
-    await n.never(NudgeKind.review);
-    expect(await n.current(now: day15.add(const Duration(days: 90))), isNull);
+    expect(await n.current(now: day40), isNull);
+    expect(NudgeKind.values, [NudgeKind.donation]);
   });
 
   test('niente inviti con un esame nei prossimi 7 giorni', () async {
@@ -54,16 +45,5 @@ void main() {
       Exam(courseId: c, date: day40.add(const Duration(days: 3))),
     );
     expect(await n.current(now: day40), isNull);
-  });
-
-  test('link della recensione: pagina del codice nelle build del sito', () {
-    expect(Nudges.reviewTarget()!.url, 'https://example.org/uninotes');
-  });
-
-  test('senza pagina del codice nessun invito alla recensione', () async {
-    Nudges.codeUrl = '';
-    expect(Nudges.reviewTarget(), isNull);
-    await opens(20, t0);
-    expect(await n.current(now: t0.add(const Duration(days: 40))), isNull);
   });
 }

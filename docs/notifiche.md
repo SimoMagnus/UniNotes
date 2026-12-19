@@ -26,7 +26,7 @@ Codice: `app/lib/core/reminders/` (logica pura in `agenda.dart`,
 | **Registrazione lezione** (`registrazione_in_corso`, Android; il vecchio canale `registrazione_lezione`, a importanza bassa, si elimina) | Per tutta la registrazione (servizio in primo piano), importanza predefinita senza suono né vibrazione: visibile anche a schermo bloccato | «Registrazione in corso» · «12:34 · Analisi I» (cronometro del sistema; «Registrazione in pausa» col tempo fermo). Layout proprio (`RecordingNotification.kt`): i pulsanti sono nella vista compressa, non serve espandere la notifica | «Pausa»/«Riprendi», «Salva» (stesso salvataggio dell'app, nome predefinito, nessuna domanda); tocco → registratore | Sparisce quando salvi; senza non si può registrare a schermo spento. Se l'utente la toglie dalla tendina (Android 14+) torna finché la registrazione continua | No |
 | **Sessione Focus in corso** (`focus`, Android) | Per tutta la sessione Focus, silenziosa e fissa | «Focus: Analisi I · Limiti» · «Pausa alle 10:30» con il conto alla rovescia del sistema («Focus in pausa» col tempo fermo) | Tocco → sessione Focus | Sparisce a fine sessione | No |
 | **Pause e fine della sessione Focus** (`focus_avvisi`) | Solo con l'app in background: inizio pausa, fine pausa, fine sessione | «È il momento di una pausa» · «5 minuti, poi si riparte.» | Tocco → sessione Focus | Conseguenza diretta della sessione avviata: non dipende dagli interruttori | No |
-| **Recensione** (`recensione`, promozionale) | Una sola richiesta, dopo almeno 14 giorni dall'installazione e 5 giorni di uso effettivo, alle 18:00; mai entro 2 giorni da una prova, mai durante una registrazione | «Ti trovi bene con UniNotes?» · invito a una recensione (store) o a una stella o un commento (GitHub) | «Recensisci», «Più tardi» (dopo 30 giorni, al massimo 2 volte), «Non chiedere più» | Interruttore «Richiesta di recensione» | Sì |
+| ~~Recensione~~ (`recensione`) | **Tolta dalla versione 2026.12.6** (decisione dell'utente del 17/12/2026, confermata il 19/12; linea guida Apple 5.6.1). Al suo posto la finestra ufficiale dello store, vedi «Recensione» qui sotto. Una richiesta già pianificata dalla 2026.12.5 si cancella al primo ripianificare; il canale Android «Richiesta di recensione» si elimina all'avvio | — | Una vecchia notifica già mostrata: il tocco la segna come fatta, senza aprire lo store | — | — |
 | **Sostieni il progetto** (`sostegno`, promozionale) | Solo nelle build con `--dart-define=DONATIONS=link` (APK e versioni del sito per Windows e macOS, Microsoft Store). Dopo 30 giorni dall'installazione e 5 d'uso, poi al massimo ogni 6 mesi; mai nello stesso mese della richiesta di recensione, mai entro 7 giorni da una prova, mai durante una registrazione | «Sostieni UniNotes, se vuoi» · «UniNotes è gratuita e resta completa per tutti. Se ti è utile, una donazione aiuta a mantenerla. È del tutto facoltativo.» | «Dona», «Più tardi» (dopo 30 giorni), «Non chiedere più» | Interruttore «Sostieni il progetto» (attivo di default solo in quelle build) | Sì |
 
 «Prova una notifica» (Impostazioni → Notifiche) ne mostra subito una d'esempio.
@@ -36,18 +36,31 @@ Live Activity (schermata di blocco e Dynamic Island), se l'estensione è stata
 aggiunta in Xcode: vedi [widget.md](widget.md) e
 [registratore.md](registratore.md).
 
-### Dove porta la recensione
+### Recensione (dalla versione 2026.12.6)
 
-| Build | Link |
+Niente notifica né riquadro nella Home: solo la finestra ufficiale dello store
+(`core/services/store_review.dart`, pacchetto `in_app_review`, licenza MIT).
+
+| Build | Richiesta |
 |---|---|
-| Android per Google Play (AAB, senza `DONATIONS=link`, o `STORE=play`) | `market://details?id=io.github.simomagnus.universitynotes`, se non si apre `https://play.google.com/store/apps/details?id=…` |
-| iPhone e iPad dall'App Store (`STORE=appstore`) | `itms-apps://itunes.apple.com/app/id<APPSTORE_ID>?action=write-review` con `--dart-define=APPSTORE_ID`; senza ID **nessuna** richiesta |
-| Microsoft Store (`STORE=microsoft` e `MSSTORE_ID`) | `ms-windows-store://review/?ProductId=…` |
-| GitHub (APK, Windows, macOS con `DONATIONS=link`) | `https://github.com/SimoMagnus/UniNotes` (stella o commento) |
+| Android per Google Play (`STORE=play`) | finestra di Google Play (In-App Review) |
+| iPhone, iPad e Mac dall'App Store (`STORE=appstore`) | finestra di Apple (`requestReview`; Apple la mostra al massimo tre volte l'anno) |
+| Microsoft Store, GitHub e sito (APK, Windows, DMG) | nessuna richiesta automatica (il pacchetto non ha la finestra del Microsoft Store) |
 
-Lo stato «già chiesta / non chiedere più» è condiviso con l'invito nella
-Home (`core/services/nudges.dart`): chi ha già risposto in un posto non viene
-richiesto nell'altro.
+Quando: subito dopo aver registrato un esame finale come superato (non le
+prove in itinere, non un cambio di voto, non l'arretrato degli anni
+precedenti; nel modulo dell'esame solo per un esame già nel libretto), da
+almeno 7 giorni di calendario dal primo avvio, un secondo dopo il
+salvataggio. Se e quante volte la finestra compare lo decidono Google e Apple;
+ogni errore resta muto.
+
+Voce «Valuta UniNotes» in Impostazioni → Privacy e informazioni (scelta
+dell'utente del 19/12/2026): apre la pagina dello store per scrivere una
+recensione (`storeReviewPage`): Play (`market://`, se manca il Play Store la
+pagina web), App Store (`itms-apps://…?action=write-review`; sul Mac la pagina
+web, che porta all'App Store), Microsoft Store (`ms-windows-store://review/`,
+l'unico modo di recensire da Windows). Non c'è nelle build del sito e di
+GitHub, né quando manca l'ID dello store.
 
 ## Regola calendario ↔ notifiche
 

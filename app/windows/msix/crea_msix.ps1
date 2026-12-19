@@ -8,7 +8,8 @@ Windows (flutter build windows --release --dart-define=STORE=microsoft ...).
   prodotto) dai parametri o dalle variabili d'ambiente MSSTORE_IDENTITY_NAME,
   MSSTORE_PUBLISHER (CN=...) e MSSTORE_PUBLISHER_DISPLAY_NAME; nome
   visualizzato nello Store da MSSTORE_DISPLAY_NAME (il nome prenotato in
-  Partner Center; se manca, "UniNotes"). Dentro l'app il nome resta UniNotes.
+  Partner Center; se manca, "UniNotes"). L'app installata (menu Start,
+  desktop) si chiama sempre UniNotes: VisualElements nel manifest.
 - Copia la build, AppxManifest.xml e le icone (Assets), crea resources.pri
   per le icone con piu' dimensioni (makepri) e impacchetta con makeappx del
   Windows SDK. Il pacchetto NON viene firmato: lo firma lo Store.

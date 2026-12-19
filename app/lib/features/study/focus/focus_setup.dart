@@ -41,6 +41,14 @@ class _FocusTimerSetupState extends State<FocusTimerSetup> {
     setState(() => _settings = _settings.copyWith(minutes: v));
   }
 
+  /// «Pomodoro 25 + 5»: pause di 5 minuti ogni 25, pomodori interi.
+  void _setPomodoro() {
+    final v = pomodoroSettings(_settings);
+    if (v == _settings) return;
+    AppFeedback.of(context).toggle();
+    setState(() => _settings = v);
+  }
+
   /// Passo dei pulsanti − e +: 5 minuti fino a un'ora, poi 15.
   int _step(bool up) {
     final m = _settings.minutes;
@@ -94,7 +102,24 @@ class _FocusTimerSetupState extends State<FocusTimerSetup> {
           ),
           style: theme.textTheme.bodyMedium,
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: 12),
+        // scelta rapida: 25 minuti di concentrazione e 5 di pausa
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: FilterChip(
+            key: const Key('focus-pomodoro'),
+            avatar: const Icon(Icons.timer_outlined, size: 18),
+            label: const Text('Pomodoro 25 + 5'),
+            tooltip: tr(
+              '25 minuti di concentrazione e 5 di pausa',
+              '25 minutes of focus and 5 of break',
+            ),
+            showCheckmark: false,
+            selected: isPomodoro(_settings),
+            onSelected: (_) => _setPomodoro(),
+          ),
+        ),
+        const SizedBox(height: 12),
         // durata: − valore +
         Row(
           children: [

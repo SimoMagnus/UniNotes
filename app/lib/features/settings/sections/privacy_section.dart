@@ -1,9 +1,12 @@
+import 'dart:io' show Platform;
+
 import 'package:flutter/material.dart';
 
 import '../../../core/i18n/lang.dart';
 import '../../../core/constants/build_flags.dart';
 import '../../../core/feedback/feedback_service.dart';
 import '../../../core/services/external_launcher.dart';
+import '../../../core/services/store_review.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../../../widgets/common.dart';
 import '../../../widgets/glass.dart';
@@ -188,6 +191,14 @@ class PrivacySection extends StatelessWidget {
                 applicationLegalese: kLicensesIntro,
               ),
             ),
+            if (_reviewPage case final page?)
+              _LinkRow(
+                key: const Key('link-review'),
+                icon: Icons.star_outline,
+                label: tr('Valuta UniNotes', 'Rate UniNotes'),
+                external: true,
+                onTap: () => _openReview(context, page),
+              ),
             if (kShowDonationLink)
               _LinkRow(
                 key: const Key('link-donation'),
@@ -346,5 +357,22 @@ class _LinkRow extends StatelessWidget {
 /// Apre un link esterno; se non si apre lo dice (es. nessun browser).
 Future<void> _open(BuildContext context, String url) async {
   final r = await ExternalLauncher.openUrl(url);
+  if (context.mounted) showLaunchResult(context, r);
+}
+
+/// Pagina dello store per la recensione di questa build (null: la voce non
+/// compare, per esempio nelle build del sito).
+final _reviewPage = storeReviewPage(platform: Platform.operatingSystem);
+
+/// «Valuta UniNotes»: l'app dello store; se non si apre (niente Play Store)
+/// la pagina web.
+Future<void> _openReview(
+  BuildContext context,
+  ({String url, String? fallback}) page,
+) async {
+  var r = await ExternalLauncher.openUrl(page.url);
+  if (!r.ok && !r.cancelled && page.fallback != null) {
+    r = await ExternalLauncher.openUrl(page.fallback!);
+  }
   if (context.mounted) showLaunchResult(context, r);
 }

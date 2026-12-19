@@ -56,6 +56,46 @@ void main() {
       expect(_plan(90, on: false), ['focus 90m']);
     });
 
+    test('Pomodoro 25 + 5: pause e pomodori interi', () {
+      FocusSettings pom(int m) =>
+          pomodoroSettings(FocusSettings(minutes: m, breaks: false));
+      // predefinito 60 min → due pomodori: 25 + 5 + 25
+      final two = pom(60);
+      expect(
+        (two.minutes, two.breaks, two.breakEvery, two.breakMinutes),
+        (55, true, 25, 5),
+      );
+      expect(_plan(55, every: 25, rest: 5), [
+        'focus 25m',
+        'pausa 5m',
+        'focus 25m',
+      ]);
+      expect(isPomodoro(two), isTrue);
+      // durata più vicina, almeno un pomodoro, al massimo 240 min
+      expect(pom(15).minutes, 25);
+      expect(pom(45).minutes, 55);
+      expect(pom(95).minutes, 85);
+      expect(pom(100).minutes, 115); // a metà: per eccesso
+      expect(pom(240).minutes, 235);
+      for (final m in [15, 25, 40, 90, 175, 240]) {
+        final p = pom(m);
+        expect(p.minutes, inInclusiveRange(25, FocusSettings.maxMinutes));
+        expect(isPomodoro(p), isTrue, reason: '$m');
+        // ogni tratto di concentrazione è di 25 minuti, ogni pausa di 5
+        expect(
+          buildFocusPlan(p).map((x) => x.length.inMinutes).toSet(),
+          p.minutes == 25 ? {25} : {25, 5},
+          reason: '$m',
+        );
+      }
+      // già un Pomodoro: non cambia
+      expect(pomodoroSettings(two), two);
+      // non sono Pomodoro: altre pause, pause spente, pomodoro a metà
+      expect(isPomodoro(const FocusSettings()), isFalse);
+      expect(isPomodoro(two.copyWith(breaks: false)), isFalse);
+      expect(isPomodoro(two.copyWith(minutes: 60)), isFalse);
+    });
+
     test('durata totale, concentrazione e pause', () {
       final p = buildFocusPlan(const FocusSettings(minutes: 100));
       expect(planLength(p), const Duration(minutes: 100));

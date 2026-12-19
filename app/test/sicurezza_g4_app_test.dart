@@ -163,6 +163,16 @@ void main() {
           NotificationKeys.reviewState,
           'never',
         ),
+        // «Recensisci» di una notifica della 2026.12.5: si segna come fatta,
+        // senza aprire lo store (dalla 2026.12.6 solo la finestra ufficiale)
+        (
+          NotificationTap(
+            RemindersService.signedPayload(AppRoutes.review, _code),
+            NotificationActions.review,
+          ),
+          NotificationKeys.reviewState,
+          'done',
+        ),
         (
           NotificationTap(
             RemindersService.signedPayload(AppRoutes.donate, _code),

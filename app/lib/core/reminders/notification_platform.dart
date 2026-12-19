@@ -347,11 +347,6 @@ class LocalNotificationPlatform implements NotificationPlatform {
         ),
       ),
     ],
-    NotificationType.review => [
-      (NotificationActions.review, tr('Recensisci', 'Review')),
-      (NotificationActions.later, tr('Più tardi', 'Later')),
-      (NotificationActions.never, tr('Non chiedere più', 'Do not ask again')),
-    ],
     NotificationType.donation => [
       (NotificationActions.donate, tr('Dona', 'Donate')),
       (NotificationActions.later, tr('Più tardi', 'Later')),
@@ -401,19 +396,27 @@ class LocalNotificationPlatform implements NotificationPlatform {
           AndroidFlutterLocalNotificationsPlugin
         >();
     if (android != null) {
-      // canali raggruppati per sezione nelle impostazioni del sistema
+      // canali raggruppati per sezione nelle impostazioni del sistema; il
+      // gruppo «UniNotes» contiene solo il sostegno al progetto
       for (final MapEntry(key: id, value: (name, description))
           in kNotificationGroups.entries) {
+        if (id == 'uninotes' && !donationsAllowed) continue;
         await android.createNotificationChannelGroup(
           AndroidNotificationChannelGroup(id, name, description: description),
         );
       }
+      // canale «Richiesta di recensione» delle versioni fino alla 2026.12.5:
+      // la recensione ora passa dalla finestra ufficiale di Google Play
+      await android.deleteNotificationChannel(
+        channelId: NotificationType.review.channelId,
+      );
       // niente canale «Sostieni il progetto» dove le donazioni non sono
       // consentite (se c'era da una versione precedente, si toglie)
       if (!donationsAllowed) {
         await android.deleteNotificationChannel(
           channelId: NotificationType.donation.channelId,
         );
+        await android.deleteNotificationChannelGroup(groupId: 'uninotes');
       }
       for (final t in NotificationType.available(
         donationsAllowed: donationsAllowed,

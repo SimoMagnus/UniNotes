@@ -250,7 +250,7 @@ void main() {
     });
   });
 
-  group('recensione e sostegno', () {
+  group('sostegno (e vecchie recensioni)', () {
     final install = DateTime(2027, 1, 1);
     PromoState st({
       int useDays = 6,
@@ -268,50 +268,6 @@ void main() {
       donationShownAt: donationShownAt,
       donationNext: donationNext,
     );
-
-    test('recensione: 14 giorni, 5 giorni d\'uso, lontano dalle prove', () {
-      final t = DateTime(2027, 1, 10, 12);
-      DateTime? slot(PromoState s, {List<DateTime> exams = const []}) =>
-          reviewSlot(
-            now: t,
-            state: s,
-            examDays: exams,
-            recording: false,
-            available: true,
-          );
-      expect(slot(st()), DateTime(2027, 1, 15, 18));
-      expect(slot(st(useDays: 4)), isNull);
-      expect(slot(st(closed: true)), isNull);
-      // prova il 16: niente dal 14 al 18
-      expect(
-        slot(st(), exams: [DateTime(2027, 1, 16)]),
-        DateTime(2027, 1, 19, 18),
-      );
-      // già pianificata e ancora valida: resta lì
-      final kept = DateTime(2027, 1, 20, 18);
-      expect(slot(st(reviewAt: kept)), kept);
-      // mai durante una registrazione, mai senza destinazione
-      expect(
-        reviewSlot(
-          now: t,
-          state: st(),
-          examDays: const [],
-          recording: true,
-          available: true,
-        ),
-        isNull,
-      );
-      expect(
-        reviewSlot(
-          now: t,
-          state: st(),
-          examDays: const [],
-          recording: false,
-          available: false,
-        ),
-        isNull,
-      );
-    });
 
     test(
       'sostegno: dopo 30 giorni, ogni 6 mesi, non nel mese della recensione',
@@ -355,40 +311,6 @@ void main() {
         );
       },
     );
-
-    test('destinazione della recensione secondo la build', () {
-      final play = reviewDestination(platform: 'android', donationLink: false)!;
-      expect(play.url, startsWith('market://details?id=io.github.'));
-      expect(play.fallbackUrl, startsWith('https://play.google.com/'));
-      const code = 'https://example.org/uninotes';
-      final apk = reviewDestination(
-        platform: 'android',
-        donationLink: true,
-        codeUrl: code,
-      )!;
-      expect(apk.github, isTrue);
-      expect(apk.url, code);
-      expect(reviewDestination(platform: 'ios', appStoreId: ''), isNull);
-      expect(
-        reviewDestination(platform: 'ios', appStoreId: '123')!.url,
-        'itms-apps://itunes.apple.com/app/id123?action=write-review',
-      );
-      expect(
-        reviewDestination(platform: 'windows', codeUrl: code)!.github,
-        isTrue,
-      );
-      expect(
-        reviewDestination(platform: 'macos', codeUrl: code)!.github,
-        isTrue,
-      );
-      // senza pagina del codice (GitHub sospeso) nessuna richiesta nelle
-      // build del sito
-      expect(
-        reviewDestination(platform: 'android', donationLink: true, codeUrl: ''),
-        isNull,
-      );
-      expect(reviewDestination(platform: 'windows', codeUrl: ''), isNull);
-    });
   });
 
   group('calendario di sistema', () {
@@ -732,7 +654,7 @@ void main() {
     });
 
     test(
-      'recensione: pianificata, poi chiusa dopo essere stata mostrata',
+      'recensione: nessuna notifica; quella della 2026.12.5 si cancella',
       () async {
         await s.settings.set(NotificationKeys.consent, '1');
         await s.settings.set(
@@ -740,15 +662,22 @@ void main() {
           DateTime(2026, 12, 1).toIso8601String(),
         );
         await s.settings.set(Nudges.useDaysKey, '8');
+        // richiesta pianificata dalla versione precedente per il 05/01
+        final old = notificationId(NotificationType.review, 'recensione');
+        final at = DateTime(2027, 1, 5, 18);
+        await s.settings.set(
+          NotificationKeys.scheduled,
+          '{"$old":"${at.toIso8601String()}"}',
+        );
+        await s.settings.set(NotificationKeys.reviewAt, at.toIso8601String());
         final p = await plan(now);
-        final review = ofType(p, NotificationType.review).single;
-        expect(review.at, DateTime(2027, 1, 5, 18));
-        // Android senza link alle donazioni (build di test): Google Play
-        expect(review.body, contains('lascia una recensione'));
-        // passata l'ora: è stata mostrata, non si ripropone
-        final later = await plan(DateTime(2027, 1, 6, 9));
-        expect(ofType(later, NotificationType.review), isEmpty);
-        expect(await s.settings.get(NotificationKeys.reviewState), 'done');
+        expect(ofType(p, NotificationType.review), isEmpty);
+        expect(platform.cancelled, contains(old));
+        expect(platform.scheduled.keys, isNot(contains(old)));
+        expect(await s.settings.get(NotificationKeys.reviewAt), isNull);
+        // passata la vecchia data non risulta «mostrata»
+        await plan(DateTime(2027, 1, 6, 9));
+        expect(await s.settings.get(NotificationKeys.reviewState), isNull);
       },
     );
 
@@ -772,7 +701,7 @@ void main() {
     test('impostazioni lette con i valori predefiniti', () async {
       final p = await NotificationPrefs.load(SettingsRepository(s.database));
       expect(p.consent, isFalse);
-      expect(p.exams && p.sessions && p.outcome && p.links && p.review, isTrue);
+      expect(p.exams && p.sessions && p.outcome && p.links, isTrue);
       // il giorno prima e un'ora prima
       expect(p.examOffsets, [1]);
       expect(p.examHours, [1]);

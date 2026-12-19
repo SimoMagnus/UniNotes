@@ -8,8 +8,9 @@ import '../../../core/services/nudges.dart';
 import '../../../widgets/glass.dart';
 import '../../../core/i18n/lang.dart';
 
-/// Invito non invasivo nella Home: recensione/stella al progetto o sostegno al
-/// progetto (vedi [Nudges] per quando compare). Si chiude con un tocco.
+/// Invito non invasivo nella Home: sostegno al progetto (vedi [Nudges] per
+/// quando compare). Si chiude con un tocco. Dalla versione 2026.12.6 la
+/// recensione non si chiede più qui ma con la finestra ufficiale dello store.
 class NudgeCard extends StatefulWidget {
   const NudgeCard({super.key});
 
@@ -44,21 +45,7 @@ class _NudgeCardState extends State<NudgeCard> {
     final k = _kind;
     if (k == null) return const SizedBox.shrink();
     final theme = Theme.of(context);
-    final review = Nudges.reviewTarget();
-    if (k == NudgeKind.review && review == null) return const SizedBox.shrink();
     final (icon, title, text, action, url) = switch (k) {
-      NudgeKind.review => (
-        Icons.star_outline,
-        tr('Ti sta servendo UniNotes?', 'Is UniNotes helping you?'),
-        tr(
-          'Una recensione (o una stella al progetto) aiuta altri studenti a '
-              'trovarla. Ci vuole un minuto.',
-          'A review (or a star on the project) helps other students find it. '
-              'It takes a minute.',
-        ),
-        review!.label,
-        review.url,
-      ),
       NudgeKind.donation => (
         Icons.volunteer_activism_outlined,
         tr('UniNotes è gratuita', 'UniNotes is free'),
@@ -100,10 +87,8 @@ class _NudgeCardState extends State<NudgeCard> {
               children: [
                 FilledButton.tonal(
                   onPressed: () async {
-                    // recensione: chiesta una volta sola; donazione: tra 120 giorni
-                    k == NudgeKind.review
-                        ? await _n.never(k)
-                        : await _n.later(k);
+                    // si ripropone tra 120 giorni
+                    await _n.later(k);
                     await ExternalLauncher.openUrl(url);
                     _close();
                   },
@@ -114,11 +99,7 @@ class _NudgeCardState extends State<NudgeCard> {
                     _n.never(k);
                     _close();
                   },
-                  child: Text(
-                    k == NudgeKind.review
-                        ? tr('No, grazie', 'No, thanks')
-                        : tr('Non mostrare più', "Don't show again"),
-                  ),
+                  child: Text(tr('Non mostrare più', "Don't show again")),
                 ),
               ],
             ),

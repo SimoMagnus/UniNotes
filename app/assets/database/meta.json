@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "anno_accademico": "2026/27",
- "versione": "2026.12.07",
- "generato_il": "2026-12-07T09:28:48Z",
+ "versione": "2026.12.16",
+ "generato_il": "2026-12-16T12:24:08Z",
  "atenei": {
   "hunimed": {
    "corsi": 15,
@@ -498,11 +498,11 @@
    "corsi": 115,
    "insegnamenti": 4040,
    "libri": 16519,
-   "esami": 5294,
+   "esami": 7277,
    "file": "corsi/unict.json",
-   "sha256": "8557a223232c84378326f3a93acb3254bb48ebabb82e157bbddd8e9214010d92",
+   "sha256": "73dc7284ec1319101460ba61d8337bb9a022a592c17ec5868bac7c729f5387ff",
    "per_corso": "per_corso/unict/indice.json",
-   "sha256_per_corso": "80c4b1c81ce810013ec927273ce625f130fd1ebb1e791bb8e19c16d307387122"
+   "sha256_per_corso": "e915c43dab01e80ecb71d8a90d62b44eb604066a755d7ca0fbac4902d8ddc31b"
   },
   "unicz": {
    "corsi": 41,

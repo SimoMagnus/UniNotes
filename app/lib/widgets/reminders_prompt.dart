@@ -32,16 +32,14 @@ Future<void> offerExamReminders(BuildContext context, AppServices s) async {
       content: Text(
         tr(
           'UniNotes può ricordarti esami, prove in itinere ed esoneri 7 giorni '
-              'prima e il giorno prima, e l\'inizio delle sessioni d\'esame. Una '
-              'sola volta potrà anche chiederti una recensione'
-              '${kShowDonationLink ? ' e, al massimo ogni sei mesi, invitarti a '
-                        'sostenere il progetto (è facoltativo)' : ''}. '
+              'prima e il giorno prima, e l\'inizio delle sessioni d\'esame.'
+              '${kShowDonationLink ? ' Al massimo ogni sei mesi potrà anche '
+                        'invitarti a sostenere il progetto (è facoltativo).' : ''} '
               'Puoi cambiare tutto in Impostazioni, Notifiche.',
           'UniNotes can remind you of exams, midterms and partial exams 7 days '
-              'before and the day before, and when exam sessions start. Just '
-              'once it may also ask you for a review'
-              '${kShowDonationLink ? ' and, at most every six months, invite you to '
-                        'support the project (it is optional)' : ''}. '
+              'before and the day before, and when exam sessions start.'
+              '${kShowDonationLink ? ' At most every six months it may also '
+                        'invite you to support the project (it is optional).' : ''} '
               'You can change everything in Settings, Notifications.',
         ),
       ),

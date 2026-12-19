@@ -1,70 +1,9 @@
 import '../../utils/dates.dart' show daysBetween;
-import '../constants/build_flags.dart';
 import '../i18n/lang.dart';
 import 'notification_plan.dart';
 
-/// Dove porta «Recensisci» nella notifica di recensione.
-class ReviewDestination {
-  const ReviewDestination(this.url, {this.fallbackUrl, required this.github});
-
-  /// Link principale (`market://`, `itms-apps://`, pagina GitHub…).
-  final String url;
-
-  /// Se il link principale non si apre (es. niente Play Store).
-  final String? fallbackUrl;
-
-  /// Build GitHub: invito a lasciare una stella o un commento.
-  final bool github;
-}
-
-const _playId = 'io.github.simomagnus.universitynotes';
-
-/// Destinazione della recensione secondo la piattaforma e la build:
-/// - Android senza link alle donazioni (AAB per Google Play, o
-///   `--dart-define=STORE=play`) → Play Store;
-/// - iOS, e macOS dell'App Store → App Store, solo con
-///   `--dart-define=APPSTORE_ID` (senza ID nessuna richiesta);
-/// - Microsoft Store con `MSSTORE_ID` → pagina della recensione;
-/// - build GitHub (APK, Windows, macOS con `DONATIONS=link`) → GitHub.
-/// null = nessuna richiesta di recensione in questa build.
-ReviewDestination? reviewDestination({
-  required String platform,
-  String store = kStoreChannel,
-  bool donationLink = kShowDonationLink,
-  String appStoreId = kAppStoreId,
-  String msStoreId = kMsStoreProductId,
-  String codeUrl = kCodeUrl,
-}) {
-  // senza pagina del codice nessuna richiesta nelle build del sito
-  final github = codeUrl.isEmpty
-      ? null
-      : ReviewDestination(codeUrl, github: true);
-  ReviewDestination? apple() => appStoreId.isEmpty
-      ? null
-      : ReviewDestination(
-          'itms-apps://itunes.apple.com/app/id$appStoreId?action=write-review',
-          fallbackUrl:
-              'https://apps.apple.com/app/id$appStoreId?action=write-review',
-          github: false,
-        );
-  return switch (platform) {
-    'android' when store == 'play' || !donationLink => const ReviewDestination(
-      'market://details?id=$_playId',
-      fallbackUrl: 'https://play.google.com/store/apps/details?id=$_playId',
-      github: false,
-    ),
-    'android' => github,
-    'ios' => apple(),
-    'windows' when store == 'microsoft' && msStoreId.isNotEmpty =>
-      ReviewDestination(
-        'ms-windows-store://review/?ProductId=$msStoreId',
-        github: false,
-      ),
-    _ => github,
-  };
-}
-
-/// Stato delle richieste di recensione e sostegno (dalle impostazioni).
+/// Stato degli inviti al sostegno e delle vecchie richieste di recensione
+/// (versioni fino alla 2026.12.5), dalle impostazioni.
 class PromoState {
   const PromoState({
     required this.firstOpen,
@@ -106,30 +45,6 @@ class PromoState {
 
 /// Orario delle richieste: le 18:00 locali.
 const int kPromoHour = 18;
-
-/// Regole della richiesta di recensione: almeno 14 giorni dall'installazione
-/// e 5 giorni d'uso effettivo, mai entro 2 giorni da una prova, mai durante
-/// una registrazione. Restituisce l'istante da pianificare o null.
-DateTime? reviewSlot({
-  required DateTime now,
-  required PromoState state,
-  required List<DateTime> examDays,
-  required bool recording,
-  required bool available,
-}) {
-  if (!available || state.reviewClosed || recording) return null;
-  if (state.useDays < 5) return null;
-  final eligible = _max([
-    plusDays(state.firstOpen, 14),
-    if (state.reviewUntil != null) state.reviewUntil!,
-  ]);
-  return _slot(
-    now: now,
-    from: eligible,
-    keep: state.reviewAt,
-    ok: (d) => !_near(d, examDays, 2),
-  );
-}
 
 /// Regole dell'invito a sostenere il progetto (solo build con il link alle
 /// donazioni): dopo 30 giorni dall'installazione e 5 d'uso, poi al massimo
@@ -203,34 +118,6 @@ DateTime? _slot({
   }
   return null;
 }
-
-/// Notifica di recensione all'istante [at].
-PlannedNotification reviewNotification(DateTime at, ReviewDestination dest) =>
-    PlannedNotification(
-      id: notificationId(NotificationType.review, 'recensione'),
-      type: NotificationType.review,
-      at: at,
-      title: tr('Ti trovi bene con UniNotes?', 'Enjoying UniNotes?'),
-      body: dest.github
-          ? tr(
-              'Se ti va, lascia una stella o un commento al progetto: aiuta '
-                  'UniNotes a farsi conoscere.',
-              'If you like, leave a star or a comment on the project: it '
-                  'helps UniNotes get known.',
-            )
-          : tr(
-              'Se ti va, lascia una recensione: aiuta altri studenti a '
-                  'trovare l\'app.',
-              'If you like, leave a review: it helps other students find '
-                  'the app.',
-            ),
-      payload: AppRoutes.review,
-      actions: [
-        (NotificationActions.review, tr('Recensisci', 'Review')),
-        (NotificationActions.later, tr('Più tardi', 'Later')),
-        (NotificationActions.never, tr('Non chiedere più', 'Do not ask again')),
-      ],
-    );
 
 /// Notifica dell'invito a sostenere il progetto all'istante [at].
 PlannedNotification donationNotification(DateTime at) => PlannedNotification(

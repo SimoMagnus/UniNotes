@@ -1,34 +1,25 @@
 import '../constants/build_flags.dart';
-import '../constants/enums.dart';
-import '../i18n/lang.dart';
 import '../../utils/dates.dart' show daysBetween;
 import 'app_services.dart';
 
-/// Inviti non invasivi mostrati nella Home (mai finestre a comparsa, mai
-/// durante le sessioni d'esame, al massimo uno alla volta):
+/// Invito non invasivo mostrato nella Home (mai finestre a comparsa, mai
+/// durante le sessioni d'esame):
 ///
-/// - **Recensione / stella al progetto**: dopo almeno 14 giorni e 10 aperture
-///   dell'app, e solo in un momento positivo (un esame superato negli
-///   ultimi 7 giorni) oppure dopo 30 giorni di uso. «Più tardi» lo rimanda
-///   di 60 giorni (al massimo due volte), «No, grazie» o il tocco sul link
-///   lo chiudono per sempre.
 /// - **Sostieni il progetto** (solo nelle build che possono mostrare il link:
 ///   GitHub e Microsoft Store, vedi SOSTIENI.md): dopo 30 giorni d'uso, al
-///   massimo una volta ogni 120 giorni; «Non mostrare più» lo spegne.
+///   massimo una volta ogni 120 giorni; «Non mostrare più» lo spegne. Non
+///   compare se c'è una prova nei prossimi 7 giorni.
 ///
-/// Nessuno dei due compare se c'è una prova nei prossimi 7 giorni.
+/// Fino alla versione 2026.12.5 qui c'era anche l'invito a recensire (o a
+/// mettere una stella al progetto): dalla 2026.12.6 la recensione passa solo
+/// dalla finestra ufficiale dello store (store_review.dart). Qui restano il
+/// conteggio delle aperture e dei giorni d'uso e la data del primo avvio.
 class Nudges {
   Nudges(this._s);
   final AppServices _s;
 
-  /// Pagina del codice per la stella nelle build del sito (vedi [kCodeUrl];
-  /// i test la impostano a mano).
-  static String codeUrl = kCodeUrl;
-
   static const _first = 'nudge_first_open';
   static const _opens = 'nudge_open_count';
-  static const _reviewUntil = 'nudge_review_until';
-  static const _reviewLater = 'nudge_review_later';
   static const _reviewDone = 'nudge_review_done';
   static const _donationLast = 'nudge_donation_last';
   static const _donationOff = 'nudge_donation_off';
@@ -86,26 +77,6 @@ class Nudges {
     final first = await _date(_first);
     if (first == null || await _examSoon(t)) return null;
     final days = t.difference(first).inDays;
-    final opens = int.tryParse(await _s.settings.get(_opens) ?? '') ?? 0;
-
-    // recensione
-    if (await _s.settings.get(_reviewDone) == null &&
-        days >= 14 &&
-        opens >= 10) {
-      final until = await _date(_reviewUntil);
-      if (until == null || t.isAfter(until)) {
-        final recentPass = (await _s.exams.byStatus([ExamStatus.passed])).any(
-          (e) =>
-              e.kind == ExamKind.finalExam &&
-              e.date != null &&
-              t.difference(e.date!).inDays.abs() <= 7,
-        );
-        if ((recentPass || days >= 30) && reviewTarget() != null) {
-          return NudgeKind.review;
-        }
-      }
-    }
-    // donazione
     if (kShowDonationLink &&
         await _s.settings.get(_donationOff) == null &&
         days >= 30) {
@@ -127,54 +98,10 @@ class Nudges {
     }
   }
 
-  Future<void> later(NudgeKind k, {DateTime? now}) async {
-    final t = now ?? DateTime.now();
-    if (k == NudgeKind.review) {
-      final n = int.tryParse(await _s.settings.get(_reviewLater) ?? '') ?? 0;
-      if (n >= 2) return never(k);
-      await _s.settings.set(_reviewLater, '${n + 1}');
-      await _s.settings.set(
-        _reviewUntil,
-        t.add(const Duration(days: 60)).toIso8601String(),
-      );
-    } else {
-      await shown(k, now: t);
-    }
-  }
+  Future<void> later(NudgeKind k, {DateTime? now}) => shown(k, now: now);
 
-  Future<void> never(NudgeKind k) =>
-      _s.settings.set(k == NudgeKind.review ? _reviewDone : _donationOff, '1');
-
-  /// Dove porta «Lascia una recensione» secondo il canale di distribuzione
-  /// (null: build del sito senza pagina del codice, nessun invito).
-  static ({String label, String url})? reviewTarget() => switch (kStoreChannel) {
-    'play' => (
-      label: tr(
-        'Lascia una recensione su Google Play',
-        'Leave a review on Google Play',
-      ),
-      url: 'https://play.google.com/store/apps/details?id=io.github.simomagnus.universitynotes',
-    ),
-    'appstore' when kAppStoreId.isNotEmpty => (
-      label: tr(
-        'Lascia una recensione sull\'App Store',
-        'Leave a review on the App Store',
-      ),
-      url: 'https://apps.apple.com/app/id$kAppStoreId?action=write-review',
-    ),
-    'microsoft' when kMsStoreProductId.isNotEmpty => (
-      label: tr(
-        'Lascia una recensione sul Microsoft Store',
-        'Leave a review on the Microsoft Store',
-      ),
-      url: 'ms-windows-store://review/?ProductId=$kMsStoreProductId',
-    ),
-    _ when codeUrl.isEmpty => null,
-    _ => (
-      label: tr('Metti una stella al progetto', 'Star the project'),
-      url: codeUrl,
-    ),
-  };
+  Future<void> never(NudgeKind k) => _s.settings.set(_donationOff, '1');
 }
 
-enum NudgeKind { review, donation }
+/// Inviti della Home (dalla 2026.12.6 solo il sostegno al progetto).
+enum NudgeKind { donation }

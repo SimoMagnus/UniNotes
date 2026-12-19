@@ -252,15 +252,6 @@ class _NotificationsSectionState extends State<NotificationsSection>
                       ),
                       p.links,
                     ),
-                    toggle(
-                      NotificationKeys.review,
-                      tr('Richiesta di recensione', 'Review request'),
-                      tr(
-                        'Una sola richiesta, dopo almeno due settimane d\'uso.',
-                        'A single request, after at least two weeks of use.',
-                      ),
-                      p.review,
-                    ),
                     if (kShowDonationLink)
                       toggle(
                         NotificationKeys.donation,

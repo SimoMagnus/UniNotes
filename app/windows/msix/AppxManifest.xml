@@ -43,8 +43,10 @@
 
   <Applications>
     <Application Id="UniNotes" Executable="uninotes.exe" EntryPoint="Windows.FullTrustApplication">
+      <!-- Nome dell'app installata (menu Start, desktop): «UniNotes». Il nome
+           nello Store resta quello riservato in Properties/DisplayName. -->
       <uap:VisualElements
-        DisplayName="__MSSTORE_DISPLAY_NAME__"
+        DisplayName="UniNotes"
         Description="Il tuo percorso universitario in un'app: insegnamenti, esami e media, libri, appunti, registrazione e trascrizione delle lezioni."
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"

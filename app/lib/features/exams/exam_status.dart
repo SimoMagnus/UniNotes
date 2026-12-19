@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -283,6 +285,8 @@ Future<bool> changeExamStatus(BuildContext context, Exam exam) async {
       : s.feedback.toggle();
   // voto prima della data della prova: lo si dice
   if (context.mounted) warnGradeBeforeExam(context, next, before: exam);
+  // esame superato ora: finestra ufficiale di recensione dello store
+  unawaited(s.storeReview.afterExamSaved(exam, next));
   return true;
 }
 

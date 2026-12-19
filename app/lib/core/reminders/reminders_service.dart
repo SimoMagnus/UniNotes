@@ -423,23 +423,16 @@ class RemindersService extends ChangeNotifier {
     await _recordShown(t);
     final prefs = await NotificationPrefs.load(_s.settings);
 
-    // promemoria promozionali (recensione, sostegno)
+    // invito promozionale (sostegno). La richiesta di recensione non è più
+    // una notifica dalla versione 2026.12.6: finestra ufficiale dello store
+    // dopo un esame superato (core/services/store_review.dart); quella
+    // pianificata da una versione precedente si cancella qui sotto con le
+    // altre notifiche future
     final state = await _promoState(t);
     final examDays = [for (final i in data.agenda) i.date];
     final quietUntil = _quietUntil;
-    // mai richieste di recensione o sostegno mentre si registra o durante
-    // una sessione Focus
+    // mai inviti al sostegno mentre si registra o durante una sessione Focus
     final recording = _recording || quietUntil != null;
-    final dest = reviewDestination(platform: platformName);
-    final reviewAt = prefs.consent && prefs.review
-        ? reviewSlot(
-            now: t,
-            state: state,
-            examDays: examDays,
-            recording: recording,
-            available: dest != null,
-          )
-        : null;
     final donationAt = prefs.consent && prefs.donation
         ? donationSlot(
             now: t,
@@ -447,7 +440,6 @@ class RemindersService extends ChangeNotifier {
             examDays: examDays,
             recording: recording,
             available: kShowDonationLink,
-            reviewAt: reviewAt,
           )
         : null;
 
@@ -469,7 +461,6 @@ class RemindersService extends ChangeNotifier {
       calendarWritten: status.written,
       outcomes: outcomes,
       outcomeDone: await _idSet(NotificationKeys.outcomeDone),
-      review: reviewAt == null ? null : reviewNotification(reviewAt, dest!),
       donation: donationAt == null ? null : donationNotification(donationAt),
       previousYears: prefs.consent && prefs.previousYears
           ? await _previousYears(t)
@@ -513,10 +504,7 @@ class RemindersService extends ChangeNotifier {
       }
     }
     await _setDateMap(NotificationKeys.scheduled, done);
-    await _setDate(
-      NotificationKeys.reviewAt,
-      plan.any((n) => n.type == NotificationType.review) ? reviewAt : null,
-    );
+    await _setDate(NotificationKeys.reviewAt, null);
     await _setDate(
       NotificationKeys.donationAt,
       plan.any((n) => n.type == NotificationType.donation) ? donationAt : null,
@@ -593,15 +581,11 @@ class RemindersService extends ChangeNotifier {
           await s.set(NotificationKeys.reviewState, 'never');
           await s.set(Nudges.reviewDoneKey, '1');
         default:
+          // notifica di una versione precedente già mostrata: si segna come
+          // fatta, senza aprire lo store (dalla 2026.12.6 la recensione
+          // passa solo dalla finestra ufficiale)
           await s.set(NotificationKeys.reviewState, 'done');
           await s.set(Nudges.reviewDoneKey, '1');
-          final dest = reviewDestination(platform: platformName);
-          if (dest != null) {
-            final r = await ExternalLauncher.openUrl(dest.url);
-            if (!r.ok && dest.fallbackUrl != null) {
-              await ExternalLauncher.openUrl(dest.fallbackUrl!);
-            }
-          }
       }
       return;
     }

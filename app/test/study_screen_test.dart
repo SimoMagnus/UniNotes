@@ -240,6 +240,15 @@ void studyTopicsTests() {
     // Sessioni Studio con insegnamento e modulo già scelti e il timer
     expect(find.text('Che cosa studi'), findsOneWidget);
     expect(find.byKey(const Key('focus-start')), findsOneWidget);
+    // scelta rapida «Pomodoro 25 + 5»: da 60 minuti a due pomodori
+    final pomodoro = find.byKey(const Key('focus-pomodoro'));
+    expect(tester.widget<FilterChip>(pomodoro).selected, isFalse);
+    await tester.ensureVisible(pomodoro);
+    await tester.tap(pomodoro);
+    await tester.pump();
+    expect(tester.widget<FilterChip>(pomodoro).selected, isTrue);
+    expect(find.text('55 min'), findsOneWidget);
+    expect(find.text('Ogni 25 min'), findsOneWidget);
     expect(StudyTimer.instance.courseId, isNotNull);
     expect(StudyTimer.instance.moduleId, isNotNull);
     expect(find.text('Esercitazione 3'), findsOneWidget);

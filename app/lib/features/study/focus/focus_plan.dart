@@ -127,6 +127,33 @@ List<FocusSegment> buildFocusPlan(FocusSettings s) {
   return out;
 }
 
+/// Scelta rapida «Pomodoro 25 + 5»: 25 minuti di concentrazione e 5 di
+/// pausa, ripetuti.
+const int kPomodoroFocus = 25;
+const int kPomodoroBreak = 5;
+
+/// [s] con le pause del Pomodoro e una durata fatta di pomodori interi
+/// (25, 55, 85… minuti: l'ultimo tratto è sempre di concentrazione), la più
+/// vicina a quella scelta.
+FocusSettings pomodoroSettings(FocusSettings s) {
+  const cycle = kPomodoroFocus + kPomodoroBreak;
+  const most = (FocusSettings.maxMinutes + kPomodoroBreak) ~/ cycle;
+  final n = ((s.minutes + kPomodoroBreak) / cycle).round().clamp(1, most);
+  return s.copyWith(
+    minutes: n * cycle - kPomodoroBreak,
+    breaks: true,
+    breakEvery: kPomodoroFocus,
+    breakMinutes: kPomodoroBreak,
+  );
+}
+
+/// Le impostazioni sono un Pomodoro 25 + 5 (pomodori interi).
+bool isPomodoro(FocusSettings s) =>
+    s.breaks &&
+    s.breakEvery == kPomodoroFocus &&
+    s.breakMinutes == kPomodoroBreak &&
+    (s.minutes + kPomodoroBreak) % (kPomodoroFocus + kPomodoroBreak) == 0;
+
 /// Durata totale dei tratti.
 Duration planLength(List<FocusSegment> plan) =>
     plan.fold(Duration.zero, (a, s) => a + s.length);

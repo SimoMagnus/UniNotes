@@ -4,6 +4,14 @@ import 'package:flutter/material.dart';
 /// (dati importati, sincronizzati o inseriti anni fa): l'intervallo si
 /// allarga fino a comprendere [initialDate], che altrimenti farebbe fallire
 /// l'asserzione del selettore («initialDate must be on or after firstDate»).
+///
+/// Con i caratteri sopra il 140% ([kTypedDateScale]) la data si scrive
+/// (GG/MM/AAAA) invece di sceglierla dal calendario: lì le caselle dei giorni
+/// hanno misure fisse e i numeri si tagliano («1» per 10-19), dal 145% sugli
+/// schermi da 320×568 e dal 150% su quelli da 360×640 (misurato il
+/// 19/12/2026 con i caratteri veri dell'app). Resta un limite di Flutter:
+/// sotto quella soglia la data in alto e il nome del mese possono finire con
+/// «…» sugli schermi stretti e in inglese.
 Future<DateTime?> showSafeDatePicker({
   required BuildContext context,
   required DateTime initialDate,
@@ -16,8 +24,18 @@ Future<DateTime?> showSafeDatePicker({
     initialDate: r.initial,
     firstDate: r.first,
     lastDate: r.last,
+    initialEntryMode: typedDateEntry(MediaQuery.textScalerOf(context))
+        ? DatePickerEntryMode.inputOnly
+        : DatePickerEntryMode.calendar,
   );
 }
+
+/// Grandezza dei caratteri oltre la quale il calendario non ci sta più.
+const double kTypedDateScale = 1.4;
+
+/// La data si scrive invece di sceglierla dal calendario.
+bool typedDateEntry(TextScaler scaler) =>
+    scaler.scale(100) / 100 > kTypedDateScale;
 
 /// Intervallo del selettore che contiene sempre la data iniziale (solo il
 /// giorno, senza ora: il selettore confronta i giorni).

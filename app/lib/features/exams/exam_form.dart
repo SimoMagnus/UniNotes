@@ -637,6 +637,12 @@ class _ExamFormPageState extends State<ExamFormPage> {
         passedNow ? FeedbackEvent.complete : FeedbackEvent.confirm,
       ),
     );
+    // esame già nel libretto che passa ora a «Superato»: finestra ufficiale
+    // di recensione dello store (un esame nuovo inserito già superato è di
+    // solito l'arretrato, non un successo di oggi)
+    if (before != null) {
+      unawaited(services.storeReview.afterExamSaved(before, exam));
+    }
     // prima prova con una data: si propongono gli avvisi e il calendario
     // (una volta sola ciascuno; non sopra la pagina sotto se il modulo si
     // sta già chiudendo)
@@ -1053,54 +1059,68 @@ class _ExamFormPageState extends State<ExamFormPage> {
       );
     }
     final code = outcomeCode(_status, _grade, laude: _laude);
+    final dropdown = ButtonTheme.fromButtonThemeData(
+      data: ButtonTheme.of(context).copyWith(alignedDropdown: false),
+      child: DropdownButton<int>(
+        key: const Key('exam-grade'),
+        style: Theme.of(context).textTheme.bodyLarge,
+        value: code,
+        isExpanded: true,
+        underline: const SizedBox.shrink(),
+        items: [
+          for (final c in kOutcomeCodes)
+            DropdownMenuItem(
+              value: c,
+              child: Text(
+                outcomeLabel(c, _status),
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+        ],
+        onChanged: (v) => setState(() {
+          final o = outcomeOf(
+            v ?? kOutcomeNone,
+            current: _status,
+            laude: v == 30 && _laude,
+          );
+          _status = o.status;
+          _grade = o.grade;
+          _laude = o.laude;
+        }),
+      ),
+    );
+    final laude = Switch(
+      value: _laude,
+      onChanged: code == 30 ? (v) => setState(() => _laude = v) : null,
+    );
     return InputDecorator(
       decoration: InputDecoration(
         labelText: tr('Voto', 'Grade'),
         errorText: validateExamGrade(_status, _grade, _laude),
       ),
-      child: Row(
-        children: [
-          Expanded(
-            // Pulsante senza InputDecoration: niente rientro del tema (alignedDropdown).
-            child: ButtonTheme.fromButtonThemeData(
-              data: ButtonTheme.of(context).copyWith(alignedDropdown: false),
-              child: DropdownButton<int>(
-                key: const Key('exam-grade'),
-                style: Theme.of(context).textTheme.bodyLarge,
-                value: code,
-                isExpanded: true,
-                underline: const SizedBox.shrink(),
-                items: [
-                  for (final c in kOutcomeCodes)
-                    DropdownMenuItem(
-                      value: c,
-                      child: Text(
-                        outcomeLabel(c, _status),
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ),
-                ],
-                onChanged: (v) => setState(() {
-                  final o = outcomeOf(
-                    v ?? kOutcomeNone,
-                    current: _status,
-                    laude: v == 30 && _laude,
-                  );
-                  _status = o.status;
-                  _grade = o.grade;
-                  _laude = o.laude;
-                }),
-              ),
+      // con i caratteri sopra il 150% «Lode» va su una riga sua: al 200%
+      // («Cum laude» su 375 punti) non ci stava accanto al menù
+      child: MediaQuery.textScalerOf(context).scale(10) / 10 > 1.5
+          ? Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                dropdown,
+                Row(
+                  children: [
+                    Expanded(child: Text(tr('Lode', 'Cum laude'))),
+                    laude,
+                  ],
+                ),
+              ],
+            )
+          : Row(
+              children: [
+                Expanded(child: dropdown),
+                const SizedBox(width: 12),
+                Text(tr('Lode', 'Cum laude')),
+                laude,
+              ],
             ),
-          ),
-          const SizedBox(width: 12),
-          Text(tr('Lode', 'Cum laude')),
-          Switch(
-            value: _laude,
-            onChanged: code == 30 ? (v) => setState(() => _laude = v) : null,
-          ),
-        ],
-      ),
     );
   }
 }

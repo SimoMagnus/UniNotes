@@ -51,3 +51,8 @@ database/.ricostruzione.lock
 /privato/dart_defines_store.json
 # chiavi di firma Apple e Windows per le build senza GitHub (mai nel repository)
 /privato/chiavi_firma.json
+
+# Regia: conversazione archiviata e copia della memoria (privati, non nel repository)
+/regia/archivio/
+/regia/memoria/
+/privato/segreti_locali.env

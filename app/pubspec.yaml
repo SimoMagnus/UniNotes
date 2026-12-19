@@ -89,6 +89,9 @@ dependencies:
   device_calendar: ^4.3.3
   # Formule LaTeX ($…$, $$…$$, \[…\]) in appunti, riassunti e Studio.
   flutter_math_fork: ^0.7.4
+  # Finestra ufficiale di recensione di Google Play e dell'App Store
+  # (licenza MIT): nessuna richiesta personalizzata, linea guida Apple 5.6.1.
+  in_app_review: ^2.0.12
 
 # device_calendar 4.3.3 (ultima versione) chiede timezone ^0.9, mentre
 # flutter_local_notifications 22 chiede ^0.11: le API usate dal pacchetto

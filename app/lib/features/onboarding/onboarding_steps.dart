@@ -410,17 +410,16 @@ class _NotificationsStepState extends State<_NotificationsStep> {
                     'Lecture recording in progress when you leave the app.',
                   ),
                 ),
-                _Point(
-                  Icons.star_outline,
-                  tr(
-                    'Una sola volta la richiesta di una recensione'
-                        '${kShowDonationLink ? ' e, al massimo ogni sei mesi, '
-                                  'l\'invito facoltativo a sostenere il progetto' : ''}.',
-                    'A single review request'
-                        '${kShowDonationLink ? ' and, at most every six months, '
-                                  'the optional invitation to support the project' : ''}.',
+                if (kShowDonationLink)
+                  _Point(
+                    Icons.volunteer_activism_outlined,
+                    tr(
+                      'Al massimo ogni sei mesi, l\'invito facoltativo a '
+                          'sostenere il progetto.',
+                      'At most every six months, the optional invitation to '
+                          'support the project.',
+                    ),
                   ),
-                ),
                 const SizedBox(height: 4),
                 Text(
                   tr(

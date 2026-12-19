@@ -20,6 +20,9 @@ class NotificationKeys {
   static const sessions = 'notif_sessions';
   static const outcome = 'notif_outcome';
   static const links = 'notif_links';
+
+  /// Interruttore «Richiesta di recensione» delle versioni fino alla
+  /// 2026.12.5 (resta solo nello schema della sincronizzazione).
   static const review = 'notif_review';
   static const donation = 'notif_donation';
 
@@ -82,7 +85,6 @@ class NotificationPrefs {
     this.sessions = true,
     this.outcome = true,
     this.links = true,
-    this.review = true,
     this.donation = kShowDonationLink,
     this.previousYears = true,
   });
@@ -97,7 +99,6 @@ class NotificationPrefs {
   final bool sessions;
   final bool outcome;
   final bool links;
-  final bool review;
 
   /// Attiva di default solo nelle build con il link alle donazioni.
   final bool donation;
@@ -123,7 +124,6 @@ class NotificationPrefs {
       sessions: await flag(NotificationKeys.sessions, true),
       outcome: await flag(NotificationKeys.outcome, true),
       links: await flag(NotificationKeys.links, true),
-      review: await flag(NotificationKeys.review, true),
       donation:
           kShowDonationLink && await flag(NotificationKeys.donation, true),
       previousYears: await flag(NotificationKeys.previousYears, true),

@@ -25,6 +25,11 @@ dell'insegnamento, con «Tutto l'insegnamento»), «Sessione focus sul modulo» 
 «Sessione focus sull'argomento» aprono Sessioni Studio con la scelta già
 fatta e il timer pronto.
 
+- **Pomodoro 25 + 5** (scelta rapida, dalla versione 2026.12.6): un tocco
+  accende le pause di 5 minuti ogni 25 e porta la durata al numero intero di
+  pomodori più vicino (25, 55, 85… minuti; 60 → 55 = 25 + 5 + 25). Resta
+  evidenziata finché le impostazioni sono un Pomodoro. Logica in
+  `pomodoroSettings` e `isPomodoro` (focus_plan.dart).
 - **Durata**: da 15 minuti a 4 ore, con − e + (5 minuti fino a un'ora, poi
   15) o con il cursore. Sotto: le pause previste e l'ora di fine.
 - **Pause automatiche**: una pausa di 3, 5, 10 o 15 minuti ogni 20, 25, 30,

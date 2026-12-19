@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -184,6 +186,8 @@ class _ExamDetailBodyState extends State<_ExamDetailBody> {
     final passedNow =
         next.status == ExamStatus.passed && exam.status != ExamStatus.passed;
     passedNow ? s.feedback.complete() : s.feedback.toggle();
+    // esame superato ora: finestra ufficiale di recensione dello store
+    unawaited(s.storeReview.afterExamSaved(exam, next));
     return true;
   }
 

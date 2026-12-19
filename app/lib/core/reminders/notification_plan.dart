@@ -106,12 +106,16 @@ enum NotificationType {
 
   /// Tipi che esistono in questa build: il sostegno (canale, pulsante
   /// «Dona», grafiche) solo dove le donazioni sono consentite
-  /// (`--dart-define=DONATIONS=link`, vedi build_flags.dart).
+  /// (`--dart-define=DONATIONS=link`, vedi build_flags.dart). La richiesta
+  /// di recensione non è più una notifica dalla versione 2026.12.6 (finestra
+  /// ufficiale dello store, core/services/store_review.dart): il tipo resta
+  /// solo per riconoscere e cancellare quelle pianificate dalle versioni
+  /// precedenti.
   static List<NotificationType> available({
     bool donationsAllowed = kShowDonationLink,
   }) => [
     for (final t in values)
-      if (t != donation || donationsAllowed) t,
+      if (t != review && (t != donation || donationsAllowed)) t,
   ];
 
   /// Sezione dell'app a cui appartiene la notifica: raggruppa le notifiche
@@ -237,10 +241,7 @@ Map<String, (String, String)> get kNotificationGroups => {
   ),
   'uninotes': (
     'UniNotes',
-    tr(
-      'Recensione e sostegno al progetto, facoltativi',
-      'Review and project support, optional',
-    ),
+    tr('Sostegno al progetto, facoltativo', 'Project support, optional'),
   ),
 };
 
@@ -379,7 +380,6 @@ List<PlannedNotification> planNotifications({
   Set<String> calendarWritten = const {},
   List<OutcomeCandidate> outcomes = const [],
   Set<int> outcomeDone = const {},
-  PlannedNotification? review,
   PlannedNotification? donation,
   List<PlannedNotification> previousYears = const [],
   DateTime? quietUntil,
@@ -513,7 +513,6 @@ List<PlannedNotification> planNotifications({
 
   if (prefs.previousYears) previousYears.forEach(add);
 
-  if (review != null && prefs.review) add(review);
   // l'invito a donare esiste solo nelle build che lo consentono
   // (`--dart-define=DONATIONS=link`), qualunque cosa dicano le preferenze
   if (donation != null && prefs.donation && donationsAllowed) add(donation);

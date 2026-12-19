@@ -31,6 +31,7 @@ import 'app_state.dart';
 import 'backup_service.dart';
 import 'book_library.dart';
 import 'datapack_importer.dart';
+import 'store_review.dart';
 import 'whisper_service.dart';
 
 /// Contenitore delle dipendenze, esposto con Provider.
@@ -292,6 +293,10 @@ class AppServices {
   /// Suoni e vibrazioni (Impostazioni → Suoni e vibrazioni).
   late final AppFeedback feedback = _feedbackOverride ?? AppFeedback();
   final AppFeedback? _feedbackOverride;
+
+  /// Finestra ufficiale di recensione di Google Play e dell'App Store, dopo
+  /// un esame superato (vedi [StoreReview]).
+  late final StoreReview storeReview = StoreReview(this);
 
   /// Contrasto, grandezza dei caratteri e animazioni (Impostazioni →
   /// Aspetto).
