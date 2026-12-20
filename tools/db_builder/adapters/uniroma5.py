@@ -131,6 +131,44 @@ def _righe_corso(piani: dict[str, list[dict]], etichette: dict[str, str], url: s
     return list(righe.values())
 
 
+_TITOLO_TESTI = re.compile(r"(?is)<h([1-6])[^>]*>\s*([^<]*?(?:\btesti\b|\blibri\b|bibliograf)[^<]*?)\s*</h\1>"
+                           r"(.*?)(?=<h[1-6][\s>]|$)")
+_AUTORE_TITOLO = re.compile(r"^(?P<a>[^:\d]{3,80}?)\s*(?::\s+|\s{3,})(?P<t>\S.{6,250})$")
+_NON_AUTORE = re.compile(r"(?i)\b(materiale|testi?|slide|dispense|lezion\w*|parte|piattaforma|docente|prof\.?ssa?|"
+                         r"consiglia\w*|esame|studio)\b")
+
+
+def leggi_scheda(s: str) -> dict:
+    """Scheda di un insegnamento: docente come in unimercatorum.leggi_insegnamento, libri dalla sezione il cui titolo
+    contiene «testi», «libri» o «bibliografia» in qualunque maiuscolo/minuscolo («Testi Consigliati», «TESTI
+    CONSIGLIATI», «Libri e testi consigliati»; unimercatorum.py cercava solo «Testi consigliati»). Se la sezione non
+    ha riferimenti riconoscibili da `estrai_libri`, righe «Autore: Titolo» (o separate da 3+ spazi) senza editore."""
+    d = um.leggi_insegnamento(s)
+    libri: list[dict] = []
+    for m in _TITOLO_TESTI.finditer(s):
+        corpo = m.group(3)
+        libri = um.estrai_libri(corpo)
+        if not libri and not re.search(r"(?i)programma", m.group(2)):
+            testo = re.sub(r"<[^>]+>", "", re.sub(r"(?i)<\s*(?:br|/p|/li|/div)\s*/?>", "\n", corpo))
+            testo = testo.replace("\xa0", " ").replace("&amp;", "&")
+            for riga in testo.splitlines():
+                x = _AUTORE_TITOLO.match(riga.strip(" -–•*·\t;"))
+                if x and len(x.group("a").split()) <= 6 and not _NON_AUTORE.search(x.group("a")):
+                    a, t = re.sub(r"\s+", " ", x.group("a")).strip(" -–,"), re.sub(r"\s+", " ", x.group("t")).strip()
+                    libri.append({"titolo": t, "autori": a, "editore": None, "anno": None, "edizione": None,
+                                  "isbn": None, "lingua": None, "tipo": "consigliato", "note": None,
+                                  "citazione": f"{a}, {t}"})
+        if libri:
+            break
+    # via le frasi introduttive («Si consiglia … con il seguente manuale:») e i pezzi di citazione spezzata a capo
+    libri = [lb for lb in libri if not re.match(r"(?i)(si consiglia|il docente|per la parte|in modo particolare|"
+                                                r"letture|oltre al|ulteriori)", lb["citazione"])
+             and not (not lb.get("autori") and len(lb["citazione"]) < 30)]
+    for lb in libri:
+        lb["tipo"] = lb.get("tipo") or "consigliato"
+    return {"docenti": d["docenti"], "libri": libri}
+
+
 def _vecchi(uid: str) -> dict[str, dict]:
     """Docenti e libri già raccolti, per url della scheda (dall'ultimo contributo)."""
     f = ROOT / "database" / "contrib" / "auto" / f"{uid}.json"
@@ -207,7 +245,7 @@ def fetch_ateneo(uid: str = "uniroma5", anno: int | None = None, max_cds: int | 
                 if rp.content[:5] == b"%PDF-":
                     d = um.leggi_programma(rp.content)
                 elif rp.ok and "html" in rp.headers.get("content-type", ""):
-                    d = um.leggi_insegnamento(rp.text)
+                    d = leggi_scheda(rp.text)
             except Exception:  # noqa: BLE001
                 d = {"docenti": [], "libri": []}
         old = vecchi.get(u) or {}

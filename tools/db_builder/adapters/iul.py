@@ -179,7 +179,7 @@ def _riga_piano(r: dict) -> dict:
     return {**r, "nome": pulito, "scelta": pulito != nome, "generica": False}
 
 
-def _attivita_gomp(dati: dict, anno_reg: int) -> list[dict]:
+def _attivita_gomp(dati: dict, anno_reg: int, uid_reg: str | None = None) -> list[dict]:
     """Tutte le attività (figli dei gruppi compresi) di un regolamento: nome, anno di corso, periodo e dati GOMP."""
     out = []
     for cu in dati.get("curricula") or []:
@@ -192,9 +192,31 @@ def _attivita_gomp(dati: dict, anno_reg: int) -> list[dict]:
                         dato = _attivita(x)
                         if not dato["nome"] or not dato["codice"]:
                             continue
-                        out.append({"reg": anno_reg, "anno": y.get("number"), "periodo": u.get("number"), "x": dato,
+                        out.append({"reg": anno_reg, "uid": uid_reg, "anno": y.get("number"), "periodo": u.get("number"), "x": dato,
                                     "n": _norm(_ita(x.get("name"))), "cfu": _cfu_attivita(x)})
     return out
+
+
+SOLO_MATERIALE = re.compile(r"(?i)^\W*(dispens|material|slide|lucidi|videolezion|courseware|appunti|saranno fornit|"
+                            r"verranno fornit|il docente (fornir|render)|durante il corso)")
+
+
+def _libri_stesso_corso(nome: str, cfu: float, attivita: list[dict], base: str) -> list[dict]:
+    """Libri della stessa attività (nome normalizzato e CFU uguali) in un altro regolamento dello STESSO corso di studio
+    (`attivita` è già quella del corso), il più recente che li ha; senza le righe che sono solo dispense/materiale.
+    Ogni libro porta nella nota il regolamento (a.a. e pagina GOMP) da cui viene."""
+    n = _norm(nome)
+    for g in sorted((g for g in attivita if g["n"] == n and abs(g["cfu"] - cfu) < 1e-9), key=lambda g: -g["reg"]):
+        libri = [lb for lb in g["x"].get("libri") or [] if not SOLO_MATERIALE.search(lb["citazione"])]
+        if libri:
+            fonte = f"{base}/PublicData?uid={g['uid']}&mode=CourseDetail&iso=ita&academicYear={g['reg']}" if g.get("uid") else None
+            for lb in libri:  # elenchi puntati («⮚ », «➢ ») rimasti davanti al riferimento
+                for campo in ("citazione", "titolo", "autori"):
+                    if lb.get(campo):
+                        lb[campo] = re.sub(r"^[⮚➢➤►•·*\s-]+", "", lb[campo])
+            return [{**lb, "note": "; ".join(x for x in (lb.get("note"), f"Regolamento {g['reg']}/{str(g['reg'] + 1)[2:]}"
+                                                         + (f": {fonte}" if fonte else "")) if x)} for lb in libri]
+    return []
 
 
 def fetch_iul(uid: str = UID, anno: int | None = None, syllabus: bool = True, corsi: list[dict] | None = None,
@@ -208,7 +230,7 @@ def fetch_iul(uid: str = UID, anno: int | None = None, syllabus: bool = True, co
     pagine = pagine_corsi(anno)
     log(f"[{uid}] pagine dei corsi {anno}/{anno + 1}: {len(pagine)}")
     elenchi = {}
-    for a in range(anno, anno - 3, -1):
+    for a in range(anno, anno - 5, -1):  # 2022-2026: i libri mancanti si cercano anche nei regolamenti più vecchi
         e = api.post("getDepartmentsAndCourses", {"mode": "CourseDetail", "academicYear": a, "courseTypes": ["CorsoDiStudio"]}) or {}
         elenchi[a] = [c for s in e.get("data") or [] for c in s.get("courses") or []]
 
@@ -240,7 +262,13 @@ def fetch_iul(uid: str = UID, anno: int | None = None, syllabus: bool = True, co
         for a in range(anno, anno - durata, -1):
             g = gomp_corso(corso.get("classe"), a)
             dati = api.corso(g["uid"], a) if g else None
-            gomp += _attivita_gomp(dati or {}, a)
+            gomp += _attivita_gomp(dati or {}, a, g["uid"] if g else None)
+        # regolamenti più vecchi (fino a 5 a.a.): solo per i libri di insegnamenti dello stesso corso (nome e CFU uguali)
+        gomp_vecchi: list[dict] = []
+        for a in range(anno - durata, anno - 5, -1):
+            g = gomp_corso(corso.get("classe"), a)
+            dati = api.corso(g["uid"], a) if g else None
+            gomp_vecchi += _attivita_gomp(dati or {}, a, g["uid"] if g else None)
         righe = []
         for k in range(1, durata + 1):
             coorte = anno - k + 1
@@ -275,6 +303,8 @@ def fetch_iul(uid: str = UID, anno: int | None = None, syllabus: bool = True, co
                         if not x.get(campo):
                             x[campo] = next((g["x"][campo] for g in altri if g["x"].get(campo)), [])
                 libri = (x.get("libri") or []) if syllabus else []
+                if syllabus and not libri and not r["generica"]:
+                    libri = _libri_stesso_corso(r["nome"], r["cfu"], gomp + gomp_vecchi, HOSTS[uid])
                 righe.append({
                     "codice": x.get("codice"), "nome": r["nome"], "anno": k,
                     "periodo": str(m["periodo"]) if m and m.get("periodo") else None,

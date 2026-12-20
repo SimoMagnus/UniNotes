@@ -12,8 +12,10 @@ Sito dei corsi (`www.unicatt.it`):
   Per l'anno di corso k nell'a.a. A si usa il piano della coorte A-k+1;
   dal dicembre 2026 il sito rifatto ha un solo piano per corso (`…/<corso>/piano-di-studi.html` o `piano-studi.html`,
   quello della coorte che si iscrive, senza le coorti precedenti): `leggi_piano_nuovo`, e gli anni dal 2° in poi
-  vengono da quel piano (in `ANALISI` «esatta» è falso); nei gruppi la cella dei crediti può dare i CFU del gruppo
-  invece di quelli della riga (`_cfu_nel_gruppo`: se non si ricavano, li dà l'API dei campus);
+  vengono da quel piano (in `ANALISI` «esatta» è falso; a dicembre 2026 il piano è quello «a. a. 2027/2028», non
+  ci sono piani 2026/27 sul sito); nei gruppi la cella dei crediti può dare i CFU del gruppo invece di quelli della
+  riga (`_cfu_nel_gruppo`: allora li dà l'API dei campus, a.a. corrente, per nome intero; i crediti del gruppo
+  restano solo se se ne sceglie una voce sola);
 - programma (`/upl/proguc/….docx` o `.pdf`) → docente ("Prof. …") e "BIBLIOGRAFIA"/"READING LIST".
 
 API pubblica dei campus (`secure.unicatt.it/didatticaweb2`, la stessa che usano le pagine
@@ -191,25 +193,43 @@ def _cfu_riga(v: str) -> float | int | None:
     return int(n) if n.is_integer() else n
 
 
-def _cfu_nel_gruppo(cella: str, info: str) -> float | int | None:
-    """Nei gruppi la cella non dà i CFU dell'insegnamento ma quelli del gruppo («18 CFU», «12 o 6+6 CFU» in «Un
-    insegnamento annuale (12 Cfu) + un insegnamento semestrale (6 Cfu) (crediti 18)»): se il gruppo ha tagli diversi
-    la riga resta senza CFU (li dà l'API dei campus); con un taglio solo («(crediti 9)», «(6 Cfu) … (crediti 6+6)»)
-    vale quello."""
+# titolo di un gruppo da cui si sceglie una sola voce («Un insegnamento (crediti 12) tra:», «One elective course
+# among:», «Altre attività formative (uno tra i seguenti):»)
+_UNA_VOCE = re.compile(r"(?i)^\s*(?:un|uno|una|un'|one|an?)\s+(?!\d)|\(\s*(?:uno|una|one)\s+(?:tra|fra|among|of)\b")
+# titolo con più tagli («… (12 Cfu) o due insegnamenti semestrali (6+6) …», «… (12 Cfu) + un insegnamento …»)
+_PIU_TAGLI = re.compile(r"(?i)\+|\b(?:o|or|oppure)\s+(?:due|tre|quattro|entrambi|two|three|four|both)\b")
+
+
+def _cfu_nel_gruppo(cella: str, info: str, righe: int = 1) -> tuple[float | int | None, float | int | None]:
+    """(CFU della riga, CFU del gruppo da usare se l'API dei campus non dà quelli della riga).
+    Nei gruppi con «(crediti N)» la cella non dà i CFU dell'insegnamento ma il totale del gruppo, ripetuto su ogni
+    voce («12 CFU» su «Storia greca (I modulo)» in «Un insegnamento annuale (12 Cfu) o due insegnamenti semestrali
+    (6+6) a scelta (crediti 12)», «10 CFU» su ognuno dei «due insegnamenti» in alternativa allo stage). Il totale
+    vale per la riga solo se la pagina lo dice: gruppo di una voce sola, o «(crediti 6+6)» / «(6+6+6 Cfu)» con un
+    taglio solo (ognuna vale 6). Se si sceglie una voce sola («Un insegnamento (crediti 12) tra:») il totale resta
+    come riserva (secondo valore) dopo l'API; negli altri gruppi (più voci, tagli diversi, scelta libera) la riga
+    resta senza CFU se l'API non li dà."""
     v = _cfu_riga(cella)
     m = re.search(r"\(\s*(?:crediti|credits)\s+([^)]*)\)", info or "", re.I)
     if v is None or not m:
-        return v
+        return v, None
     prima = re.split(r"\s+(?:o|or)\s+", m.group(1).strip())[0].replace(",", ".")
     parti = [float(p) for p in re.findall(r"\d+(?:\.\d+)?", prima)]
     if not parti or abs(v - sum(parti)) > 1e-9:
-        return v  # la cella è il valore della riga
+        return v, None  # la cella è il valore della riga
     # la cella ripete il totale del gruppo
+    titolo = (info[:m.start()] + " " + info[m.end():]).strip()
+    tagli = {float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:[.,]\d+)?)(?=[\d\s+]*cfu\b)", titolo, re.I)}
     if len(parti) >= 2:
-        return (int(parti[0]) if parti[0].is_integer() else parti[0]) if len(set(parti)) == 1 else None
-    tagli = {float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:[.,]\d+)?)(?=[\d\s+]*cfu\b)", info, re.I)}
-    piu_righe = re.match(r"(?i)\s*(?:due|tre|quattro|cinque|two|three|four|five|[2-9])\b", info) is not None
-    return None if len(tagli - {v}) > 0 or piu_righe else v
+        uno = parti[0]
+        if len(set(parti)) == 1 and not (tagli - {uno}):
+            return (int(uno) if uno.is_integer() else uno), None
+        return None, None
+    if righe <= 1:
+        return v, None
+    if tagli - {float(v)} or _PIU_TAGLI.search(titolo):
+        return None, None
+    return (None, v) if _UNA_VOCE.search(titolo) else (None, None)
 
 
 def leggi_piano_nuovo(s: str) -> list[tuple[str | None, list[dict]]]:
@@ -241,19 +261,25 @@ def leggi_piano_nuovo(s: str) -> list[tuple[str | None, list[dict]]]:
                     info = ""
                     continue
                 corpo = blocco[mp.end():pezzi[k + 1].start() if k + 1 < len(pezzi) else len(blocco)]
+                voci = list(_SUBJECT.finditer(corpo))
                 gruppo = []
-                for ms in _SUBJECT.finditer(corpo):
+                celle = []  # CFU scritti nella cella (anche quando sono il totale del gruppo)
+                for ms in voci:
                     t_ins = _testo(html.unescape(ms.group(1)))
                     ssd = re.search(r"\(([A-Z][A-Z/\-\d, ]+)\)\s*$", t_ins)
                     cfu = re.search(r'courseAccordion__left[^>]*>\s*(?:Crediti|Credits)\s*</div>\s*'
                                     r'<div class="courseAccordion__right[^"]*">(.*?)</div>', ms.group(3), re.S)
+                    cella = _testo(cfu.group(1)) if cfu else ""
+                    v, riserva = _cfu_nel_gruppo(cella, info, len(voci)) if cfu else (None, None)
+                    celle.append(v if v is not None else _cfu_riga(cella))
                     gruppo.append({
                         "anno": anno, "nome": _titolo(re.sub(r"\s*\([A-Z][A-Z/\-\d, ]+\)\s*$", "", t_ins)),
                         "ssd": ssd.group(1).replace(" ", "") if ssd else None,
-                        "cfu": _cfu_nel_gruppo(_testo(cfu.group(1)), info) if cfu else None,
+                        "cfu": v, "cfu_gruppo_riserva": riserva,
                         "programma": None, "obbligatorio": True,
                     })
-                richiesto = _gruppo_richiesto(info, gruppo)
+                # scelta o obbligo si decide con i numeri della pagina (somma delle celle contro i crediti del gruppo)
+                richiesto = _gruppo_richiesto(info, [{"cfu": c} for c in celle])
                 n = _crediti_gruppo(info)
                 contatore += 1
                 for x in gruppo:
@@ -282,6 +308,12 @@ def _lossy(s: str | None) -> str:
 def _chiave_ins(s: str | None) -> str:
     """Nome di insegnamento senza le parentesi («(Gr. A-CA)», «(1 sem.)», «(annuale)», «(lt)»)."""
     return _ascii(re.sub(r"\([^)]*\)", " ", s or ""))
+
+
+def _modulo(s: str | None) -> bool:
+    """«Storia greca (I modulo)», «Drammaturgia (modulo A)», «Storia del cinema (semestrale)»: parte di un
+    insegnamento, con meno CFU dell'insegnamento intero che ha lo stesso nome senza parentesi."""
+    return re.search(r"(?i)\([^)]*\b(?:modul\w*|mod|semestral\w*)\b[^)]*\)", s or "") is not None
 
 
 def _persona(nome: str | None, cognome: str | None) -> str | None:
@@ -454,6 +486,7 @@ def fetch_ateneo(uid: str = "unicatt", anno: int | None = None, max_cds: int | N
     cache_dir = os.environ.get("UN_HTTP_CACHE")
     cache = pathlib.Path(cache_dir) if cache_dir else None
     links: dict[str, list[tuple[str, dict]]] = {}  # id corso → [(sede, parametri)] dalle pagine del corso
+    aa_piani: dict[int, int] = {}  # coorte dei piani nuovi diversa dall'a.a. letto → numero di corsi
 
     def pagina_corso(corso: dict):
         """(url, risposta) della pagina del corso: quella dell'elenco dei corsi di Universitaly o, se non c'è più,
@@ -500,10 +533,16 @@ def fetch_ateneo(uid: str = "unicatt", anno: int | None = None, max_cds: int | N
                 nuovo = max(link, key=lambda u: difflib.SequenceMatcher(None, u, nuovo or "").ratio())
             rp = c.get(nuovo) if nuovo else None
             riquadri = leggi_piano_nuovo(rp.text) if rp else []
+            # il piano porta l'a.a. a cui si riferisce («a. a. 2027/2028», a dicembre 2026 quello di chi si iscrive
+            # nel 2027): è la coorte del piano (in ANALISI «esatta» è falso per gli anni di un'altra coorte)
+            m_aa = re.search(r"(?i)\ba\.\s*a\.\s*(20\d\d)\s*/\s*(?:20)?\d\d\b", re.sub(r"<[^>]+>", " ", rp.text)) if rp else None
+            coorte_piano = int(m_aa.group(1)) if m_aa else anno
+            if riquadri and coorte_piano != anno:
+                aa_piani[coorte_piano] = aa_piani.get(coorte_piano, 0) + 1
             for n, (nome_c, rows) in enumerate(riquadri):
                 u = nuovo if len(riquadri) == 1 else f"{nuovo}#curriculum-{n + 1}"
                 lette[u] = (rows, nome_c)
-                piani.setdefault(anno, []).append(u)
+                piani.setdefault(coorte_piano, []).append(u)
 
         for k in range(1, durata + 1):
             # l'anno k di quest'anno accademico è della coorte anno-k+1; se quella coorte non ha un piano sul sito
@@ -535,10 +574,11 @@ def fetch_ateneo(uid: str = "unicatt", anno: int | None = None, max_cds: int | N
             gruppi: dict[tuple, dict] = {}
             for url, nome_c, rows in pagine:
                 for x in rows:
-                    g = gruppi.setdefault((x["nome"].lower(), x["obbligatorio"], x["cfu"]), {"x": x, "url": url, "pagine": []})
+                    g = gruppi.setdefault((x["nome"].lower(), x["obbligatorio"], x["cfu"], x.get("cfu_gruppo_riserva")),
+                                          {"x": x, "url": url, "pagine": []})
                     if nome_c not in g["pagine"]:
                         g["pagine"].append(nome_c)
-            for (nl, obb, cfu), g in gruppi.items():
+            for (nl, obb, cfu, riserva), g in gruppi.items():
                 x = g["x"]
                 if None in g["pagine"] or (len(g["pagine"]) == len(pagine) and len(pagine) == 1):
                     curr = None
@@ -547,12 +587,13 @@ def fetch_ateneo(uid: str = "unicatt", anno: int | None = None, max_cds: int | N
                 else:
                     curr = ", ".join(sorted(g["pagine"]))
                     curricula.update(g["pagine"])
-                key = f"{k}:{nl}:{obb}:{cfu}:{curr}"
+                key = f"{k}:{nl}:{obb}:{cfu}:{riserva}:{curr}"
                 if key not in righe:
                     righe[key] = {
                         "codice": None, "nome": x["nome"], "anno": k, "periodo": None, "cfu": x["cfu"],
                         "ssd": x["ssd"], "obbligatorio": obb, "curriculum": curr, "docenti": [],
                         "url": x["programma"], "libri": [], "esami": [], "fonte": g["url"], "verificato_il": oggi,
+                        "_cfu_gruppo": riserva,
                     }
             # CFU richiesti dall'anno per ogni percorso: righe obbligatorie più i CFU dei gruppi a scelta
             def richiesti(rows: list[dict]) -> tuple[float, float, list[float]]:
@@ -587,9 +628,23 @@ def fetch_ateneo(uid: str = "unicatt", anno: int | None = None, max_cds: int | N
     with cf.ThreadPoolExecutor(2) as ex:
         out = [r for r in ex.map(build_safe, corsi) if r]
     log(f"[{uid}] piani letti: {len(out)} corsi, {sum(len(x['insegnamenti']) for x in out)} insegnamenti")
+    if aa_piani:
+        log(f"[{uid}] piani del sito di un altro a.a. (non {anno}/{(anno + 1) % 100:02d}): "
+            + ", ".join(f"{a}/{(a + 1) % 100:02d} in {n} corsi" for a, n in sorted(aa_piani.items())))
 
     if api:
         _api_campus(uid, anno, tutti, out, links, cache, log, elenco_completo)
+    # gruppi da cui si sceglie una voce sola («Un insegnamento (crediti 12) tra:»): se l'API non ha dato i CFU della
+    # riga valgono i crediti del gruppo, che la pagina assegna a ciascuna voce
+    riserva = vuoti = 0
+    for corso in out:
+        for i in corso["insegnamenti"]:
+            g = i.pop("_cfu_gruppo", None)
+            if i.get("cfu") is None and g is not None:
+                i["cfu"] = g
+                riserva += 1
+            vuoti += i.get("cfu") is None
+    log(f"[{uid}] CFU dai crediti del gruppo (una voce a scelta, senza CFU nell'API): {riserva}; senza CFU: {vuoti}")
 
     jobs: dict[str, list[dict]] = {}
     for corso in out:
@@ -944,7 +999,16 @@ def _api_campus(uid: str, anno: int, tutti: list[dict], out: list[dict], links: 
             correnti = [v for v in ev if v["anno_acc"] == anno]
             it["docenti"] = sorted(set(it.get("docenti") or []) | {v["docente"] for v in correnti if v["docente"] and not SEGNAPOSTO.search(v["docente"])})
             if it.get("cfu") is None:
-                it["cfu"] = next((v["cfu"] for v in pv if v["cfu"] is not None and v["anno_acc"] == anno), None)
+                # la chiave toglie le parentesi: «Storia greca (I modulo)» (6 CFU, HHB443) trova anche «Storia greca»
+                # (12 CFU, HH1165). Vale la voce con lo stesso nome intero; se non c'è, la chiave solo se tutte le
+                # voci dell'a.a. hanno gli stessi CFU e sono, come la riga, un modulo o un insegnamento intero
+                cfu_aa = [v for v in pv if v["cfu"] is not None and v["anno_acc"] == anno]
+                esatti = {v["cfu"] for v in cfu_aa if _lossy(v["nome"]) == _lossy(it["nome"])}
+                simili = {v["cfu"] for v in cfu_aa if _modulo(v["nome"]) == _modulo(it["nome"])}
+                if len(esatti) == 1:
+                    it["cfu"] = esatti.pop()
+                elif not esatti and len(simili) == 1:
+                    it["cfu"] = simili.pop()
             cand = sorted({(v["anno_acc"], v["url"]) for v in pv + ev if v.get("url")}, reverse=True)
             if not it.get("url") and cand:
                 it["url"] = cand[0][1]

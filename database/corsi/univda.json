@@ -4861,6 +4861,9 @@
      "stato_esami": "da_aggiungere"
     }
    ],
+   "curricula": [
+    "International commerce"
+   ],
    "ammissione": {
     "accesso": "libero",
     "requisiti": "Titolo di Scuola Superiore",
@@ -4870,9 +4873,6 @@
     "fonte": "https://univda.coursecatalogue.cineca.it/corsi/2026/10047",
     "verificato_il": "2026-12-20"
    },
-   "curricula": [
-    "International commerce"
-   ],
    "codice_ateneo": "E03",
    "url_catalogo": "https://univda.coursecatalogue.cineca.it/corsi/2026/10047"
   },

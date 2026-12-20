@@ -245,11 +245,24 @@
       "Pompò Maria"
      ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=6679b7fe-8a9f-4da9-8ffa-a98f0a926081&mode=CourseDetail&iso=ita&academicYear=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Macroeconomia di Antonio Martino",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://unifortunato-public.gomp.it/PublicData?uid=87f5c1f1-54ce-4c9c-86f2-baca25120abd&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Macroeconomia di Antonio Martino"
+      }
+     ],
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=6679b7fe-8a9f-4da9-8ffa-a98f0a926081&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-l-14-l-18-diritto-ed-economia-delle-imprese-09-05",
      "stato_esami": "da_aggiungere"
     },
@@ -3091,12 +3104,37 @@
      "docenti": [
       "Coronato Antonio"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Software Engineering, Ian Sommerville",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "Software Engineering, Ian Sommerville"
+      },
+      {
+       "titolo": "Guide to the Software Engineering Body of Knowledge, IEEE CS",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "Guide to the Software Engineering Body of Knowledge, IEEE CS"
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-l-8-ingegneria-informatica-10-16",
      "stato_esami": "da_aggiungere"
     },
@@ -3158,12 +3196,25 @@
      "docenti": [
       "Ullah Zaib"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Computer and Information Security Handbook” by John R. Vacca",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "Computer and Information Security Handbook” by John R. Vacca"
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=2a5f2d26-c7a8-43b6-bcfa-996b542b4961&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-l-8-ingegneria-informatica-10-1003",
      "stato_esami": "da_aggiungere"
     },
@@ -9192,11 +9243,24 @@
       "Swiatek Paulina Ewa"
      ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=07414689-6fe9-4480-bec8-fb6f13dd155e&mode=CourseDetail&iso=ita&academicYear=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Aviation English",
+       "autori": "Kennedy J.",
+       "editore": "MACMILLAN",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=07414689-6fe9-4480-bec8-fb6f13dd155e&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "Kennedy J., Aviation English, MACMILLAN"
+      }
+     ],
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=07414689-6fe9-4480-bec8-fb6f13dd155e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-l-28-scienze-e-tecnologie-dei-trasporti-05-50",
      "stato_esami": "da_aggiungere"
     },
@@ -11515,12 +11579,25 @@
      "docenti": [
       "Dell'acqua Davide"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Lineamenti di diritto internazionale penale, di Antonio Casses e Profili di legalità e legittimità del diritto internazionale penale di Sylva D'Amato.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2020/21: https://unifortunato-public.gomp.it/PublicData?uid=43b5369c-193e-41dd-855a-e66c33ac83d5&mode=CourseDetail&iso=ita&academicYear=2020",
+       "citazione": "Lineamenti di diritto internazionale penale, di Antonio Casses e Profili di legalità e legittimità del diritto internazionale penale di Sylva D'Amato."
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=e69d334f-3b61-4760-b257-06eb80f5bf03&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=e69d334f-3b61-4760-b257-06eb80f5bf03&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-lm-77-economia-aziendale-04-37",
      "stato_esami": "da_aggiungere"
     },
@@ -11843,12 +11920,25 @@
      "docenti": [
       "Genovino Cinzia"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Organizzazione aziendale di Richard L. Daft",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=e69d334f-3b61-4760-b257-06eb80f5bf03&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "Organizzazione aziendale di Richard L. Daft"
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=e69d334f-3b61-4760-b257-06eb80f5bf03&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=e69d334f-3b61-4760-b257-06eb80f5bf03&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-lm-77-economia-aziendale-04-681",
      "stato_esami": "da_aggiungere"
     },
@@ -13737,12 +13827,25 @@
      "docenti": [
       "Genovino Cinzia"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Organizzazione aziendale di Richard L. Daft",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=b2c63dbd-0cd8-4a05-94cf-c15efd9e17d5&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "Organizzazione aziendale di Richard L. Daft"
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=b2c63dbd-0cd8-4a05-94cf-c15efd9e17d5&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=b2c63dbd-0cd8-4a05-94cf-c15efd9e17d5&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-lm-47-organizzazione-e-gestione-dei-servizi-per-lo-sport-e-le-atti-12-20",
      "stato_esami": "da_aggiungere"
     },
@@ -15036,12 +15139,49 @@
      "docenti": [
       "Palumbo Paolo"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "ZUANAZZI G., Psicologia e psichiatria nelle cause matrimoniali canoniche, Città del Vaticano,LEV, ult. ed.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=afd61e34-4172-4824-b29a-f494c30b5b35&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "ZUANAZZI G., Psicologia e psichiatria nelle cause matrimoniali canoniche, Città del Vaticano,LEV, ult. ed."
+      },
+      {
+       "titolo": "AA.VV., Dipendenze psicologiche e consenso matrimoniale, Città del Vaticano, LEV, ult. ed.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=afd61e34-4172-4824-b29a-f494c30b5b35&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "AA.VV., Dipendenze psicologiche e consenso matrimoniale, Città del Vaticano, LEV, ult. ed."
+      },
+      {
+       "titolo": "AA.VV., Incapacità consensuale tra innovazione normativa e progresso tecnologico, Città del Vaticano, LEV, ult. ed.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2026/27: https://unifortunato-public.gomp.it/PublicData?uid=afd61e34-4172-4824-b29a-f494c30b5b35&mode=CourseDetail&iso=ita&academicYear=2026",
+       "citazione": "AA.VV., Incapacità consensuale tra innovazione normativa e progresso tecnologico, Città del Vaticano, LEV, ult. ed."
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=afd61e34-4172-4824-b29a-f494c30b5b35&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=afd61e34-4172-4824-b29a-f494c30b5b35&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-lm-51-psicologia-comportamentale-e-cognitiva-applicata-08-29",
      "stato_esami": "da_aggiungere"
     },
@@ -17277,12 +17417,25 @@
      "docenti": [
       "Staiano Fulvia"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "CHRISTINA. LATHAM-KOENIG. English File Digital Gold B2 Premium with Key. OXFORD University Press.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://unifortunato-public.gomp.it/PublicData?uid=84c35d50-c480-4a7c-87e5-f71b99f52ba4&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "CHRISTINA. LATHAM-KOENIG. English File Digital Gold B2 Premium with Key. OXFORD University Press."
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=0c8cff4d-e2c6-40a2-a2c8-59dcd9d60360&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=0c8cff4d-e2c6-40a2-a2c8-59dcd9d60360&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-lmg-01-giurisprudenza-01-742",
      "stato_esami": "da_aggiungere"
     },
@@ -17298,12 +17451,25 @@
      "docenti": [
       "Staiano Fulvia"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "R. HAIG, Legal English, Routledge (2015)",
+       "autori": null,
+       "editore": "Routledge (2015)",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://unifortunato-public.gomp.it/PublicData?uid=84c35d50-c480-4a7c-87e5-f71b99f52ba4&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "R. HAIG, Legal English, Routledge (2015)"
+      }
+     ],
      "url": "https://unifortunato-public.gomp.it/PublicData?uid=0c8cff4d-e2c6-40a2-a2c8-59dcd9d60360&mode=CourseDetail&iso=ita&academicYear=2026",
      "esami": [],
      "fonte": "https://unifortunato-public.gomp.it/PublicData?uid=0c8cff4d-e2c6-40a2-a2c8-59dcd9d60360&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unifortunato-lmg-01-giurisprudenza-01-831",
      "stato_esami": "da_aggiungere"
     },

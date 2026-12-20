@@ -12990,7 +12990,7 @@
      "verificato_il": "2026-12-03",
      "stato_libri": "da_aggiungere",
      "id": "unive-l-1-conservazione-e-gestione-dei-beni-e-delle-attivita-culturali-ft0235",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://www.unive.it/data/it/880/insegnamenti-e-orari/3",
      "codici_alternativi": [
       "FT0236"
@@ -15702,6 +15702,18 @@
       }
      ],
      "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-29",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "ZAVATTA GIULIO",
+       "note": null,
+       "fonte": "https://unive.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
       {
        "tipo": "appello",
        "data": "2027-01-19",

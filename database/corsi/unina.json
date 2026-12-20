@@ -5961,7 +5961,7 @@
      "fonte": "https://www.corsi.unina.it/P14/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/stefano.dovidio/2026/P14/33540",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-l-1-archeologia-storia-delle-arti-e-scienze-del-patrimonio-cultu-33540",
      "stato_esami": "completo"
     },
@@ -90556,7 +90556,7 @@
      "fonte": "https://www.corsi.unina.it/DE2/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/annarita.tedesco/2025/M81/50258",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-l-8-ingegneria-dell-automazione-e-robotica-50258",
      "stato_esami": "da_aggiungere"
     },
@@ -118182,66 +118182,6 @@
      "id": "unina-l-9-ingegneria-navale-07706"
     },
     {
-     "codice": "U0988",
-     "nome": "Meccanica Applicata Alle Macchine (9 CFU)",
-     "anno": 3,
-     "periodo": "2",
-     "cfu": 9,
-     "ssd": "ING-IND/13",
-     "obbligatorio": true,
-     "curriculum": null,
-     "docenti": [
-      "Ernesto Rocca"
-     ],
-     "url": "https://www.corsi.unina.it/D17/insegnamenti/2024/U0988",
-     "libri": [
-      {
-       "titolo": "Meccanica Applicata Alle Macchine – Callegari Fanghella Pellicano – Città Studi",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Meccanica Applicata Alle Macchine – Callegari Fanghella Pellicano – Città Studi"
-      }
-     ],
-     "esami": [
-      {
-       "tipo": "appello",
-       "data": "2026-11-12",
-       "ora": "10:00",
-       "luogo": "aula 1° piano edif.4",
-       "modalita": null,
-       "iscrizioni_dal": "2026-10-18",
-       "iscrizioni_al": "2026-11-08",
-       "docenti": "Ernesto Rocca",
-       "note": "Sessione autunnale",
-       "fonte": "https://www.docenti.unina.it/teacher/J4qJ6LrZGBPrjo8_kcDP1KkP_KifA4iQ-EXtfJXOeq0"
-      },
-      {
-       "tipo": "appello",
-       "data": "2026-12-11",
-       "ora": "10:00",
-       "luogo": "edif. 4, Aula piano 1°",
-       "modalita": null,
-       "iscrizioni_dal": "2026-11-16",
-       "iscrizioni_al": "2026-12-07",
-       "docenti": "Ernesto Rocca",
-       "note": "Sessione autunnale",
-       "fonte": "https://www.docenti.unina.it/teacher/J4qJ6LrZGBPrjo8_kcDP1KkP_KifA4iQ-EXtfJXOeq0"
-      }
-     ],
-     "fonte": "https://www.corsi.unina.it/D17/piani-degli-studi?anno=2024-2025",
-     "verificato_il": "2026-12-02",
-     "url_sito": "https://www.docenti.unina.it/ernesto.rocca/2026/D17/U0988",
-     "stato_libri": "completo",
-     "stato_esami": "completo",
-     "id": "unina-l-9-ingegneria-navale-u0988"
-    },
-    {
      "codice": "00160",
      "nome": "Meccanica Applicata Alle Macchine (6 CFU)",
      "anno": 3,
@@ -118347,6 +118287,66 @@
       }
      ],
      "stato_esami": "da_aggiungere"
+    },
+    {
+     "codice": "U0988",
+     "nome": "Meccanica Applicata Alle Macchine (9 CFU)",
+     "anno": 3,
+     "periodo": "2",
+     "cfu": 9,
+     "ssd": "ING-IND/13",
+     "obbligatorio": true,
+     "curriculum": null,
+     "docenti": [
+      "Ernesto Rocca"
+     ],
+     "url": "https://www.corsi.unina.it/D17/insegnamenti/2024/U0988",
+     "libri": [
+      {
+       "titolo": "Meccanica Applicata Alle Macchine – Callegari Fanghella Pellicano – Città Studi",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Meccanica Applicata Alle Macchine – Callegari Fanghella Pellicano – Città Studi"
+      }
+     ],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-11-12",
+       "ora": "10:00",
+       "luogo": "aula 1° piano edif.4",
+       "modalita": null,
+       "iscrizioni_dal": "2026-10-18",
+       "iscrizioni_al": "2026-11-08",
+       "docenti": "Ernesto Rocca",
+       "note": "Sessione autunnale",
+       "fonte": "https://www.docenti.unina.it/teacher/J4qJ6LrZGBPrjo8_kcDP1KkP_KifA4iQ-EXtfJXOeq0"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-11",
+       "ora": "10:00",
+       "luogo": "edif. 4, Aula piano 1°",
+       "modalita": null,
+       "iscrizioni_dal": "2026-11-16",
+       "iscrizioni_al": "2026-12-07",
+       "docenti": "Ernesto Rocca",
+       "note": "Sessione autunnale",
+       "fonte": "https://www.docenti.unina.it/teacher/J4qJ6LrZGBPrjo8_kcDP1KkP_KifA4iQ-EXtfJXOeq0"
+      }
+     ],
+     "fonte": "https://www.corsi.unina.it/D17/piani-degli-studi?anno=2024-2025",
+     "verificato_il": "2026-12-02",
+     "url_sito": "https://www.docenti.unina.it/ernesto.rocca/2026/D17/U0988",
+     "stato_libri": "completo",
+     "stato_esami": "completo",
+     "id": "unina-l-9-ingegneria-navale-u0988"
     },
     {
      "codice": "11986",
@@ -212621,7 +212621,7 @@
      "fonte": "https://www.corsi.unina.it/M85/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/luca.fontana/2025/M85/08050",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "stato_esami": "completo",
      "id": "unina-l-snt3-tecniche-ortopediche-abilitante-alla-professione-sanitaria-d-13332"
     },
@@ -236338,7 +236338,7 @@
      "fonte": "https://www.corsi.unina.it/D52/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/stefany.castaldi/2025/D52/U6197",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-6-biologia-u6197",
      "stato_esami": "da_aggiungere"
     },
@@ -236410,7 +236410,7 @@
      "fonte": "https://www.corsi.unina.it/D52/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/viola.calabro/2026/D52/U4375",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "stato_esami": "completo",
      "id": "unina-lm-6-biologia-u4375"
     },
@@ -246985,7 +246985,7 @@
      "fonte": "https://www.corsi.unina.it/D84/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/alberto.baldi/2026/D84/U7140",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-88-comunicazione-pubblica-sociale-e-politica-u7140",
      "stato_esami": "completo"
     },
@@ -247431,7 +247431,7 @@
      "fonte": "https://www.corsi.unina.it/D84/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/flora.gatti/2026/D84/U6508",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-88-comunicazione-pubblica-sociale-e-politica-u6508",
      "stato_esami": "da_aggiungere"
     },
@@ -254659,7 +254659,7 @@
      "fonte": "https://www.corsi.unina.it/DB1/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/giovangiuseppe.vannelli/2025/DB1/U3000",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-12-design-for-the-built-environment-u2998",
      "stato_esami": "completo"
     },
@@ -260941,7 +260941,7 @@
      "fonte": "https://www.corsi.unina.it/DB9/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/enrico.ditaranto/2026/DB9/U7510",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-77-economia-aziendale-u7510",
      "stato_esami": "completo"
     },
@@ -264660,7 +264660,7 @@
      "fonte": "https://www.corsi.unina.it/D78/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/corrado.cuccurullo/2026/D78/U6393",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-56-economia-e-commercio-u6393",
      "stato_esami": "da_aggiungere"
     },
@@ -267158,7 +267158,7 @@
      "fonte": "https://www.corsi.unina.it/D78/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/maria.spano/2026/D78/U6444",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-56-economia-e-commercio-u6444",
      "stato_esami": "completo"
     },
@@ -342010,7 +342010,7 @@
      "fonte": "https://www.corsi.unina.it/D19/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/m.terzo/2026/D19/U2037",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "stato_esami": "completo",
      "id": "unina-lm-33-ingegneria-meccanica-per-la-progettazione-e-la-produzione-u2037"
     },
@@ -364658,7 +364658,7 @@
      "fonte": "https://www.corsi.unina.it/DA0/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/daniela.puolato/2026/DA0/33716",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lm-37-lingue-e-letterature-per-il-plurilinguismo-europeo-33716",
      "stato_esami": "da_aggiungere",
      "codici_alternativi": [
@@ -376420,7 +376420,7 @@
      "url_sito": "https://www.docenti.unina.it/maddalena.spagnolo/2026/DA3/17810",
      "stato_libri": "completo",
      "id": "unina-lm-89-patrimonio-culturale-storia-delle-arti-e-museologia-17810",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "codici_alternativi": [
       "U6797"
      ]
@@ -473957,7 +473957,7 @@
      "fonte": "https://www.corsi.unina.it/991/piani-degli-studi?anno=2024-2025",
      "verificato_il": "2026-12-20",
      "url_sito": "https://www.docenti.unina.it/fiorenzo.liguori/2026/991/U7553",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "stato_esami": "completo",
      "id": "unina-lmg-01-giurisprudenza-u7553"
     },
@@ -478588,7 +478588,7 @@
      "esami": [],
      "fonte": "https://www.corsi.unina.it/991/piani-degli-studi?anno=2026-2027",
      "verificato_il": "2026-10-19",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unina-lmg-01-giurisprudenza-53843-a5",
      "stato_esami": "da_aggiungere"
     },

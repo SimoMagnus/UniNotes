@@ -471,11 +471,60 @@
       "Genga Nicola"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L20_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Capano, G. Piattoni, S., Raniolo, F., Verzichelli, L. (2017). Manuale di scienza politica: Il Mulino (a eccezione dei capitoli 2 e 10)",
+       "autori": null,
+       "editore": null,
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=738f9ca3-c905-494b-9ff9-149bbcfa1687&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Capano, G. Piattoni, S., Raniolo, F., Verzichelli, L. (2017). Manuale di scienza politica: Il Mulino (a eccezione dei capitoli 2 e 10)"
+      },
+      {
+       "titolo": "Petrucciani, S. (2003). Modelli di filosofia politica: Einaudi.",
+       "autori": null,
+       "editore": "S. (2003). Modelli di filosofia politica: Einaudi",
+       "anno": 2003,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=738f9ca3-c905-494b-9ff9-149bbcfa1687&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Petrucciani, S. (2003). Modelli di filosofia politica: Einaudi."
+      },
+      {
+       "titolo": "Prospero, M. (2002). La politica moderna. Teorie e profili istituzionali: Carocci. ➢ Fisichella, D. (2010). Lineamenti di scienza politica. Concetti, problemi, teorie: Carocci.",
+       "autori": null,
+       "editore": null,
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=738f9ca3-c905-494b-9ff9-149bbcfa1687&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Prospero, M. (2002). La politica moderna. Teorie e profili istituzionali: Carocci. ➢ Fisichella, D. (2010). Lineamenti di scienza politica. Concetti, problemi, teorie: Carocci."
+      },
+      {
+       "titolo": "Meny, Y. e Surel, Y. (2004). Populismo e democrazia: il Mulino.",
+       "autori": null,
+       "editore": "Y. (2004). Populismo e democrazia: il Mulino",
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=738f9ca3-c905-494b-9ff9-149bbcfa1687&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Meny, Y. e Surel, Y. (2004). Populismo e democrazia: il Mulino."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L20_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-20-comunicazione-innovativa-multimediale-e-digitale-16009",
      "stato_esami": "da_aggiungere"
     },
@@ -904,11 +953,24 @@
       "Curcio Raffaele"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L20_coorte_24_25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Giovanni Cavani, Zanichelli, 2022.",
+       "autori": null,
+       "editore": "Zanichelli",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=738f9ca3-c905-494b-9ff9-149bbcfa1687&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Giovanni Cavani, Zanichelli, 2022."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L20_coorte_24_25.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-20-comunicazione-innovativa-multimediale-e-digitale-16011",
      "stato_esami": "da_aggiungere"
     },
@@ -1169,11 +1231,24 @@
       "Manca Francesco"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Economia Aziendale – Modelli, misure",
+       "autori": "F. Favotto, A. Parbonetti, S. Bozzolan",
+       "editore": "casi (4/ed) McGraw-Hill",
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "F. Favotto, A. Parbonetti, S. Bozzolan, Economia Aziendale – Modelli, misure, casi (4/ed) McGraw-Hill, Milano, 2016"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15976",
      "stato_esami": "da_aggiungere"
     },
@@ -1266,11 +1341,24 @@
       "Cerciello Massimiliano"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Samuelson, Norhaus & Bollino (XXI edizione), McGraw Hill",
+       "autori": null,
+       "editore": "McGraw Hill",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Samuelson, Norhaus & Bollino (XXI edizione), McGraw Hill"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15973",
      "stato_esami": "da_aggiungere"
     },
@@ -1308,11 +1396,48 @@
       "D'ezio Marianna"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Murphy, Raymond. Essential Grammar in Use: a Self-Study Reference and Practice Book for Elementary Students of English, 2015.",
+       "autori": null,
+       "editore": null,
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Murphy, Raymond. Essential Grammar in Use: a Self-Study Reference and Practice Book for Elementary Students of English, 2015."
+      },
+      {
+       "titolo": "Il Ragazzini: Dizionario inglese-italiano, italiano-inglese",
+       "autori": "Ragazzini, G.",
+       "editore": "Zanichelli",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Ragazzini, G. (2019). Il Ragazzini: Dizionario inglese-italiano, italiano-inglese. Bologna: Zanichelli."
+      },
+      {
+       "titolo": "Bentini, Flavia, Bettinelli Barbara e O’Malley Kiaran. Business Expert: Texts, Documents and Videos to develop Your Competences. Pearson.",
+       "autori": null,
+       "editore": "Documents and Videos to develop Your Competences. Pearson",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Bentini, Flavia, Bettinelli Barbara e O’Malley Kiaran. Business Expert: Texts, Documents and Videos to develop Your Competences. Pearson."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
      "verificato_il": "2026-10-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-16544",
      "stato_esami": "da_aggiungere",
      "codici_alternativi": [
@@ -1332,11 +1457,36 @@
       "Toto Andrea"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "cambia, Il Mulino (per l’analisi generale dei mercati: i soli capitoli 7,",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "cambia, Il Mulino (per l’analisi generale dei mercati: i soli capitoli 7,"
+      },
+      {
+       "titolo": "Organizzazione Industriale, 4^ edizione, 2023, Mac Graw Hill",
+       "autori": null,
+       "editore": null,
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Organizzazione Industriale, 4^ edizione, 2023, Mac Graw Hill"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15977",
      "stato_esami": "da_aggiungere"
     },
@@ -1421,11 +1571,36 @@
       "Gentile Cataldo"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Statistica: metodologie per le scienze economiche e sociali (p. 190)",
+       "autori": "Borra, S., & Di Ciaccio, A.",
+       "editore": "McGraw-Hill",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Borra, S., & Di Ciaccio, A. (2014). Statistica: metodologie per le scienze economiche e sociali (p. 190). McGraw-Hill."
+      },
+      {
+       "titolo": "Principi di econometria",
+       "autori": "Hill, R. C., Griffiths, W. E., & Lim, G. C.",
+       "editore": "Zanichelli",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Hill, R. C., Griffiths, W. E., & Lim, G. C. (2020). Principi di econometria. Zanichelli."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15982",
      "stato_esami": "da_aggiungere"
     },
@@ -1511,11 +1686,24 @@
       "De Andreis Federico"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "imprese, ambiente e le sfide del mondo contemporaneo, Mondadori",
+       "autori": null,
+       "editore": "Mondadori",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "imprese, ambiente e le sfide del mondo contemporaneo, Mondadori"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15985",
      "stato_esami": "da_aggiungere"
     },
@@ -1533,11 +1721,36 @@
       "Toto Andrea"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Elementi di politica economica (IV edizione)",
+       "autori": "Acocella N.",
+       "editore": "Carocci editore",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Acocella N., Elementi di politica economica (IV edizione), Carocci editore (con esclusione dei capp. 4, 5, 6, 7, 8 e 12)."
+      },
+      {
+       "titolo": "The CORE Team (2018) L’economia – Comprendere il mondo che cambia, Il Mulino (volume liberamente consultabile al link: https://www.core-econ.org/the-economy/it/)",
+       "autori": null,
+       "editore": null,
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "The CORE Team (2018) L’economia – Comprendere il mondo che cambia, Il Mulino (volume liberamente consultabile al link: https://www.core-econ.org/the-economy/it/)"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15984",
      "stato_esami": "da_aggiungere"
     },
@@ -1573,11 +1786,24 @@
       "Moretti Vincenzo"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_24_25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Economia degli intermediari finanziari, 4 edizione, Loris Nadotti, Claudio Porzio, Daniele Previati. Editore: McGraw Hill",
+       "autori": null,
+       "editore": "Daniele Previati. Editore",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Economia degli intermediari finanziari, 4 edizione, Loris Nadotti, Claudio Porzio, Daniele Previati. Editore: McGraw Hill"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_24_25.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15986",
      "stato_esami": "da_aggiungere"
     },
@@ -1594,11 +1820,36 @@
       "Veronico Giuseppe"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_24_25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Le organizzazioni interazionali",
+       "autori": "R.Belloni, M. Moschella, D. Sicurelli",
+       "editore": "Il Mulino Manuali",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "R.Belloni, M. Moschella, D. Sicurelli (2013), Le organizzazioni interazionali, Il Mulino Manuali, Milano"
+      },
+      {
+       "titolo": "Le organizzazioni internazionali",
+       "autori": "A. Caffarena",
+       "editore": "Il Mulino",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=ecf5f8ab-2efd-4e92-ac44-9228fae549c1&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "A. Caffarena (2022), Le organizzazioni internazionali, Il Mulino, Milano."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L33_coorte_24_25.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-33-economia-management-e-mercati-internazionali-15990",
      "stato_esami": "da_aggiungere"
     },
@@ -3427,11 +3678,36 @@
       "Latino Francesca"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L22_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Issurin V.B., La preparazione fisico-sportiva nel XXI secolo, Calzetti Mariucci, 2020.",
+       "autori": null,
+       "editore": null,
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=b702ae75-e9fc-4464-a867-fa5a1e294f9d&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Issurin V.B., La preparazione fisico-sportiva nel XXI secolo, Calzetti Mariucci, 2020."
+      },
+      {
+       "titolo": "Platonov V., Fondamenti dell’allenamento e dell’attività di gara, Calzetti Mariucci, Perugia, 2004.",
+       "autori": null,
+       "editore": null,
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=b702ae75-e9fc-4464-a867-fa5a1e294f9d&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Platonov V., Fondamenti dell’allenamento e dell’attività di gara, Calzetti Mariucci, Perugia, 2004."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L22_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-22-scienze-motorie-pratica-e-gestione-delle-attivita-sportive-02213",
      "stato_esami": "da_aggiungere"
     },
@@ -3767,11 +4043,36 @@
       "Contini Paolo"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "David Croteau, William Hoynes, Sociologia generale. Temi, concetti, strumenti, Milano, McGraw-Hill. Può essere scelta sia la versione 2018 che quella aggiornata nel 2022",
+       "autori": null,
+       "editore": null,
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "David Croteau, William Hoynes, Sociologia generale. Temi, concetti, strumenti, Milano, McGraw-Hill. Può essere scelta sia la versione 2018 che quella aggiornata nel 2022"
+      },
+      {
+       "titolo": "Gender Politics in Italia e i n Europa. Percorsi di studi di genere per le lauree triennali e magistrali, Centro interdipartimentale di ricerca studi di genere",
+       "autori": "Del Re A., Perini L.",
+       "editore": "PADOVA UNIVERSITY PRESS",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Del Re A., Perini L. (a cura di) (2014) Gender Politics in Italia e i n Europa. Percorsi di studi di genere per le lauree triennali e magistrali, Centro interdipartimentale di ricerca studi di genere, PADOVA UNIVERSITY PRESS, in particolare l’Introduzione http://www.padovauniversitypress.it/system/files/attachments_fie ld/9788869380235_0.pdf"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-24-scienze-psicologiche-delle-risorse-umane-delle-organizzazion-15797",
      "stato_esami": "da_aggiungere"
     },
@@ -4092,11 +4393,36 @@
       "Giaquinta Nicoletta"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Introduzione alla psicometria",
+       "autori": "Primi C. & Chiesi F.",
+       "editore": "Laterza",
+       "anno": 2005,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Primi C. & Chiesi F. (2005). Introduzione alla psicometria. Laterza,"
+      },
+      {
+       "titolo": "Fondamenti di psicometria",
+       "autori": "Chiorri, C.",
+       "editore": "McGraw-Hill",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Chiorri, C. (2010). Fondamenti di psicometria. McGraw-Hill."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-24-scienze-psicologiche-delle-risorse-umane-delle-organizzazion-15793",
      "stato_esami": "da_aggiungere"
     },
@@ -4299,11 +4625,48 @@
       "Bernuzzi Chiara"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Kaneklin C., Piccardo C., Scaratti G. (2010), (a cura di) La ricerca Cambiare per conoscere nei contesti organizzativi, Cortina Editore, Milano.",
+       "autori": null,
+       "editore": "Cortina Editore",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Kaneklin C., Piccardo C., Scaratti G. (2010), (a cura di) La ricerca Cambiare per conoscere nei contesti organizzativi, Cortina Editore, Milano."
+      },
+      {
+       "titolo": "Zucchi E. (2004) (a cura di), Il colloquio e l’intervista. Parlare con le persone nelle organizzazioni, Franco Angeli,",
+       "autori": null,
+       "editore": "Franco Angeli",
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Zucchi E. (2004) (a cura di), Il colloquio e l’intervista. Parlare con le persone nelle organizzazioni, Franco Angeli,"
+      },
+      {
+       "titolo": "Il colloquio psicologico",
+       "autori": "Bastianoni, P., Simonelli, A., & Taurino, A.",
+       "editore": "Carocci",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Bastianoni, P., Simonelli, A., & Taurino, A. (2010), Il colloquio psicologico, Carocci, Mila"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-24-scienze-psicologiche-delle-risorse-umane-delle-organizzazion-15804",
      "stato_esami": "da_aggiungere"
     },
@@ -4320,11 +4683,24 @@
       "Zannola Giovanni"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Haslam A (2015). Psicologia delle Organizzazioni. Edizione italiana a cura di Cortini, M & Pagliaro, S. Maggioli Editore, Santarcangelo di Romagna (RN).",
+       "autori": null,
+       "editore": "S. Maggioli Editore",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2023/24: https://iul-public.gomp.it/PublicData?uid=cfffccb7-ba99-4706-92de-8127f11a456e&mode=CourseDetail&iso=ita&academicYear=2023",
+       "citazione": "Haslam A (2015). Psicologia delle Organizzazioni. Edizione italiana a cura di Cortini, M & Pagliaro, S. Maggioli Editore, Santarcangelo di Romagna (RN)."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-L24_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-l-24-scienze-psicologiche-delle-risorse-umane-delle-organizzazion-15801",
      "stato_esami": "da_aggiungere"
     },
@@ -4728,11 +5104,36 @@
       "Mori Luca"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Discorso sul metodo",
+       "autori": "R. Cartesio",
+       "editore": "Bompiani",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "R. Cartesio, Discorso sul metodo, a cura di Lucia Urbani Ulivi, Milano, Bompiani, 2022 (parti 1, 2 e 3)"
+      },
+      {
+       "titolo": "Saggio sull’intelletto umano",
+       "autori": "J. Locke",
+       "editore": "Bompiani",
+       "anno": 2012,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "J. Locke, Saggio sull’intelletto umano, a cura di Vincenzo Cicero e Maria Grazia D’Amico, Milano, Bompiani, 2012 (Libro I, capp. 1 e 3)"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-lm-57-innovazione-educativa-e-apprendimento-permanente-nella-forma-15871",
      "stato_esami": "da_aggiungere"
     },
@@ -4834,11 +5235,48 @@
       "Messuri Immacolata"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_26_27.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Mariani. F. Cambi, M. Giosi, D. Sarsini, Pedagogia generale. Identità, percorsi, funzioni (Nuova Edizione), Roma, Carocci, 2017.",
+       "autori": null,
+       "editore": "Carocci",
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Mariani. F. Cambi, M. Giosi, D. Sarsini, Pedagogia generale. Identità, percorsi, funzioni (Nuova Edizione), Roma, Carocci, 2017."
+      },
+      {
+       "titolo": "Messuri I., Orientamento alla scelta: un esempio di buona prassieducativa, MeTis, VII – 2 – 12/2017 vo. 13. Link: Orientamento alla",
+       "autori": null,
+       "editore": null,
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Messuri I., Orientamento alla scelta: un esempio di buona prassieducativa, MeTis, VII – 2 – 12/2017 vo. 13. Link: Orientamento alla"
+      },
+      {
+       "titolo": "Messuri I., Balleri L., Quando la formazione è in grado di orientare,Educazione Aperta 13/2023. Link: Quando la formazione è in grado di",
+       "autori": null,
+       "editore": null,
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Messuri I., Balleri L., Quando la formazione è in grado di orientare,Educazione Aperta 13/2023. Link: Quando la formazione è in grado di"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_26_27.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-lm-57-innovazione-educativa-e-apprendimento-permanente-nella-forma-15873",
      "stato_esami": "da_aggiungere"
     },
@@ -4918,11 +5356,36 @@
       "Ferrini Caterina"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Contatti di Cultura nei processi educativi",
+       "autori": "Turchetta B., 2004",
+       "editore": null,
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Turchetta B., 2004 “Contatti di Cultura nei processi educativi” Italiano e lingue immigrate a confronto: riflessioni per la pratica didattica. A cura di Chiara Grezzi, Federica Guerini, Piera Molinelli. Guerra, Perugia, pp.41-54. [open source]"
+      },
+      {
+       "titolo": "Attività comunicative in prospettiva interculturale nella formazione e nel lavoro",
+       "autori": "Turchetta B:, 2006",
+       "editore": "Guerra Edizioni",
+       "anno": 2005,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Turchetta B:, 2006 “Attività comunicative in prospettiva interculturale nella formazione e nel lavoro” in E. Banfi, L. Gavioli, C. Guardiano, M. Vedovelli (a cura di ) Atti del V Congresso Internazionale dell’Associazione Italiana di Linguistica Applicata, Bari, Febbraio 2005. Perugia, Guerra Edizioni, 159-178. [open source]"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-lm-57-innovazione-educativa-e-apprendimento-permanente-nella-forma-15881",
      "stato_esami": "da_aggiungere"
     },
@@ -4939,11 +5402,36 @@
       "Negri Michele"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Sorice, Partecipazione democratica. Teorie e problemi, Mondadori, Milano, 2019",
+       "autori": null,
+       "editore": "Mondadori",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Sorice, Partecipazione democratica. Teorie e problemi, Mondadori, Milano, 2019"
+      },
+      {
+       "titolo": "Lijphart, Le democrazie contemporanee, Il Mulino, Bologna, 2014 (seconda edizione), Capitoli 1, 2, 4, 8, 15",
+       "autori": null,
+       "editore": "Il Mulino",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Lijphart, Le democrazie contemporanee, Il Mulino, Bologna, 2014 (seconda edizione), Capitoli 1, 2, 4, 8, 15"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-lm-57-innovazione-educativa-e-apprendimento-permanente-nella-forma-15706",
      "stato_esami": "da_aggiungere"
     },
@@ -5002,11 +5490,60 @@
       "Dati Monica"
      ],
      "url": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_25_26.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Secci, C. (2013). L’apprendimento in età adulta: visioni storiche e prospettive teoriche. Studi sulla Formazione/Open Journal of Education, 16(1), 239-263.",
+       "autori": null,
+       "editore": null,
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Secci, C. (2013). L’apprendimento in età adulta: visioni storiche e prospettive teoriche. Studi sulla Formazione/Open Journal of Education, 16(1), 239-263."
+      },
+      {
+       "titolo": "Dati M. (2021). 150 ore e sperimentazione didattica: il caso del teatro operaio a Terni. Rivista di Storia dell’Educazione, 8(1), 49-59.",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Dati M. (2021). 150 ore e sperimentazione didattica: il caso del teatro operaio a Terni. Rivista di Storia dell’Educazione, 8(1), 49-59."
+      },
+      {
+       "titolo": "Dati M (2021). Lettura condivisa e gruppi di lettura in Toscana: un’opportunità di apprendimento permanente e socializzazione; Life long lifewide learning. 2021, VOL.17, N. 39, pp. 114 – 130",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Dati M (2021). Lettura condivisa e gruppi di lettura in Toscana: un’opportunità di apprendimento permanente e socializzazione; Life long lifewide learning. 2021, VOL.17, N. 39, pp. 114 – 130"
+      },
+      {
+       "titolo": "Marescotti E. (a cur di) (2022), Educazione permanente e degli adulti: storia di un’idea, UTET",
+       "autori": null,
+       "editore": "UTET",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Regolamento 2024/25: https://iul-public.gomp.it/PublicData?uid=60abf19c-0663-459d-bb06-271efabfc279&mode=CourseDetail&iso=ita&academicYear=2024",
+       "citazione": "Marescotti E. (a cur di) (2022), Educazione permanente e degli adulti: storia di un’idea, UTET"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.iuline.it/wp-content/uploads/2026/08/Piano-di-Studi-LM57_coorte_25_26.pdf",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "iul-lm-57-innovazione-educativa-e-apprendimento-permanente-nella-forma-15880",
      "stato_esami": "da_aggiungere"
     },

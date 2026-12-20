@@ -33305,7 +33305,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8031&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-24-l-5-filosofia-e-scienze-e-tecniche-psicologiche-gp003365",
      "stato_esami": "completo"
     },
@@ -35768,7 +35768,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=1597&annoregolamento=2024&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-24-l-5-filosofia-e-scienze-e-tecniche-psicologiche-35075906",
      "stato_esami": "completo"
     },
@@ -71480,7 +71480,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8426&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-10-lettere-35057312",
      "stato_esami": "completo"
     },
@@ -71731,7 +71731,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8426&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-10-lettere-a002685",
      "stato_esami": "completo"
     },
@@ -124367,7 +124367,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8438&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-18-scienze-economiche-e-aziendali-20007009",
      "stato_esami": "completo"
     },
@@ -124450,7 +124450,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=5812&annoregolamento=2024&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-18-scienze-economiche-e-aziendali-20001909",
      "stato_esami": "completo"
     },
@@ -141912,7 +141912,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=256&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-l-snt3-tecniche-di-radiologia-medica-per-immagini-e-radioterapia-ab-a000435",
      "stato_esami": "completo"
     },
@@ -187531,7 +187531,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8650&annoregolamento=2025&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-62-lm-63-governo-e-amministrazione-a005407",
      "stato_esami": "completo"
     },
@@ -231463,7 +231463,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8231&annoregolamento=2026&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-9-scienze-biotecnologiche-mediche-veterinarie-e-forensi-a001768",
      "stato_esami": "completo"
     },
@@ -285996,6 +285996,18 @@
        "docenti": "TOZZI ALESSANDRO",
        "note": null,
        "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2026-12-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2026-11-25",
+       "iscrizioni_al": "2026-12-18",
+       "docenti": "FERRARESI ALDO BOTTI FABIO MASSIMO PANICHI ROBERTO TOZZI ALESSANDRO",
+       "note": null,
+       "fonte": "https://unipg.esse3.cineca.it/ListaAppelliOfferta.do"
       }
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=8658&annoregolamento=2025&tab=INS",
@@ -287715,7 +287727,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=249&annoregolamento=2023&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-41-medicina-e-chirurgia-gp004638",
      "stato_esami": "completo"
     },
@@ -289398,7 +289410,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=249&annoregolamento=2023&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-41-medicina-e-chirurgia-a001265",
      "stato_esami": "completo"
     },
@@ -289697,7 +289709,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=249&annoregolamento=2023&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-41-medicina-e-chirurgia-gp005684",
      "stato_esami": "completo"
     },
@@ -291820,7 +291832,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=249&annoregolamento=2022&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-41-medicina-e-chirurgia-gp004641",
      "stato_esami": "completo"
     },
@@ -315042,7 +315054,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=245&annoregolamento=2024&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-46-odontoiatria-e-protesi-dentaria-50999709",
      "stato_esami": "completo"
     },
@@ -316547,7 +316559,7 @@
      "esami": [],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=245&annoregolamento=2023&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-46-odontoiatria-e-protesi-dentaria-a000242",
      "stato_esami": "da_aggiungere"
     },
@@ -316642,7 +316654,7 @@
      ],
      "fonte": "https://www.unipg.it/didattica/corsi-di-laurea-e-laurea-magistrale/archivio/offerta-formativa-2026-27?view=elenco&idcorso=245&annoregolamento=2023&tab=INS",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unipg-lm-46-odontoiatria-e-protesi-dentaria-50875801",
      "stato_esami": "completo"
     },

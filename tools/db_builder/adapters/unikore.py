@@ -18,6 +18,7 @@ import pathlib
 import re
 import time
 import unicodedata
+from urllib.parse import unquote_plus, urlsplit
 
 import requests
 
@@ -70,6 +71,15 @@ def _id_distinti(corso_id: str, righe: list[dict], log=print) -> None:
                 f"id {r['id']}")
 
 
+PROSA = re.compile(r"(?i)\b(?:forniti?|fornita|messo a disposizione|resa? disponibile|sar[àa] reso)\b|"
+                   r"^materiale didattico|\bappunti\b|\bslide\b|\bdispense?\b")
+
+
+def _e_pdf(u: str) -> bool:
+    """Il percorso dell'url finisce in .pdf (anche con «?v=…» in coda)."""
+    return urlsplit(u or "").path.lower().endswith(".pdf")
+
+
 def _schede_raccolte(uid: str) -> dict[str, dict]:
     """Docenti e libri già letti dalle schede di trasparenza (per url), dal contributo precedente."""
     f = ROOT / "database" / "contrib" / "auto" / f"{uid}.json"
@@ -81,9 +91,12 @@ def _schede_raccolte(uid: str) -> dict[str, dict]:
     for c in doc.get("corsi") or []:
         for i in c.get("insegnamenti") or []:
             u = i.get("url") or ""
-            # le schede senza docenti né libri si rileggono (potevano essere un errore di rete)
-            if u.lower().endswith(".pdf") and (i.get("libri") or i.get("docenti")):
-                out.setdefault(u, {"docenti": i.get("docenti") or [], "libri": i.get("libri") or []})
+            # le schede senza libri si rileggono (errore di rete, lettura migliorata, scheda poi compilata)
+            if _e_pdf(u) and i.get("libri"):
+                libri = [b for b in i["libri"] if not PROSA.search(b.get("titolo") or "")
+                         and not re.match(r"(?i)(?:edizione\)|ean\s*:|isbn)", b.get("titolo") or "")]
+                if libri:
+                    out.setdefault(u, {"docenti": i.get("docenti") or [], "libri": libri})
     return out
 
 
@@ -105,6 +118,10 @@ def leggi_scheda_pdf(data: bytes) -> dict:
         testo = "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(data)).pages)
     except Exception:  # noqa: BLE001 - pypdf assente o PDF illeggibile
         return {"docenti": [], "libri": []}
+    return leggi_scheda_testo(testo)
+
+
+def leggi_scheda_testo(testo: str) -> dict:
     docenti = []
     m = re.search(r"Docente\s+Ruolo\s+SSD\s*\n(.*?)\n(?:Risultati|Obiettivi|Contenuti|Programma)", testo, re.S)
     for riga in (m.group(1).splitlines() if m else []):
@@ -116,14 +133,139 @@ def leggi_scheda_pdf(data: bytes) -> dict:
     righe: list[str] = []
     for r in (m.group(1).splitlines() if m else []):
         r = r.strip()
-        if not r:
+        if not r or re.search(r"(?i)copie di ciascun libro|biblioteca d.ateneo", r):
             continue
-        # le righe che continuano un riferimento (minuscola, cifra, parentesi) si uniscono alla precedente
-        if righe and (r[0].islower() or r[0].isdigit() or r[0] in "(,;") and not righe[-1].endswith("."):
+        # le righe che continuano un riferimento (minuscola, cifra, parentesi) si uniscono alla precedente;
+        # non quelle che aprono un nuovo elemento («2. Autore…», «3) Autore…», «- Autore…», «● …»)
+        nuovo = re.match(r"\d{1,2}\s?[.)]\s*[A-ZÀ-Ý]|[-–•●▪◦·]", r)
+        r = re.sub(r"^[●▪◦•·]\s*", "", r)
+        if righe and not nuovo and not righe[-1].endswith(".") and (
+                r[0].islower() or r[0].isdigit() or r[0] in "(,;" or righe[-1].endswith((",", "-", "–"))
+                or (lambda p: p.count("(") > p.count(")"))(re.sub(r"^\d{1,2}\s?\)", "", righe[-1]))):
             righe[-1] += " " + r
         else:
             righe.append(r)
-    return {"docenti": docenti, "libri": estrai_libri("<br>".join(righe))}
+    libri = [b for b in estrai_libri("<br>".join(_record_autori(righe)))
+             if not PROSA.search(b["titolo"]) and not re.match(r"(?i)(?:edizione\)|ean\s*:|isbn)", b["titolo"])]
+    return {"docenti": docenti, "libri": libri}
+
+
+def _record_autori(righe: list[str]) -> list[str]:
+    """«Titolo» / «Autori: …» / «Editore, ISBN: …» su righe separate (schede sanitarie) → una riga strutturata
+    «Titolo: …, Autori: …, Editore: …, ISBN: …» che il parser dei testi sa leggere."""
+    out: list[str] = []
+    i = 0
+    while i < len(righe):
+        r = righe[i]
+        if out and re.match(r"(?i)autori\s*:", r):
+            resto, j = [r], i + 1
+            while j < len(righe) and not any(re.search(r"(?i)isbn", x) for x in resto) and len(resto) < 3 \
+                    and not re.match(r"\d{1,2}\s?[.)]\s*[A-ZÀ-Ý]|(?i:testo in inglese)", righe[j]):
+                resto.append(righe[j])
+                j += 1
+            prima = re.sub(r"(?i)^autori\s*:\s*", "", resto[0])
+            if len(resto) > 1:  # autori e «Editore, ISBN» su righe diverse
+                autori, ed_txt = prima, " ".join(resto[1:])
+            else:  # tutto sulla stessa riga: l'editore è l'ultimo pezzo prima dell'ISBN
+                pre = re.split(r"(?i)\bisbn", prima)[0].strip(" ,")
+                autori, _, ed_txt = pre.rpartition(",")
+                ed_txt = ed_txt + " " + prima[len(pre):]
+            ed_pre, ed_isbn = (re.split(r"(?i)\bisbn\b", ed_txt, 1) + [""])[:2]
+            editore = re.sub(r"(?i)^editore\s*:\s*", "", ed_pre.strip(" ,:"))
+            isbn = re.sub(r"[^\dXx]", "", ed_isbn)[:13]
+            titolo = re.sub(r"^\d{1,2}\s?[.)]\s*", "", out.pop()).strip()
+            if autori.strip(" ,") and editore and len(editore) < 60 and "Autori" not in titolo:
+                anno = re.search(r"\b(?:19|20)\d\d\b", titolo)
+                out.append(f"Titolo: {titolo}, Autori: {autori.strip(' ,')}, Editore: {editore}"
+                           + (f", Anno: {anno.group(0)}" if anno else "") + (f", ISBN: {isbn}" if isbn else ""))
+                i = j
+                continue
+            out.append(titolo)  # forma non riconosciuta: si lascia com'era
+        out.append(r)
+        i += 1
+    return out
+
+
+TRASP = "https://uke.it/didattica/corsi/{slug}/schede-di-trasparenza/{mid}"
+_ROMANI = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6}
+
+
+def _schede_trasparenza(slug: str, mid: int) -> list[dict]:
+    """Tutte le schede di trasparenza (PDF) di un corso, di ogni a.a., dalla pagina pubblica «Schede di trasparenza».
+    Per ognuna: aa (anno d'inizio, None se non si legge), anno (di corso, None se non si legge), nome (dal nome del
+    file senza codice SSD, CFU e coda «PdS …»), url. Prima le più recenti."""
+    try:
+        r = requests.get(TRASP.format(slug=slug, mid=mid), headers=HEADERS, timeout=90)
+    except requests.RequestException:
+        return []
+    if r.status_code != 200:
+        return []
+    out, viste = [], set()
+    for u in re.findall(r'https://uke-transparency-docs[^"]+?\.pdf(?:\?v=\d+)?(?=")', r.text.replace('\\"', '"')):
+        if u in viste:
+            continue
+        viste.add(u)
+        p = unquote_plus(urlsplit(u).path)
+        m = re.search(r"/(\d{4})-(\d{4})/", p) or re.search(r"(?:Pds|erogata)[ _\-]+(\d{4})[-_–]+(\d{4})", p, re.I)
+        a = re.search(r"/(I|II|III|IV|V|VI) anno/", p, re.I) or re.search(r"(?:^|[ _\-])(I|II|III|IV|V|VI)[ _\-]anno",
+                                                                          p, re.I)
+        nome = _norm(p.rsplit("/", 1)[-1].rsplit(".", 1)[0])
+        out.append({"aa": int(m.group(1)) if m else None, "anno": _ROMANI.get(a.group(1).lower()) if a else None,
+                    "nome": nome, "url": u})
+    out.sort(key=lambda s: -(s["aa"] or 0))
+    return out
+
+
+def _stesso_insegnamento(nome: str, file_norm: str) -> bool:
+    """Il nome del file è l'insegnamento seguito al più da codice SSD / CFU / «PdS»: «psicologia clinica m psi08 9 cfu
+    scienze …» sì, «fisica tecnica» per «Fisica» no."""
+    n = _norm(re.sub(r"\s*\(.*?\)|\bC\.?\s?I\.?$", "", nome))
+    if not n:
+        return False
+    if file_norm == n:
+        return True
+    if not file_norm.startswith(n + " "):
+        return False
+    t = file_norm[len(n):].split()
+    return (t[0] in ("pds", "didattica", "cfu") or (t[0].isdigit() and len(t) > 1 and t[1] == "cfu")
+            or (re.fullmatch(r"[a-z]{1,6}\d{0,3}", t[0]) and any(re.search(r"\d", x) for x in t[:3])
+                and any(x in ("cfu", "pds", "anno") for x in t[:8])))
+
+
+def _libri_altre_coorti(out: list[dict], sito_corso: dict, anno: int, log=print) -> int:
+    """Insegnamenti senza testi nella scheda dell'a.a. corrente (nessun PDF collegato, PDF senza testi o scheda
+    vuota): si cerca la scheda dello stesso insegnamento di un'altra coorte o dell'a.a. precedente, dalla pagina
+    «Schede di trasparenza» del corso. Il libro porta in `note` l'a.a. e l'url della scheda usata."""
+    letti: dict[str, list[dict]] = {}
+    totale = 0
+    for c in out:
+        senza = [i for i in c["insegnamenti"] if not i.get("libri")]
+        if not senza or c["id"] not in sito_corso:
+            continue
+        schede = _schede_trasparenza(*sito_corso[c["id"]])
+        time.sleep(0.3)
+        for i in senza:
+            cand = [s for s in schede if _stesso_insegnamento(i["nome"], s["nome"])
+                    and s["anno"] in (None, i["anno"]) and s["url"] != i.get("url")]
+            for s in cand[:4]:
+                if s["url"] not in letti:
+                    try:
+                        rr = requests.get(s["url"], headers=HEADERS, timeout=90)
+                        ok = rr.status_code == 200 and rr.content.startswith(b"%PDF")
+                    except requests.RequestException:
+                        ok = False
+                    letti[s["url"]] = leggi_scheda_pdf(rr.content)["libri"] if ok else []
+                    time.sleep(0.2)
+                libri = letti[s["url"]]
+                if not libri:
+                    continue
+                nota = (f"Dal programma dell'a.a. {s['aa']}/{(s['aa'] + 1) % 100:02d} dello stesso insegnamento "
+                        f"({s['url']})") if s["aa"] and s["aa"] != anno else f"Dalla scheda di trasparenza ({s['url']})"
+                i["libri"] = [{**b, "note": ((b["note"] + " | ") if b.get("note") else "") + nota} for b in libri]
+                i["stato_libri"] = "completo"
+                totale += len(libri)
+                break
+    return totale
 
 
 def fetch_ateneo(uid: str = "unikore", anno: int | None = None, max_cds: int | None = None, syllabus: bool = True,
@@ -163,9 +305,11 @@ def fetch_ateneo(uid: str = "unikore", anno: int | None = None, max_cds: int | N
         abbinati = abbinati[:max_cds]
     log(f"[{uid}] {len(wp)} corsi sul sito, {len(abbinati)} associati al database (su {len(corsi)})")
     riuso = _schede_raccolte(uid)
+    sito_corso: dict[str, tuple[str, int]] = {}
     out = []
     for corso, x in abbinati:
         mid = int(x["customFields"]["middlewareId"])
+        sito_corso[corso["id"]] = (x["slug"], mid)
         piani = ((_gql(API, Q_PIANO, {"language": "IT", "courseId": mid}).get("curriculum") or {})
                  .get("curriculum") or [])
         righe: dict[tuple, dict] = {}
@@ -219,7 +363,7 @@ def fetch_ateneo(uid: str = "unikore", anno: int | None = None, max_cds: int | N
     pdf: dict[str, list[dict]] = {}
     for x in out:
         for i in x["insegnamenti"]:
-            if (i.get("url") or "").lower().endswith(".pdf"):
+            if _e_pdf(i.get("url")):
                 pdf.setdefault(i["url"], []).append(i)
     trovati = riusate = 0
     if syllabus:
@@ -241,6 +385,9 @@ def fetch_ateneo(uid: str = "unikore", anno: int | None = None, max_cds: int | N
             trovati += len(d["libri"])
             if n % 200 == 0:
                 log(f"[{uid}]   schede {n}/{len(pdf)}")
+        riprese = _libri_altre_coorti(out, sito_corso, anno, log)
+        trovati += riprese
+        log(f"[{uid}] libri ripresi dalla scheda di un'altra coorte o a.a.: {riprese}")
     log(f"[{uid}] schede: {len(pdf)} ({riusate} già raccolte)")
     log(f"[{uid}] {len(out)} corsi, {sum(len(x['insegnamenti']) for x in out)} insegnamenti, libri: {trovati}")
     return {"universita_id": uid, "descrizione": "Generato dalle API GraphQL di uke.it (adapters/unikore.py)",

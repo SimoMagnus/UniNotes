@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "polimi",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.interiordesign.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "054493",
@@ -2028,18 +2028,6 @@
      ],
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=19&k_corso_la=1019&k_indir=***&codDescr=057089&lang=IT&semestre=2&anno_corso=2&idItemOfferta=183896&idRiga=350763",
      "libri": [
-      {
-       "titolo": "Nuove frontiere della progettazione BIM per l'illuminazione",
-       "autori": "Guarini Gianluca",
-       "editore": "Maggioli",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Guarini Gianluca , Nuove frontiere della progettazione BIM per l'illuminazione , Editore: Maggioli, Anno edizione: 2020"
-      },
       {
        "titolo": "Nuove frontiere della progettazione BIM per l'illuminazione",
        "autori": "Guarini Gianluca",
@@ -6704,7 +6692,7 @@
    "url": "http://productdesign.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062212",
@@ -8522,7 +8510,7 @@
      "stato_libri": "completo",
      "url_sito": "https://onlineservices.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=892884",
      "id": "polimi-l-4-design-del-prodotto-industriale-063720",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "codici_alternativi": [
       "063551"
      ]
@@ -13198,7 +13186,7 @@
    "url": "https://www.designdellacomunicazione.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062173",
@@ -19539,7 +19527,7 @@
    "url": "http://www.moda.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "054493",
@@ -24773,7 +24761,7 @@
    "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?evn_default=EVENTO&aa=2026&k_cf=225&k_corso_la=571&ac_ins=0&lang=IT&tipoCorso=ALL_TIPO_CORSO&semestre=ALL_SEMESTRI",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "064307",
@@ -25444,7 +25432,7 @@
    "url": "https://www.ingindinf.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "064334",
@@ -26186,7 +26174,7 @@
    "url": "https://ccs-aerospaziale.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "081360",
@@ -30778,7 +30766,7 @@
    "url": "http://www.ccsbio.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062323",
@@ -35709,7 +35697,7 @@
    "url": "http://www.ccs-chimica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082919",
@@ -41803,7 +41791,7 @@
    "url": "http://www.ingciv.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "052222",
@@ -48014,7 +48002,7 @@
    "url": "https://www.ccs-matnano.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082919",
@@ -52653,18 +52641,6 @@
        "citazione": "Pietro Pedeferri , Corrosion Science and Engineering , Editore: Springher, Anno edizione: 2018 https://link.springer.com/book/10.1007/978-3-319-97625-9 e-book gratuito per studenti POLIMI"
       },
       {
-       "titolo": "Protezione catodica",
-       "autori": "L. Lazzari, M. Ormellese, P. Pedeferri",
-       "editore": "PoliPress",
-       "anno": 2006,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "L. Lazzari, M. Ormellese, P. Pedeferri , Protezione catodica , Editore: PoliPress, Anno edizione: 2006"
-      },
-      {
        "titolo": "Tecnologia dei materiali. Leganti e calcestruzzo",
        "autori": "L. Bertolini, P. Pedeferri",
        "editore": "CittàStudi",
@@ -53392,7 +53368,7 @@
    "url": "http://www.ccsatm.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082740",
@@ -54465,18 +54441,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Zani - Duò - Taroni , Esercizi di Fisica: Meccanica e Termodinamica , Editore: EdiSES, ISBN: 9788836230297 Eserciziario"
-      },
-      {
-       "titolo": "Fisica Vol. I",
-       "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "EdiSes",
-       "anno": null,
-       "edizione": null,
-       "isbn": "8879591371",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Mazzoldi, M. Nigro, C. Voci , Fisica Vol. I , Editore: EdiSes, ISBN: 8879591371"
       },
       {
        "titolo": "Fisica: Meccanica e Termodinamica",
@@ -58292,7 +58256,7 @@
    "url": "https://www.polimi.it/formazione/corsi-di-laurea/dettaglio-corso/ingegneria-della-produzione-industriale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082919",
@@ -61379,18 +61343,6 @@
        "citazione": "P. Bolzern, R. Scattolini e N. Schiavoni , Fondamenti di controlli automatici , Editore: McGraw-Hill, ISBN: 978-88-386-6882-1"
       },
       {
-       "titolo": "Fondamenti di controlli automatici",
-       "autori": "P. Bolzern, R. Scattolini e N. Schiavoni",
-       "editore": "McGraw-Hill",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Bolzern, R. Scattolini e N. Schiavoni , Fondamenti di controlli automatici , Editore: McGraw-Hill"
-      },
-      {
        "titolo": "I sistemi lineari: teoria, modelli, applicazioni",
        "autori": "S. Rinaldi e C. Piccardi",
        "editore": "CittàStudi Edizioni",
@@ -62180,7 +62132,7 @@
    "url": "https://www.ccsiec.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "053110",
@@ -65587,7 +65539,7 @@
    "url": "https://www.elettrica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082740",
@@ -66554,18 +66506,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Zani - Duò - Taroni , Esercizi di Fisica: Meccanica e Termodinamica , Editore: EdiSES, ISBN: 9788836230297 Eserciziario"
-      },
-      {
-       "titolo": "Fisica Vol. I",
-       "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "EdiSes",
-       "anno": null,
-       "edizione": null,
-       "isbn": "8879591371",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Mazzoldi, M. Nigro, C. Voci , Fisica Vol. I , Editore: EdiSes, ISBN: 8879591371"
       },
       {
        "titolo": "Fisica: Meccanica e Termodinamica",
@@ -68878,7 +68818,7 @@
    "url": "https://www.elettronica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082740",
@@ -69774,18 +69714,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Zani - Duò - Taroni , Esercizi di Fisica: Meccanica e Termodinamica , Editore: EdiSES, ISBN: 9788836230297 Eserciziario"
-      },
-      {
-       "titolo": "Fisica Vol. I",
-       "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "EdiSes",
-       "anno": null,
-       "edizione": null,
-       "isbn": "8879591371",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Mazzoldi, M. Nigro, C. Voci , Fisica Vol. I , Editore: EdiSes, ISBN: 8879591371"
       },
       {
        "titolo": "Fisica: Meccanica e Termodinamica",
@@ -72900,7 +72828,7 @@
    "url": "https://www.ccs-energetica.polimi.it/it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "081360",
@@ -76187,18 +76115,6 @@
        "citazione": "Kalpakjian, Schmid , Tecnologia Meccanica , Editore: Prentice Hall"
       },
       {
-       "titolo": "Tecnologia Meccanica",
-       "autori": "Groover",
-       "editore": "Città Studi",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Groover , Tecnologia Meccanica , Editore: Città Studi"
-      },
-      {
        "titolo": "Tecnologia Meccanica e Studi di Fabbricazione",
        "autori": "M. Santochi, F. Giusti",
        "editore": "Casa Editrice Ambrosiana",
@@ -76485,18 +76401,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Pelliccioni Maurizio , Fondamenti fisici della Radioprotezione , Editore: Pitagora"
-      },
-      {
-       "titolo": "Radiation Detection and Measurement",
-       "autori": "Knoll G. F.",
-       "editore": "John Wiley & Sons",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Knoll G. F. , Radiation Detection and Measurement , Editore: John Wiley & Sons"
       },
       {
        "titolo": "Dispense fornite dai docenti",
@@ -77956,7 +77860,7 @@
    "url": "https://www.ccs-fisica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "059063",
@@ -82644,7 +82548,7 @@
    "url": "https://management-eng.polimi.it/laurea/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082919",
@@ -86178,18 +86082,6 @@
        "citazione": "Materiale didattico, esercitazioni e indicazioni operative forniti dal docente tramite WeBeep https://webeep.polimi.it/"
       },
       {
-       "titolo": "Disegno Tecnico Industriale, voll. 1 e 2",
-       "autori": "E. Chirone, S. Tornincasa",
-       "editore": "Il Capitello",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "E. Chirone, S. Tornincasa , Disegno Tecnico Industriale, voll. 1 e 2 , Editore: Il Capitello, Torino"
-      },
-      {
        "titolo": "Macroeconomia",
        "autori": "R.Dornbusch, S. Fischer, R. Startz, G. Canullo, P. Pettenati,",
        "editore": "McGrawHill",
@@ -87076,7 +86968,7 @@
    "url": "https://management-eng.polimi.it/laurea/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082740",
@@ -87870,18 +87762,6 @@
        "citazione": "E. Azzimonti, P. Maffezzoni, G. Vannozzi , Esercizi di Elettrotecnica. Con temi d'esame dettagliatamente svolti , Editore: Aracne, Anno edizione: 2009, ISBN: 978-88-548-2553-6"
       },
       {
-       "titolo": "Circuiti Elettrici",
-       "autori": "R. Perfetti",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "R. Perfetti , Circuiti Elettrici , Editore: Zanichelli"
-      },
-      {
        "titolo": "Circuiti lineari e non lineari",
        "autori": "L. O. Chua, C. A. Desoer, E. S. Kuh",
        "editore": "Gruppo Editoriale Jackson",
@@ -88158,18 +88038,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Enrico Schlesinger , Algebra lineare e geometria , Editore: Zanichelli, Anno edizione: 2017, ISBN: 9788808520692"
-      },
-      {
-       "titolo": "Esercizi di algebra lineare e geometria",
-       "autori": "Luca Mauri; Enrico Schlesinger",
-       "editore": "Zanichelli",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": "9788808720559",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Luca Mauri; Enrico Schlesinger , Esercizi di algebra lineare e geometria , Editore: Zanichelli, Anno edizione: 2020, ISBN: 9788808720559"
       },
       {
        "titolo": "ALGEBRA LINEARE E GEOMETRIA ANALITICA - VOLUME 1-TEORIA",
@@ -88887,18 +88755,6 @@
        "citazione": "Jacobs, Chase, Grando, Sianesi , Operations management nella produzione e nei servizi , Editore: McGraw-Hill, Anno edizione: 2020"
       },
       {
-       "titolo": "La gestione del sistema di produzione",
-       "autori": "Andrea Sianesi",
-       "editore": "ETAS",
-       "anno": 2011,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Andrea Sianesi , La gestione del sistema di produzione , Editore: ETAS, Anno edizione: 2011"
-      },
-      {
        "titolo": "Esercizi di Gestione dei sistemi di produzione",
        "autori": "Pero, Rossi",
        "editore": "CUSL",
@@ -89580,30 +89436,6 @@
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=225&k_corso_la=528&k_indir=PND&codDescr=077930&lang=IT&semestre=1&anno_corso=3&idItemOfferta=182323&idRiga=346830",
      "libri": [
       {
-       "titolo": "MACCHINE IDRAULICHE",
-       "autori": "G. Cornetti, F. Millo",
-       "editore": "Il Capitello",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "9788842675136",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "G. Cornetti, F. Millo , MACCHINE IDRAULICHE , Editore: Il Capitello, Anno edizione: 2015, ISBN: 9788842675136"
-      },
-      {
-       "titolo": "SCIENZE TERMICHE E MACCHINE A VAPORE",
-       "autori": "G. Cornetti, F. Millo",
-       "editore": "Il Capitello",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "9788842675143",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "G. Cornetti, F. Millo , SCIENZE TERMICHE E MACCHINE A VAPORE , Editore: Il Capitello, Anno edizione: 2015, ISBN: 9788842675143"
-      },
-      {
        "titolo": "Energy management. Fondamenti per la valutazione, la pianificazione e il controllo dell'efficienza energetica. Con esempi ed esercizi",
        "autori": "N. Di Franco",
        "editore": "Franco Angeli",
@@ -89616,18 +89448,6 @@
        "citazione": "N. Di Franco , Energy management. Fondamenti per la valutazione, la pianificazione e il controllo dell'efficienza energetica. Con esempi ed esercizi , Editore: Franco Angeli, Anno edizione: 2019, ISBN: 8891779407"
       },
       {
-       "titolo": "MACCHINE A GAS",
-       "autori": "G. Cornetti, F. Millo",
-       "editore": "Il Capitello",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "9788842675150",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "G. Cornetti, F. Millo , MACCHINE A GAS , Editore: Il Capitello, Anno edizione: 2015, ISBN: 9788842675150"
-      },
-      {
        "titolo": "Termodinamica e trasmissione del calore",
        "autori": "Yunus A. Cengel",
        "editore": "McGraw Hill",
@@ -89638,18 +89458,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Yunus A. Cengel , Termodinamica e trasmissione del calore , Editore: McGraw Hill, ISBN: 978-88-386-6514-1"
-      },
-      {
-       "titolo": "Esercizi di Fisica Tecnica",
-       "autori": "G Casagrande, E Lanzarone, L.D. Marocco, F. Miglietta",
-       "editore": "Pitagora Editrice Bologna",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "G Casagrande, E Lanzarone, L.D. Marocco, F. Miglietta , Esercizi di Fisica Tecnica , Editore: Pitagora Editrice Bologna"
       },
       {
        "titolo": "MACCHINE IDRAULICHE",
@@ -90159,7 +89967,7 @@
    "url": "https://www.inginformatica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082740",
@@ -91329,18 +91137,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Zani - Duò - Taroni , Esercizi di Fisica: Meccanica e Termodinamica , Editore: EdiSES, ISBN: 9788836230297 Eserciziario"
-      },
-      {
-       "titolo": "Fisica Vol. I",
-       "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "EdiSes",
-       "anno": null,
-       "edizione": null,
-       "isbn": "8879591371",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Mazzoldi, M. Nigro, C. Voci , Fisica Vol. I , Editore: EdiSes, ISBN: 8879591371"
       },
       {
        "titolo": "Fisica: Meccanica e Termodinamica",
@@ -99217,7 +99013,7 @@
    "url": "https://www.inginformatica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "082740",
@@ -99897,18 +99693,6 @@
        "citazione": "E. Azzimonti, P. Maffezzoni, G. Vannozzi , Esercizi di Elettrotecnica. Con temi d'esame dettagliatamente svolti , Editore: Aracne, Anno edizione: 2009, ISBN: 978-88-548-2553-6"
       },
       {
-       "titolo": "Circuiti Elettrici",
-       "autori": "R. Perfetti",
-       "editore": "Zanichelli",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "R. Perfetti , Circuiti Elettrici , Editore: Zanichelli"
-      },
-      {
        "titolo": "Circuiti lineari e non lineari",
        "autori": "L. O. Chua, C. A. Desoer, E. S. Kuh",
        "editore": "Gruppo Editoriale Jackson",
@@ -100389,18 +100173,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Enrico Schlesinger , Algebra lineare e geometria , Editore: Zanichelli, Anno edizione: 2017, ISBN: 9788808520692"
-      },
-      {
-       "titolo": "Esercizi di algebra lineare e geometria",
-       "autori": "Luca Mauri; Enrico Schlesinger",
-       "editore": "Zanichelli",
-       "anno": 2020,
-       "edizione": null,
-       "isbn": "9788808720559",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Luca Mauri; Enrico Schlesinger , Esercizi di algebra lineare e geometria , Editore: Zanichelli, Anno edizione: 2020, ISBN: 9788808720559"
       },
       {
        "titolo": "ALGEBRA LINEARE E GEOMETRIA ANALITICA - VOLUME 1-TEORIA",
@@ -100946,18 +100718,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Alberto Leva, Martina Maggio , Esercizi di Fondamenti di Automatica , Editore: Esculapio, ISBN: 9788874883547"
-      },
-      {
-       "titolo": "Fondamenti di Automatica - Esercizi",
-       "autori": "Alessandro V. Papadopoulos, Maria Prandini",
-       "editore": "Pearson",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Alessandro V. Papadopoulos, Maria Prandini , Fondamenti di Automatica - Esercizi , Editore: Pearson"
       }
      ],
      "esami": [
@@ -102927,7 +102687,7 @@
    "url": "https://www.mate.polimi.it/im/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "083215",
@@ -108183,7 +107943,7 @@
    "url": "https://www.mecheng.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "081360",
@@ -114822,7 +114582,7 @@
    "url": "https://www.mecheng.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "081360",
@@ -115617,30 +115377,6 @@
        "citazione": "E. Chirone, S. Tornincasa , Disegno Tecnico Industriale - Volume 2 , Editore: Il capitello, Anno edizione: 2015, ISBN: 978-88-426-7444-3"
       },
       {
-       "titolo": "Disegno Tecnico Industriale - Volume 1",
-       "autori": "E. Chirone, S. Tornincasa",
-       "editore": "Il capitello",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "E. Chirone, S. Tornincasa , Disegno Tecnico Industriale - Volume 1 , Editore: Il capitello"
-      },
-      {
-       "titolo": "Disegno Tecnico Industriale - Volume 2",
-       "autori": "E. Chirone, S. Tornincasa",
-       "editore": "Il capitello",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "E. Chirone, S. Tornincasa , Disegno Tecnico Industriale - Volume 2 , Editore: Il capitello"
-      },
-      {
        "titolo": "Fundamentals of Solid Modeling and Graphic Communication",
        "autori": "Gary Robert Bertoline, Nathan W. Hartman and William A. Ross",
        "editore": null,
@@ -116181,18 +115917,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Shigley , Progetto e costruzione di macchine"
-      },
-      {
-       "titolo": "Elementi di Fisica. Meccanica e Termodinamica",
-       "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "EdiSES",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": "9788836230365",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Mazzoldi, M. Nigro, C. Voci , Elementi di Fisica. Meccanica e Termodinamica , Editore: EdiSES, Anno edizione: 2021, ISBN: 978-8836230365"
       },
       {
        "titolo": "Elementi di Fisica. Elettromagnetismo e Onde",
@@ -119804,7 +119528,7 @@
    "url": "http://www.iat.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "059156",
@@ -123677,7 +123401,7 @@
    "url": "https://www.design.polimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062480",
@@ -127251,7 +126975,7 @@
    "url": "https://www.ingindinf.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "064320",
@@ -127814,7 +127538,7 @@
    "url": "http://www.progettazionedellarchitettura.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "055541",
@@ -129957,18 +129681,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Galuzzi P., Vitillo P. , Rigenerare le città. Maggioli Editore , Editore: Maggioli, Anno edizione: 2018"
-      },
-      {
-       "titolo": "Città per le persone",
-       "autori": "Gehl J.",
-       "editore": "Maggioli",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Gehl J. , Città per le persone , Editore: Maggioli, Anno edizione: 2017"
       },
       {
        "titolo": "L'immagine della città",
@@ -135781,18 +135493,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Amedeo Bellini (a cura di) , Tecniche della conservazione , Editore: Angeli, Anno edizione: 2003"
-      },
-      {
-       "titolo": "Trattato di restauro architettonico",
-       "autori": "Giovanni Carbonara (a cura di)",
-       "editore": "Utet",
-       "anno": 1996,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Giovanni Carbonara (a cura di) , Trattato di restauro architettonico , Editore: Utet, Anno edizione: 1996"
       },
       {
        "titolo": "Recupero e restauro degli edifici storici",
@@ -147418,7 +147118,7 @@
    "url": "http://www.progettazionedellarchitettura.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "055541",
@@ -148546,18 +148246,6 @@
        "citazione": "Guido Nardi , Tecnologie dell'architettura: teorie e storia , Editore: Clup, Anno edizione: 2001, ISBN: 8870904571 https://www.polimi.it/sviluppo-sostenibile/sostenibilita-nella-didattica/la-sostenibilita-nella-didattica-curricolare/libreria-zero"
       },
       {
-       "titolo": "Tecnologie dell'architettura: teorie e storia",
-       "autori": "Guido Nardi",
-       "editore": "Clup",
-       "anno": 2001,
-       "edizione": null,
-       "isbn": "8870904571",
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Guido Nardi , Tecnologie dell'architettura: teorie e storia , Editore: Clup, Anno edizione: 2001, ISBN: 8870904571"
-      },
-      {
        "titolo": "Introduzione alla progettazione tecnologica e ambientale",
        "autori": "Maria Chiara Torricelli",
        "editore": "Laterza",
@@ -148683,18 +148371,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Kevin Lynch , L'immagine della città , Editore: Marsilio Editori, Anno edizione: 1964, ISBN: 9788831772679"
-      },
-      {
-       "titolo": "Città per le persone",
-       "autori": "Gehl J.",
-       "editore": "Maggioli",
-       "anno": 2017,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Gehl J. , Città per le persone , Editore: Maggioli, Anno edizione: 2017"
       },
       {
        "titolo": "La città dei ricchi e la città dei poveri",
@@ -149387,18 +149063,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Ernesto N. Rogers , Il senso della storia, continuita' e discontinuita', , Editore: Unicopli, Anno edizione: 1999"
-      },
-      {
-       "titolo": "La Metopa e il Triglifo",
-       "autori": "Antonio Monestiroli",
-       "editore": "Laterza",
-       "anno": 2008,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Antonio Monestiroli , La Metopa e il Triglifo , Editore: Laterza, Anno edizione: 2008"
       },
       {
        "titolo": "Il pentagramma di Rogers. Lezioni universitarie di Ernesto N. Rogers",
@@ -151230,18 +150894,6 @@
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=222&k_corso_la=1031&k_indir=MIA&codDescr=097366&lang=IT&semestre=2&anno_corso=2&idItemOfferta=183376&idRiga=349511",
      "libri": [
       {
-       "titolo": "Il progetto della residenza sociale",
-       "autori": "Schiaffonati F.",
-       "editore": "Maggioli",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Schiaffonati F. , Il progetto della residenza sociale , Editore: Maggioli, Anno edizione: 2014"
-      },
-      {
        "titolo": "Housing. Linee guida per la progettazione dei nuovin insediamenti",
        "autori": "Todaro B., Giancotti A., De Matteis F.",
        "editore": "Prospettive",
@@ -151927,30 +151579,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Federico Oliva (a cura di) , Città senza cultura. Intervista sull'urbanistica , Editore: Laterza, Anno edizione: 2010"
-      },
-      {
-       "titolo": "Avvicinarsi all'urbanistica",
-       "autori": "Patrizia Gabellini",
-       "editore": "Planum Publisher",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Patrizia Gabellini , Avvicinarsi all'urbanistica , Editore: Planum Publisher, Anno edizione: 2024"
-      },
-      {
-       "titolo": "Le origini dell'urbanistica moderna",
-       "autori": "Leonardo Benevolo",
-       "editore": "Laterza",
-       "anno": 1991,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Leonardo Benevolo , Le origini dell'urbanistica moderna , Editore: Laterza, Anno edizione: 1991"
       },
       {
        "titolo": "La città del XXI secolo. Ragionando con Bernardo Secchi",
@@ -160850,7 +160478,7 @@
    "url": "http://www.progettazionedellarchitettura.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "055541",
@@ -161612,18 +161240,6 @@
        "citazione": "Andreas Lechner , Thinking Design: Blueprint for an Architecture of Typology , Editore: Park Books, Anno edizione: 2021, ISBN: 9783038602460"
       },
       {
-       "titolo": "Variations of identity: type in architecture",
-       "autori": "Carlos Martí Arís",
-       "editore": "Cosa mentale",
-       "anno": 2021,
-       "edizione": null,
-       "isbn": "9782491039042",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Carlos Martí Arís , Variations of identity: type in architecture , Editore: Cosa mentale, Anno edizione: 2021, ISBN: 9782491039042"
-      },
-      {
        "titolo": "On typology",
        "autori": "Rafael Moneo",
        "editore": "Oppositions",
@@ -162333,18 +161949,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Notes at disposal on the webeep website of Politecnico di Milano https://webeep.polimi.it/login/index.php"
-      },
-      {
-       "titolo": "Elements of Mathematics",
-       "autori": "F. Caliò. A. Lazzari",
-       "editore": "Esculapio",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "F. Caliò. A. Lazzari , Elements of Mathematics , Editore: Esculapio"
       },
       {
        "titolo": "Calculus",
@@ -176643,18 +176247,6 @@
        "citazione": "EUROPEAN COMMISSION/Directorate General Regional Policy, Guide to Cost-Benefit Analysis of investment projects, 2008 https://ec.europa.eu/regional_policy/en/information/publications/evaluations-guidance-documents/2008/guide-to-cost-benefit-analysis-of-investment-projects"
       },
       {
-       "titolo": "Multi-criteria analysis: a manual",
-       "autori": null,
-       "editore": "Department for Communities and Local Government: London",
-       "anno": 2009,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Multi-criteria analysis: a manual , Editore: Department for Communities and Local Government: London, Anno edizione: 2009"
-      },
-      {
        "titolo": "Early Project Appraisal: Making the Initial Choices.",
        "autori": "K. Samset",
        "editore": "Palgrave Macmillan UK",
@@ -177585,7 +177177,7 @@
    "url": "https://www.auic.polimi.it/formazione/corsi-di-laurea/dettaglio/1093?tx_didatticascuole_show%5Banno%5D=2024&cHash=63124debcfc64ec753aead11013bcfaa",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062404",
@@ -181383,7 +180975,7 @@
    "url": "https://ccs-aerospaziale.polimi.it/corso-di-laurea-magistrale-in-ingegneria-aeronautica/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -184349,18 +183941,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Walter E. Hammond , Design methodologies for space transportation systems , Editore: AIAA Educational Series, Anno edizione: 2001, ISBN: 1-56347-472-7 https://www.proquest.com/legacydocview/EBC/3111595/bookReader?accountid=28385&ppg=1"
-      },
-      {
-       "titolo": "Rocket propulsion elements",
-       "autori": "J.P. Sutton, O. Biblarz",
-       "editore": "Wiley http://web.a.ebscohost.com/ehost/detail/detail?vid=0#AN=1429756&db=nlebk",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "J.P. Sutton, O. Biblarz , Rocket propulsion elements , Editore: Wiley http://web.a.ebscohost.com/ehost/detail/detail?vid=0#AN=1429756&db=nlebk"
       },
       {
        "titolo": "Rocket propulsion elements",
@@ -187708,7 +187288,7 @@
    "url": "https://www.ccsage.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "059787",
@@ -189932,7 +189512,7 @@
    "url": "http://www.adh.mantova.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "063463",
@@ -194082,7 +193662,7 @@
    "url": "https://www.auic.polimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062466",
@@ -196741,7 +196321,7 @@
    "url": "https://www.adu.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "056201",
@@ -197404,18 +196984,6 @@
        "citazione": "AAVV , Il disegno degli spazi aperti - The Design of Open Spaces/Casabella , Editore: Electa, Milano, Anno edizione: 1993, Fascicolo: gennaio, n. 597-598 Doi: 10.4000/rga.5341"
       },
       {
-       "titolo": "URBAN PLANNING",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "URBAN PLANNING"
-      },
-      {
        "titolo": "The land as a palimpsest",
        "autori": "Corboz A.",
        "editore": null,
@@ -197462,18 +197030,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Chilla T. et al. , Alps2050 Common spatial perspectives for the Alpine area. Towards a common vision. Final Report , Editore: Espon, Luxembourg, Anno edizione: 2018, ISBN: 978-99959-55-33-5"
-      },
-      {
-       "titolo": "STRUCTURAL DESIGN",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "STRUCTURAL DESIGN"
       },
       {
        "titolo": "Conceptual Structural Design: Bridging the gap between architects and engineers",
@@ -201868,18 +201424,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Chilla T. et al. , Alps2050 Common spatial perspectives for the Alpine area. Towards a common vision. Final Report , Editore: Espon, Luxembourg, Anno edizione: 2018, ISBN: 978-99959-55-33-5"
-      },
-      {
-       "titolo": "STRUCTURAL DESIGN",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "STRUCTURAL DESIGN"
       },
       {
        "titolo": "Conceptual Structural Design: Bridging the gap between architects and engineers",
@@ -228872,7 +228416,7 @@
    "url": "https://www.ccsatm.polimi.it/?lang=en",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -229168,18 +228712,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "L. Ljung , System Identification: theory for the user , Editore: Prentice-Hall"
-      },
-      {
-       "titolo": "System Identification",
-       "autori": "T.S. Soderstrom, P.G. Stoica",
-       "editore": "Prentice-Hall",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "T.S. Soderstrom, P.G. Stoica , System Identification , Editore: Prentice-Hall"
       },
       {
        "titolo": "Lecture notes",
@@ -237964,7 +237496,7 @@
    "url": "http://www.ccsbio.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -238825,18 +238357,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "E. Burdet, D.W. Franklin, T.E. Milner , Human Robotics: Neuromechanics and Motor Control , Editore: The MIT Press"
-      },
-      {
-       "titolo": "Human Robotics: Neuromechanics and Motor Control",
-       "autori": "Etienne Burdet, David W. Franklin, Theodore E. Milner",
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Etienne Burdet, David W. Franklin, Theodore E. Milner , Human Robotics: Neuromechanics and Motor Control"
       }
      ],
      "esami": [
@@ -241038,18 +240558,6 @@
        "citazione": "A. Geron , Hands-On Machine Learning With Scikit-Learn and Tensorflow: Concepts, Tools, and Techniques to Build Intelligent Systems , Editore: O'Reilly, Anno edizione: 2017"
       },
       {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "Wiley",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: Wiley"
-      },
-      {
        "titolo": "Discrete-time stochastic systems",
        "autori": "T. Söderström",
        "editore": "Springer",
@@ -241096,42 +240604,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "S. Bittanti , Identificazione dei modelli e sistemi adattativi , Editore: Pitagora"
-      },
-      {
-       "titolo": "Business intelligence: data mining and optimization for decision making",
-       "autori": "C. Vercellis",
-       "editore": "Wiley",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "C. Vercellis , Business intelligence: data mining and optimization for decision making , Editore: Wiley"
-      },
-      {
-       "titolo": "The Elements of Statistical Learning",
-       "autori": "T. Hastie, R. Tibshirani, and J. Friedman",
-       "editore": "Springer",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "T. Hastie, R. Tibshirani, and J. Friedman , The Elements of Statistical Learning , Editore: Springer"
-      },
-      {
-       "titolo": "Introduction to Machine Learning",
-       "autori": "E. Alpaydin",
-       "editore": "MIT press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "E. Alpaydin , Introduction to Machine Learning , Editore: MIT press"
       },
       {
        "titolo": "Model identification and data analysis",
@@ -247936,18 +247408,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "E. Burdet, D.W. Franklin, T.E. Milner , Human Robotics: Neuromechanics and Motor Control , Editore: The MIT Press"
-      },
-      {
-       "titolo": "Human Robotics: Neuromechanics and Motor Control",
-       "autori": "Etienne Burdet, David W. Franklin, Theodore E. Milner",
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Etienne Burdet, David W. Franklin, Theodore E. Milner , Human Robotics: Neuromechanics and Motor Control"
       }
      ],
      "esami": [
@@ -258591,7 +258051,7 @@
    "url": "https://www.auic.polimi.it/formazione/corsi-di-laurea-magistrale/dettaglio/1013?tx_didatticascuole_show%5Banno%5D=2024&cHash=656ff385423ec28f0bd7f8cd8a2e2a60",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "062349",
@@ -262759,7 +262219,7 @@
    "url": "http://www.ccs-chimica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "057956",
@@ -268127,7 +267587,7 @@
    "url": "https://www.master-cerm.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "091269",
@@ -274359,7 +273819,7 @@
    "url": "https://www.inginformatica.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -275038,18 +274498,6 @@
      ],
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=225&k_corso_la=560&k_indir=Z2A&codDescr=054307&lang=IT&semestre=1&idGruppo=5775&idRiga=348793",
      "libri": [
-      {
-       "titolo": "Deep Learning",
-       "autori": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
-       "editore": "MIT Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": "9780262035613",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville , Deep Learning , Editore: MIT Press, ISBN: 978-0262035613"
-      },
       {
        "titolo": "Deep Learning",
        "autori": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
@@ -288930,18 +288378,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "S. Bittanti and S.M. Savaresi , Lecture notes"
-      },
-      {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "John Wiley",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: John Wiley, Anno edizione: 2018"
       },
       {
        "titolo": "Lecture notes",
@@ -307580,18 +307016,6 @@
        "citazione": "S. Bittanti and S.M. Savaresi , Lecture notes"
       },
       {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "John Wiley",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: John Wiley, Anno edizione: 2018"
-      },
-      {
        "titolo": "Lecture notes",
        "autori": "S. Formentin and S.M. Savaresi",
        "editore": null,
@@ -311052,7 +310476,7 @@
    "url": "https://www.designdellacomunicazione.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "057288",
@@ -320561,7 +319985,7 @@
    "url": "https://www.design.polimi.it/it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "099929",
@@ -326264,7 +325688,7 @@
    "url": "http://www.moda.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "055941",
@@ -333009,7 +332433,7 @@
    "url": "http://www.digitalinteractiondesign.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "064450",
@@ -339176,7 +338600,7 @@
    "url": "https://www.elettrica.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -346306,7 +345730,7 @@
    "url": "https://www.elettronica.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -346747,18 +346171,6 @@
      ],
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=225&k_corso_la=560&k_indir=Z2A&codDescr=054307&lang=IT&semestre=1&idGruppo=5775&idRiga=348793",
      "libri": [
-      {
-       "titolo": "Deep Learning",
-       "autori": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
-       "editore": "MIT Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": "9780262035613",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville , Deep Learning , Editore: MIT Press, ISBN: 978-0262035613"
-      },
       {
        "titolo": "Deep Learning",
        "autori": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
@@ -347597,18 +347009,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "L. Ljung , System Identification: theory for the user , Editore: Prentice-Hall"
-      },
-      {
-       "titolo": "System Identification",
-       "autori": "T.S. Soderstrom, P.G. Stoica",
-       "editore": "Prentice-Hall",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "T.S. Soderstrom, P.G. Stoica , System Identification , Editore: Prentice-Hall"
       },
       {
        "titolo": "Lecture notes",
@@ -352477,18 +351877,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "L. Ljung , System Identification: theory for the user , Editore: Prentice-Hall"
-      },
-      {
-       "titolo": "System Identification",
-       "autori": "T.S. Soderstrom, P.G. Stoica",
-       "editore": "Prentice-Hall",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "T.S. Soderstrom, P.G. Stoica , System Identification , Editore: Prentice-Hall"
       },
       {
        "titolo": "Lecture notes",
@@ -357666,7 +357054,7 @@
    "url": "https://www.ccs-energetica.polimi.it/it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -374312,7 +373700,7 @@
    "url": "https://www.ccs-energetica.polimi.it/it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -387813,7 +387201,7 @@
    "url": "https://www.ccs-fisica.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -390294,30 +389682,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Harald Ibach , Hans Lüth , Solid-State Physics: An Introduction to Principles of Materials Science , Editore: Springer, ISBN: 978-3540938033"
-      },
-      {
-       "titolo": "Introduction to SPINTRONICS",
-       "autori": "Supriyo Bandyopadhyay, Marc Cahay",
-       "editore": "CRC Press",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "9781482255591",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Supriyo Bandyopadhyay, Marc Cahay , Introduction to SPINTRONICS , Editore: CRC Press, Anno edizione: 2015, ISBN: 9781482255591"
-      },
-      {
-       "titolo": "Magnetism and Magnetic Materials",
-       "autori": "J. M. D. Coey",
-       "editore": "Cambridge",
-       "anno": 2010,
-       "edizione": null,
-       "isbn": "9780521816144",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "J. M. D. Coey , Magnetism and Magnetic Materials , Editore: Cambridge, Anno edizione: 2010, ISBN: 9780521816144"
       },
       {
        "titolo": "Magnetismm in condensed matter",
@@ -397119,18 +396483,6 @@
        "citazione": "S. Bittanti and S.M. Savaresi , Lecture notes"
       },
       {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "John Wiley",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: John Wiley, Anno edizione: 2018"
-      },
-      {
        "titolo": "Lecture notes",
        "autori": "S. Formentin and S.M. Savaresi",
        "editore": null,
@@ -398004,54 +397356,6 @@
      ],
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=225&k_corso_la=547&k_indir=F2A&codDescr=054355&lang=IT&semestre=2&anno_corso=2&idItemOfferta=181138&idRiga=342975",
      "libri": [
-      {
-       "titolo": "Introduction to Quantum Optics",
-       "autori": "Gilbert Grynberg, Alain Aspect, Claude Fabre",
-       "editore": "Cambridge University Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Gilbert Grynberg, Alain Aspect, Claude Fabre , Introduction to Quantum Optics , Editore: Cambridge University Press"
-      },
-      {
-       "titolo": "A guide to experiments in quantum optics",
-       "autori": "Hans-A. Bachor, Timothy C. Ralph",
-       "editore": "WileyVCH Verlag GmbH & Co. KGaA",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Hans-A. Bachor, Timothy C. Ralph , A guide to experiments in quantum optics , Editore: WileyVCH Verlag GmbH & Co. KGaA"
-      },
-      {
-       "titolo": "Atomic Physics",
-       "autori": "Christopher J. Foot",
-       "editore": "Oxford Master Series in Physics",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Christopher J. Foot , Atomic Physics , Editore: Oxford Master Series in Physics"
-      },
-      {
-       "titolo": "Laser Spectroscopy 1 - 2",
-       "autori": "Wolfgang Demtröder",
-       "editore": "Springer",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Wolfgang Demtröder , Laser Spectroscopy 1 - 2 , Editore: Springer"
-      },
       {
        "titolo": "Introduction to Quantum Optics",
        "autori": "Gilbert Grynberg, Alain Aspect, Claude Fabre",
@@ -402544,30 +401848,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Harald Ibach , Hans Lüth , Solid-State Physics: An Introduction to Principles of Materials Science , Editore: Springer, ISBN: 978-3540938033"
-      },
-      {
-       "titolo": "Introduction to SPINTRONICS",
-       "autori": "Supriyo Bandyopadhyay, Marc Cahay",
-       "editore": "CRC Press",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": "9781482255591",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Supriyo Bandyopadhyay, Marc Cahay , Introduction to SPINTRONICS , Editore: CRC Press, Anno edizione: 2015, ISBN: 9781482255591"
-      },
-      {
-       "titolo": "Magnetism and Magnetic Materials",
-       "autori": "J. M. D. Coey",
-       "editore": "Cambridge",
-       "anno": 2010,
-       "edizione": null,
-       "isbn": "9780521816144",
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "J. M. D. Coey , Magnetism and Magnetic Materials , Editore: Cambridge, Anno edizione: 2010, ISBN: 9780521816144"
       },
       {
        "titolo": "Magnetismm in condensed matter",
@@ -409451,18 +408731,6 @@
        "citazione": "S. Bittanti and S.M. Savaresi , Lecture notes"
       },
       {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "John Wiley",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: John Wiley, Anno edizione: 2018"
-      },
-      {
        "titolo": "Lecture notes",
        "autori": "S. Formentin and S.M. Savaresi",
        "editore": null,
@@ -410348,54 +409616,6 @@
      ],
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=225&k_corso_la=547&k_indir=F2A&codDescr=054355&lang=IT&semestre=2&anno_corso=2&idItemOfferta=181138&idRiga=342975",
      "libri": [
-      {
-       "titolo": "Introduction to Quantum Optics",
-       "autori": "Gilbert Grynberg, Alain Aspect, Claude Fabre",
-       "editore": "Cambridge University Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Gilbert Grynberg, Alain Aspect, Claude Fabre , Introduction to Quantum Optics , Editore: Cambridge University Press"
-      },
-      {
-       "titolo": "A guide to experiments in quantum optics",
-       "autori": "Hans-A. Bachor, Timothy C. Ralph",
-       "editore": "WileyVCH Verlag GmbH & Co. KGaA",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Hans-A. Bachor, Timothy C. Ralph , A guide to experiments in quantum optics , Editore: WileyVCH Verlag GmbH & Co. KGaA"
-      },
-      {
-       "titolo": "Atomic Physics",
-       "autori": "Christopher J. Foot",
-       "editore": "Oxford Master Series in Physics",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Christopher J. Foot , Atomic Physics , Editore: Oxford Master Series in Physics"
-      },
-      {
-       "titolo": "Laser Spectroscopy 1 - 2",
-       "autori": "Wolfgang Demtröder",
-       "editore": "Springer",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Wolfgang Demtröder , Laser Spectroscopy 1 - 2 , Editore: Springer"
-      },
       {
        "titolo": "Introduction to Quantum Optics",
        "autori": "Gilbert Grynberg, Alain Aspect, Claude Fabre",
@@ -412266,7 +411486,7 @@
    "url": "http://www.ccs-foodengineering.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "055771",
@@ -418563,7 +417783,7 @@
    "url": "http://www.geoinformatics.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -427142,7 +426362,7 @@
    "url": "https://masterhpc.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -432067,7 +431287,7 @@
    "url": "http://www.ingindinf.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -436748,7 +435968,7 @@
    "url": "http://www.ingciv.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "055756",
@@ -446973,7 +446193,7 @@
    "url": "http://www.iat.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -458233,7 +457453,7 @@
    "url": "http://productdesign.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "054898",
@@ -468238,7 +467458,7 @@
    "url": "https://www.interiordesign.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "051381",
@@ -471709,18 +470929,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Roke, R. , Mobitecture: Architecture on the move , Editore: Phaidon, Anno edizione: 2017"
-      },
-      {
-       "titolo": "Mobile: the art of portable architecture.",
-       "autori": "Siegal, J.",
-       "editore": "Princeton Architectural Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Siegal, J. , Mobile: the art of portable architecture. , Editore: Princeton Architectural Press"
       },
       {
        "titolo": "Living in motion: design and architecture for flexible dwelling.",
@@ -475320,7 +474528,7 @@
    "url": "https://www.landscape.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "051412",
@@ -478721,7 +477929,7 @@
    "url": "https://management-eng.polimi.it/laurea-magistrale/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -480515,18 +479723,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "E. Burdet, D.W. Franklin, T.E. Milner , Human Robotics: Neuromechanics and Motor Control , Editore: The MIT Press"
-      },
-      {
-       "titolo": "Human Robotics: Neuromechanics and Motor Control",
-       "autori": "Etienne Burdet, David W. Franklin, Theodore E. Milner",
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Etienne Burdet, David W. Franklin, Theodore E. Milner , Human Robotics: Neuromechanics and Motor Control"
       }
      ],
      "esami": [
@@ -493634,7 +492830,7 @@
    "url": "http://www.ccsmbe.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "063518",
@@ -495641,7 +494837,7 @@
    "url": "https://www.ccs-matnano.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -509700,7 +508896,7 @@
    "url": "https://www.mate.polimi.it/im/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -510553,30 +509749,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "U. Frisch , Turbulence , Editore: Cambridge University Press, Anno edizione: 1995, ISBN: 9780521457132"
-      },
-      {
-       "titolo": "Numerical Models for Differential problems",
-       "autori": "A. Quarteroni",
-       "editore": "Springer",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni , Numerical Models for Differential problems , Editore: Springer, Anno edizione: 2014"
-      },
-      {
-       "titolo": "Numerical Approximation of Partial Differential Equations",
-       "autori": "A. Quarteroni, A. Valli",
-       "editore": "Springer-Verlag",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni, A. Valli , Numerical Approximation of Partial Differential Equations , Editore: Springer-Verlag"
       },
       {
        "titolo": "Finite Elements and Fast Iterative Solvers: with Applications in Incompressible Fluid Dynamics",
@@ -519782,18 +518954,6 @@
        "citazione": "S. Bittanti and S.M. Savaresi , Lecture notes"
       },
       {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "John Wiley",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: John Wiley, Anno edizione: 2018"
-      },
-      {
        "titolo": "Lecture notes",
        "autori": "S. Formentin and S.M. Savaresi",
        "editore": null,
@@ -522859,30 +522019,6 @@
        "citazione": "U. Frisch , Turbulence , Editore: Cambridge University Press, Anno edizione: 1995, ISBN: 9780521457132"
       },
       {
-       "titolo": "Numerical Models for Differential problems",
-       "autori": "A. Quarteroni",
-       "editore": "Springer",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni , Numerical Models for Differential problems , Editore: Springer, Anno edizione: 2014"
-      },
-      {
-       "titolo": "Numerical Approximation of Partial Differential Equations",
-       "autori": "A. Quarteroni, A. Valli",
-       "editore": "Springer-Verlag",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni, A. Valli , Numerical Approximation of Partial Differential Equations , Editore: Springer-Verlag"
-      },
-      {
        "titolo": "Finite Elements and Fast Iterative Solvers: with Applications in Incompressible Fluid Dynamics",
        "autori": "HC. Elman, D.J. Silvester, A.J. Wathen",
        "editore": "Oxford University Press",
@@ -523064,30 +522200,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "U. Frisch , Turbulence , Editore: Cambridge University Press, Anno edizione: 1995, ISBN: 9780521457132"
-      },
-      {
-       "titolo": "Numerical Models for Differential problems",
-       "autori": "A. Quarteroni",
-       "editore": "Springer",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni , Numerical Models for Differential problems , Editore: Springer, Anno edizione: 2014"
-      },
-      {
-       "titolo": "Numerical Approximation of Partial Differential Equations",
-       "autori": "A. Quarteroni, A. Valli",
-       "editore": "Springer-Verlag",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni, A. Valli , Numerical Approximation of Partial Differential Equations , Editore: Springer-Verlag"
       },
       {
        "titolo": "Finite Elements and Fast Iterative Solvers: with Applications in Incompressible Fluid Dynamics",
@@ -531763,18 +530875,6 @@
        "citazione": "S. Bittanti and S.M. Savaresi , Lecture notes"
       },
       {
-       "titolo": "Model Identification and Data Analysis",
-       "autori": "S. Bittanti",
-       "editore": "John Wiley",
-       "anno": 2018,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "S. Bittanti , Model Identification and Data Analysis , Editore: John Wiley, Anno edizione: 2018"
-      },
-      {
        "titolo": "Lecture notes",
        "autori": "S. Formentin and S.M. Savaresi",
        "editore": null,
@@ -533792,7 +532892,7 @@
    "url": "https://www.mecheng.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "059183",
@@ -544148,18 +543248,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "E. Burdet, D.W. Franklin, T.E. Milner , Human Robotics: Neuromechanics and Motor Control , Editore: The MIT Press"
-      },
-      {
-       "titolo": "Human Robotics: Neuromechanics and Motor Control",
-       "autori": "Etienne Burdet, David W. Franklin, Theodore E. Milner",
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Etienne Burdet, David W. Franklin, Theodore E. Milner , Human Robotics: Neuromechanics and Motor Control"
       }
      ],
      "esami": [
@@ -563529,7 +562617,7 @@
    "url": "https://www.mecheng.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "059184",
@@ -565088,18 +564176,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "E. Burdet, D.W. Franklin, T.E. Milner , Human Robotics: Neuromechanics and Motor Control , Editore: The MIT Press"
-      },
-      {
-       "titolo": "Human Robotics: Neuromechanics and Motor Control",
-       "autori": "Etienne Burdet, David W. Franklin, Theodore E. Milner",
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Etienne Burdet, David W. Franklin, Theodore E. Milner , Human Robotics: Neuromechanics and Motor Control"
       }
      ],
      "esami": [
@@ -566223,7 +565299,7 @@
    "url": "http://www.ingindinf.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "054268",
@@ -569794,7 +568870,7 @@
    "url": "https://www.suono.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -569872,18 +568948,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "Adam D. Scott, Matthew MacDonald, Shelley Powers , JavaScript Cookbook, 3rd ed. , Editore: O'Reilly, Anno edizione: 2021, ISBN: 9781492055754"
-      },
-      {
-       "titolo": "Python Crash Course, 3rd ed.",
-       "autori": "Eric Matthes",
-       "editore": "No Starch Press",
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "Eric Matthes , Python Crash Course, 3rd ed. , Editore: No Starch Press, Anno edizione: 2023"
       },
       {
        "titolo": "JavaScript Cookbook, 3rd ed.",
@@ -572997,18 +572061,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "T. D. Rossing , The Science of String Instruments , Editore: Springer-Verlag, Anno edizione: 2010"
-      },
-      {
-       "titolo": "Advanced Dynamics of Mechanical Systems",
-       "autori": "Cheli F., Diana G.",
-       "editore": "Springer",
-       "anno": 2015,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Cheli F., Diana G. , Advanced Dynamics of Mechanical Systems , Editore: Springer, Anno edizione: 2015"
       },
       {
        "titolo": "Fundamentals of Vibrations",
@@ -579625,7 +578677,7 @@
    "url": "https://www.ingnucleare.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "089540",
@@ -582527,30 +581579,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "U. Frisch , Turbulence , Editore: Cambridge University Press, Anno edizione: 1995, ISBN: 9780521457132"
-      },
-      {
-       "titolo": "Numerical Models for Differential problems",
-       "autori": "A. Quarteroni",
-       "editore": "Springer",
-       "anno": 2014,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni , Numerical Models for Differential problems , Editore: Springer, Anno edizione: 2014"
-      },
-      {
-       "titolo": "Numerical Approximation of Partial Differential Equations",
-       "autori": "A. Quarteroni, A. Valli",
-       "editore": "Springer-Verlag",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "A. Quarteroni, A. Valli , Numerical Approximation of Partial Differential Equations , Editore: Springer-Verlag"
       },
       {
        "titolo": "Finite Elements and Fast Iterative Solvers: with Applications in Incompressible Fluid Dynamics",
@@ -592571,7 +591599,7 @@
    "url": "http://www.pssd.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "059367",
@@ -593655,18 +592683,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "E. Burdet, D.W. Franklin, T.E. Milner , Human Robotics: Neuromechanics and Motor Control , Editore: The MIT Press"
-      },
-      {
-       "titolo": "Human Robotics: Neuromechanics and Motor Control",
-       "autori": "Etienne Burdet, David W. Franklin, Theodore E. Milner",
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Etienne Burdet, David W. Franklin, Theodore E. Milner , Human Robotics: Neuromechanics and Motor Control"
       }
      ],
      "esami": [
@@ -598632,7 +597648,7 @@
    "url": "https://ccs-aerospaziale.polimi.it/corso-di-laurea-magistrale-in-ingegneria-spaziale/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -600571,18 +599587,6 @@
        "tipo": "consigliato",
        "note": null,
        "citazione": "Walter E. Hammond , Design methodologies for space transportation systems , Editore: AIAA Educational Series, Anno edizione: 2001, ISBN: 1-56347-472-7 https://www.proquest.com/legacydocview/EBC/3111595/bookReader?accountid=28385&ppg=1"
-      },
-      {
-       "titolo": "Rocket propulsion elements",
-       "autori": "J.P. Sutton, O. Biblarz",
-       "editore": "Wiley http://web.a.ebscohost.com/ehost/detail/detail?vid=0#AN=1429756&db=nlebk",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "J.P. Sutton, O. Biblarz , Rocket propulsion elements , Editore: Wiley http://web.a.ebscohost.com/ehost/detail/detail?vid=0#AN=1429756&db=nlebk"
       },
       {
        "titolo": "Rocket propulsion elements",
@@ -602953,7 +601957,7 @@
    "url": "https://www.polo-piacenza.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "053243",
@@ -604531,18 +603535,6 @@
        "citazione": "Ghel Jan, Svarre Birgitte , How to Study Public Life , Editore: IslandPress"
       },
       {
-       "titolo": "Heating, Cooling, Lighting - Sustainable Design Methods for Architects",
-       "autori": "Lechner N.",
-       "editore": "Wiley",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "Lechner N. , Heating, Cooling, Lighting - Sustainable Design Methods for Architects , Editore: Wiley,"
-      },
-      {
        "titolo": "United Nations Development Programme, Sustainable development Goals, UN, 2015",
        "autori": null,
        "editore": null,
@@ -604553,30 +603545,6 @@
        "tipo": "obbligatorio",
        "note": null,
        "citazione": "United Nations Development Programme, Sustainable development Goals, UN, 2015"
-      },
-      {
-       "titolo": "European Landscape Convention, COE 2000",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "European Landscape Convention, COE 2000"
-      },
-      {
-       "titolo": "Conservation and Sustainability in Historic Cities",
-       "autori": "D. Rodwell,",
-       "editore": "Blackwell Publishing",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": null,
-       "citazione": "D. Rodwell, , Conservation and Sustainability in Historic Cities , Editore: Blackwell Publishing"
       }
      ],
      "esami": [],
@@ -607082,7 +606050,7 @@
    "url": "https://www.ccstlc.polimi.it/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -628921,7 +627889,7 @@
    "url": "http://www.uppd.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "063483",
@@ -632549,7 +631517,7 @@
    "url": "http://www.ccseda.polimi.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "054421",
@@ -633397,18 +632365,6 @@
      ],
      "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?EVN_DETTAGLIO_RIGA_MANIFESTO=evento&aa=2026&k_cf=222&k_corso_la=1033&k_indir=EQ2&codDescr=096637&lang=IT&semestre=2&anno_corso=1&idItemOfferta=183235&idRiga=349214",
      "libri": [
-      {
-       "titolo": "Fisica - Volume I - Meccanica e Termodinamica",
-       "autori": "P. Mazzoldi, M. Nigro, C. Voci",
-       "editore": "EdiSES Edizioni",
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": "consigliato",
-       "note": null,
-       "citazione": "P. Mazzoldi, M. Nigro, C. Voci , Fisica - Volume I - Meccanica e Termodinamica , Editore: EdiSES Edizioni"
-      },
       {
        "titolo": "Principi di Fisica",
        "autori": "R. A. Serway, J. W. Jewett Jr.",

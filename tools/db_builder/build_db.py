@@ -827,6 +827,13 @@ def main() -> None:
         # semestre dedotto solo dove manca e solo con le regole esatte per questo ateneo (periodi_dedotti.py)
         periodi_dedotti.applica(corsi, telematica=u.get("tipo") == "telematica")
         for c in corsi:
+            # stato coerente con i dati: un insegnamento con libri (o appelli) è «completo» anche se un
+            # contributo o la copia di prima diceva «da_aggiungere» (es. libri presi da un'altra coorte)
+            for i in c.get("insegnamenti") or []:
+                if i.get("libri") and i.get("stato_libri") == "da_aggiungere":
+                    i["stato_libri"] = "completo"
+                if i.get("esami") and i.get("stato_esami") == "da_aggiungere":
+                    i["stato_esami"] = "completo"
             c["stato"] = stato_corso(c)
         corsi.sort(key=lambda c: (c["tipo"], norm(c["nome"])))
         doc = {"schema": 1, "universita_id": uid, "anno_accademico": anno_acc,

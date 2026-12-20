@@ -40,6 +40,7 @@ if __package__ in (None, ""):  # esecuzione diretta
     __package__ = "adapters"
 
 from .gomp import HOSTS, Api, _cfu_attivita, _ita, _nomi_distinti, _norm, _righe_anno  # noqa: E402
+from .testi import estrai_libri  # noqa: E402
 
 UID = "unifortunato"
 ROOT = pathlib.Path(__file__).resolve().parents[3]
@@ -64,6 +65,62 @@ REGOLAMENTI_NOTI = {"DEI-09": "6679b7fe-8a9f-4da9-8ffa-a98f0a926081",
                     "PSI-08": "afd61e34-4172-4824-b29a-f494c30b5b35"}
 _EXTRA = re.compile(r"(?i)extracurricular")
 _SEGNAPOSTO = re.compile(r"(?i)^(docente\s*)+$")
+
+
+# Testi di GOMP che `estrai_libri` rifiutava: etichette davanti («Bibliografia: …», «Testi adottati: …», «TESTI
+# CONSIGLIATI», «1-», «➢») e riferimenti senza editore né anno («Software Engineering, Ian Sommerville»).
+_ETICHETTA = re.compile(r"(?i)^\s*(?:bibliografia(?:\s+consigliata|\s+di riferimento)?|testi?\s+(?:adottati?|consigliati?|"
+                        r"del corso|di riferimento|di studio)|libri?\s+di\s+testo|materiale didattico e libri di testo"
+                        r"(?:\s*\([^)]*\))?)\s*[:.\-]*\s*")
+_PUNTO = re.compile(r"^\s*(?:\d{1,2}\s*[-.)]\s*|[➢⮚➤►•·*-]+\s*|[a-z]\)\s*)+")
+# righe che non sono un libro: dispense, materiale, indicazioni generiche
+_GENERICA = re.compile(r"(?i)\b(piattaforma|materiale|slide|dispens\w*|docente|lezion\w*|si segnala|oltre al|non (?:prevista|"
+                       r"è)|nessun\w*|saranno|verranno|qualsiasi|eventuali|approfondiment\w*|e-?book|link|http)\b")
+_NOME = r"(?:[A-ZÀ-Ý][\w.'’-]*)"
+_RIF_SENZA_EDITORE = re.compile(rf"^(?:.{{6,}}\s(?:di|by)\s+{_NOME}(?:\s+(?:[A-Z]\.|{_NOME}|de|van|von|del|della)){{0,3}}"
+                                rf"|.{{6,}},\s+{_NOME}(?:\s+(?:[A-Z]\.|{_NOME})){{1,3}}"
+                                rf"|{_NOME}(?:\s+{_NOME}){{0,2}}\s*[,.]\s+[A-ZÀ-Ý].{{6,}})\.?$")
+
+
+def _libri_uf(professori: list[dict]) -> list[dict]:
+    """Libri dei campi `books`/`bibliography` dei docenti: `estrai_libri` sul testo senza etichette né puntini; per le
+    righe che restano, il riferimento senza editore né anno (titolo = riga intera, autori non separati) solo se la riga
+    non è generica (dispense, materiale, piattaforma, indicazioni)."""
+    libri, viste = [], set()
+    for p in professori:
+        for campo, tipo in (("books", "obbligatorio"), ("bibliography", "consigliato")):
+            righe = []
+            for riga in _ita(p.get(campo)).splitlines():
+                riga = _PUNTO.sub("", _ETICHETTA.sub("", _PUNTO.sub("", riga))).strip()
+                if len(riga) > 3 and not re.fullmatch(r"[-_=\s]+", riga):
+                    righe.append(riga)
+            cand = estrai_libri("<br>".join(righe))
+            if not cand:
+                for riga in righe:
+                    if 12 <= len(riga) <= 220 and not _GENERICA.search(riga) and _RIF_SENZA_EDITORE.match(riga):
+                        cand += estrai_libri(riga) or [{"titolo": riga, "autori": None, "editore": None, "anno": None,
+                                                        "edizione": None, "isbn": None, "lingua": None, "tipo": None,
+                                                        "note": None, "citazione": riga}]
+            for lb in cand:
+                lb["tipo"] = lb.get("tipo") or tipo
+                k = re.sub(r"\W+", "", lb["citazione"].lower())[:120]
+                if k not in viste:
+                    viste.add(k)
+                    libri.append(lb)
+    return libri
+
+
+def _attivita_grezze(dati: dict):
+    """Tutte le attività del regolamento (gruppi e figli compresi), con i docenti delle partizioni."""
+    def giro(a: dict):
+        yield a
+        for f in a.get("children") or []:
+            yield from giro(f)
+    for cu in dati.get("curricula") or []:
+        for y in cu.get("years") or []:
+            for u in y.get("units") or []:
+                for a in u.get("activities") or []:
+                    yield from giro(a)
 
 
 class _ApiCache(Api):
@@ -217,6 +274,7 @@ def fetch_unifortunato(uid: str = UID, anno: int | None = None, max_cds: int | N
                 out.append(r)
     if syllabus:  # libri: quelli dell'insegnamento (stesso codice) nel regolamento più recente che li ha
         libri_codice: dict[str, list[dict]] = {}
+        libri_grezzi: dict[str, list[dict]] = {}
         codici = {c for c in CORSI.values()}
         for a in range(anno, anno - 8, -1):
             for codice in sorted(set(elenchi.get(a, {})) | (codici if a == anno else set())):
@@ -227,10 +285,24 @@ def fetch_unifortunato(uid: str = UID, anno: int | None = None, max_cds: int | N
                     for i in _righe(p[1], k):
                         if i["codice"] and i["libri"]:
                             libri_codice.setdefault(i["codice"], i["libri"])
+                # testi che `estrai_libri` non leggeva: dal regolamento più recente che li ha (fonte nella nota)
+                fonte_reg = f"{BASE}/PublicData?uid={p[0]}&mode=CourseDetail&iso=ita&academicYear={a}"
+                for att in _attivita_grezze(p[1]):
+                    if not att.get("code") or att["code"] in libri_grezzi:
+                        continue
+                    prof = [q for part in att.get("partitions") or [] for q in part.get("professors") or []]
+                    for f in att.get("children") or []:
+                        prof += [q for part in f.get("partitions") or [] for q in part.get("professors") or []]
+                    lib = _libri_uf(prof)
+                    if lib:
+                        libri_grezzi[att["code"]] = [{**lb, "note": "; ".join(x for x in (
+                            lb.get("note"), f"Regolamento {a}/{str(a + 1)[2:]}: {fonte_reg}") if x)} for lb in lib]
         for x in out:
             for i in x["insegnamenti"]:
                 if not i["libri"] and i["codice"] in libri_codice:
                     i["libri"] = libri_codice[i["codice"]]
+                if not i["libri"] and i["codice"] in libri_grezzi:
+                    i["libri"] = libri_grezzi[i["codice"]]
                 i["stato_libri"] = "completo" if i["libri"] else "da_aggiungere"
     libri = sum(len(i["libri"]) for x in out for i in x["insegnamenti"])
     log(f"[{uid}] {len(out)} corsi, {sum(len(x['insegnamenti']) for x in out)} insegnamenti, libri: {libri}; "

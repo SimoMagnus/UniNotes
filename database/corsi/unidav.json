@@ -36,7 +36,20 @@
       "Federico Pagello"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/8_Cinema-e-comunicazione-audiovisiva-per-l_infanzia_Syllabus-24-25-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Luca Malavasi, Il linguaggio del film, Milano e Torino, Pearson, 2019 – compresi i testi e i video disponibili attraverso la piattaforma online.",
+       "autori": null,
+       "editore": "Pearson",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/8_Cinema-e-comunicazione-audiovisiva-per-l_infanzia_Syllabus-24-25-1.pdf",
+       "citazione": "Luca Malavasi, Il linguaggio del film, Milano e Torino, Pearson, 2019 – compresi i testi e i video disponibili attraverso la piattaforma online."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -77,7 +90,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-cinema-e-comunicazione-audiovisiva-per-l",
      "stato_esami": "completo"
     },
@@ -94,11 +107,96 @@
       "Francesca Fasanino"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Il significato del disegno infantile",
+       "autori": "Ferraris A.O.",
+       "editore": "Bollati Boringhieri Ed",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": "9788833923048",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Ferraris A.O. (2014) Il significato del disegno infantile. Bollati Boringhieri Ed. ISBN 978-8833923048"
+      },
+      {
+       "titolo": "Lo Mele A.T.(2017) Il disegno infantile nell’arte e nel pensiero visivo. Gangemi Editore.Roma Vattano S. (2020). Didattica del segno, percorsi pedagogici. Franco Angeli Editrice, ISBN: 9788835103370. (Open Access)",
+       "autori": null,
+       "editore": null,
+       "anno": 2020,
+       "edizione": null,
+       "isbn": "9788835103370",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Lo Mele A.T.(2017) Il disegno infantile nell’arte e nel pensiero visivo. Gangemi Editore.Roma Vattano S. (2020). Didattica del segno, percorsi pedagogici. Franco Angeli Editrice, ISBN: 9788835103370. (Open Access)"
+      },
+      {
+       "titolo": "Fasanino F. (2022) L’alfabetiere del dire e del fare con l’ambiente. Libria Ed. ISBN: 9788867642762",
+       "autori": null,
+       "editore": null,
+       "anno": 2022,
+       "edizione": null,
+       "isbn": "9788867642762",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Fasanino F. (2022) L’alfabetiere del dire e del fare con l’ambiente. Libria Ed. ISBN: 9788867642762"
+      },
+      {
+       "titolo": "Da cosa nasce cosa",
+       "autori": "Munari B.",
+       "editore": "Laterza Ed",
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Munari B. (2017) Da cosa nasce cosa. Laterza Ed., ISBN 978- 8858128770"
+      },
+      {
+       "titolo": "Munari B. (2004) Disegnare un albero. Corraini Ed. 978-8887942446",
+       "autori": null,
+       "editore": null,
+       "anno": 2004,
+       "edizione": null,
+       "isbn": "9788887942446",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Munari B. (2004) Disegnare un albero. Corraini Ed. 978-8887942446"
+      },
+      {
+       "titolo": "Disegnare il Sole",
+       "autori": "Munari B.",
+       "editore": "Laterza Ed. 978-8887942453",
+       "anno": 2004,
+       "edizione": null,
+       "isbn": "9788887942453",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Munari B. (2004) Disegnare il Sole. Laterza Ed. 978-8887942453"
+      },
+      {
+       "titolo": "Munari B.(1998) Alfabetiere. Corraini Ed. ISBN 978-8886250733",
+       "autori": null,
+       "editore": null,
+       "anno": 1998,
+       "edizione": null,
+       "isbn": "9788886250733",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/9_Educazione-allimmagine-e-al-disegno-infantile_Fasanino_Syllabus-24-25.pdf",
+       "citazione": "Munari B.(1998) Alfabetiere. Corraini Ed. ISBN 978-8886250733"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-educazione-allimmagine-e-al-disegno-infa",
      "stato_esami": "da_aggiungere"
     },
@@ -115,11 +213,24 @@
       "Giuliana Di Biase"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/7-Etica-delle-relazioni_Di-Biase_Syllabus-24-25-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Relazione. Una filosofia performativa",
+       "autori": "A. Fabris",
+       "editore": "R. Cortina 2015",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/7-Etica-delle-relazioni_Di-Biase_Syllabus-24-25-1.pdf",
+       "citazione": "A. Fabris, “Relazione. Una filosofia performativa”, Morcelliana 2016; Vergani, “Responsabilità. Rispondere di sé, rispondere dell’altro, R. Cortina 2015; M. Buber, “Il principio dialogico ed altri saggi”, SP Edizioni 2014."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-etica-delle-relazioni",
      "stato_esami": "da_aggiungere"
     },
@@ -136,11 +247,24 @@
       "Maria Concetta Garito"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Laboratorio-Osservazione-del-comportamento-infantile_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Dispense fornite dal docente",
+       "autori": null,
+       "editore": "Dispense fornite dal docente",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Osservazione-del-comportamento-infantile_syllabus-2024-2025.pdf",
+       "citazione": "Dispense fornite dal docente"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-di-osservazione-del-comporta",
      "stato_esami": "da_aggiungere"
     },
@@ -157,11 +281,24 @@
       "Maria Concetta Garito"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Laboratorio-Osservazione-nei-contesti-educativi_syllabus-2024-2025-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Dispense fornite dal docente",
+       "autori": null,
+       "editore": "Dispense fornite dal docente",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Osservazione-nei-contesti-educativi_syllabus-2024-2025-1.pdf",
+       "citazione": "Dispense fornite dal docente"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-osservazione-nei-contesti-ed",
      "stato_esami": "da_aggiungere"
     },
@@ -178,7 +315,32 @@
       "Marco Canani"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Lingua-e-traduzione-inglese_syllabus-2024-2025-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "David Cotton, David Falvey, Simon Kent, New Language Leader Intermediate Coursebook (con codice di accesso a MyEnglishLab), Pearson 2013, ISBN 978-144-7961-451.",
+       "autori": null,
+       "editore": "Pearson 2013",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": "9781447961451",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Lingua-e-traduzione-inglese_syllabus-2024-2025-1.pdf",
+       "citazione": "David Cotton, David Falvey, Simon Kent, New Language Leader Intermediate Coursebook (con codice di accesso a MyEnglishLab), Pearson 2013, ISBN 978-144-7961-451."
+      },
+      {
+       "titolo": "grammatica di riferimento per gli studenti che devono rinforzare le proprie competenze, anche di livelli pregressi (A1/A2): Maria Giovanna Andreolli, Pamela Linwood, Grammar Reference (Omnibus) New Edition, Petrini/DeA 2016, ISBN 978-88-595- 0491-7",
+       "autori": null,
+       "editore": null,
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Lingua-e-traduzione-inglese_syllabus-2024-2025-1.pdf",
+       "citazione": "grammatica di riferimento per gli studenti che devono rinforzare le proprie competenze, anche di livelli pregressi (A1/A2): Maria Giovanna Andreolli, Pamela Linwood, Grammar Reference (Omnibus) New Edition, Petrini/DeA 2016, ISBN 978-88-595- 0491-7"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -219,7 +381,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-lingua-e-traduzione-inglese",
      "stato_esami": "completo"
     },
@@ -236,11 +398,36 @@
       "Tito Vezio Viola"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pedagogia-dell_inclusione-socio-educativa_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "L’educazione difficile: la didattica nei contesti socioculturali e assistenziali",
+       "autori": "Maccario, D.",
+       "editore": "Carocci Faber",
+       "anno": 2009,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-dell_inclusione-socio-educativa_syllabus-2024-2025.pdf",
+       "citazione": "Maccario, D. (Cur.). (2009). L’educazione difficile: la didattica nei contesti socioculturali e assistenziali. Roma: Carocci Faber. Per ulteriori approfondimenti (facoltativi) si consiglia:"
+      },
+      {
+       "titolo": "L’inclusione educativa. Indicazioni pedagogiche per la disabilità",
+       "autori": "Pavone, M.",
+       "editore": "Mondadori Università",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-dell_inclusione-socio-educativa_syllabus-2024-2025.pdf",
+       "citazione": "Pavone, M. (2014). L’inclusione educativa. Indicazioni pedagogiche per la disabilità. Milano: Mondadori Università."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-dellinclusione-socio-educativa",
      "stato_esami": "da_aggiungere"
     },
@@ -257,11 +444,60 @@
       "Nicolò Pisanu"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Parte generale: GENNARI M., Trattato di Pedagogia generale, Studi Bompiani, /Giunti, Milano, 2020.",
+       "autori": null,
+       "editore": "Studi Bompiani",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "Parte generale: GENNARI M., Trattato di Pedagogia generale, Studi Bompiani, /Giunti, Milano, 2020."
+      },
+      {
+       "titolo": "FROGGIO G.., Tutto ad un tratto mi sono sentito solo e perso. Gli adolescenti italiani e l’esperienza di una pandemia, Ed. NeP, Roma, 2023. Approfondimenti: GIOVANNINI E. e RICCABONI A., Agenda 2030: un viaggio attraverso gli Obiettivi di sviluppo sostenibile, 2021, ASviS e Santa Chiara Lab, Roma. I",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "FROGGIO G.., Tutto ad un tratto mi sono sentito solo e perso. Gli adolescenti italiani e l’esperienza di una pandemia, Ed. NeP, Roma, 2023. Approfondimenti: GIOVANNINI E. e RICCABONI A., Agenda 2030: un viaggio attraverso gli Obiettivi di sviluppo sostenibile, 2021, ASviS e Santa Chiara Lab, Roma. ISBN 979-12- 80634-01-6"
+      },
+      {
+       "titolo": "MARIANI A., CAMBI F., GIOSI M., SARSINI D., Pedagogia generale. Identità, percorsi, funzione, Carocci, Roma, 2019.",
+       "autori": null,
+       "editore": "Carocci",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "MARIANI A., CAMBI F., GIOSI M., SARSINI D., Pedagogia generale. Identità, percorsi, funzione, Carocci, Roma, 2019."
+      },
+      {
+       "titolo": "Parte monografica: ALVES R., Pedagogia del desiderio, EDB, Bologna, 2015. Integrativi: CESBRON G., Cani perduti senza collare, B. U. Rizzoli, Milano, ultima edizione. Verranno, inoltre, indicati materiali didattici su piattaforma e-learning, su siti WEB e filmografia di settore.",
+       "autori": null,
+       "editore": "B. U. Rizzoli",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "Parte monografica: ALVES R., Pedagogia del desiderio, EDB, Bologna, 2015. Integrativi: CESBRON G., Cani perduti senza collare, B. U. Rizzoli, Milano, ultima edizione. Verranno, inoltre, indicati materiali didattici su piattaforma e-learning, su siti WEB e filmografia di settore."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-generale",
      "stato_esami": "da_aggiungere"
     },
@@ -278,7 +514,56 @@
       "Nicolò Pisanu"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Parte generale: GENNARI M., Trattato di Pedagogia generale, Studi Bompiani, /Giunti, Milano, 2020.",
+       "autori": null,
+       "editore": "Studi Bompiani",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "Parte generale: GENNARI M., Trattato di Pedagogia generale, Studi Bompiani, /Giunti, Milano, 2020."
+      },
+      {
+       "titolo": "FROGGIO G.., Tutto ad un tratto mi sono sentito solo e perso. Gli adolescenti italiani e l’esperienza di una pandemia, Ed. NeP, Roma, 2023. Approfondimenti: GIOVANNINI E. e RICCABONI A., Agenda 2030: un viaggio attraverso gli Obiettivi di sviluppo sostenibile, 2021, ASviS e Santa Chiara Lab, Roma. I",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "FROGGIO G.., Tutto ad un tratto mi sono sentito solo e perso. Gli adolescenti italiani e l’esperienza di una pandemia, Ed. NeP, Roma, 2023. Approfondimenti: GIOVANNINI E. e RICCABONI A., Agenda 2030: un viaggio attraverso gli Obiettivi di sviluppo sostenibile, 2021, ASviS e Santa Chiara Lab, Roma. ISBN 979-12- 80634-01-6"
+      },
+      {
+       "titolo": "MARIANI A., CAMBI F., GIOSI M., SARSINI D., Pedagogia generale. Identità, percorsi, funzione, Carocci, Roma, 2019.",
+       "autori": null,
+       "editore": "Carocci",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "MARIANI A., CAMBI F., GIOSI M., SARSINI D., Pedagogia generale. Identità, percorsi, funzione, Carocci, Roma, 2019."
+      },
+      {
+       "titolo": "Parte monografica: ALVES R., Pedagogia del desiderio, EDB, Bologna, 2015. Integrativi: CESBRON G., Cani perduti senza collare, B. U. Rizzoli, Milano, ultima edizione. Verranno, inoltre, indicati materiali didattici su piattaforma e-learning, su siti WEB e filmografia di settore.",
+       "autori": null,
+       "editore": "B. U. Rizzoli",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "Parte monografica: ALVES R., Pedagogia del desiderio, EDB, Bologna, 2015. Integrativi: CESBRON G., Cani perduti senza collare, B. U. Rizzoli, Milano, ultima edizione. Verranno, inoltre, indicati materiali didattici su piattaforma e-learning, su siti WEB e filmografia di settore."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -319,7 +604,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-generale-e-sociale",
      "stato_esami": "completo"
     },
@@ -336,7 +621,32 @@
       "Tito Vezio Viola"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/3-Pedagogia-speciale-prima-infanzia_Maia_Syllabus-24-25-3.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "L’inclusione educativa. Indicazioni pedagogiche per la disabilità",
+       "autori": "Pavone, M.",
+       "editore": "Mondadori Università",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/3-Pedagogia-speciale-prima-infanzia_Maia_Syllabus-24-25-3.pdf",
+       "citazione": "Pavone, M. (2014). L’inclusione educativa. Indicazioni pedagogiche per la disabilità . Milano: Mondadori Università. (1° parte: tutto; 2° parte: capitolo 5 (fino a 5.5) e capitolo 6; 3° parte: capitolo 9)."
+      },
+      {
+       "titolo": "Contesti educativi inclusivi. Teorie e pratiche per la prima infanzia",
+       "autori": "Malaguti, E.",
+       "editore": "Carocci Faber",
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/3-Pedagogia-speciale-prima-infanzia_Maia_Syllabus-24-25-3.pdf",
+       "citazione": "Malaguti, E. (2017). Contesti educativi inclusivi. Teorie e pratiche per la prima infanzia. Roma: Carocci Faber."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -377,7 +687,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-speciale-per-la-prima-infanzia",
      "stato_esami": "completo"
     },
@@ -395,11 +705,24 @@
       "Francesca Lionetti"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/4-Psicologia-dello-sviluppo_Fasolo_Syllabus-24-25-2.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Slides del corso disponibili su piattaforma e-learning Manuale obbligatorio: John W. Santrock (2013). Psicologia dello sviluppo. McGraw-Hill Education. Un libro a scelta tra i seguenti: D'Amico, Devescovi (2012). Comunicazione e linguaggio nei bambini. Carocci Editore. Linee Guida per la redazione d",
+       "autori": null,
+       "editore": null,
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/4-Psicologia-dello-sviluppo_Fasolo_Syllabus-24-25-2.pdf",
+       "citazione": "Slides del corso disponibili su piattaforma e-learning Manuale obbligatorio: John W. Santrock (2013). Psicologia dello sviluppo. McGraw-Hill Education. Un libro a scelta tra i seguenti: D'Amico, Devescovi (2012). Comunicazione e linguaggio nei bambini. Carocci Editore. Linee Guida per la redazione del Syllabus − Versione del 9 aprile Baumgartner (2010). Il gioco dei bambini. Carocci Editore. Lambruschi, Lionetti (2016). La genitorialitá. Carocci Editore"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-psicologia-dello-sviluppo",
      "stato_esami": "da_aggiungere"
     },
@@ -416,7 +739,32 @@
       "Isabella Cordisco"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Sociologia_ita_Cordisco-3.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Sociologia. Una introduzione allo studio della società",
+       "autori": "P. Donati",
+       "editore": "CEDAM",
+       "anno": 2006,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Sociologia_ita_Cordisco-3.pdf",
+       "citazione": "P. Donati (a cura di), Sociologia. Una introduzione allo studio della società, CEDAM, Padova, 2006."
+      },
+      {
+       "titolo": "Sociologia dell’Infanzia, IES",
+       "autori": "W. A. Corsaro",
+       "editore": "Franco Angeli",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Sociologia_ita_Cordisco-3.pdf",
+       "citazione": "W. A. Corsaro, Sociologia dell’Infanzia, IES, Franco Angeli, Milano, 2020. Sono altresì parte integrante del programma d’esame i materiali (quali presentazioni PPTe letture) resi disponibili dal docente tramite la piattaforma e-learning d’ateneo."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -457,7 +805,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-generale",
      "stato_esami": "completo"
     },
@@ -474,11 +822,36 @@
       "Stefano Trinchese"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/5-Storia-contemporanea_Trinchese_Syllabus-24-25-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Christopher Duggan, La forza del destino. Storia d’Italia dal 1796 a oggi, Editori Laterza oppure: Gilles Pécout, Il lungo Risorgimento. La nascita dell’Italia contemporanea 1770-1922,",
+       "autori": null,
+       "editore": "Editori Laterza oppure",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/5-Storia-contemporanea_Trinchese_Syllabus-24-25-1.pdf",
+       "citazione": "Christopher Duggan, La forza del destino. Storia d’Italia dal 1796 a oggi, Editori Laterza oppure: Gilles Pécout, Il lungo Risorgimento. La nascita dell’Italia contemporanea 1770-1922,"
+      },
+      {
+       "titolo": "Bruno Mondadori Approfondimento: Alberto M. Banti, Sublime madre nostra. La nazione italiana dal Risorgimento al fascismo, Editori Laterza",
+       "autori": null,
+       "editore": "Bruno Mondadori Approfondimento",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/5-Storia-contemporanea_Trinchese_Syllabus-24-25-1.pdf",
+       "citazione": "Bruno Mondadori Approfondimento: Alberto M. Banti, Sublime madre nostra. La nazione italiana dal Risorgimento al fascismo, Editori Laterza"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-contemporanea",
      "stato_esami": "da_aggiungere"
     },
@@ -495,7 +868,32 @@
       "Ilaria Filograsso"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/2b-Storia-dell_educazione_Filograsso_Syllabus-24-25-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "La scoperta della prima infanzia",
+       "autori": "E. Scaglia",
+       "editore": "Edizioni Studium",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/2b-Storia-dell_educazione_Filograsso_Syllabus-24-25-1.pdf",
+       "citazione": "E. Scaglia, La scoperta della prima infanzia, Roma, Edizioni Studium, 2020"
+      },
+      {
+       "titolo": "Esperienza e educazione, Raffaello",
+       "autori": "J. Dewey",
+       "editore": "Cortina",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/2b-Storia-dell_educazione_Filograsso_Syllabus-24-25-1.pdf",
+       "citazione": "J. Dewey, Esperienza e educazione, Raffaello. Cortina, 2014"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -536,7 +934,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-delleducazione",
      "stato_esami": "completo"
     },
@@ -553,7 +951,56 @@
       "Ilaria Filograsso"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Parte generale: GENNARI M., Trattato di Pedagogia generale, Studi Bompiani, /Giunti, Milano, 2020.",
+       "autori": null,
+       "editore": "Studi Bompiani",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "Parte generale: GENNARI M., Trattato di Pedagogia generale, Studi Bompiani, /Giunti, Milano, 2020."
+      },
+      {
+       "titolo": "FROGGIO G.., Tutto ad un tratto mi sono sentito solo e perso. Gli adolescenti italiani e l’esperienza di una pandemia, Ed. NeP, Roma, 2023. Approfondimenti: GIOVANNINI E. e RICCABONI A., Agenda 2030: un viaggio attraverso gli Obiettivi di sviluppo sostenibile, 2021, ASviS e Santa Chiara Lab, Roma. I",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "FROGGIO G.., Tutto ad un tratto mi sono sentito solo e perso. Gli adolescenti italiani e l’esperienza di una pandemia, Ed. NeP, Roma, 2023. Approfondimenti: GIOVANNINI E. e RICCABONI A., Agenda 2030: un viaggio attraverso gli Obiettivi di sviluppo sostenibile, 2021, ASviS e Santa Chiara Lab, Roma. ISBN 979-12- 80634-01-6"
+      },
+      {
+       "titolo": "MARIANI A., CAMBI F., GIOSI M., SARSINI D., Pedagogia generale. Identità, percorsi, funzione, Carocci, Roma, 2019.",
+       "autori": null,
+       "editore": "Carocci",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "MARIANI A., CAMBI F., GIOSI M., SARSINI D., Pedagogia generale. Identità, percorsi, funzione, Carocci, Roma, 2019."
+      },
+      {
+       "titolo": "Parte monografica: ALVES R., Pedagogia del desiderio, EDB, Bologna, 2015. Integrativi: CESBRON G., Cani perduti senza collare, B. U. Rizzoli, Milano, ultima edizione. Verranno, inoltre, indicati materiali didattici su piattaforma e-learning, su siti WEB e filmografia di settore.",
+       "autori": null,
+       "editore": "B. U. Rizzoli",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/1-Pedagogia-generale-e-sociale_Pisanu_Syllabus-24-25.pdf",
+       "citazione": "Parte monografica: ALVES R., Pedagogia del desiderio, EDB, Bologna, 2015. Integrativi: CESBRON G., Cani perduti senza collare, B. U. Rizzoli, Milano, ultima edizione. Verranno, inoltre, indicati materiali didattici su piattaforma e-learning, su siti WEB e filmografia di settore."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -594,7 +1041,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-dellinfanzia-e-delleducazione",
      "stato_esami": "completo"
     },
@@ -611,11 +1058,24 @@
       "Prof.Giuseppe Mrozek"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/6_Storia-moderna_Mrozek_Syllabus-24-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "F. Benigno, L’età moderna. Dalla scoperta dell’America alla Restaurazione , Roma-Bari, Laterza, qualsiasi edizione; La tolleranza in età moderna. Idee, conflitti, protagonisti (secoli XVI-XVIII) , a cura di L. Felici, G. Imbruglia, Roma, Carocci, 2024.",
+       "autori": null,
+       "editore": "Laterza",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/6_Storia-moderna_Mrozek_Syllabus-24-25.pdf",
+       "citazione": "F. Benigno, L’età moderna. Dalla scoperta dell’America alla Restaurazione , Roma-Bari, Laterza, qualsiasi edizione; La tolleranza in età moderna. Idee, conflitti, protagonisti (secoli XVI-XVIII) , a cura di L. Felici, G. Imbruglia, Roma, Carocci, 2024."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-moderna",
      "stato_esami": "da_aggiungere"
     },
@@ -651,7 +1111,44 @@
       "Tito Vezio Viola"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Didattica-del-gioco-e-dell_animazione_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Il gioco dei bambini",
+       "autori": "Baumgartner E.",
+       "editore": "Carocci",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Didattica-del-gioco-e-dell_animazione_syllabus-2024-2025.pdf",
+       "citazione": "Baumgartner E. (2010), Il gioco dei bambini, Carocci, Roma."
+      },
+      {
+       "titolo": "Pedagogia del gioco e dell’animazione",
+       "autori": "Manuzzi P.",
+       "editore": "Guerini Scientifica",
+       "anno": 2002,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Didattica-del-gioco-e-dell_animazione_syllabus-2024-2025.pdf",
+       "citazione": "Manuzzi P. (2002), Pedagogia del gioco e dell’animazione , Guerini Scientifica, Milano."
+      },
+      {
+       "titolo": "Il gioco e il giocare. Elementi di didattica ludica",
+       "autori": "Staccioli G.",
+       "editore": "Carocci",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Didattica-del-gioco-e-dell_animazione_syllabus-2024-2025.pdf",
+       "citazione": "Staccioli G. (2021), Il gioco e il giocare. Elementi di didattica ludica , Carocci, Roma."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -692,7 +1189,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-didattica-del-gioco-e-dellanimazione",
      "stato_esami": "completo"
     },
@@ -709,11 +1206,24 @@
       "Giuliana Di Biase"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/7-Etica-delle-relazioni_Di-Biase_Syllabus-24-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Relazione. Una filosofia performativa",
+       "autori": "A. Fabris",
+       "editore": "R. Cortina 2015",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/7-Etica-delle-relazioni_Di-Biase_Syllabus-24-25.pdf",
+       "citazione": "A. Fabris, “Relazione. Una filosofia performativa”, Morcelliana 2016; Vergani, “Responsabilità. Rispondere di sé, rispondere dell’altro, R. Cortina 2015; M. Buber, “Il principio dialogico ed altri saggi”, SP Edizioni 2014."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-etica-delle-relazioni-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -730,11 +1240,36 @@
       "Silvia Scorrano"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Syllabus_scorrano-2024-25-1.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Geografia Umana",
+       "autori": "Alyson L.",
+       "editore": "Utet",
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Syllabus_scorrano-2024-25-1.pdf",
+       "citazione": "Alyson L., Geografia Umana, Torino, Utet, 2018"
+      },
+      {
+       "titolo": "dispense messe a disposizione dalla docente",
+       "autori": null,
+       "editore": "dispense messe a disposizione dalla docente",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus dell'a.a. 2024/25 (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Syllabus_scorrano-2024-25-1.pdf",
+       "citazione": "dispense messe a disposizione dalla docente"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-geografia-umana-e-delle-migrazioni",
      "stato_esami": "da_aggiungere"
     },
@@ -751,7 +1286,20 @@
       "Ilaria Filograsso"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Letteratura-per-l_infanzia_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "F. R. Grasso, Primi libri per leggere il mondo. Pedagogia e letteratura per una comunità educante, Roma, Editrice Bibliografica 2020; per l’approfondimento: M. Campagnaro, M. Dallari, Incanto e racconto nel labirinto delle figure. Albi illustrati e relazione educativa, Trento, Erickson, 2013",
+       "autori": null,
+       "editore": "Editrice Bibliografica 2020",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Letteratura-per-l_infanzia_syllabus-2024-2025.pdf",
+       "citazione": "F. R. Grasso, Primi libri per leggere il mondo. Pedagogia e letteratura per una comunità educante, Roma, Editrice Bibliografica 2020; per l’approfondimento: M. Campagnaro, M. Dallari, Incanto e racconto nel labirinto delle figure. Albi illustrati e relazione educativa, Trento, Erickson, 2013"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -792,7 +1340,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-letteratura-per-linfanzia",
      "stato_esami": "completo"
     },
@@ -809,7 +1357,32 @@
       "Marco Canani"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Lingua-e-traduzione-inglese_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "David Cotton, David Falvey, Simon Kent, New Language Leader Intermediate Coursebook (con codice di accesso a MyEnglishLab), Pearson 2013, ISBN 978-144-7961-451.",
+       "autori": null,
+       "editore": "Pearson 2013",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": "9781447961451",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Lingua-e-traduzione-inglese_syllabus-2024-2025.pdf",
+       "citazione": "David Cotton, David Falvey, Simon Kent, New Language Leader Intermediate Coursebook (con codice di accesso a MyEnglishLab), Pearson 2013, ISBN 978-144-7961-451."
+      },
+      {
+       "titolo": "grammatica di riferimento per gli studenti che devono rinforzare le proprie competenze, anche di livelli pregressi (A1/A2): Maria Giovanna Andreolli, Pamela Linwood, Grammar Reference (Omnibus) New Edition, Petrini/DeA 2016, ISBN 978-88-595- 0491-7",
+       "autori": null,
+       "editore": null,
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Lingua-e-traduzione-inglese_syllabus-2024-2025.pdf",
+       "citazione": "grammatica di riferimento per gli studenti che devono rinforzare le proprie competenze, anche di livelli pregressi (A1/A2): Maria Giovanna Andreolli, Pamela Linwood, Grammar Reference (Omnibus) New Edition, Petrini/DeA 2016, ISBN 978-88-595- 0491-7"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -850,7 +1423,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-lingua-e-traduzione-inglese-a2",
      "stato_esami": "completo"
     },
@@ -867,7 +1440,32 @@
       "Luca Luciani"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Metodologia-della-ricerca-pedagogica_Syllabus_2024-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Roberto Trinchero, I metodi della ricerca educativa, Editori Laterza, Bari-Roma, 2004. (tranne da p. 51 a p. 65: del secondo capitolo sono esclusi i paragrafi 9 e 10)",
+       "autori": null,
+       "editore": "Editori Laterza",
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Metodologia-della-ricerca-pedagogica_Syllabus_2024-25.pdf",
+       "citazione": "Roberto Trinchero, I metodi della ricerca educativa, Editori Laterza, Bari-Roma, 2004. (tranne da p. 51 a p. 65: del secondo capitolo sono esclusi i paragrafi 9 e 10)"
+      },
+      {
+       "titolo": "Sullo spazio online dell’insegnamento saranno indicati altri materiali didattici consigliati e testi per letture integrative e di approfondimento.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Metodologia-della-ricerca-pedagogica_Syllabus_2024-25.pdf",
+       "citazione": "Sullo spazio online dell’insegnamento saranno indicati altri materiali didattici consigliati e testi per letture integrative e di approfondimento."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -908,7 +1506,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-metodologia-della-ricerca-pedagogica",
      "stato_esami": "completo"
     },
@@ -925,11 +1523,24 @@
       "Luana Di Profio"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pedagogia-della-relazione-d_aiuto_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "L. Regoliosi, a cura di, Il counselling psicopedagogico. Modelli teorici ed esperienze operative, Carocci Editore, Roma 2013; (Non andranno studiati i seguenti capitoli: 9 -10); Lettura consigliata: M. Musaio, R. Coarelli, L. Di Profio, Umanità in grata. Riflessioni pedagogiche per la relazione d’ai",
+       "autori": null,
+       "editore": "Carocci Editore",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-relazione-d_aiuto_syllabus-2024-2025.pdf",
+       "citazione": "L. Regoliosi, a cura di, Il counselling psicopedagogico. Modelli teorici ed esperienze operative, Carocci Editore, Roma 2013; (Non andranno studiati i seguenti capitoli: 9 -10); Lettura consigliata: M. Musaio, R. Coarelli, L. Di Profio, Umanità in grata. Riflessioni pedagogiche per la relazione d’aiuto con la persona reclusa, Studium Edizioni, Roma 2020."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-relazione-daiuto",
      "stato_esami": "da_aggiungere"
     },
@@ -946,11 +1557,24 @@
       "Rossella Caso"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pedagogia-interculturale_ita_ing_CASO.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Pedagogia interculturale. Cornici di senso e dimensioni della riflessione pedagogica",
+       "autori": "E. Macinai",
+       "editore": "Mondadori",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-interculturale_ita_ing_CASO.pdf",
+       "citazione": "E. Macinai, Pedagogia interculturale. Cornici di senso e dimensioni della riflessione pedagogica, Mondadori, Milano 2020"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-interculturale",
      "stato_esami": "da_aggiungere"
     },
@@ -967,7 +1591,104 @@
       "Rosanna Buono"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Testi, articoli, materiale di riferimento (obbligatori)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Testi, articoli, materiale di riferimento (obbligatori)"
+      },
+      {
+       "titolo": "La progettazione educativa e sociale. Modelli, metodologie, strumenti",
+       "autori": "Paradiso L.",
+       "editore": "Mondadori",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Paradiso L., La progettazione educativa e sociale. Modelli, metodologie, strumenti, Mondadori, 2022"
+      },
+      {
+       "titolo": "Corriero M., Welfare solidaristico nel sistema delle relazioni educative, in MeTis. Mondi educativi. Temi, indagini, suggestioni, 11 (2) 2021, 161-170",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Corriero M., Welfare solidaristico nel sistema delle relazioni educative, in MeTis. Mondi educativi. Temi, indagini, suggestioni, 11 (2) 2021, 161-170"
+      },
+      {
+       "titolo": "Digennaro S., Povertà educative e welfare generativo: un possibile modello di intervent o in Educare.it., 20 (2) 2020. 37-52",
+       "autori": null,
+       "editore": null,
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Digennaro S., Povertà educative e welfare generativo: un possibile modello di intervent o in Educare.it., 20 (2) 2020. 37-52"
+      },
+      {
+       "titolo": "Il lavoro sociale di comunità. Come costruire progetti partecipati",
+       "autori": "Twelvetrees A.",
+       "editore": "Erickson",
+       "anno": 2006,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Twelvetrees A., Il lavoro sociale di comunità. Come costruire progetti partecipati , Erickson, Trento, 2006"
+      },
+      {
+       "titolo": "Dalla progettazione alla valutazione. Modellie metodi per educatori e formatori",
+       "autori": "Torre E.M.",
+       "editore": "Carocci editore",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Torre E.M., Dalla progettazione alla valutazione. Modellie metodi per educatori e formatori, Carocci editore, Roma, 2022"
+      },
+      {
+       "titolo": "EduSostenibile. La comunità nella sostenibilità educativa per l’infanzia",
+       "autori": "Fornari S.",
+       "editore": "Aracne",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Fornari S. (a cura di), EduSostenibile. La comunità nella sostenibilità educativa per l’infanzia, Aracne, Roma 2021"
+      },
+      {
+       "titolo": "Pasqualotto L., Welfare generativo. Rendere generativo il lavoro sociale Project design. Core contents for education and training professionals’ education, Form@re, Vol 20, No 2 (2020) versione in italiano",
+       "autori": null,
+       "editore": null,
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-e-valutazione-degli-interventi-educativi_syllabus-2024-2025-ROSANNA-BUONO.pdf",
+       "citazione": "Pasqualotto L., Welfare generativo. Rendere generativo il lavoro sociale Project design. Core contents for education and training professionals’ education, Form@re, Vol 20, No 2 (2020) versione in italiano"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1008,7 +1729,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-progettazione-e-valutazione-degli-interv",
      "stato_esami": "completo"
     },
@@ -1025,7 +1746,56 @@
       "Rosanna Buono"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Progettazione-valutazione-e-documentazione-_syllabus-2024-25-ROSANNA-BUONO.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Il sistema integrato 0-6. Riflessioni e buone pratiche",
+       "autori": "Falcinelli F., Raspa V., Sannipoli M.",
+       "editore": "Carocci",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-valutazione-e-documentazione-_syllabus-2024-25-ROSANNA-BUONO.pdf",
+       "citazione": "Falcinelli F., Raspa V., Sannipoli M., Il sistema integrato 0-6. Riflessioni e buone pratiche, Carocci, 2022"
+      },
+      {
+       "titolo": "costruire memorie",
+       "autori": "Daddi D., La documentazione al Nido passo dopo passo. Strumenti pratici per riflettere, raccontare e",
+       "editore": null,
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-valutazione-e-documentazione-_syllabus-2024-25-ROSANNA-BUONO.pdf",
+       "citazione": "Daddi D., La documentazione al Nido passo dopo passo. Strumenti pratici per riflettere, raccontare e “costruire memorie ” Erikson, Trento, 2023"
+      },
+      {
+       "titolo": "Pedagogia del bosco. Educare nella natura per crescere bambini liberi e sani",
+       "autori": "Negro S.",
+       "editore": "Editrice Aam Terra Nuova",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-valutazione-e-documentazione-_syllabus-2024-25-ROSANNA-BUONO.pdf",
+       "citazione": "Negro S., Pedagogia del bosco. Educare nella natura per crescere bambini liberi e sani, Editrice Aam Terra Nuova, Firenze, 2019 Testi facoltativi, consigliati"
+      },
+      {
+       "titolo": "Demattè V., Rossi S., Esplorare e conoscere il mondo. 25 esperienze per sperimentare la fisica al nido, Erikson, Trento, 2024",
+       "autori": null,
+       "editore": null,
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Progettazione-valutazione-e-documentazione-_syllabus-2024-25-ROSANNA-BUONO.pdf",
+       "citazione": "Demattè V., Rossi S., Esplorare e conoscere il mondo. 25 esperienze per sperimentare la fisica al nido, Erikson, Trento, 2024"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1066,7 +1836,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-progettazione-valutazione-documentazione",
      "stato_esami": "completo"
     },
@@ -1083,11 +1853,24 @@
       "Mirco Fasolo"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Syllabus_2024-25-Fasolo.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Materiale a cura del docente; La relazione bambino-insegnante (2001), Robert Pianta, Raffaello Cortina Editore",
+       "autori": null,
+       "editore": "Raffaello Cortina Editore",
+       "anno": 2001,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Syllabus_2024-25-Fasolo.pdf",
+       "citazione": "Materiale a cura del docente; La relazione bambino-insegnante (2001), Robert Pianta, Raffaello Cortina Editore"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-psicologia-dei-processi-comunicativo-rel",
      "stato_esami": "da_aggiungere"
     },
@@ -1104,11 +1887,120 @@
       "Ambrosini Alessandra"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Fondamenti di Psicologia di comunità",
+       "autori": "M. Santinello, A. Vieno, M. Lenzi",
+       "editore": "Il Mulino",
+       "anno": 2009,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "M. Santinello, A. Vieno, M. Lenzi, Fondamenti di Psicologia di comunità. Il Mulino, Bologna, 2009."
+      },
+      {
+       "titolo": "C. Arcidiacono. N. De Piccoli, T. Mannarini, E. Marta, Psicologia di Comunità. Vol. 1. Franco Angeli, Milano, 2021. (ad esclusione dei capitoli 11 e 12)",
+       "autori": null,
+       "editore": "Psicologia di Comunità. Vol. 1. Franco Angeli",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "C. Arcidiacono. N. De Piccoli, T. Mannarini, E. Marta, Psicologia di Comunità. Vol. 1. Franco Angeli, Milano, 2021. (ad esclusione dei capitoli 11 e 12)"
+      },
+      {
+       "titolo": "Manuale di Psicologia Positiva",
+       "autori": "A. Laudadio e S. Mancusa",
+       "editore": "Franco Angeli",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "A. Laudadio e S. Mancusa, Manuale di Psicologia Positiva. Franco Angeli, Milano, 2015. (capitoli 1, 2 e 4)"
+      },
+      {
+       "titolo": "Psicologia della prevenzione",
+       "autori": "J.L. Romano",
+       "editore": "Editrice Las",
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "J.L. Romano, Psicologia della prevenzione. Editrice Las, Roma, 2016. (capitoli 1, 2, 4 e 6) Letture di approfondimento"
+      },
+      {
+       "titolo": "L. Milani, La Psicologia del Benessere. Tecniche nuove, Milano, 2004.",
+       "autori": null,
+       "editore": null,
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "L. Milani, La Psicologia del Benessere. Tecniche nuove, Milano, 2004."
+      },
+      {
+       "titolo": "Terri Mannarini, Senso di Comunità. McGraw-Hill, Milano, 2016.",
+       "autori": null,
+       "editore": "Senso di Comunità. McGraw-Hill",
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "Terri Mannarini, Senso di Comunità. McGraw-Hill, Milano, 2016."
+      },
+      {
+       "titolo": "Ryff, C.D, & Keyes, C.L. (1995). The structure of Psychological Wellbeing revisited. Journal of Personality and social psychology, 69(4), 719- 727.",
+       "autori": null,
+       "editore": null,
+       "anno": 1995,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "Ryff, C.D, & Keyes, C.L. (1995). The structure of Psychological Wellbeing revisited. Journal of Personality and social psychology, 69(4), 719- 727."
+      },
+      {
+       "titolo": "Keyes, C.L.M. (2002). The Mental Health Continuum: From Languishing to Flourishing in a Life. Journal of Health and Social Behavior, 43, 207- 222.",
+       "autori": null,
+       "editore": null,
+       "anno": 2002,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "Keyes, C.L.M. (2002). The Mental Health Continuum: From Languishing to Flourishing in a Life. Journal of Health and Social Behavior, 43, 207- 222."
+      },
+      {
+       "titolo": "Depressione: il paradigma errante",
+       "autori": "M. Rossi Monti, N. Gosio",
+       "editore": "Franco Angeli",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Psicologia-del-benessere-e-di-comunita_syllabus-2024-2025.pdf",
+       "citazione": "M. Rossi Monti, N. Gosio (a cura di) (2013). Depressione: il paradigma errante. Franco Angeli, Milano. Cap. 10 – I miti della maternità e la depressione post-partum."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-psicologia-del-benessere-e-di-comunita",
      "stato_esami": "da_aggiungere"
     },
@@ -1125,11 +2017,36 @@
       "Isabella Cordisco"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Sociologia-della-Famiglia_ing_Cordisco.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Donati P., Famiglia. Il genoma che fa vivere la società, Rubettino, Soneria Mannelli, 2013.",
+       "autori": null,
+       "editore": null,
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Sociologia-della-Famiglia_ing_Cordisco.pdf",
+       "citazione": "Donati P., Famiglia. Il genoma che fa vivere la società, Rubettino, Soneria Mannelli, 2013."
+      },
+      {
+       "titolo": "Famiglia e povertà relazionale. Multidimensionalità del fenomeno e buone pratiche innovative",
+       "autori": "Bramanti D., Carrà E.",
+       "editore": "Vita e Pensiero",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Sociologia-della-Famiglia_ing_Cordisco.pdf",
+       "citazione": "Bramanti D., Carrà E. (a cura di), Famiglia e povertà relazionale. Multidimensionalità del fenomeno e buone pratiche innovative, Vita e Pensiero, Milano, 2021."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-della-famiglia",
      "stato_esami": "da_aggiungere"
     },
@@ -1146,7 +2063,32 @@
       "Isabella Cordisco"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Sociologia_ita_Cordisco.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Sociologia. Una introduzione allo studio della società",
+       "autori": "P. Donati",
+       "editore": "CEDAM",
+       "anno": 2006,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Sociologia_ita_Cordisco.pdf",
+       "citazione": "P. Donati (a cura di), Sociologia. Una introduzione allo studio della società, CEDAM, Padova, 2006."
+      },
+      {
+       "titolo": "Sociologia dell’Infanzia, IES",
+       "autori": "W. A. Corsaro",
+       "editore": "Franco Angeli",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Sociologia_ita_Cordisco.pdf",
+       "citazione": "W. A. Corsaro, Sociologia dell’Infanzia, IES, Franco Angeli, Milano, 2020. Sono altresì parte integrante del programma d’esame i materiali (quali presentazioni PPTe letture) resi disponibili dal docente tramite la piattaforma e-learning d’ateneo."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1187,7 +2129,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-generale-a2",
      "stato_esami": "completo"
     },
@@ -1262,11 +2204,24 @@
       "Leonardo Spinelli"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Teatro-educativo-e-sociale_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Santo Genet",
+       "autori": null,
+       "editore": "UTET",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Teatro-educativo-e-sociale_syllabus-2024-2025.pdf",
+       "citazione": "A. Pontremoli, Elementi di teatro educativo, sociale e di comunità, Torino, UTET, 2015, capitoli 3 (Il teatro educativo, sociale e di comunità) e 4 (Le tecniche). A. Frattali, “Santo Genet” da Genet per la Compagnia della Fortezza , Pisa, ETS, 2019."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-teatro-educativo-e-sociale",
      "stato_esami": "da_aggiungere"
     },
@@ -1340,11 +2295,36 @@
       "Jessica Calipari"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Didattica-dell_arte-2024-25-.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Franca Zuccoli, Didattica dell'arte. Riflessioni e percorsi, Milano, Franco Angeli, 2020.",
+       "autori": null,
+       "editore": "Franco Angeli",
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Didattica-dell_arte-2024-25-.pdf",
+       "citazione": "Franca Zuccoli, Didattica dell'arte. Riflessioni e percorsi, Milano, Franco Angeli, 2020."
+      },
+      {
+       "titolo": "Anna Oliverio Ferraris, Il significato del disegno infantile. Nuova edizione riveduta e ampliata , Torino, Bollati Boringhieri, 2012.",
+       "autori": null,
+       "editore": null,
+       "anno": 2012,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Didattica-dell_arte-2024-25-.pdf",
+       "citazione": "Anna Oliverio Ferraris, Il significato del disegno infantile. Nuova edizione riveduta e ampliata , Torino, Bollati Boringhieri, 2012."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-didattica-dellarte",
      "stato_esami": "da_aggiungere"
     },
@@ -1361,11 +2341,24 @@
       "Annamaria Raciti"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Diritto-dell_amministrazione-penitenziaria_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Manuale di diritto Penitenziario",
+       "autori": "F. Della Casa, G. Giostra",
+       "editore": "Giappichelli Editore",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Diritto-dell_amministrazione-penitenziaria_syllabus-2024-2025.pdf",
+       "citazione": "F. Della Casa, G. Giostra, Manuale di diritto Penitenziario, Giappichelli Editore, ult. ediz."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-diritto-dellamministrazione-penitenziari",
      "stato_esami": "da_aggiungere"
     },
@@ -1382,7 +2375,20 @@
       "Marcello Salerno"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Diritto-pubblico_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "F. Bilancia, S. Civitarese, Il diritto pubblico nella società contemporanea, Giappichelli, 2023. oppure R. Bin, G. Pitruzzella, Diritto pubblico, Giappichelli, Ultima edizione.",
+       "autori": null,
+       "editore": "Giappichelli",
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Diritto-pubblico_syllabus-2024-2025.pdf",
+       "citazione": "F. Bilancia, S. Civitarese, Il diritto pubblico nella società contemporanea, Giappichelli, 2023. oppure R. Bin, G. Pitruzzella, Diritto pubblico, Giappichelli, Ultima edizione."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1423,7 +2429,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-diritto-pubblico",
      "stato_esami": "completo"
     },
@@ -1459,7 +2465,116 @@
       "Giorgio Pagannone"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "G. PAGANNONE, Le funzioni formative della musica, in Musica, ricerca e didattica, a cura di A. Nuzzaci e G. Pagannone, Lecce, Pensa Multimedia, 2008, pp. 113-156.",
+       "autori": null,
+       "editore": null,
+       "anno": 2008,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "G. PAGANNONE, Le funzioni formative della musica, in Musica, ricerca e didattica, a cura di A. Nuzzaci e G. Pagannone, Lecce, Pensa Multimedia, 2008, pp. 113-156."
+      },
+      {
+       "titolo": "R. MURRAY SCHAFER, Educazione al suono. 100 esercizi per ascoltare e produrre il suono, Milano, Ricordi, 1998.",
+       "autori": null,
+       "editore": null,
+       "anno": 1998,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "R. MURRAY SCHAFER, Educazione al suono. 100 esercizi per ascoltare e produrre il suono, Milano, Ricordi, 1998."
+      },
+      {
+       "titolo": "Musica Domani",
+       "autori": "M. IMBERTY, Il ruolo della voce materna nello sviluppo musicale del bambino",
+       "editore": null,
+       "anno": 2000,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "M. IMBERTY, Il ruolo della voce materna nello sviluppo musicale del bambino, «Musica Domani», XXX, n. 114, maggio 2000, pp. 4-10."
+      },
+      {
+       "titolo": "A. APOSTOLI - E. GORDON, Ascolta con lui, canta per lui, Milano, Curci, 2005. (Per approfondire il concetto la MLT di Gordon, si consiglia:",
+       "autori": null,
+       "editore": null,
+       "anno": 2005,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "A. APOSTOLI - E. GORDON, Ascolta con lui, canta per lui, Milano, Curci, 2005. (Per approfondire il concetto la MLT di Gordon, si consiglia:"
+      },
+      {
+       "titolo": "A. APOSTOLI, L’apprendimento musicale in età prescolare: il concetto di ‘audiation’ nella ‘Music Learning Theory’ di Edwin E. Gordon, in Musica, ricerca e didattica, a cura di A. Nuzzaci e G. Pagannone, Lecce, Pensa Multimedia, 2008, pp. 203-224.",
+       "autori": null,
+       "editore": null,
+       "anno": 2008,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "A. APOSTOLI, L’apprendimento musicale in età prescolare: il concetto di ‘audiation’ nella ‘Music Learning Theory’ di Edwin E. Gordon, in Musica, ricerca e didattica, a cura di A. Nuzzaci e G. Pagannone, Lecce, Pensa Multimedia, 2008, pp. 203-224."
+      },
+      {
+       "titolo": "GORDON E. E., L’apprendimento musicale del bambino dalla nascita all’età prescolare, Milano, Curci, 2003). Alcuni testi consigliati per la didattica dell’ascolto:",
+       "autori": null,
+       "editore": null,
+       "anno": 2003,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "GORDON E. E., L’apprendimento musicale del bambino dalla nascita all’età prescolare, Milano, Curci, 2003). Alcuni testi consigliati per la didattica dell’ascolto:"
+      },
+      {
+       "titolo": "G. LA FACE BIANCONI, Le Pedate di Pierrot. Comprensione musicale e didattica dell’ascolto, in Musikerziehung. Erfahrungen und Reflexionen, a cura di F. Comploi, Bressanone/Brixen, Weger, 2005, pp. 40-60 (https://www.saggiatoremusicale.it/wp-content/uploads/2021/05/ped ate.pdf);",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "G. LA FACE BIANCONI, Le Pedate di Pierrot. Comprensione musicale e didattica dell’ascolto, in Musikerziehung. Erfahrungen und Reflexionen, a cura di F. Comploi, Bressanone/Brixen, Weger, 2005, pp. 40-60 (https://www.saggiatoremusicale.it/wp-content/uploads/2021/05/ped ate.pdf);"
+      },
+      {
+       "titolo": "Musica Docta. Rivista digitale 1 di Pedagogia e Didattica della Musica",
+       "autori": "G. PAGANNONE – S. CANCEDDA, Disney spiega Bach: un percorso didattico sul Quinto Concerto Brandeburghese",
+       "editore": null,
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "G. PAGANNONE – S. CANCEDDA, Disney spiega Bach: un percorso didattico sul Quinto Concerto Brandeburghese, «Musica Docta. Rivista digitale 1 di Pedagogia e Didattica della Musica», IV, 2014, pp. 139-160 (https://musicadocta.unibo.it/article/view/4610/4095)."
+      },
+      {
+       "titolo": "S. MELIS – G. PAGANNONE, Il ‘filo’ e l’‘ordito’: dall’ascolto alla teoria musicale e ritorno , in La Musica tra Conoscere e Fare , a cura di G. La Face Bianconi e A. Scalfaro, Milano, FrancoAngeli, 2011, pp. 89-106 (https://ricerca.unich.it/retrieve/e4233f17-ae2f-2860-e053- 6605fe0a460a/2011_Il%20fi",
+       "autori": null,
+       "editore": "FrancoAngeli",
+       "anno": 2011,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-al-sonoro_syllabus-2024-2025.pdf",
+       "citazione": "S. MELIS – G. PAGANNONE, Il ‘filo’ e l’‘ordito’: dall’ascolto alla teoria musicale e ritorno , in La Musica tra Conoscere e Fare , a cura di G. La Face Bianconi e A. Scalfaro, Milano, FrancoAngeli, 2011, pp. 89-106 (https://ricerca.unich.it/retrieve/e4233f17-ae2f-2860-e053- 6605fe0a460a/2011_Il%20filo%20e%20l'ordito.pdf)."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1500,7 +2615,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-educazione-al-sonoro",
      "stato_esami": "completo"
     },
@@ -1517,11 +2632,36 @@
       "Paola Mondani"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Educazione-alla-comunicazione-verbale-Mondani_Syllabus_2024-25.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Paolo D’Achille, L’italiano contemporaneo, Bologna, il Mulino, 2019;",
+       "autori": null,
+       "editore": "il Mulino",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-alla-comunicazione-verbale-Mondani_Syllabus_2024-25.pdf",
+       "citazione": "Paolo D’Achille, L’italiano contemporaneo, Bologna, il Mulino, 2019;"
+      },
+      {
+       "titolo": "Luca Cignetti-Simone Fornara, Il piacere di scrivere , Roma, Carocci, 2017.",
+       "autori": null,
+       "editore": "Luca Cignetti-Simone Fornara",
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Educazione-alla-comunicazione-verbale-Mondani_Syllabus_2024-25.pdf",
+       "citazione": "Luca Cignetti-Simone Fornara, Il piacere di scrivere , Roma, Carocci, 2017."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-educazione-alla-comunicazione-verbale",
      "stato_esami": "da_aggiungere"
     },
@@ -1538,7 +2678,32 @@
       "Pamela Di Giovanni"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Igiene_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "IGIENE",
+       "autori": "Barbuti S., Bellelli E., Fara G.M., Giammanco G",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Igiene_syllabus-2024-2025.pdf",
+       "citazione": "Barbuti S., Bellelli E., Fara G.M., Giammanco G.: “IGIENE”. Ed. Monduzzi – Bologna"
+      },
+      {
+       "titolo": "Ricciardi W., Angelillo I.F., Brusaferro S., De Giusti M., De Vito E., Moscato U., Pavia M., Siliquini R., Villari P. IGIENE PER LE PROFESSIONI SANITARIE, Sorbona Editore",
+       "autori": null,
+       "editore": "Sorbona Editore",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Igiene_syllabus-2024-2025.pdf",
+       "citazione": "Ricciardi W., Angelillo I.F., Brusaferro S., De Giusti M., De Vito E., Moscato U., Pavia M., Siliquini R., Villari P. IGIENE PER LE PROFESSIONI SANITARIE, Sorbona Editore"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1579,7 +2744,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-igiene",
      "stato_esami": "completo"
     },
@@ -1596,11 +2761,36 @@
       "Luca Moscardelli"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Informatica_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Console, Ribaudo, Avalle, Carmagnola, Cena: Introduzione all’informatica, 2010,",
+       "autori": null,
+       "editore": null,
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Informatica_syllabus-2024-2025.pdf",
+       "citazione": "Console, Ribaudo, Avalle, Carmagnola, Cena: Introduzione all’informatica, 2010,"
+      },
+      {
+       "titolo": "De Agostini Scuola",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Informatica_syllabus-2024-2025.pdf",
+       "citazione": "De Agostini Scuola"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-informatica",
      "stato_esami": "da_aggiungere"
     },
@@ -1617,11 +2807,36 @@
       "Antonia Labonia"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Laboratorio-Didattica-attiva-e-inclusiva_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Pratiche educative per l’inclusione sociale",
+       "autori": "M. Striano",
+       "editore": "Franco Angeli",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Didattica-attiva-e-inclusiva_syllabus-2024-2025.pdf",
+       "citazione": "M. Striano, Pratiche educative per l’inclusione sociale, Franco Angeli, 2010"
+      },
+      {
+       "titolo": "Amatori, G., De Mutiis E., Dentro le parole, Pensa Multimedia, Lecce, 2023",
+       "autori": null,
+       "editore": null,
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Didattica-attiva-e-inclusiva_syllabus-2024-2025.pdf",
+       "citazione": "Amatori, G., De Mutiis E., Dentro le parole, Pensa Multimedia, Lecce, 2023"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-di-didattica-attiva-ed-inclu",
      "stato_esami": "da_aggiungere"
     },
@@ -1638,11 +2853,72 @@
       "Tito Vezio Viola"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Laboratorio-Metodologie-del-gioco-e-della-creativita_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Materiale di riferimento e fornito dal docente:",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Metodologie-del-gioco-e-della-creativita_syllabus-2024-2025.pdf",
+       "citazione": "Materiale di riferimento e fornito dal docente:"
+      },
+      {
+       "titolo": "Linee guida ministeriali per il percorso di istruzione unica dalla nascita ai sei anni, Orientamenti nazionali per i servizi per l’infanzia;",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Metodologie-del-gioco-e-della-creativita_syllabus-2024-2025.pdf",
+       "citazione": "Linee guida ministeriali per il percorso di istruzione unica dalla nascita ai sei anni, Orientamenti nazionali per i servizi per l’infanzia;"
+      },
+      {
+       "titolo": "Cittadini di grandi letture. Ortona, 2015.[risorsa digitale]",
+       "autori": null,
+       "editore": null,
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Metodologie-del-gioco-e-della-creativita_syllabus-2024-2025.pdf",
+       "citazione": "Cittadini di grandi letture. Ortona, 2015.[risorsa digitale]"
+      },
+      {
+       "titolo": "Report relativi alle esperienze-guida illustrate nel corso.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Metodologie-del-gioco-e-della-creativita_syllabus-2024-2025.pdf",
+       "citazione": "Report relativi alle esperienze-guida illustrate nel corso."
+      },
+      {
+       "titolo": "M. Schenetti, G. Li Pera. Riscoprire il gioco all’aperto per innovare i servizi educativi e le competenze professionali degli adulti. IUL Research. 2, 4, 2021.[articolo risorsa digitale]",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Metodologie-del-gioco-e-della-creativita_syllabus-2024-2025.pdf",
+       "citazione": "M. Schenetti, G. Li Pera. Riscoprire il gioco all’aperto per innovare i servizi educativi e le competenze professionali degli adulti. IUL Research. 2, 4, 2021.[articolo risorsa digitale]"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-metodologie-del-gioco-e-dell",
      "stato_esami": "da_aggiungere"
     },
@@ -1660,11 +2936,36 @@
       "Danilo Rocchi"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Laboratorio-Nuove-tecnologie-BUONO-FORLINI_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Reggio Children, Sconfinamenti. Incontri con soggetti viventi. Paesaggi digitali, Reggio Emilia, 2019",
+       "autori": null,
+       "editore": null,
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Nuove-tecnologie-BUONO-FORLINI_syllabus-2024-2025.pdf",
+       "citazione": "Reggio Children, Sconfinamenti. Incontri con soggetti viventi. Paesaggi digitali, Reggio Emilia, 2019"
+      },
+      {
+       "titolo": "Di Bari C., Mariani A., Media Education 0-6, Anicia, 2018",
+       "autori": null,
+       "editore": null,
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Laboratorio-Nuove-tecnologie-BUONO-FORLINI_syllabus-2024-2025.pdf",
+       "citazione": "Di Bari C., Mariani A., Media Education 0-6, Anicia, 2018"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-nuove-tecnologie-per-la-form",
      "stato_esami": "da_aggiungere"
     },
@@ -1681,7 +2982,20 @@
       "Antoio Panichella"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Syllabus-Panichella.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Per la parte introduttiva del diritto privato (1 cfu): Slide delle lezioni Per la parte relativa al diritto di famiglia (3 cfu): G. Carapezza Figlia, N. Cipriani, G. Frezza, G. Perlingieri e P. Virgadamo, Manuale di diritto di famiglia, ESI, 2021, esclusi i capitoli 11 e 14. Per la parte relativa al",
+       "autori": null,
+       "editore": "Giappichelli",
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Syllabus-Panichella.pdf",
+       "citazione": "Per la parte introduttiva del diritto privato (1 cfu): Slide delle lezioni Per la parte relativa al diritto di famiglia (3 cfu): G. Carapezza Figlia, N. Cipriani, G. Frezza, G. Perlingieri e P. Virgadamo, Manuale di diritto di famiglia, ESI, 2021, esclusi i capitoli 11 e 14. Per la parte relativa al diritto delle istituzioni educative (2 cfu): M. Bruschi e S. Milazzo, Istituzioni di diritto scolastico, Giappichelli, 2023, limitatamente ai capitoli 1, 2, 3, 4, 6 paragrafi 1-5,"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1722,7 +3036,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-legislazione-delle-istituzioni-educative",
      "stato_esami": "completo"
     },
@@ -1739,11 +3053,36 @@
       "Pierluigi Ortolano"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Lingua-italiana-e-comunicazione-Ortolano_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Paolo D’Achille, L’italiano contemporaneo, Bologna, il Mulino.",
+       "autori": null,
+       "editore": "il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Lingua-italiana-e-comunicazione-Ortolano_syllabus-2024-2025.pdf",
+       "citazione": "Paolo D’Achille, L’italiano contemporaneo, Bologna, il Mulino."
+      },
+      {
+       "titolo": "Luca Cignetti-Simone Fornara, Il piacere di scrivere, Roma, Carocci.",
+       "autori": null,
+       "editore": "Luca Cignetti-Simone Fornara",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Lingua-italiana-e-comunicazione-Ortolano_syllabus-2024-2025.pdf",
+       "citazione": "Luca Cignetti-Simone Fornara, Il piacere di scrivere, Roma, Carocci."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-lingua-italiana-e-comunicazione",
      "stato_esami": "da_aggiungere"
     },
@@ -1760,11 +3099,36 @@
       "Marialibera d’Ambrosio"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pedagogia-della-Cura_ita_d_Ambrosio.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Obbligatori ai fini dell’esame: Amadini, M., Bobbio, A., Bondioli, A., Musi, E. (2018). Itinerari di pedagogia dell’infanzia. Editrice Morcelliana, Brescia. (in particolare i capitoli dal primo al quarto)",
+       "autori": null,
+       "editore": null,
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-Cura_ita_d_Ambrosio.pdf",
+       "citazione": "Obbligatori ai fini dell’esame: Amadini, M., Bobbio, A., Bondioli, A., Musi, E. (2018). Itinerari di pedagogia dell’infanzia. Editrice Morcelliana, Brescia. (in particolare i capitoli dal primo al quarto)"
+      },
+      {
+       "titolo": "LEONARDO da VINCI",
+       "autori": null,
+       "editore": null,
+       "anno": 2006,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-Cura_ita_d_Ambrosio.pdf",
+       "citazione": "Catarsi, E., Freschi, E. (2013). Le attivita’ di cura nel nido d’infanzia. Edizoni Junior, Parma. Consigliati per approfondimento: Linee Guida per la redazione del Syllabus − Versione del 9 aprile 2020 2Presidio della Qualità di Ateneo − Università Telematica \"LEONARDO da VINCI\" Torrevecchia Teatina - Chieti Mortari, L. (2006). La pratica dell’aver cura. Bruno Mondadori Editore, Milano."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-cura",
      "stato_esami": "da_aggiungere"
     },
@@ -1781,7 +3145,56 @@
       "Erminio Di Filippo"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pedagogia-della-Famiglia.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Il familiare. Legami, simboli e transizioni",
+       "autori": "E. Scabini, V. Cigoli",
+       "editore": "Raffaello Cortina Editore",
+       "anno": 2000,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-Famiglia.pdf",
+       "citazione": "E. Scabini, V. Cigoli, Il familiare. Legami, simboli e transizioni, Milano, Raffaello Cortina Editore 2000."
+      },
+      {
+       "titolo": "Pedagogia della famiglia",
+       "autori": "E. Catarsi",
+       "editore": "Carocci editore",
+       "anno": 2008,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-Famiglia.pdf",
+       "citazione": "E. Catarsi, Pedagogia della famiglia, Roma, Carocci editore 2008."
+      },
+      {
+       "titolo": "Famiglia di fatto",
+       "autori": "R. Favara, Considerazioni pedagogiche sulla",
+       "editore": null,
+       "anno": 2007,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-Famiglia.pdf",
+       "citazione": "R. Favara, Considerazioni pedagogiche sulla “Famiglia di fatto”. Rivista Italiana di Educazione Familiare pp. 35-43 n. 2 - 2007"
+      },
+      {
+       "titolo": "L. Pati, Per lo sviluppo della pedagogia familiare nell’attuale contesto socio-culturale. RELAdEI (Revista Latinoamericana de Educatiòn Infantil) 7(1), pp. 118-126 2018",
+       "autori": null,
+       "editore": null,
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-Famiglia.pdf",
+       "citazione": "L. Pati, Per lo sviluppo della pedagogia familiare nell’attuale contesto socio-culturale. RELAdEI (Revista Latinoamericana de Educatiòn Infantil) 7(1), pp. 118-126 2018"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1822,7 +3235,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-famiglia",
      "stato_esami": "completo"
     },
@@ -1839,7 +3252,32 @@
       "Cinzia Turli"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pedagogia-della-marginalita-e-devianza_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "L. Di Profio, Il compito di rieducare. Quarant’anni di pedagogia penitenziaria, Pensa Multimedia, Lecce 2016; (solo da leggere i capitoli: 6 – 7. Capitoli da non fare: 5 e APPENDICE).",
+       "autori": null,
+       "editore": null,
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-marginalita-e-devianza_syllabus-2024-2025.pdf",
+       "citazione": "L. Di Profio, Il compito di rieducare. Quarant’anni di pedagogia penitenziaria, Pensa Multimedia, Lecce 2016; (solo da leggere i capitoli: 6 – 7. Capitoli da non fare: 5 e APPENDICE)."
+      },
+      {
+       "titolo": "L. Di Profio, Pedagogia dell’autotrascendimento. Devianza e criminalità nel mal-amati. Una rieducazione possibile, Pensa Multimedia, Lecce 2017.",
+       "autori": null,
+       "editore": null,
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pedagogia-della-marginalita-e-devianza_syllabus-2024-2025.pdf",
+       "citazione": "L. Di Profio, Pedagogia dell’autotrascendimento. Devianza e criminalità nel mal-amati. Una rieducazione possibile, Pensa Multimedia, Lecce 2017."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1880,7 +3318,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-marginalita-e-della-devi",
      "stato_esami": "completo"
     },
@@ -1897,7 +3335,20 @@
       "Francesco Chiarelli"
      ],
      "url": "https://www.unidav.it/wp-content/uploads/Pediatria_syllabus-2024-2025.pdf",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Nelson Textbook Of Pediatrics 20th Ed.; Neurologia Pediatrica (Pavole L, Ruggieri M.) Neurologia E Psichiatria Dello Sviluppo Paediatic Brain Stimulation (Kirton A)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dal syllabus di un anno accademico precedente (voce «Testi di Riferimento»): https://www.unidav.it/wp-content/uploads/Pediatria_syllabus-2024-2025.pdf",
+       "citazione": "Nelson Textbook Of Pediatrics 20th Ed.; Neurologia Pediatrica (Pavole L, Ruggieri M.) Neurologia E Psichiatria Dello Sviluppo Paediatic Brain Stimulation (Kirton A)"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -1938,7 +3389,7 @@
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pediatria",
      "stato_esami": "completo"
     },

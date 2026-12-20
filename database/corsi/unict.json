@@ -219,7 +219,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ea0d82bc-4f02-401f-aa3c-c5309cfcf3f9&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-1-beni-culturali-1015775",
      "stato_esami": "da_aggiungere"
     },
@@ -289,7 +289,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ea0d82bc-4f02-401f-aa3c-c5309cfcf3f9&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-1-beni-culturali-9796067",
      "stato_esami": "da_aggiungere",
      "cfu_fonte": "https://public.smartedu.unict.it/PublicData?uid=ea0d82bc-4f02-401f-aa3c-c5309cfcf3f9&mode=CourseDetail&iso=ita&academicYear=2026"
@@ -1706,7 +1706,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ea0d82bc-4f02-401f-aa3c-c5309cfcf3f9&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-1-beni-culturali-1015775-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -1776,7 +1776,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ea0d82bc-4f02-401f-aa3c-c5309cfcf3f9&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-1-beni-culturali-9796067-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -8548,7 +8548,20 @@
       "Grosso Giuseppe"
      ],
      "url": "https://public.smartedu.unict.it/PublicData?uid=89418c65-c2d5-42f8-80c6-e93c98678227&mode=CourseDetail&iso=ita&academicYear=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Gianfranco Liguri. Nutrizione e Dietologia. Zanichelli Editore",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2022/23 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-2/insegnamenti?aa=123&ins=9796113",
+       "citazione": "Gianfranco Liguri. Nutrizione e Dietologia. Zanichelli Editore"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -8697,7 +8710,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=89418c65-c2d5-42f8-80c6-e93c98678227&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-2-biotecnologie-9796113",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=89418c65-c2d5-42f8-80c6-e93c98678227&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -8808,7 +8821,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=89418c65-c2d5-42f8-80c6-e93c98678227&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-2-biotecnologie-9796224",
      "stato_esami": "completo"
     },
@@ -14681,7 +14694,20 @@
       "Barreca Salvatore"
      ],
      "url": "https://www.dsc.unict.it/corsi/l-27/insegnamenti?aa=127&ins=9798820",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Brunetti, Assicurazione di qualità nel laboratorio chimico. Validazione dei metodi di analisi. Con CD-ROM. Ed. CLUEB",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dsc.unict.it/corsi/l-27/insegnamenti?aa=127&ins=9798820",
+       "citazione": "Brunetti, Assicurazione di qualità nel laboratorio chimico. Validazione dei metodi di analisi. Con CD-ROM. Ed. CLUEB"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -14770,7 +14796,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=66c662eb-532a-425b-b3ca-b2372ae2036b&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-27-chimica-9798820",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=66c662eb-532a-425b-b3ca-b2372ae2036b&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -21742,7 +21768,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=26dc8660-22cc-428f-819f-ce4faa9738ee&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-33-economia-9798810",
      "stato_esami": "completo"
     },
@@ -36175,7 +36201,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=80eb9b3f-130a-488c-9c79-bbcb25502fca&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-25-gestione-dei-sistemi-produttivi-agrari-mediterranei-9798408",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=80eb9b3f-130a-488c-9c79-bbcb25502fca&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -37572,7 +37598,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=80eb9b3f-130a-488c-9c79-bbcb25502fca&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-25-gestione-dei-sistemi-produttivi-agrari-mediterranei-9798432",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=80eb9b3f-130a-488c-9c79-bbcb25502fca&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -39873,7 +39899,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ca7832da-a9b0-4d13-9052-0a5de10a5cb7&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1014171",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=ca7832da-a9b0-4d13-9052-0a5de10a5cb7&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -40836,7 +40862,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628336-1007108",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -41213,7 +41239,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628336-1006005",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -42014,7 +42040,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628336-1014174",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -42087,7 +42113,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628336-1014171",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -42221,7 +42247,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628336-1013301",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -42380,7 +42406,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-infermieristica-abilitante-alla-professione-sanitaria-di-inf-1628336-1013296",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=22769329-6a9b-40d4-9b48-906c934cfb71&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -47889,7 +47915,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=6183a3f9-cd12-4e70-b829-f1e3bb8f6189&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-31-informatica-1006278",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=6183a3f9-cd12-4e70-b829-f1e3bb8f6189&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -50421,7 +50447,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ce4e86bf-1c54-4e6c-ba77-79af6591c00b&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-7-ingegneria-civile-ambientale-e-gestionale-1000998",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=ce4e86bf-1c54-4e6c-ba77-79af6591c00b&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -51204,6 +51230,102 @@
        "docenti": "L. Leonardi",
        "note": null,
        "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=3&aa=126"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=1&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=1&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-04-14",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=4&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=2&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=2&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-03",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=3&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-22",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=3&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-11-19",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-7-cag/esami?sessione=4&aa=127"
       }
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=ce4e86bf-1c54-4e6c-ba77-79af6591c00b&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -63004,7 +63126,7 @@
       }
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=9c49b1d7-3a8e-45aa-bd6b-3d5b3247e00e&mode=CourseDetail&iso=ita&academicYear=2026",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "verificato_il": "2026-12-20",
      "id": "unict-l-9-ingegneria-industriale-1001258",
      "stato_esami": "completo"
@@ -67695,7 +67817,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-9-ingegneria-per-la-transizione-ecologica-9798475",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -68491,12 +68613,109 @@
        "citazione": "Fondamenti di informatica per ingegneri civili, ambientali e gestionali (Massimiliano Salfi, McGraw-Hill )"
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=1&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-19",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=1&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-04-14",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=4&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-30",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=2&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-23",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=2&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-03",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=3&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-22",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=3&aa=127"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-11-19",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": null,
+       "iscrizioni_al": null,
+       "docenti": "A. Di Nuovo",
+       "note": null,
+       "fonte": "https://www.dicar.unict.it/corsi/l-9/esami?sessione=4&aa=127"
+      }
+     ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "unict-l-9-ingegneria-per-la-transizione-ecologica-9798478",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
      "cfu_fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026"
     },
@@ -69046,7 +69265,20 @@
       "Roccaro Paolo"
      ],
      "url": "https://www.dicar.unict.it/corsi/l-9/insegnamenti?aa=127&ins=9798480",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "De Feo, De Gisi, Galasso. Rifiuti solidi. Progettazione",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/l-9/insegnamenti?aa=127&ins=9798480",
+       "citazione": "De Feo, De Gisi, Galasso. Rifiuti solidi. Progettazione"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -69183,7 +69415,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-9-ingegneria-per-la-transizione-ecologica-9798480",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -69459,11 +69691,36 @@
       "Panto' Bartolomeo"
      ],
      "url": "https://www.dicar.unict.it/corsi/l-9/insegnamenti?aa=127&ins=9798484",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Lezioni di Scienza delle Costruzioni",
+       "autori": "Annalisa Greco",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/l-9/insegnamenti?aa=127&ins=9798484",
+       "citazione": "Annalisa Greco “Lezioni di Scienza delle Costruzioni” Edizione CULC Catania"
+      },
+      {
+       "titolo": "Esercizi svolti di Scienza delle Costruzioni",
+       "autori": "Annalisa Greco -Salvatore Meli",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/l-9/insegnamenti?aa=127&ins=9798484",
+       "citazione": "Annalisa Greco -Salvatore Meli \"Esercizi svolti di Scienza delle Costruzioni\" Edizione CULC Catania"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-9-ingegneria-per-la-transizione-ecologica-9798484",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c262437c-69bc-4c69-8b75-8c79020b4227&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -89471,7 +89728,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=4be6db42-df8b-42ca-b015-4ce6ce5f2daa&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt2-logopedia-abilitante-alla-professione-sanitaria-di-logopedis-1003924",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=4be6db42-df8b-42ca-b015-4ce6ce5f2daa&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -94469,7 +94726,20 @@
       "Bella Angelo"
      ],
      "url": "https://web.dmi.unict.it/corsi/l-35/insegnamenti?aa=127&ins=72448",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Per ulteriori approfondimenti il trattato: Topologia di M. Manetti e la monografia General Topology di R. Engelking.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://web.dmi.unict.it/corsi/l-35/insegnamenti?aa=127&ins=72448",
+       "citazione": "Per ulteriori approfondimenti il trattato: Topologia di M. Manetti e la monografia General Topology di R. Engelking."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -94582,7 +94852,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=81abca4c-4047-4b9c-9d5a-9692ab209105&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-35-matematica-72448",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=81abca4c-4047-4b9c-9d5a-9692ab209105&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -103831,7 +104101,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=b9cf8caa-0202-409a-8768-c6b6f5d21f72&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt2-ortottica-ed-assistenza-oftalmologica-abilitante-alla-profes-1015918",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=b9cf8caa-0202-409a-8768-c6b6f5d21f72&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -104249,7 +104519,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=b9cf8caa-0202-409a-8768-c6b6f5d21f72&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt2-ortottica-ed-assistenza-oftalmologica-abilitante-alla-profes-1015924",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=b9cf8caa-0202-409a-8768-c6b6f5d21f72&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -105313,7 +105583,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=3153f775-ced7-4ec6-a896-3a4a11e2b10c&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt1-ostetricia-abilitante-alla-professione-sanitaria-di-ostetric-1004673",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=3153f775-ced7-4ec6-a896-3a4a11e2b10c&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -106643,7 +106913,20 @@
      "docenti": [
       "Pappalardo Anna Maria"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Campbell Biologia - concetti e collegamenti (primo biennio) - (Sanoma/Linx a cura di M.R. Taylor, E.J. Simon, J.L. Dickey, K. Hogan e J.B. Reece)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dipbiogeo.unict.it/corsi/l-32/insegnamenti?aa=127&ins=9800494",
+       "citazione": "Campbell Biologia - concetti e collegamenti (primo biennio) - (Sanoma/Linx a cura di M.R. Taylor, E.J. Simon, J.L. Dickey, K. Hogan e J.B. Reece)"
+      }
+     ],
      "url": "https://www.dipbiogeo.unict.it/corsi/l-32/insegnamenti?aa=127&ins=9800494",
      "esami": [
       {
@@ -106661,7 +106944,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=4e43afe7-cef9-4c39-89ab-30b8da653f9a&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-32-scienze-ambientali-e-naturali-9800494",
      "stato_esami": "completo"
     },
@@ -108657,7 +108940,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=4e43afe7-cef9-4c39-89ab-30b8da653f9a&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-32-scienze-ambientali-e-naturali-1003727",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=4e43afe7-cef9-4c39-89ab-30b8da653f9a&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -131626,7 +131909,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=3fb4254c-6c3a-48c0-9ee3-e773b0e7b720&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-20-scienze-e-lingue-per-la-comunicazione-1011221",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=3fb4254c-6c3a-48c0-9ee3-e773b0e7b720&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -138087,7 +138370,44 @@
       "Ferrarello Daniela"
      ],
      "url": "https://public.smartedu.unict.it/PublicData?uid=448d9ab6-7f24-4fa1-9e90-f90cc3c7c707&mode=CourseDetail&iso=ita&academicYear=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Dario Benedetto, Mirko Degli Esposti, Carlotta Maffei. Matematica per scienze della vita. Quarta edizione",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.di3a.unict.it/corsi/l-25/insegnamenti?aa=126&ins=9795836",
+       "citazione": "Dario Benedetto, Mirko Degli Esposti, Carlotta Maffei. Matematica per scienze della vita. Quarta edizione"
+      },
+      {
+       "titolo": "Casa Editrice Ambrosiana. Distribuzione esclusiva Zanichelli.",
+       "autori": null,
+       "editore": "Casa Editrice Ambrosiana. Distribuzione esclusiva Zanichelli",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.di3a.unict.it/corsi/l-25/insegnamenti?aa=126&ins=9795836",
+       "citazione": "Casa Editrice Ambrosiana. Distribuzione esclusiva Zanichelli."
+      },
+      {
+       "titolo": "Daniela Ferrarello. Mate-pratica: Matematica utile nelle scienze agro-alimentari. Federica Web Learning.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.di3a.unict.it/corsi/l-25/insegnamenti?aa=126&ins=9795836",
+       "citazione": "Daniela Ferrarello. Mate-pratica: Matematica utile nelle scienze agro-alimentari. Federica Web Learning."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -138128,7 +138448,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=448d9ab6-7f24-4fa1-9e90-f90cc3c7c707&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-25-scienze-e-tecnologie-agrarie-9795836",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=448d9ab6-7f24-4fa1-9e90-f90cc3c7c707&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -141495,7 +141815,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=07110973-efd8-4ea8-aff1-ad2a68e93720&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-26-scienze-e-tecnologie-alimentari-9799196",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=07110973-efd8-4ea8-aff1-ad2a68e93720&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -146366,7 +146686,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=715aac19-c6c0-42ec-af78-1e96c94da563&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-29-scienze-farmaceutiche-applicate-9797786-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -150029,11 +150349,36 @@
      "curriculum": null,
      "docenti": [],
      "url": "https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797517",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "IL CALCIO DALLA A ALLA Z. Teoria e pratica del gioco più bello del mondo (Salvatore Bianchetti)CALCIO. TECNICHE E",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9797517",
+       "citazione": "IL CALCIO DALLA A ALLA Z. Teoria e pratica del gioco più bello del mondo (Salvatore Bianchetti)CALCIO. TECNICHE E"
+      },
+      {
+       "titolo": "TATTICHE PER LA FASE OFFENSIVA (Jens Bangsbo)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9797517",
+       "citazione": "TATTICHE PER LA FASE OFFENSIVA (Jens Bangsbo)"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-9797517",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -150143,11 +150488,48 @@
       "Milluzzo Christian"
      ],
      "url": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "LA MATCH ANALYSIS. Principi teorici e risvolti operativi. (Mario Savo)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795903",
+       "citazione": "LA MATCH ANALYSIS. Principi teorici e risvolti operativi. (Mario Savo)"
+      },
+      {
+       "titolo": "LA MATCH ANALYIS NEL CALCIO MODERNO 1. (Mattia Formis, YouCoach)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795903",
+       "citazione": "LA MATCH ANALYIS NEL CALCIO MODERNO 1. (Mattia Formis, YouCoach)"
+      },
+      {
+       "titolo": "LA MATCH ANALYSIS NEL CALCIO MODERNO 2. (Mattia Formis, YouCoach)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795903",
+       "citazione": "LA MATCH ANALYSIS NEL CALCIO MODERNO 2. (Mattia Formis, YouCoach)"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-9795903",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -150516,11 +150898,24 @@
       "Di Mulo Filippo"
      ],
      "url": "https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9795757",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "manuale dell'allenatore edito dal centro studi della FIDAL",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795757&canale=1",
+       "citazione": "manuale dell'allenatore edito dal centro studi della FIDAL"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-9795757",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -151264,11 +151659,48 @@
       "Di Dio Carmela"
      ],
      "url": "https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "ENCICLOPEDIA DEGLI ESERCIZI DI PILATES di Vicky Timon",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
+       "citazione": "ENCICLOPEDIA DEGLI ESERCIZI DI PILATES di Vicky Timon"
+      },
+      {
+       "titolo": "LEONE IN GABBIA - LA VITA DI JOSEPH PILATES E LA SUA EREDITA' - JohnHoward Steel",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
+       "citazione": "LEONE IN GABBIA - LA VITA DI JOSEPH PILATES E LA SUA EREDITA' - JohnHoward Steel"
+      },
+      {
+       "titolo": "RITORNO ALLA VITA - Metodo Pilates : gli esercizi e gli scritti originali - Joseph H.Pilates - William Johnnn Miller",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
+       "citazione": "RITORNO ALLA VITA - Metodo Pilates : gli esercizi e gli scritti originali - Joseph H.Pilates - William Johnnn Miller"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-9797516",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -151722,7 +152154,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-9797485",
      "stato_esami": "da_aggiungere"
     },
@@ -151971,7 +152403,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c2b37608-c62d-4f2c-96d5-ac32cd180b5e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-9797524",
      "stato_esami": "completo"
     },
@@ -152494,7 +152926,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-replica-ragusa-9798876",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -153406,11 +153838,36 @@
      "curriculum": null,
      "docenti": [],
      "url": "https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797517",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "IL CALCIO DALLA A ALLA Z. Teoria e pratica del gioco più bello del mondo (Salvatore Bianchetti)CALCIO. TECNICHE E",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9797517",
+       "citazione": "IL CALCIO DALLA A ALLA Z. Teoria e pratica del gioco più bello del mondo (Salvatore Bianchetti)CALCIO. TECNICHE E"
+      },
+      {
+       "titolo": "TATTICHE PER LA FASE OFFENSIVA (Jens Bangsbo)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9797517",
+       "citazione": "TATTICHE PER LA FASE OFFENSIVA (Jens Bangsbo)"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-replica-ragusa-9797517",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -153518,11 +153975,48 @@
      "curriculum": null,
      "docenti": [],
      "url": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "LA MATCH ANALYSIS. Principi teorici e risvolti operativi. (Mario Savo)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795903",
+       "citazione": "LA MATCH ANALYSIS. Principi teorici e risvolti operativi. (Mario Savo)"
+      },
+      {
+       "titolo": "LA MATCH ANALYIS NEL CALCIO MODERNO 1. (Mattia Formis, YouCoach)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795903",
+       "citazione": "LA MATCH ANALYIS NEL CALCIO MODERNO 1. (Mattia Formis, YouCoach)"
+      },
+      {
+       "titolo": "LA MATCH ANALYSIS NEL CALCIO MODERNO 2. (Mattia Formis, YouCoach)",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795903",
+       "citazione": "LA MATCH ANALYSIS NEL CALCIO MODERNO 2. (Mattia Formis, YouCoach)"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-replica-ragusa-9795903",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -153759,11 +154253,24 @@
       "Di Mulo Filippo"
      ],
      "url": "https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9795757",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "manuale dell'allenatore edito dal centro studi della FIDAL",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=126&ins=9795757&canale=1",
+       "citazione": "manuale dell'allenatore edito dal centro studi della FIDAL"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-replica-ragusa-9795757",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -154441,11 +154948,48 @@
       "Di Dio Carmela"
      ],
      "url": "https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "ENCICLOPEDIA DEGLI ESERCIZI DI PILATES di Vicky Timon",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
+       "citazione": "ENCICLOPEDIA DEGLI ESERCIZI DI PILATES di Vicky Timon"
+      },
+      {
+       "titolo": "LEONE IN GABBIA - LA VITA DI JOSEPH PILATES E LA SUA EREDITA' - JohnHoward Steel",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
+       "citazione": "LEONE IN GABBIA - LA VITA DI JOSEPH PILATES E LA SUA EREDITA' - JohnHoward Steel"
+      },
+      {
+       "titolo": "RITORNO ALLA VITA - Metodo Pilates : gli esercizi e gli scritti originali - Joseph H.Pilates - William Johnnn Miller",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/l-22/insegnamenti?aa=127&ins=9797516",
+       "citazione": "RITORNO ALLA VITA - Metodo Pilates : gli esercizi e gli scritti originali - Joseph H.Pilates - William Johnnn Miller"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-replica-ragusa-9797516",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -155152,7 +155696,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-22-scienze-motorie-replica-ragusa-9797524",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=872b333b-49db-4ea6-a3bf-c6a6f940187e&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -157993,7 +158537,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=e64805b2-5228-47c9-8743-f6cfa76b4b3f&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-39-l-40-sociologia-e-servizio-sociale-1016625",
      "stato_esami": "completo",
      "cfu_fonte": "https://public.smartedu.unict.it/PublicData?uid=e64805b2-5228-47c9-8743-f6cfa76b4b3f&mode=CourseDetail&iso=ita&academicYear=2026"
@@ -160965,7 +161509,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=e64805b2-5228-47c9-8743-f6cfa76b4b3f&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-39-l-40-sociologia-e-servizio-sociale-1016589",
      "stato_esami": "completo"
     },
@@ -161120,7 +161664,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=e64805b2-5228-47c9-8743-f6cfa76b4b3f&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-39-l-40-sociologia-e-servizio-sociale-1016628",
      "stato_esami": "completo"
     }
@@ -170489,7 +171033,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=4de32e53-49c2-4124-812d-877f57cd74f3&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt2-tecnica-della-riabilitazione-psichiatrica-abilitante-alla-pr-9797281",
      "stato_esami": "completo",
      "cfu_fonte": "https://public.smartedu.unict.it/PublicData?uid=4de32e53-49c2-4124-812d-877f57cd74f3&mode=CourseDetail&iso=ita&academicYear=2026"
@@ -171264,7 +171808,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=4de32e53-49c2-4124-812d-877f57cd74f3&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt2-tecnica-della-riabilitazione-psichiatrica-abilitante-alla-pr-1006175",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=4de32e53-49c2-4124-812d-877f57cd74f3&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -176292,7 +176836,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=30562213-1f9b-4a7a-9851-3105acf14931&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt4-tecniche-della-prevenzione-nell-ambiente-e-nei-luoghi-di-lav-9796586",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=30562213-1f9b-4a7a-9851-3105acf14931&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -177163,7 +177707,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1dcbca3c-b96a-4bc6-9481-53ca91023e73&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt3-tecniche-di-fisiopatologia-cardiocircolatoria-e-perfusione-c-9793991",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=1dcbca3c-b96a-4bc6-9481-53ca91023e73&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -177430,7 +177974,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1dcbca3c-b96a-4bc6-9481-53ca91023e73&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt3-tecniche-di-fisiopatologia-cardiocircolatoria-e-perfusione-c-9794004",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=1dcbca3c-b96a-4bc6-9481-53ca91023e73&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -178135,7 +178679,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1dcbca3c-b96a-4bc6-9481-53ca91023e73&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-l-snt3-tecniche-di-fisiopatologia-cardiocircolatoria-e-perfusione-c-9794009",
      "stato_esami": "completo",
      "cfu_fonte": "https://public.smartedu.unict.it/PublicData?uid=1dcbca3c-b96a-4bc6-9481-53ca91023e73&mode=CourseDetail&iso=ita&academicYear=2026"
@@ -192246,7 +192790,20 @@
       "Alongi Giuseppina"
      ],
      "url": "https://www.dipbiogeo.unict.it/corsi/lm-6-ambientale/insegnamenti?aa=127&ins=1016102",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Della Croce, Cattaneo Vietti, Danovaro. Ecologia e protezione dell'ambiente marino costiero.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dipbiogeo.unict.it/corsi/lm-6-ambientale/insegnamenti?aa=127&ins=1016102",
+       "citazione": "Della Croce, Cattaneo Vietti, Danovaro. Ecologia e protezione dell'ambiente marino costiero."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -192263,7 +192820,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=26d3991e-e4f3-4c37-9b71-1aac30bdfbc4&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-6-biologia-ambientale-1016102",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=26d3991e-e4f3-4c37-9b71-1aac30bdfbc4&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -194495,7 +195052,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=70fd16e0-4645-47e3-9a8e-70f040ba1cb0&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-6-biologia-sperimentale-e-applicata-9796055",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=70fd16e0-4645-47e3-9a8e-70f040ba1cb0&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -194994,7 +195551,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=70fd16e0-4645-47e3-9a8e-70f040ba1cb0&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-6-biologia-sperimentale-e-applicata-1015006",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=70fd16e0-4645-47e3-9a8e-70f040ba1cb0&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -196662,7 +197219,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=16db608b-0c67-4344-97d8-aab0d944ae90&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-7-biotecnologie-agrarie-9798751",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=16db608b-0c67-4344-97d8-aab0d944ae90&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -197040,7 +197597,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=16db608b-0c67-4344-97d8-aab0d944ae90&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-7-biotecnologie-agrarie-9798750",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=16db608b-0c67-4344-97d8-aab0d944ae90&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -198425,7 +198982,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=54d0ecbf-4889-4275-85aa-1a0142b975dc&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-9-biotecnologie-mediche-9797544",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=54d0ecbf-4889-4275-85aa-1a0142b975dc&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -198890,11 +199447,24 @@
       "Iraci Nunzio"
      ],
      "url": "https://www.biometec.unict.it/corsi/lm-9/insegnamenti?aa=127&ins=9799406",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Molecular Biology of the Cell (6th edition) - Alberts B. et al.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/lm-9/insegnamenti?aa=127&ins=9799406",
+       "citazione": "Molecular Biology of the Cell (6th edition) - Alberts B. et al."
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=54d0ecbf-4889-4275-85aa-1a0142b975dc&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-9-biotecnologie-mediche-9799406",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=54d0ecbf-4889-4275-85aa-1a0142b975dc&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -198913,11 +199483,24 @@
       "Santagati Maria Carmela"
      ],
      "url": "https://www.biometec.unict.it/corsi/lm-9/insegnamenti?aa=127&ins=9799405",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": ".Biologia dei microrganismi, Gianni Deho, Enrica Galli",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/lm-9/insegnamenti?aa=127&ins=9799405",
+       "citazione": ".Biologia dei microrganismi, Gianni Deho, Enrica Galli"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=54d0ecbf-4889-4275-85aa-1a0142b975dc&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-9-biotecnologie-mediche-9799405",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=54d0ecbf-4889-4275-85aa-1a0142b975dc&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -199740,7 +200323,44 @@
       "Latteri Alberta"
      ],
      "url": "https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=9794503",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "BIOPOLYMERS: REUSE, RECYCLING, AND DISPOSAL Michael Niaounakis",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=9794503",
+       "citazione": "BIOPOLYMERS: REUSE, RECYCLING, AND DISPOSAL Michael Niaounakis"
+      },
+      {
+       "titolo": "Handbook of Biodegradable Polymers,Catia Bastioli",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=9794503",
+       "citazione": "Handbook of Biodegradable Polymers,Catia Bastioli"
+      },
+      {
+       "titolo": "Compostable Polymer Materials, Ewa Rudnik",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=9794503",
+       "citazione": "Compostable Polymer Materials, Ewa Rudnik"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -199829,7 +200449,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1321002f-a881-46a6-8835-49d77e3bf31d&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-22-chemical-engineering-for-industrial-sustainability-ingegneri-9794503",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=1321002f-a881-46a6-8835-49d77e3bf31d&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -200326,7 +200946,44 @@
       "Mancini Giuseppe"
      ],
      "url": "https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=1007854",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Coulson & Richardson's Chemical Engineering, vol 6 – Chemical Engineering Design",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=1007854",
+       "citazione": "Coulson & Richardson's Chemical Engineering, vol 6 – Chemical Engineering Design"
+      },
+      {
+       "titolo": "Coulson & Richardson's Chemical Engineering, vol 2 - Particle Technology and Separation Processes",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=1007854",
+       "citazione": "Coulson & Richardson's Chemical Engineering, vol 2 - Particle Technology and Separation Processes"
+      },
+      {
+       "titolo": "Perry's Chemical Engineers' handbook",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-22/insegnamenti?aa=127&ins=1007854",
+       "citazione": "Perry's Chemical Engineers' handbook"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -200391,7 +201048,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1321002f-a881-46a6-8835-49d77e3bf31d&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-22-chemical-engineering-for-industrial-sustainability-ingegneri-1007854",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=1321002f-a881-46a6-8835-49d77e3bf31d&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -201138,7 +201795,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1321002f-a881-46a6-8835-49d77e3bf31d&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-22-chemical-engineering-for-industrial-sustainability-ingegneri-1011020",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=1321002f-a881-46a6-8835-49d77e3bf31d&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -202452,7 +203109,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=3972458b-b15a-4450-8709-6ed888df7017&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-27-communications-engineering-9795278",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=3972458b-b15a-4450-8709-6ed888df7017&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -202682,7 +203339,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=3972458b-b15a-4450-8709-6ed888df7017&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-27-communications-engineering-9796298",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=3972458b-b15a-4450-8709-6ed888df7017&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -214489,7 +215146,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=e151d52e-cbc9-4bfe-b267-3dc7a57cbdf1&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-56-economia-e-politiche-pubbliche-9797626",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=e151d52e-cbc9-4bfe-b267-3dc7a57cbdf1&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -217124,7 +217781,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5140b9cf-9cec-4d63-9bf8-a5de9e4e482b&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-28-electrical-engineering-for-sustainable-green-energy-transiti-9797573",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=5140b9cf-9cec-4d63-9bf8-a5de9e4e482b&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -218979,7 +219636,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=706801f5-7fdd-4423-8220-49bb065a054f&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-29-electronic-engineering-9796298",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=706801f5-7fdd-4423-8220-49bb065a054f&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -228633,7 +229290,20 @@
      "docenti": [
       "Frisenna Claudia"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Higgins, Koski and Mitton. Analysis for Financial Management. Mc Graw Hill, XIII ed.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.dei.unict.it/corsi/lm-77-fin/insegnamenti?aa=126&ins=9797650",
+       "citazione": "Higgins, Koski and Mitton. Analysis for Financial Management. Mc Graw Hill, XIII ed."
+      }
+     ],
      "url": "https://public.smartedu.unict.it/PublicData?uid=bde97506-f3f0-4b03-9b70-1c8efe80da77&mode=CourseDetail&iso=ita&academicYear=2025",
      "esami": [
       {
@@ -228651,7 +229321,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=bde97506-f3f0-4b03-9b70-1c8efe80da77&mode=CourseDetail&iso=ita&academicYear=2025",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-77-finanza-aziendale-9797650",
      "stato_esami": "completo"
     },
@@ -233224,7 +233894,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=9e64ed1d-f99c-4271-a617-444f12a90f01&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-74-lm-79-geologia-e-geofisica-9799479",
      "stato_esami": "da_aggiungere"
     },
@@ -237081,7 +237751,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=74a743fa-1f2e-4edf-bf9f-9c00fed0b9fa&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-62-global-politics-and-euro-mediterranean-relations-9799717",
      "stato_esami": "da_aggiungere"
     },
@@ -241418,7 +242088,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=0aa6017c-d859-4036-b3ab-13c7d8758eea&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-18-informatica-9799536",
      "stato_esami": "da_aggiungere"
     },
@@ -248239,7 +248909,32 @@
      "docenti": [
       "Cuomo Massimo"
      ],
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Leone Corradi Dell'Acqua - Meccanica delle strutture 2",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-23-geo/insegnamenti?aa=126&ins=9797855",
+       "citazione": "Leone Corradi Dell'Acqua - Meccanica delle strutture 2"
+      },
+      {
+       "titolo": "ALTRO MATERIALE",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-23-geo/insegnamenti?aa=126&ins=9797855",
+       "citazione": "ALTRO MATERIALE"
+      }
+     ],
      "url": "https://www.dicar.unict.it/corsi/lm-23-geo/insegnamenti?aa=127&ins=9797855",
      "esami": [
       {
@@ -248257,7 +248952,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=72cb7785-9559-4e78-8f65-04eae62e4c1d&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-23-ingegneria-civile-strutturale-e-geotecnica-9797855",
      "stato_esami": "completo"
     },
@@ -256770,7 +257465,44 @@
       "Latteri Alberta"
      ],
      "url": "https://www.dicar.unict.it/corsi/lm-35/insegnamenti?aa=127&ins=9797827",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "BIOPOLYMERS: REUSE, RECYCLING, AND DISPOSAL Michael Niaounakis",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-35/insegnamenti?aa=127&ins=9797827",
+       "citazione": "BIOPOLYMERS: REUSE, RECYCLING, AND DISPOSAL Michael Niaounakis"
+      },
+      {
+       "titolo": "Handbook of Biodegradable Polymers,Catia Bastioli",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-35/insegnamenti?aa=127&ins=9797827",
+       "citazione": "Handbook of Biodegradable Polymers,Catia Bastioli"
+      },
+      {
+       "titolo": "Compostable Polymer Materials, Ewa Rudnik",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dicar.unict.it/corsi/lm-35/insegnamenti?aa=127&ins=9797827",
+       "citazione": "Compostable Polymer Materials, Ewa Rudnik"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -256883,7 +257615,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=cbe86836-a0ff-4e59-a431-c051908fd510&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-35-ingegneria-per-l-ambiente-e-il-territorio-9797827",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=cbe86836-a0ff-4e59-a431-c051908fd510&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -259896,7 +260628,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=2a06611c-c93c-453e-9f39-249d511bb652&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-37-lingue-e-letterature-comparate-9795393",
      "stato_esami": "da_aggiungere",
      "codici_alternativi": [
@@ -266258,7 +266990,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=2a06611c-c93c-453e-9f39-249d511bb652&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-37-lingue-e-letterature-comparate-1000960-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -279142,7 +279874,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=d7598afa-473c-403f-a1e6-e15e7f6c96fb&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-40-matematica-1007499",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=d7598afa-473c-403f-a1e6-e15e7f6c96fb&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -280897,7 +281629,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=348e2e65-c08a-4a5f-bcf7-0d49963811e3&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-17-physics-1015749",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=348e2e65-c08a-4a5f-bcf7-0d49963811e3&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -295881,7 +296613,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=11632d04-7e26-4aec-b177-b6d41f06324c&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-52-relazioni-internazionali-9799302",
      "stato_esami": "da_aggiungere"
     },
@@ -305937,11 +306669,24 @@
       "Gurrisi Lino"
      ],
      "url": "https://www.biometec.unict.it/corsi/lm-67/insegnamenti?aa=127&ins=9797511",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "terza età. Katia Francesconi, Giovanni Gandini",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.biometec.unict.it/corsi/lm-67/insegnamenti?aa=127&ins=9797511",
+       "citazione": "terza età. Katia Francesconi, Giovanni Gandini"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1eda1062-962a-4600-b000-0a403e9ae3c7&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-67-scienze-e-tecniche-delle-attivita-motorie-preventive-e-adatt-9797511",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=1eda1062-962a-4600-b000-0a403e9ae3c7&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -306033,7 +306778,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=1eda1062-962a-4600-b000-0a403e9ae3c7&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-67-scienze-e-tecniche-delle-attivita-motorie-preventive-e-adatt-9799454",
      "stato_esami": "completo"
     },
@@ -313163,7 +313908,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=229e67cd-fafb-4799-8368-377c5446fa11&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-snt1-scienze-infermieristiche-e-ostetriche-profilo-infermieristic-9796929",
      "stato_esami": "completo",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=229e67cd-fafb-4799-8368-377c5446fa11&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -329964,6 +330709,30 @@
        "citazione": "4. M. Masvidal, English for Architecture & Construction, MMa Ed., 2015;"
       },
       {
+       "titolo": "Cambridge English Official Compact PET",
+       "autori": "S. Elliott, A. Thomas",
+       "editore": "Cambridge University Press",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": null,
+       "citazione": "S. Elliott, A. Thomas, Cambridge English Official Compact PET, Cambridge University Press, last edition"
+      },
+      {
+       "titolo": "C. Cawthra English for Architecture, Cafoscarina Eds, 2016",
+       "autori": null,
+       "editore": null,
+       "anno": 2016,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "obbligatorio",
+       "note": null,
+       "citazione": "C. Cawthra English for Architecture, Cafoscarina Eds, 2016"
+      },
+      {
        "titolo": "My Grammar Lab Intermediate with Key and MyLab Pack, 9781408299159",
        "autori": "M. Foley, D. Hall",
        "editore": "Pearson Longman",
@@ -329974,30 +330743,6 @@
        "tipo": "obbligatorio",
        "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice (https://public.smartedu.unict.it/PublicData?uid=1be70038-13ef-4a45-9414-7e83b37ed5da&mode=CourseDetail&iso=ita&academicYear=2025)",
        "citazione": "M. Foley, D. Hall, My Grammar Lab Intermediate with Key and MyLab Pack, 9781408299159, Pearson Longman, last edition;"
-      },
-      {
-       "titolo": "Cambridge English Official Compact PET",
-       "autori": "S. Elliott, A. Thomas",
-       "editore": "Cambridge University Press",
-       "anno": null,
-       "edizione": null,
-       "isbn": "9781408299159",
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice (https://public.smartedu.unict.it/PublicData?uid=1be70038-13ef-4a45-9414-7e83b37ed5da&mode=CourseDetail&iso=ita&academicYear=2025)",
-       "citazione": "S. Elliott, A. Thomas, Cambridge English Official Compact PET, Cambridge University Press, last edition;"
-      },
-      {
-       "titolo": "C. Cawthra English for Architecture, Cafoscarina Eds, 2016;",
-       "autori": null,
-       "editore": null,
-       "anno": 2016,
-       "edizione": null,
-       "isbn": "9781408299159",
-       "lingua": null,
-       "tipo": "obbligatorio",
-       "note": "Dalla scheda dell'a.a. 2025/26 dello stesso insegnamento, stesso codice (https://public.smartedu.unict.it/PublicData?uid=1be70038-13ef-4a45-9414-7e83b37ed5da&mode=CourseDetail&iso=ita&academicYear=2025)",
-       "citazione": "C. Cawthra English for Architecture, Cafoscarina Eds, 2016;"
       }
      ],
      "esami": [
@@ -334945,7 +335690,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5d3dba0a-8877-45c8-b56b-dfb9597d09c2&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-4-c-u-architettura-9794434",
      "stato_esami": "da_aggiungere"
     },
@@ -335070,7 +335815,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5d3dba0a-8877-45c8-b56b-dfb9597d09c2&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-4-c-u-architettura-1016542",
      "stato_esami": "da_aggiungere"
     },
@@ -335935,7 +336680,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5d3dba0a-8877-45c8-b56b-dfb9597d09c2&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-4-c-u-architettura-9795420",
      "stato_esami": "da_aggiungere"
     },
@@ -336527,7 +337272,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5d3dba0a-8877-45c8-b56b-dfb9597d09c2&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-4-c-u-architettura-1013147",
      "stato_esami": "da_aggiungere"
     },
@@ -336585,7 +337330,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5d3dba0a-8877-45c8-b56b-dfb9597d09c2&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-4-c-u-architettura-1001080",
      "stato_esami": "da_aggiungere"
     },
@@ -339699,7 +340444,7 @@
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=5d3dba0a-8877-45c8-b56b-dfb9597d09c2&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-4-c-u-architettura-1016452",
      "stato_esami": "completo"
     },
@@ -342421,11 +343166,36 @@
       "Di Piazza Maurizio"
      ],
      "url": "https://www.dsf.unict.it/corsi/lm-13_ctf/insegnamenti?aa=127&ins=9797671",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "The Economics of the Pharmaceutical Industry",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dsf.unict.it/corsi/lm-13_ctf/insegnamenti?aa=127&ins=9797671",
+       "citazione": "“The Economics of the Pharmaceutical Industry” di P. Danzon"
+      },
+      {
+       "titolo": "Pharmaceutical Marketing",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dsf.unict.it/corsi/lm-13_ctf/insegnamenti?aa=127&ins=9797671",
+       "citazione": "“Pharmaceutical Marketing” di M. Smith"
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=abb74425-482d-4fa6-b16e-27092c034e38&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-13-chimica-e-tecnologia-farmaceutiche-9797671",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=abb74425-482d-4fa6-b16e-27092c034e38&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -343625,11 +344395,36 @@
       "Russo Giulia"
      ],
      "url": "https://www.dsf.unict.it/corsi/lm-13/insegnamenti?aa=127&ins=9797705&canale=A+-+L",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Bramanti, Confortola, Salsa. Matematica per le scienze.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dsf.unict.it/corsi/lm-13/insegnamenti?aa=127&ins=9797705&canale=A+-+L",
+       "citazione": "Bramanti, Confortola, Salsa. Matematica per le scienze."
+      },
+      {
+       "titolo": "Benedetto. Matematica per le scienze della vita.",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla scheda dell'a.a. 2026/27 dello stesso insegnamento, stesso codice: https://www.dsf.unict.it/corsi/lm-13/insegnamenti?aa=127&ins=9797705&canale=A+-+L",
+       "citazione": "Benedetto. Matematica per le scienze della vita."
+      }
+     ],
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=14310097-3660-4cb2-b50e-2c86c4da9d14&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-13-farmacia-9797705",
      "stato_esami": "da_aggiungere",
      "periodo_fonte": "https://public.smartedu.unict.it/PublicData?uid=14310097-3660-4cb2-b50e-2c86c4da9d14&mode=CourseDetail&iso=ita&academicYear=2026",
@@ -346924,7 +347719,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=dbe11573-1571-4df4-a760-eaa5427919f5&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lmg-01-giurisprudenza-9796425",
      "stato_esami": "da_aggiungere"
     },
@@ -354065,7 +354860,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=dbe11573-1571-4df4-a760-eaa5427919f5&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lmg-01-giurisprudenza-1000084",
      "stato_esami": "da_aggiungere"
     },
@@ -370967,7 +371762,7 @@
       }
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=11cda5dc-374e-4b25-a819-fa20e3010ee2&mode=CourseDetail&iso=ita&academicYear=2026",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "verificato_il": "2026-12-20",
      "id": "unict-lm-41-medicina-e-chirurgia-1010708-a5",
      "stato_esami": "completo"
@@ -373452,7 +374247,7 @@
      "esami": [],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=c05f7bc7-084d-44ff-b85b-3dd16d0a2847&mode=CourseDetail&iso=ita&academicYear=2026",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unict-lm-41-medicine-and-surgery-9799788",
      "stato_esami": "da_aggiungere"
     },
@@ -375301,7 +376096,7 @@
       }
      ],
      "fonte": "https://public.smartedu.unict.it/PublicData?uid=b25fc3f1-4305-47ec-80a8-3631874909ae&mode=CourseDetail&iso=ita&academicYear=2026",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "verificato_il": "2026-12-20",
      "id": "unict-lm-46-odontoiatria-e-protesi-dentaria-1011047",
      "stato_esami": "completo"

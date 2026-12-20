@@ -929,11 +929,48 @@
       "Paola Belingheri"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0092506INGIND35",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Economia applicata all’ingegneria: analisi degli investimenti e project financing",
+       "autori": "Campisi D., & Costa, R.",
+       "editore": "Carocci",
+       "anno": 2008,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Campisi D., & Costa, R. (2008). Economia applicata all’ingegneria: analisi degli investimenti e project financing. Carocci."
+      },
+      {
+       "titolo": "Project financing: elementi di base, profili professionali e modelli innovativi",
+       "autori": "Morea, D., & Jacobone, F.",
+       "editore": "Maggioli",
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Morea, D., & Jacobone, F. (2017). Project financing: elementi di base, profili professionali e modelli innovativi. Maggioli."
+      },
+      {
+       "titolo": "Elementi di legislazione tecnica",
+       "autori": "Morea, D.",
+       "editore": "Maggioli",
+       "anno": 2017,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Morea, D. (2017). Elementi di legislazione tecnica. Maggioli."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/ingegneria-biomedica",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-9-ingegneria-biomedica-0092506ingind35",
      "stato_esami": "da_aggiungere"
     },
@@ -1430,11 +1467,24 @@
       "Antonella Pugliese"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0082509FIS01",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Mazzoldi, Paolo, Nigro, Massimo e Voci, Cesare. Elementi di Fisica: Meccanica e Termodinamica. EdiSES University, 2021. Elementi di Fisica - Elettromagnetismo e Onde, Mazzoldi - Nigro - Voci EdiSES University, 2022",
+       "autori": null,
+       "editore": null,
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Mazzoldi, Paolo, Nigro, Massimo e Voci, Cesare. Elementi di Fisica: Meccanica e Termodinamica. EdiSES University, 2021. Elementi di Fisica - Elettromagnetismo e Onde, Mazzoldi - Nigro - Voci EdiSES University, 2022"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/ingegneria-informatica-e-intelligenza-artificiale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-8-ingegneria-informatica-e-intelligenza-artificiale-0082509fis01",
      "stato_esami": "da_aggiungere"
     },
@@ -1762,11 +1812,120 @@
       "Carlo Famoso"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0082506INGINF04",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Introduzione ai sistemi informatici",
+       "autori": "D. Sciuto, G. Buonanno, L. Mari",
+       "editore": "McGraw Hill Education",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "D. Sciuto, G. Buonanno, L. Mari, Introduzione ai sistemi informatici, 6ª ed., McGraw Hill Education."
+      },
+      {
+       "titolo": "Basi di dati",
+       "autori": "P. Atzeni, S. Ceri, P. Fraternali, S. Paraboschi, R. Torlone",
+       "editore": "McGraw Hill Education",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "P. Atzeni, S. Ceri, P. Fraternali, S. Paraboschi, R. Torlone, Basi di dati, 6ª ed., McGraw Hill Education."
+      },
+      {
+       "titolo": "Reti di calcolatori e Internet. Un approccio top-down",
+       "autori": "J. F. Kurose, K. W. Ross, A. Capone, S. Gaito",
+       "editore": "Pearson",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "J. F. Kurose, K. W. Ross, A. Capone, S. Gaito, Reti di calcolatori e Internet. Un approccio top-down, 8ª ed., Pearson."
+      },
+      {
+       "titolo": "Sistemi di Controllo Digitale",
+       "autori": "G. Feroldi",
+       "editore": "Soc. Ed. Esculapio",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "G. Feroldi, Sistemi di Controllo Digitale, Soc. Ed. Esculapio"
+      },
+      {
+       "titolo": "A. McEwen, H. Cassimally, L’internet delle cose, Apogeo",
+       "autori": null,
+       "editore": "Apogeo",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "A. McEwen, H. Cassimally, L’internet delle cose, Apogeo"
+      },
+      {
+       "titolo": "Fondamenti di controlli automatici",
+       "autori": "P. Bolzern, R. Scattolini, N. Schiavoni",
+       "editore": "McGraw-Hill",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "P. Bolzern, R. Scattolini, N. Schiavoni, Fondamenti di controlli automatici, McGraw-Hill."
+      },
+      {
+       "titolo": "Bertazioli, Telecomunicazioni… Tecnologie per l’Internet delle cose, Zanichelli.",
+       "autori": null,
+       "editore": "Zanichelli",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Bertazioli, Telecomunicazioni… Tecnologie per l’Internet delle cose, Zanichelli."
+      },
+      {
+       "titolo": "Strumenti per la domotica. Esercizi guidati con Arduino",
+       "autori": "L. Libanore, F. Barzizza",
+       "editore": "in riga edizioni",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "L. Libanore, F. Barzizza, Strumenti per la domotica. Esercizi guidati con Arduino, in riga edizioni."
+      },
+      {
+       "titolo": "Progettare e programmare con Arduino",
+       "autori": "S. Mirandola",
+       "editore": "Zanichelli",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "S. Mirandola, Progettare e programmare con Arduino, Zanichelli."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/ingegneria-informatica-e-intelligenza-artificiale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-8-ingegneria-informatica-e-intelligenza-artificiale-0082506inginf04",
      "stato_esami": "da_aggiungere"
     },
@@ -2962,11 +3121,24 @@
       "Diletta Giordano"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0112506LLIN13",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Ladislao Mittner, Storia della letteratura tedesca, Einaudi, Torino, voll. I–III.",
+       "autori": null,
+       "editore": "Einaudi",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Ladislao Mittner, Storia della letteratura tedesca, Einaudi, Torino, voll. I–III."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/lingue-e-culture-straniere-per-lera-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-11-lingue-e-culture-straniere-per-lera-digitale-0112506llin13",
      "stato_esami": "da_aggiungere"
     },
@@ -3435,11 +3607,48 @@
       "Anna Pasolini"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0112506LLIN10I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Shakespeare, William. La Tempesta. Traduzione e cura di Agostino Lombardo, testo originale a fronte, Feltrinelli, 2004.",
+       "autori": null,
+       "editore": "Feltrinelli",
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Shakespeare, William. La Tempesta. Traduzione e cura di Agostino Lombardo, testo originale a fronte, Feltrinelli, 2004."
+      },
+      {
+       "titolo": "Shakespeare, William. The Tempest. A cura di Alden T. Vaughan e Virginia Mason Vaughan. Bloomsbury Arden Shakespeare, 3rd ed., Bloomsbury Publishing, 2011.",
+       "autori": null,
+       "editore": null,
+       "anno": 2011,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Shakespeare, William. The Tempest. A cura di Alden T. Vaughan e Virginia Mason Vaughan. Bloomsbury Arden Shakespeare, 3rd ed., Bloomsbury Publishing, 2011."
+      },
+      {
+       "titolo": "Per la bibliografia critica di riferimento, si rimanda alle dispense relative alle singole lezioni.",
+       "autori": null,
+       "editore": "si rimanda alle dispense relative alle singole lezioni",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Per la bibliografia critica di riferimento, si rimanda alle dispense relative alle singole lezioni."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/lingue-e-culture-straniere-per-lera-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-11-lingue-e-culture-straniere-per-lera-digitale-0112506llin10i",
      "stato_esami": "da_aggiungere"
     },
@@ -4586,11 +4795,72 @@
       "Maurizio Perticarini"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0042208ICAR17I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Architettura e cultura digitale",
+       "autori": "M. Unali, L. Sacchi",
+       "editore": "Skira",
+       "anno": 2003,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "M. Unali, L. Sacchi, Architettura e cultura digitale, Skira: Milano, Italia 2003"
+      },
+      {
+       "titolo": "Digital Culture in Architecture. An introduction for the design professions",
+       "autori": "A. Picon",
+       "editore": "Birkhäuser Verlag",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "A. Picon, Digital Culture in Architecture. An introduction for the design professions, Birkhäuser Verlag: Basilea, Svizzera 2010"
+      },
+      {
+       "titolo": "Digital Modeling, New Riders Pub: Berkeley, California 2011 T. Maldonado, Reale e virtuale",
+       "autori": "W. Vaughan",
+       "editore": "Feltrinelli",
+       "anno": 2007,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "W. Vaughan, Digital Modeling, New Riders Pub: Berkeley, California 2011 T. Maldonado, Reale e virtuale, Feltrinelli: Milano, Italia 2007"
+      },
+      {
+       "titolo": "Esplorazione degli spazi illusori: La Sala dei Cento Giorni di Giorgio Vasari",
+       "autori": "Camagni, F.",
+       "editore": "Franco Angeli",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Camagni, F. (2024). Esplorazione degli spazi illusori: La Sala dei Cento Giorni di Giorgio Vasari. Franco Angeli."
+      },
+      {
+       "titolo": "Reale e virtuale (4. ed)",
+       "autori": "Maldonado, T.",
+       "editore": "Feltrinelli",
+       "anno": 1993,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Maldonado, T. (1993). Reale e virtuale (4. ed). Feltrinelli."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-corso-di-studio-in-moda-e-design-industriale-l-4.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-4-moda-e-design-industriale-0042208icar17i",
      "stato_esami": "da_aggiungere"
     },
@@ -4608,11 +4878,72 @@
       "Riccardo Miele"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0042208ICAR17II",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Fare grafica editoriale: progettare il libro: storia, teorie, tecniche e processi",
+       "autori": "Achilli, F.",
+       "editore": "Editrice Bibliografica",
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Achilli, F. (2018). Fare grafica editoriale: progettare il libro: storia, teorie, tecniche e processi. Editrice Bibliografica."
+      },
+      {
+       "titolo": "Scienza della visione. Spazio e gestalt, design e comunicazione",
+       "autori": "Haken, M.",
+       "editore": "Apogeo",
+       "anno": 2007,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Haken, M. (2007). Scienza della visione. Spazio e gestalt, design e comunicazione. Apogeo."
+      },
+      {
+       "titolo": "Design for communication: Conceptual graphic design basics",
+       "autori": "Resnick, E.",
+       "editore": "John Wiley & Sons",
+       "anno": 2003,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Resnick, E. (2003). Design for communication: Conceptual graphic design basics. John Wiley & Sons."
+      },
+      {
+       "titolo": "Abecedario del grafico: la progettazione tra creatività e scienza",
+       "autori": "Spera, M.",
+       "editore": "Gangemi editore",
+       "anno": 2005,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Spera, M. (2005). Abecedario del grafico: la progettazione tra creatività e scienza. Gangemi editore."
+      },
+      {
+       "titolo": "Dalla grafica all'infografica. Nuove frontiere della rappresentazione nel progetto di prodotto e di comunicazione",
+       "autori": "Zerlenga, O.",
+       "editore": "Claudio Grenzi Editore",
+       "anno": 2007,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Zerlenga, O. (2007). Dalla grafica all'infografica. Nuove frontiere della rappresentazione nel progetto di prodotto e di comunicazione. Claudio Grenzi Editore."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-corso-di-studio-in-moda-e-design-industriale-l-4.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-4-moda-e-design-industriale-0042208icar17ii",
      "stato_esami": "da_aggiungere"
     },
@@ -5379,11 +5710,84 @@
       "Stefano Chiarenza"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0012506ICAR17",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Scienza del Disegno",
+       "autori": "M. Docci, M. Gaiani, D. Maestri",
+       "editore": "Città Studi Edizioni",
+       "anno": 2011,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "M. Docci, M. Gaiani, D. Maestri, Scienza del Disegno, Novara: Città Studi Edizioni, 2011"
+      },
+      {
+       "titolo": "Il pensiero visivo",
+       "autori": "R. Arnheim",
+       "editore": "Einaudi",
+       "anno": 1974,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "R. Arnheim, Il pensiero visivo, Torino: Einaudi, 1974"
+      },
+      {
+       "titolo": "Drawing. A creative process",
+       "autori": "F. D.K. Ching",
+       "editore": "Wiley",
+       "anno": 1989,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. D.K. Ching, Drawing. A creative process, New York: Wiley, 1989"
+      },
+      {
+       "titolo": "G. R. Bertoline, E. Wibe, Fondamenti di comunicazione grafica, Milano: Mc Graw Hill, 2004",
+       "autori": null,
+       "editore": null,
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "G. R. Bertoline, E. Wibe, Fondamenti di comunicazione grafica, Milano: Mc Graw Hill, 2004"
+      },
+      {
+       "titolo": "Design e comunicazione visiva",
+       "autori": "B. Munari",
+       "editore": "Laterza",
+       "anno": 1999,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "B. Munari, Design e comunicazione visiva, Roma-Bari: Laterza, 1999"
+      },
+      {
+       "titolo": "B. Edwards, Il nuovo Disegnare con la parte destra del cervello, Milano: Longanesi & C. 2009",
+       "autori": null,
+       "editore": null,
+       "anno": 2009,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "B. Edwards, Il nuovo Disegnare con la parte destra del cervello, Milano: Longanesi & C. 2009"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/patrimonio-culturale-in-era-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-1-patrimonio-culturale-in-era-digitale-0012506icar17",
      "stato_esami": "da_aggiungere"
     },
@@ -5516,11 +5920,108 @@
       "Loredana Lancini"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0012512LANT02XLANT03",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Manuale di storia greca",
+       "autori": "C. Bearzot",
+       "editore": "Il Mulino",
+       "anno": 2015,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "C. Bearzot, Manuale di storia greca, Bologna, Il Mulino, 2015 oppure"
+      },
+      {
+       "titolo": "M. Corsaro - l. Gallo, Storia greca, Firenze, Le Monnier, 2022 oppure",
+       "autori": null,
+       "editore": "Le Monnier",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "M. Corsaro - l. Gallo, Storia greca, Firenze, Le Monnier, 2022 oppure"
+      },
+      {
+       "titolo": "M. Bettalli - A.L. D'Agata - A. Magnetto, Storia greca, Roma, Carocci editore, 2021",
+       "autori": null,
+       "editore": "Carocci editore",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "M. Bettalli - A.L. D'Agata - A. Magnetto, Storia greca, Roma, Carocci editore, 2021"
+      },
+      {
+       "titolo": "Storia di Roma antica. Dalla fondazione al 476 d.C",
+       "autori": "F. Russo",
+       "editore": "Pearson",
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. Russo (a cura di), Storia di Roma antica. Dalla fondazione al 476 d.C., Pearson, Milano 2025 oppure"
+      },
+      {
+       "titolo": "A. Garzetti, Introduzione alla storia romana, Milano 1995 oppure",
+       "autori": null,
+       "editore": null,
+       "anno": 1995,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "A. Garzetti, Introduzione alla storia romana, Milano 1995 oppure"
+      },
+      {
+       "titolo": "G. Geraci - A. Marcone, Storia romana, Firenze, Le Monnier 2002",
+       "autori": null,
+       "editore": "Le Monnier 2002",
+       "anno": 2002,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "G. Geraci - A. Marcone, Storia romana, Firenze, Le Monnier 2002"
+      },
+      {
+       "titolo": "A. Boissière - C. Grandjean - C. Virlouvet, Atlas de la Méditerranée ancienne, Paris, Belin 2025",
+       "autori": null,
+       "editore": null,
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "A. Boissière - C. Grandjean - C. Virlouvet, Atlas de la Méditerranée ancienne, Paris, Belin 2025"
+      },
+      {
+       "titolo": "Atlas of Classical History",
+       "autori": "R. J. A. Talbert",
+       "editore": "Routledge",
+       "anno": 1985,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "R. J. A. Talbert, Atlas of Classical History, London, Routledge 1985"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/patrimonio-culturale-in-era-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-1-patrimonio-culturale-in-era-digitale-0012512lant02xlant03",
      "stato_esami": "da_aggiungere"
     },
@@ -5537,11 +6038,72 @@
       "Antonio Macchione"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0012512MSTO01XMSTO02",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Manuale di storia medievale",
+       "autori": "A. Zorzi",
+       "editore": "Utet Università",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "A. Zorzi, Manuale di storia medievale, Utet Università, Torino 2021."
+      },
+      {
+       "titolo": "Medioevo istruzioni per l’uso",
+       "autori": "F. Senatore",
+       "editore": "Pearson editore",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. Senatore, Medioevo istruzioni per l’uso, Pearson editore, Milano 2022."
+      },
+      {
+       "titolo": "Storia moderna",
+       "autori": "V. Criscuolo",
+       "editore": "Pearson",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "V. Criscuolo, Storia moderna, Pearson, Milano 2024."
+      },
+      {
+       "titolo": "L’età moderna. Dalla scoperta dell’America alla Restaurazione",
+       "autori": "F. Benigno",
+       "editore": "Laterza",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. Benigno, L’età moderna. Dalla scoperta dell’America alla Restaurazione, Laterza,"
+      },
+      {
+       "titolo": "Storia moderna",
+       "autori": "R. Ago, V. Vidotto",
+       "editore": "Laterza",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "R. Ago, V. Vidotto, Storia moderna, Laterza, Bari-Roma 2021."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/patrimonio-culturale-in-era-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-1-patrimonio-culturale-in-era-digitale-0012512msto01xmsto02",
      "stato_esami": "da_aggiungere"
     },
@@ -5558,11 +6120,24 @@
       "Mario Pesce"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0012509MDEA01",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Cultura popolare in Italia Da Gramsci all'Unesco",
+       "autori": "F. Dei",
+       "editore": "Il Mulino",
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. Dei, Cultura popolare in Italia Da Gramsci all'Unesco, Il Mulino, Bologna, 2018."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/patrimonio-culturale-in-era-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-1-patrimonio-culturale-in-era-digitale-0012509mdea01",
      "stato_esami": "da_aggiungere"
     },
@@ -5577,11 +6152,48 @@
      "curriculum": "Gestione del Patrimonio e delle Attività Culturali e Promozione del Turismo Attraverso i Nuovi Media",
      "docenti": [],
      "url": "https://www.uniroma5.it/insegnamenti/0012506LANT08",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "E. Farinetti, I Paesaggi in Archeologia: Analisi e Interpretazione, Roma 2012.",
+       "autori": null,
+       "editore": null,
+       "anno": 2012,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "E. Farinetti, I Paesaggi in Archeologia: Analisi e Interpretazione, Roma 2012."
+      },
+      {
+       "titolo": "F. Cambi, Archeologia dei paesaggi antichi: fonti e diagnostica, Roma, 2003",
+       "autori": null,
+       "editore": null,
+       "anno": 2003,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. Cambi, Archeologia dei paesaggi antichi: fonti e diagnostica, Roma, 2003"
+      },
+      {
+       "titolo": "R. Francovich, D. Manacorda (a cura di), Dizionario di Archeologia, Roma-Bari, 2000",
+       "autori": null,
+       "editore": null,
+       "anno": 2000,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "R. Francovich, D. Manacorda (a cura di), Dizionario di Archeologia, Roma-Bari, 2000"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/patrimonio-culturale-in-era-digitale",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-1-patrimonio-culturale-in-era-digitale-0012506lant08",
      "stato_esami": "da_aggiungere"
     },
@@ -7111,11 +7723,36 @@
       "Valeria D'Argenio"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0132406BIO12",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "E. Albi, T. Beccari, S. Cataldi Biochimica clinica essenziale: dal laboratorio ai quadri di patologia clinica. Zanichelli, 2019.",
+       "autori": null,
+       "editore": null,
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "E. Albi, T. Beccari, S. Cataldi Biochimica clinica essenziale: dal laboratorio ai quadri di patologia clinica. Zanichelli, 2019."
+      },
+      {
+       "titolo": "Medicina di Laboratorio",
+       "autori": "G. Federici, P. Cipriani, C. Cortese, A. Fusco, P. Ialongo e C. Milani",
+       "editore": "McGraw-Hill",
+       "anno": 2009,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "G. Federici, P. Cipriani, C. Cortese, A. Fusco, P. Ialongo e C. Milani: Medicina di Laboratorio. 3a Edizione, McGraw-Hill, 2009. ultima edizione o ristampa."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-scienze-biologiche-l13.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-13-scienze-biologiche-0132406bio12",
      "stato_esami": "da_aggiungere"
     },
@@ -7637,11 +8274,48 @@
       "Silvia Cammarone"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0262512CHIM03XCHIM06I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Tro; Chimica, un approccio molecolare. Editore Edises, 2022.",
+       "autori": null,
+       "editore": "un approccio molecolare. Editore Edises",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Tro; Chimica, un approccio molecolare. Editore Edises, 2022."
+      },
+      {
+       "titolo": "Brown, LeMay, Bursten, Murphy, Woodward, Stoltzfus. Fondamenti di Chimica. Editore Edises, 2018.",
+       "autori": null,
+       "editore": "Stoltzfus. Fondamenti di Chimica. Editore Edises",
+       "anno": 2018,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Brown, LeMay, Bursten, Murphy, Woodward, Stoltzfus. Fondamenti di Chimica. Editore Edises, 2018."
+      },
+      {
+       "titolo": "Introduzione alla Chimica Organica",
+       "autori": "W. H. Brown, T. Poon",
+       "editore": "Edises",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "W. H. Brown, T. Poon \"Introduzione alla Chimica Organica\", 4a Edizione, Edises"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-scienze-dellalimentazione-e-gastronomia-l26.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-26-scienze-dell-alimentazione-e-gastronomia-0262512chim03xchim06i",
      "stato_esami": "da_aggiungere"
     },
@@ -7794,11 +8468,72 @@
       "Alessandro Sorini Revelli"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0262206MSTO05",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Brillat-Savarin A., La fisiologia del gusto, rilettura di Revelli Sorini A. e Cutini S., Il formichiere, Foligno (PG) 2020",
+       "autori": null,
+       "editore": null,
+       "anno": 2020,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Brillat-Savarin A., La fisiologia del gusto, rilettura di Revelli Sorini A. e Cutini S., Il formichiere, Foligno (PG) 2020"
+      },
+      {
+       "titolo": "Revelli Sorini A/Cutini S., Manuale di Gastrosofia, Ali&no editrice, Perugia 2019",
+       "autori": null,
+       "editore": "Ali&no editrice",
+       "anno": 2019,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Revelli Sorini A/Cutini S., Manuale di Gastrosofia, Ali&no editrice, Perugia 2019"
+      },
+      {
+       "titolo": "Revelli Sorini A/Cutini S., Guida alla Felicità alimentare, Ali&no editrice, Perugia 2021",
+       "autori": null,
+       "editore": "Ali&no editrice",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Revelli Sorini A/Cutini S., Guida alla Felicità alimentare, Ali&no editrice, Perugia 2021"
+      },
+      {
+       "titolo": "Revelli Sorini A/Cutini S/Tripodi G., Codice di Educazione Alimentare, Ali&no editrice, Perugia 2023",
+       "autori": null,
+       "editore": "Ali&no editrice",
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Revelli Sorini A/Cutini S/Tripodi G., Codice di Educazione Alimentare, Ali&no editrice, Perugia 2023"
+      },
+      {
+       "titolo": "Revelli Sorini A/Cutini S., Idioletto Alimentare, Ali&no editrice, Perugia 2025",
+       "autori": null,
+       "editore": "Ali&no editrice",
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Revelli Sorini A/Cutini S., Idioletto Alimentare, Ali&no editrice, Perugia 2025"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-scienze-dellalimentazione-e-gastronomia-l26.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-26-scienze-dell-alimentazione-e-gastronomia-0262206msto05",
      "stato_esami": "da_aggiungere"
     },
@@ -7815,11 +8550,36 @@
       "Roberto Saija"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0262506IUS03II",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Strumentario di diritto alimentare europeo",
+       "autori": "F. Albisinni",
+       "editore": "Utet",
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "F. Albisinni, Strumentario di diritto alimentare europeo, Utet, quinta edizione 2023: capitoli 1, 2,3, 4,6, 10,11, 12,13, 14,15"
+      },
+      {
+       "titolo": "Compendio di diritto alimentare",
+       "autori": "L. Costato, P. Borghi, S. Rizzioli, V. Paganizza, L. Salvi",
+       "editore": "CEDAM",
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "L. Costato, P. Borghi, S. Rizzioli, V. Paganizza, L. Salvi, Compendio di diritto alimentare, CEDAM, XI ed., 2025 (da studiare per intero)"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-scienze-dellalimentazione-e-gastronomia-l26.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-26-scienze-dell-alimentazione-e-gastronomia-0262506ius03ii",
      "stato_esami": "da_aggiungere"
     },
@@ -8060,11 +8820,60 @@
       "Gianluca Tripodi"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0262510AGR15I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Principi di Tecnologia Alimentare – Casa Editrice Ambrosiana",
+       "autori": null,
+       "editore": "Principi di Tecnologia Alimentare – Casa Editrice Ambrosiana",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Principi di Tecnologia Alimentare – Casa Editrice Ambrosiana"
+      },
+      {
+       "titolo": "Chimica degli alimenti. Conservazione e trasformazione – Zanichelli",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Chimica degli alimenti. Conservazione e trasformazione – Zanichelli"
+      },
+      {
+       "titolo": "Progettazione e manutenzione di stabilimenti alimentari – EPC Editore",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Progettazione e manutenzione di stabilimenti alimentari – EPC Editore"
+      },
+      {
+       "titolo": "Meat Technology – Glossary of terms and concept – Ecod Casa Editrice",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Meat Technology – Glossary of terms and concept – Ecod Casa Editrice"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-scienze-dellalimentazione-e-gastronomia-l26.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-26-scienze-dell-alimentazione-e-gastronomia-0262510agr15i",
      "stato_esami": "da_aggiungere"
     },
@@ -8355,11 +9164,48 @@
       "Alessandra De Bruno"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0262206AGR15V",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Analisi dei prodotti alimentari. Paolo Cabras, Carlo I. Tuberoso. Piccin-Nuova Libraria, 2013",
+       "autori": null,
+       "editore": "Carlo I. Tuberoso. Piccin-Nuova Libraria",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Analisi dei prodotti alimentari. Paolo Cabras, Carlo I. Tuberoso. Piccin-Nuova Libraria, 2013"
+      },
+      {
+       "titolo": "Il campione per l’analisi chimica. Tecniche innovative e applicazioni nei settori agroalimentare e ambientale. Sabrina Moret, Giorgia Purcaro, Lanfranco S. Conte. Springer-Verlag Italia 2014.",
+       "autori": null,
+       "editore": "Lanfranco S. Conte. Springer-Verlag Italia 2014",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Il campione per l’analisi chimica. Tecniche innovative e applicazioni nei settori agroalimentare e ambientale. Sabrina Moret, Giorgia Purcaro, Lanfranco S. Conte. Springer-Verlag Italia 2014."
+      },
+      {
+       "titolo": "Principi di chimica degli alimenti. Conservazione, trasformazioni, normativa. Patrizia Cappelli, Vanna Vannucchi. Casa editrice: Zanichelli. Seconda edizione, 2024. ISBN: 978-8808499691",
+       "autori": null,
+       "editore": "Vanna Vannucchi. Casa editrice",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": "9788808499691",
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Principi di chimica degli alimenti. Conservazione, trasformazioni, normativa. Patrizia Cappelli, Vanna Vannucchi. Casa editrice: Zanichelli. Seconda edizione, 2024. ISBN: 978-8808499691"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/triennale-scienze-dellalimentazione-e-gastronomia-l26.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-26-scienze-dell-alimentazione-e-gastronomia-0262206agr15v",
      "stato_esami": "da_aggiungere"
     },
@@ -8673,11 +9519,24 @@
       "Giovanna Capilli"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0162206IUS01III",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Capilli, Diritto privato sanitario. Fondamenti, Pacini utima edizine",
+       "autori": "libri di testo",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "libri di testo, Capilli, Diritto privato sanitario. Fondamenti, Pacini utima edizine"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-dellamministrazione-e-dellorganizzazione-l16.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-16-scienze-dell-amministrazione-e-dell-organizzazione-0162206ius01iii",
      "stato_esami": "da_aggiungere"
     },
@@ -8841,11 +9700,48 @@
       "Federico Gaspari"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0162308LLIN12I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Phrasal Verbs and Collocations (Inglese) Copertina flessibile di Robert J. Dixson (Autore)",
+       "autori": "Essential Idioms in English",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Essential Idioms in English, Phrasal Verbs and Collocations (Inglese) Copertina flessibile di Robert J. Dixson (Autore)"
+      },
+      {
+       "titolo": "1 di A. J. Thomson e A. V. Martinet",
+       "autori": "Practical English Grammar. Excercises (A)",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Practical English Grammar. Excercises (A), 1 di A. J. Thomson e A. V. Martinet"
+      },
+      {
+       "titolo": "2 di A. J. Thomson e A. V. Martinet",
+       "autori": "Practical English Grammar. Excercises (B)",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Practical English Grammar. Excercises (B), 2 di A. J. Thomson e A. V. Martinet"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-dellamministrazione-e-dellorganizzazione-l16.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-16-scienze-dell-amministrazione-e-dell-organizzazione-0162308llin12i",
      "stato_esami": "da_aggiungere"
     },
@@ -9033,11 +9929,36 @@
       "Edmondo Grassi"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0162212SPS07XSPS11I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Immaginari",
+       "autori": "D’Amato M.",
+       "editore": "FrancoAngeli",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "D’Amato M. (2021), Immaginari, FrancoAngeli, Milano."
+      },
+      {
+       "titolo": "Per una sociologia algomorfica",
+       "autori": "Grassi E.",
+       "editore": "FrancoAngeli",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Grassi E. (2024), Per una sociologia algomorfica, FrancoAngeli, Milano."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-dellamministrazione-e-dellorganizzazione-l16.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-16-scienze-dell-amministrazione-e-dell-organizzazione-0162212sps07xsps11i",
      "stato_esami": "da_aggiungere"
     },
@@ -9055,11 +9976,108 @@
       "Edmondo Grassi"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0162212SPS07XSPS11",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Immaginari",
+       "autori": "D’Amato M.",
+       "editore": "FrancoAngeli",
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "D’Amato M. (2021), Immaginari, FrancoAngeli, Milano."
+      },
+      {
+       "titolo": "Per una sociologia algomorfica",
+       "autori": "Grassi E.",
+       "editore": "FrancoAngeli",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Grassi E. (2024), Per una sociologia algomorfica, FrancoAngeli, Milano."
+      },
+      {
+       "titolo": "Corso di sociologia",
+       "autori": "Bagnasco A., Barbagli M., Cavalli A.",
+       "editore": "Il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Bagnasco A., Barbagli M., Cavalli A., Corso di sociologia, Il Mulino, Bologna"
+      },
+      {
+       "titolo": "Fondamenti di sociologia",
+       "autori": "Giddens A., Sutton P. W.",
+       "editore": "Il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Giddens A., Sutton P. W., Fondamenti di sociologia, Il Mulino, Bologna"
+      },
+      {
+       "titolo": "Introduzione alla sociologia politica",
+       "autori": "Della Porta D.",
+       "editore": "Il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Della Porta D., Introduzione alla sociologia politica, Il Mulino, Bologna"
+      },
+      {
+       "titolo": "La realtà come costruzione sociale",
+       "autori": "Berger P. L., Luckmann T.",
+       "editore": "Il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Berger P. L., Luckmann T., La realtà come costruzione sociale, Il Mulino, Bologna"
+      },
+      {
+       "titolo": "La distinzione. Critica sociale del gusto",
+       "autori": "Bourdieu P.",
+       "editore": "Il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Bourdieu P., La distinzione. Critica sociale del gusto, Il Mulino, Bologna"
+      },
+      {
+       "titolo": "Weber M., La politica come professione, in Il lavoro intellettuale come professione, Einaudi, Torino",
+       "autori": null,
+       "editore": "Einaudi",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Weber M., La politica come professione, in Il lavoro intellettuale come professione, Einaudi, Torino"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-dellamministrazione-e-dellorganizzazione-l16.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-16-scienze-dell-amministrazione-e-dell-organizzazione-0162212sps07xsps11",
      "stato_esami": "da_aggiungere"
     },
@@ -10160,11 +11178,48 @@
       "Edmondo Grassi"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0162208SPS08I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Per una sociologia algomorfica",
+       "autori": "Grassi E.",
+       "editore": "FrancoAngeli",
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Grassi E. (2024), Per una sociologia algomorfica, FrancoAngeli, Milano"
+      },
+      {
+       "titolo": "Le politiche di welfare, Ranci-Pavolini, il Mulino",
+       "autori": null,
+       "editore": "il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Le politiche di welfare, Ranci-Pavolini, il Mulino"
+      },
+      {
+       "titolo": "Le politiche sociali, Ferrera, il Mulino",
+       "autori": null,
+       "editore": "il Mulino",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Le politiche sociali, Ferrera, il Mulino"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-dellamministrazione-e-dellorganizzazione-l16.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-16-scienze-dell-amministrazione-e-dell-organizzazione-0162208sps08i",
      "stato_esami": "da_aggiungere"
     }
@@ -10398,11 +11453,24 @@
       "Emanuela Colla"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0222506BIO13I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Becker Il mondo della cellula. J Hardin, JP Lodolce X edizione. Pearson",
+       "autori": null,
+       "editore": "JP Lodolce X edizione. Pearson",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Becker Il mondo della cellula. J Hardin, JP Lodolce X edizione. Pearson"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-motorie.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-22-scienze-motorie-0222506bio13i",
      "stato_esami": "da_aggiungere"
     },
@@ -10713,11 +11781,36 @@
       "Mauro Lombardo"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0222206MED13I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Endocrinologia e attività motorie, Trimarchi F., Lenzi A., Lombardi G., Martino E.; Edizioni Edra. Endocrinologia Clinica, Monaco F., Società Editrice Universo.",
+       "autori": null,
+       "editore": "Edizioni Edra. Endocrinologia Clinica",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Endocrinologia e attività motorie, Trimarchi F., Lenzi A., Lombardi G., Martino E.; Edizioni Edra. Endocrinologia Clinica, Monaco F., Società Editrice Universo."
+      },
+      {
+       "titolo": "Fondamenti di Alimentazione e Nutrizione Umana",
+       "autori": null,
+       "editore": null,
+       "anno": 2020,
+       "edizione": null,
+       "isbn": "9788893852258",
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "“Fondamenti di Alimentazione e Nutrizione Umana” - Autore: Pignatti Editore: Esculapio Data di Pubblicazione: 2020 Edizione: 2 ISBN: 9788893852258 Pagine: 232 Il libro"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-motorie.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-22-scienze-motorie-0222206med13i",
      "stato_esami": "da_aggiungere"
     },
@@ -11030,11 +12123,60 @@
       "Maria Francesca De Pandis"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0222506MED34XMED09",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Manuale di Medicina dello Sport con elementi di traumatologia e pronto soccorso",
+       "autori": "Paolo Zeppilli",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Paolo Zeppilli, Manuale di Medicina dello Sport con elementi di traumatologia e pronto soccorso"
+      },
+      {
+       "titolo": "Medicina dello Sport",
+       "autori": "Ricciardi -Sturla – Vescovi",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Ricciardi -Sturla – Vescovi, Medicina dello Sport"
+      },
+      {
+       "titolo": "Medico del Calcio: il manuale",
+       "autori": "Piero Volpi",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Piero Volpi, Medico del Calcio: il manuale"
+      },
+      {
+       "titolo": "Guida completa all’alimentazione sportiva",
+       "autori": "Anita Bean -Matteo Pincella",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Anita Bean -Matteo Pincella, Guida completa all’alimentazione sportiva"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-motorie.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-22-scienze-motorie-0222506med34xmed09",
      "stato_esami": "da_aggiungere"
     },
@@ -11246,11 +12388,24 @@
      "curriculum": "Piano Statutario",
      "docenti": [],
      "url": "https://www.uniroma5.it/insegnamenti/0222508MEDF01XMEDF02",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Bellucci M., Cilia G., Padua E., Pantanella L., Panzarino M. (2022) La terminologia tecnica del movimento umano. Calzetti Mariucci ISBN 8860286743 Per gli studenti San Raffaele è previsto uno sconto, acquistando il libro sul sito dell'editore Calzetti e Mariucci e inserendo il codice UNISANRAFFAELE",
+       "autori": null,
+       "editore": null,
+       "anno": 2022,
+       "edizione": null,
+       "isbn": "8860286743",
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Bellucci M., Cilia G., Padua E., Pantanella L., Panzarino M. (2022) La terminologia tecnica del movimento umano. Calzetti Mariucci ISBN 8860286743 Per gli studenti San Raffaele è previsto uno sconto, acquistando il libro sul sito dell'editore Calzetti e Mariucci e inserendo il codice UNISANRAFFAELE"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-motorie.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-22-scienze-motorie-0222508medf01xmedf02",
      "stato_esami": "da_aggiungere"
     },
@@ -11680,11 +12835,96 @@
       "Roberta Danieli"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0222512MED33XMED36I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Oliva F. Muoviamoci! I benefici di una vita in movimento (Let’s Scienze!) IBSA Foundation Carrocci editore (28 febbraio 2021)",
+       "autori": null,
+       "editore": null,
+       "anno": 2021,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Oliva F. Muoviamoci! I benefici di una vita in movimento (Let’s Scienze!) IBSA Foundation Carrocci editore (28 febbraio 2021)"
+      },
+      {
+       "titolo": "Paolo Tranquilli Leali Manuale di Ortopedia e Traumatologia Società Italiana di Ortopedia e Traumatologia. Pacini Editore 2022.",
+       "autori": null,
+       "editore": null,
+       "anno": 2022,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Paolo Tranquilli Leali Manuale di Ortopedia e Traumatologia Società Italiana di Ortopedia e Traumatologia. Pacini Editore 2022."
+      },
+      {
+       "titolo": "Brotzman-Wilk : Manuale di riabilitazione in ortopedia, 2 ed it . Elsevier-Masson , Milano 2008",
+       "autori": null,
+       "editore": "2 ed it . Elsevier-Masson",
+       "anno": 2008,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Brotzman-Wilk : Manuale di riabilitazione in ortopedia, 2 ed it . Elsevier-Masson , Milano 2008"
+      },
+      {
+       "titolo": "Physical rehabilitation of the injured atlete",
+       "autori": "Andrews R., Harrelson G.L., Wilk K.E.",
+       "editore": "Elsevier-Saunders",
+       "anno": 2012,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Andrews R., Harrelson G.L., Wilk K.E., Physical rehabilitation of the injured atlete, 4Th edition, Elsevier-Saunders, Philadelphia 2012."
+      },
+      {
+       "titolo": "Apparato locomotore, anatomia funzionale",
+       "autori": "Geuna S., Giacobini G., Giannetti S., et al",
+       "editore": "Edizioni minerva medica",
+       "anno": 2004,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Geuna S., Giacobini G., Giannetti S., et al. Apparato locomotore, anatomia funzionale. Edizioni minerva medica, Torino 2004."
+      },
+      {
+       "titolo": "Solarino M. Principi di diagnostica per Immagini nella medicina dello sport, Edises 2014",
+       "autori": null,
+       "editore": "Edises 2014",
+       "anno": 2014,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Solarino M. Principi di diagnostica per Immagini nella medicina dello sport, Edises 2014"
+      },
+      {
+       "titolo": "Passariello, compendio di Radiologia, Idelson 2010",
+       "autori": null,
+       "editore": "Idelson 2010",
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Passariello, compendio di Radiologia, Idelson 2010"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/triennale/scienze-motorie.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-l-22-scienze-motorie-0222512med33xmed36i",
      "stato_esami": "da_aggiungere"
     }
@@ -12641,11 +13881,24 @@
       "Serena Sapienza"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0372506LLIN13",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Ladislao Mittner, Storia della letteratura tedesca, Einaudi, Torino, voll. III–V.",
+       "autori": null,
+       "editore": "Einaudi",
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Ladislao Mittner, Storia della letteratura tedesca, Einaudi, Torino, voll. III–V."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/lingue-e-culture-straniere-per-lera-digitale-scuola-societa-e-professioni",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-37-lingue-e-culture-straniere-per-l-era-digitale-scuola-societa-0372506llin13",
      "stato_esami": "da_aggiungere"
     },
@@ -12662,11 +13915,24 @@
       "Milica Mariankovic"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0372506LLIN04",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Y. Gourvennec, H. Kratiroff, Le glossaire du digital, Éditions Eyrolles, 2024.",
+       "autori": null,
+       "editore": null,
+       "anno": 2024,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Y. Gourvennec, H. Kratiroff, Le glossaire du digital, Éditions Eyrolles, 2024."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/lingue-e-culture-straniere-per-lera-digitale-scuola-societa-e-professioni",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-37-lingue-e-culture-straniere-per-l-era-digitale-scuola-societa-0372506llin04",
      "stato_esami": "da_aggiungere"
     },
@@ -13539,11 +14805,24 @@
       "Giovanna Capilli"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0772212INF01XIUS01I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Capilli G., Diritto Privato Sanitario. Fondamenti, Pacini, 2025",
+       "autori": null,
+       "editore": null,
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Capilli G., Diritto Privato Sanitario. Fondamenti, Pacini, 2025"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/management-e-consulenza-aziendale.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-77-management-e-consulenza-aziendale-0772212inf01xius01i",
      "stato_esami": "da_aggiungere"
     },
@@ -13581,11 +14860,72 @@
       "Pierpaolo Luciano"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0772206SECSP06I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Health Economics",
+       "autori": "Phelps C.E.",
+       "editore": "Harper Collins",
+       "anno": 1992,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Phelps C.E., Health Economics, Harper Collins, New York, 1992"
+      },
+      {
+       "titolo": "Jacobs R., Smith P.C., Street A., Measuring Efficiency in Health Care – Analytic Tecniques and Health Policy, Cambridge, 2006",
+       "autori": null,
+       "editore": "Cambridge",
+       "anno": 2006,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Jacobs R., Smith P.C., Street A., Measuring Efficiency in Health Care – Analytic Tecniques and Health Policy, Cambridge, 2006"
+      },
+      {
+       "titolo": "Drummond M.F., Stoddart G.R. e Torrance G.W., Metodi per la valutazione economica dei programmi sanitari, 3° edizione, Il Pensiero Scientifico Italiano, 2009",
+       "autori": null,
+       "editore": null,
+       "anno": 2009,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Drummond M.F., Stoddart G.R. e Torrance G.W., Metodi per la valutazione economica dei programmi sanitari, 3° edizione, Il Pensiero Scientifico Italiano, 2009"
+      },
+      {
+       "titolo": "Dirindin N., Vineis P., Elementi di Economia Sanitaria, Mulino, 1999",
+       "autori": null,
+       "editore": "Mulino",
+       "anno": 1999,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Dirindin N., Vineis P., Elementi di Economia Sanitaria, Mulino, 1999"
+      },
+      {
+       "titolo": "Health Economics: Fundamentals and Flow of Funds",
+       "autori": "Getzen T.E.",
+       "editore": "J. Wiley & Sons.New York",
+       "anno": 1997,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Getzen T.E., Health Economics: Fundamentals and Flow of Funds, J. Wiley & Sons.New York, 1997"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/management-e-consulenza-aziendale.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-77-management-e-consulenza-aziendale-0772206secsp06i",
      "stato_esami": "da_aggiungere"
     },
@@ -13749,11 +15089,36 @@
       "Maria Menshikova"
      ],
      "url": "https://www.uniroma5.it/insegnamenti/0772206SECSP10II",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Mottura, P (2011). Banche. Strategie, organizzazione e concentrazioni. Milano, Egea",
+       "autori": null,
+       "editore": "Egea",
+       "anno": 2011,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Mottura, P (2011). Banche. Strategie, organizzazione e concentrazioni. Milano, Egea"
+      },
+      {
+       "titolo": "Baravelli, M (1992).La gestione strategica delle risorse umane nelle istituioni creditizie\" in Costa G. Manuale di Gestione del personale, Torino: Utet Rossignoli, C.,",
+       "autori": null,
+       "editore": "Torino: Utet Rossignoli",
+       "anno": 1992,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Baravelli, M (1992).La gestione strategica delle risorse umane nelle istituioni creditizie\" in Costa G. Manuale di Gestione del personale, Torino: Utet Rossignoli, C.,"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/management-e-consulenza-aziendale.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-77-management-e-consulenza-aziendale-0772206secsp10ii",
      "stato_esami": "da_aggiungere"
     },
@@ -15854,11 +17219,120 @@
      "curriculum": null,
      "docenti": [],
      "url": "https://www.uniroma5.it/insegnamenti/0672512MEDF01XMEDF02II",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "American College of Sports Medicine, ACSM Linee Guida per la valutazione funzionale e la prescrizione dell’esercizio fisico, Calzetti Mariucci Editore, Perugia, 2025",
+       "autori": null,
+       "editore": "Calzetti Mariucci Editore",
+       "anno": 2025,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "American College of Sports Medicine, ACSM Linee Guida per la valutazione funzionale e la prescrizione dell’esercizio fisico, Calzetti Mariucci Editore, Perugia, 2025"
+      },
+      {
+       "titolo": "L’allenamento della forza a bassa velocità: il metodo della serie lenta a scalare",
+       "autori": "Alberti G., Garufi M., Silvaggi N",
+       "editore": null,
+       "anno": 2012,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Alberti G., Garufi M., Silvaggi N.“L’allenamento della forza a bassa velocità: il metodo della serie lenta a scalare” Calzetti e Mariucci Editori, luglio 2012"
+      },
+      {
+       "titolo": "Bambini in Movimento",
+       "autori": "Bernardi M., Bertolucci C., Canali V., Conte R., Mainardi C., Tasco A., Volta E., Zoni E",
+       "editore": null,
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Bernardi M., Bertolucci C., Canali V., Conte R., Mainardi C., Tasco A., Volta E., Zoni E. : “Bambini in Movimento”, Calzetti e Mariucci Editori, 2013"
+      },
+      {
+       "titolo": "Fitness cardiometabolico: il manuale",
+       "autori": "P.M.Casali-L.Marin-M.Vendoni",
+       "editore": null,
+       "anno": 2008,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "P.M.Casali-L.Marin-M.Vendoni : “Fitness cardiometabolico: il manuale”, Calzetti e Mariucci Editori, 2008"
+      },
+      {
+       "titolo": "Il Manuale del personal Trainer",
+       "autori": "NSCA",
+       "editore": null,
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "NSCA.: “Il Manuale del personal Trainer” – Calzetti-Mariucci; Perugia, 2010."
+      },
+      {
+       "titolo": "Esercizi per l’allenamento in palestra",
+       "autori": "NSCA",
+       "editore": "Edizioni Correre",
+       "anno": 2013,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "NSCA.: “Esercizi per l’allenamento in palestra” – Calzetti-Mariucci; Perugia, 2010. • Sannicandro I. :” Attività motorie per i Senior”, Edizioni Correre, 2013"
+      },
+      {
+       "titolo": "L’allenamento ottimale",
+       "autori": "Weineck J",
+       "editore": null,
+       "anno": 2009,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Weineck J.: “L’allenamento ottimale” – Calzetti-Mariucci; Perugia, 2009"
+      },
+      {
+       "titolo": "Fisiologia dell’esercizio fisico e dello sport",
+       "autori": "Wilmore J.H., Costill D.L",
+       "editore": null,
+       "anno": 2005,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Wilmore J.H., Costill D.L.: “Fisiologia dell’esercizio fisico e dello sport” – Calzetti-Mariucci; Perugia, 2005."
+      },
+      {
+       "titolo": "Test per lo sport e l’attività fisica",
+       "autori": "Winter E.M: et al",
+       "editore": null,
+       "anno": 2010,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Winter E.M: et al. : “Test per lo sport e l’attività fisica”, edizione italiana a cura di Roi G.S. – Calzetti-Mariucci; Perugia, 2010."
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/scienze-e-tecniche-delle-attivita-motorie-preventive-e-adattate.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-67-scienze-e-tecniche-delle-attivita-motorie-preventive-e-adatt-0672512medf01xmedf02ii",
      "stato_esami": "da_aggiungere"
     },
@@ -16074,11 +17548,24 @@
      "curriculum": null,
      "docenti": [],
      "url": "https://www.uniroma5.it/insegnamenti/0672512MEDF01XMEDF02I",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Bosco C. La Forza Muscolare-. Aspetti Fisiologici ed Applicazioni Pratiche - Società Stampa Sportiva – Roma Edizioni diverse",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": "consigliato",
+       "note": null,
+       "citazione": "Bosco C. La Forza Muscolare-. Aspetti Fisiologici ed Applicazioni Pratiche - Società Stampa Sportiva – Roma Edizioni diverse"
+      }
+     ],
      "esami": [],
      "fonte": "https://www.uniroma5.it/magistrale/scienze-e-tecniche-delle-attivita-motorie-preventive-e-adattate.html",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "uniroma5-lm-67-scienze-e-tecniche-delle-attivita-motorie-preventive-e-adatt-0672512medf01xmedf02i",
      "stato_esami": "da_aggiungere"
     }

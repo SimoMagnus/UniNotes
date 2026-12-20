@@ -299059,7 +299059,7 @@
      ],
      "fonte": "https://unibg.esse3.cineca.it/Guide/PaginaListaAppelli.do",
      "verificato_il": "2026-12-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "id": "unibg-lm-31-ingegneria-gestionale-37154-eng3",
      "stato_esami": "completo",
      "periodo_fonte": "https://unibg.coursecatalogue.cineca.it/insegnamenti/2025/8864_45159_15797/2023/8907?coorte=2024",
@@ -406355,7 +406355,21 @@
       "Morganti Francesca"
      ],
      "url": "https://unibg.coursecatalogue.cineca.it/insegnamenti/2026/9218_50182_40900/2025/9107?coorte=2025",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Psicologia dell'invecchiamento e qualità della vita : salute, fragilità, demenze",
+       "autori": "Francesca Morganti",
+       "editore": "Carocci",
+       "anno": 2022,
+       "edizione": null,
+       "isbn": "9788829013555",
+       "lingua": null,
+       "tipo": null,
+       "note": "Dalla bibliografia Leganto dell'a.a. 2024/25 dello stesso insegnamento: quella del 2026/27 non è ancora pubblicata",
+       "citazione": "Francesca Morganti, Psicologia dell'invecchiamento e qualità della vita : salute, fragilità, demenze, Carocci, 2022",
+       "fonte": "https://readings.unibg.it/leganto/public/39BRG_INST/lists?courseCode=64071"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -406408,7 +406422,7 @@
      ],
      "fonte": "https://unibg.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-20",
-     "stato_libri": "da_aggiungere",
+     "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unibg-lm-51-psicologia-clinica-100r006-a2",
      "stato_esami": "completo",
