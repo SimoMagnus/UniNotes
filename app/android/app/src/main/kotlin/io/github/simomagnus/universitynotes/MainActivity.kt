@@ -43,6 +43,9 @@ import io.github.simomagnus.universitynotes.widgets.WidgetSupport
  * Ottavo canale: «Apri con…» con la scelta dell'app (OpenWith.kt):
  * `openWith` {path}.
  *
+ * Nono canale: notifica multimediale delle registrazioni riascoltate
+ * (PlaybackControls.kt): `update`, `clear`; verso Flutter, `command`.
+ *
  * L'app non ha un tasto per disinstallarsi: lo fa il sistema.
  */
 class MainActivity : FlutterActivity() {
@@ -54,6 +57,8 @@ class MainActivity : FlutterActivity() {
     private var calendar: UniNotesCalendar? = null
     private var calendarChannel: MethodChannel? = null
     private var openWithChannel: MethodChannel? = null
+    private var playbackChannel: MethodChannel? = null
+    private var onPlaybackCommand: ((Map<String, Any?>) -> Unit)? = null
     private var pendingRoute: String? = null
 
     /** Avvisi verso il motore di questa attività (vedi cleanUpFlutterEngine). */
@@ -212,6 +217,18 @@ class MainActivity : FlutterActivity() {
         // Sincronizzazione con OneDrive e Google Drive anche con l'app in
         // background (vedi BackgroundSync.kt).
         BackgroundSync.attach(applicationContext, flutterEngine)
+        // Notifica multimediale del riascolto (vedi PlaybackControls.kt).
+        playbackChannel = MethodChannel(
+            flutterEngine.dartExecutor.binaryMessenger,
+            PlaybackControls.CHANNEL,
+        ).also { ch ->
+            ch.setMethodCallHandler { call, result ->
+                PlaybackControls.handle(applicationContext, call, result)
+            }
+            val command: (Map<String, Any?>) -> Unit = { ch.invokeMethod("command", it) }
+            onPlaybackCommand = command
+            PlaybackControls.onCommand = command
+        }
         // «Apri con…»: scelta dell'app (vedi OpenWith.kt).
         openWithChannel = MethodChannel(
             flutterEngine.dartExecutor.binaryMessenger,
@@ -317,6 +334,15 @@ class MainActivity : FlutterActivity() {
         calendar = null
         openWithChannel?.setMethodCallHandler(null)
         openWithChannel = null
+        playbackChannel?.setMethodCallHandler(null)
+        playbackChannel = null
+        // senza questo motore non suona più nulla: via la notifica (solo se
+        // è ancora di questa attività)
+        if (PlaybackControls.onCommand === onPlaybackCommand) {
+            PlaybackControls.onCommand = null
+            PlaybackControls.clear(applicationContext)
+        }
+        onPlaybackCommand = null
         BackgroundSync.detach(flutterEngine)
         super.cleanUpFlutterEngine(flutterEngine)
     }

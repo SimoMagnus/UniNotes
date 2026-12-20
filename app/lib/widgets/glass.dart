@@ -3,6 +3,7 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart' show listEquals;
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show ScrollDirection;
 
 import '../core/feedback/feedback_service.dart';
 import '../core/feedback/motion.dart';
@@ -420,6 +421,11 @@ class GlowFab extends StatefulWidget {
 }
 
 class _GlowFabState extends State<GlowFab> with WidgetsBindingObserver {
+  /// Solo icona mentre si scorre verso il basso (C-8): il pulsante intero
+  /// copriva righe e bollini; torna intero risalendo o in cima.
+  bool _compact = false;
+  ScrollNotificationObserverState? _scrolls;
+
   @override
   void initState() {
     super.initState();
@@ -427,7 +433,40 @@ class _GlowFabState extends State<GlowFab> with WidgetsBindingObserver {
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // gli scorrimenti del contenuto dello Scaffold (come per l'AppBar)
+    final next = ScrollNotificationObserver.maybeOf(context);
+    if (next != _scrolls) {
+      _scrolls?.removeListener(_onScroll);
+      _scrolls = next?..addListener(_onScroll);
+    }
+  }
+
+  void _onScroll(ScrollNotification n) {
+    if (n.metrics.axis != Axis.vertical) return;
+    bool? compact;
+    if (n is UserScrollNotification) {
+      compact = switch (n.direction) {
+        ScrollDirection.reverse => true,
+        ScrollDirection.forward => false,
+        ScrollDirection.idle => null,
+      };
+    }
+    // in cima torna intero (l'avviso del gesto arriva prima che la lista
+    // si sposti: conta solo dopo, con gli aggiornamenti)
+    if (n is ScrollUpdateNotification &&
+        n.metrics.pixels <= n.metrics.minScrollExtent) {
+      compact = false;
+    }
+    if (compact != null && compact != _compact && mounted) {
+      setState(() => _compact = compact!);
+    }
+  }
+
+  @override
   void dispose() {
+    _scrolls?.removeListener(_onScroll);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -491,7 +530,10 @@ class _GlowFabState extends State<GlowFab> with WidgetsBindingObserver {
             stops: const [0, 0.52, 1],
           ),
         ),
+        // un solo pulsante (due insieme avrebbero lo stesso heroTag): il
+        // passaggio è secco, senza animare la misura
         child: FloatingActionButton.extended(
+          isExtended: !_compact,
           onPressed: widget.onPressed == null
               ? null
               : () {
@@ -502,7 +544,15 @@ class _GlowFabState extends State<GlowFab> with WidgetsBindingObserver {
           icon: widget.icon,
           label: widget.label,
           heroTag: widget.heroTag,
-          tooltip: widget.tooltip,
+          // solo icona: il nome resta per il lettore di schermo
+          tooltip:
+              widget.tooltip ??
+              (_compact
+                  ? switch (widget.label) {
+                      final Text t => t.data,
+                      _ => null,
+                    }
+                  : null),
           backgroundColor: Colors.transparent,
         ),
       ),

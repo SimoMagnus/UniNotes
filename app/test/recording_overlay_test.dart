@@ -189,8 +189,8 @@ void main() {
       }
       expect(s.recorder.active, isFalse);
       expect(find.text('Analisi matematica I'), findsNothing);
-      // (orario con «:» anche per le registrazioni di prima)
-      expect(trashed.single.title, '2026-10-12 08:30 Lezione');
+      // come nelle card: data e ora del nome, sotto il resto («Lezione»)
+      expect(trashed.single.title, '12-10-2026, 08:30 · Lezione');
       expect(trashed.single.isAudio, isTrue);
       // la prossima volta non si chiede più (si ripristina dalle
       // Impostazioni: chiavi «dont_ask_»)
@@ -291,7 +291,11 @@ void main() {
         }
       }
       expect(s.recorder.active, isFalse);
-      expect(trashed.single.title, 'Lezione');
+      // nome scelto dall'utente: data e ora dell'inizio, poi il nome
+      expect(
+        trashed.single.title,
+        matches(RegExp(r'^\d{2}-\d{2}-\d{4}, \d{2}:\d{2} · Lezione$')),
+      );
       expect(trashed.single.isAudio, isTrue);
       expect(find.text('Pronto a registrare'), findsOneWidget);
       await t.pump(const Duration(seconds: 5));

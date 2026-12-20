@@ -13,6 +13,7 @@ import '../../models/attachment.dart';
 import '../../models/course.dart';
 import '../../widgets/common.dart';
 import '../../widgets/undo_snack_bar.dart';
+import '../notes/lesson_names.dart';
 import '../notes/note_viewer_screen.dart';
 import '../notes/notes_store.dart';
 import '../reader/open_choice.dart';
@@ -199,7 +200,10 @@ Future<void> attachNoteToStudy(
     context: context,
     builder: (c) => SimpleDialog(
       title: Text(
-        tr('Allega «${note.title}» a…', 'Attach "${note.title}" to…'),
+        tr(
+          'Allega «${lessonTitleNow(note).line}» a…',
+          'Attach "${lessonTitleNow(note).line}" to…',
+        ),
       ),
       children: [
         for (final m in modules) ...[
@@ -233,7 +237,7 @@ Future<void> attachNoteToStudy(
     Attachment(
       moduleId: target.$1,
       topicId: target.$2,
-      title: '${note.folder.dirName} – ${note.title}',
+      title: noteAttachmentTitle(note),
       path: note.file.path,
       createdAt: DateTime.now(),
     ),
@@ -358,7 +362,7 @@ Future<void> attachTo(
     final chosen = await chooseAttachmentKinds(
       context,
       count: picked.length,
-      name: picked.first.title,
+      name: lessonTitleNow(picked.first).line,
     );
     if (chosen == null) return;
     kinds = chosen;
@@ -367,7 +371,7 @@ Future<void> attachTo(
         Attachment(
           moduleId: topicId == null ? moduleId : null,
           topicId: topicId,
-          title: '${n.folder.dirName} – ${n.title}',
+          title: noteAttachmentTitle(n),
           path: n.file.path,
           createdAt: DateTime.now(),
           kinds: kinds,
@@ -551,6 +555,17 @@ class _KindDialogState extends State<_KindDialog> {
   }
 }
 
+/// Titolo salvato dell'allegato di un appunto, come nelle card del corso
+/// («Riassunto 16-12-2026, 10:30 · Appunti Rossi», «Nota 05-10-2026,
+/// 08:30»); le registrazioni, che non hanno una parola davanti, con la
+/// cartella («Registrazioni – 16-12-2026, 10:30»).
+String noteAttachmentTitle(NoteFile n) {
+  final shown = lessonTitleNow(n).line;
+  return n.folder == NoteFolder.recordings
+      ? '${n.folder.dirName} – $shown'
+      : shown;
+}
+
 class _NotePicker extends StatefulWidget {
   const _NotePicker(this.notes);
   final Map<NoteFolder, List<NoteFile>> notes;
@@ -561,6 +576,12 @@ class _NotePicker extends StatefulWidget {
 
 class _NotePickerState extends State<_NotePicker> {
   final _selected = <NoteFile>{};
+
+  /// Nomi come nelle card del corso, letti una volta all'apertura.
+  late final _names = <NoteFile, LessonTitle>{
+    for (final list in widget.notes.values)
+      for (final n in list) n: lessonTitleNow(n),
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -597,7 +618,10 @@ class _NotePickerState extends State<_NotePicker> {
                       CheckboxListTile(
                         dense: true,
                         value: _selected.contains(n),
-                        title: Text(n.title),
+                        title: Text(_names[n]!.title),
+                        subtitle: _names[n]!.own == null
+                            ? null
+                            : Text(_names[n]!.own!),
                         secondary: Icon(
                           n.isAudio ? Icons.graphic_eq : Icons.article_outlined,
                         ),

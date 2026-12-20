@@ -207,4 +207,47 @@ void main() {
       expect((await repo.allAttachments()).single.title, 'altro');
     },
   );
+
+  test(
+    'rinomina di una lezione: titoli degli allegati vecchi e nuovi',
+    () async {
+      final m = await repo.insertModule(
+        StudyModule(courseId: analisi, name: 'A'),
+      );
+      final now = DateTime(2026, 12, 20);
+      // titolo salvato prima del 20/12/2026 e titolo come le card
+      await repo.insertAttachment(
+        Attachment(
+          moduleId: m,
+          title: 'Riassunti – 2026-12-16 10:30',
+          path: '/a/Riassunti/2026-12-16 10꞉30.md',
+          createdAt: now,
+        ),
+      );
+      await repo.insertAttachment(
+        Attachment(
+          moduleId: m,
+          title: 'Trascrizione 16-12-2026, 10:30',
+          path: '/a/Trascrizioni/2026-12-16 10꞉30.md',
+          createdAt: now,
+        ),
+      );
+      await repo.renameAttachmentPaths(
+        {
+          '/a/Riassunti/2026-12-16 10꞉30.md': '/a/Riassunti/Integrali.md',
+          '/a/Trascrizioni/2026-12-16 10꞉30.md': '/a/Trascrizioni/Integrali.md',
+        },
+        oldName: '2026-12-16 10꞉30',
+        newName: 'Integrali',
+        oldTitle: '2026-12-16 10:30',
+        newTitle: 'Integrali',
+        oldShown: '16-12-2026, 10:30',
+        newShown: '16-12-2026, 10:30 · Integrali',
+      );
+      expect((await repo.attachmentsOfCourse(analisi)).map((a) => a.title), [
+        'Riassunti – Integrali',
+        'Trascrizione 16-12-2026, 10:30 · Integrali',
+      ]);
+    },
+  );
 }

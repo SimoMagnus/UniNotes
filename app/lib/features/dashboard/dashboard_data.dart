@@ -13,6 +13,7 @@ import '../../models/exam.dart';
 import '../../models/study.dart';
 import '../../utils/dates.dart';
 import '../../utils/grade_math.dart';
+import '../notes/lesson_names.dart';
 import '../notes/lesson_transcripts.dart';
 import '../notes/notes_store.dart';
 import '../study/course_groups.dart';
@@ -46,10 +47,18 @@ class RecentRecording {
     required this.course,
     required this.file,
     required this.transcripts,
+    this.shown,
   });
   final Course course;
   final NoteFile file;
   final LessonTranscripts transcripts;
+
+  /// Nome già letto (vedi [title]).
+  final LessonTitle? shown;
+
+  /// Nome come nell'elenco del corso («16-12-2026, 10:30», sotto il nome
+  /// scelto dall'utente).
+  LessonTitle get title => shown ?? lessonTitle(file);
 }
 
 /// Tutto ciò che serve alla Home, caricato in una volta.
@@ -237,6 +246,7 @@ class DashboardData {
           RecentRecording(
             course: c,
             file: f,
+            shown: await lessonTitleOf(f),
             transcripts: await loadLessonTranscripts(
               Directory(
                 p.join(

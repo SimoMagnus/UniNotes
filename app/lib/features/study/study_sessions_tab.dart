@@ -13,13 +13,16 @@ import '../../models/course.dart';
 import '../../models/study.dart';
 import '../../widgets/common.dart';
 import '../../widgets/glass.dart';
+import '../../widgets/section_active.dart';
 import 'attachments.dart';
 import 'course_catalog.dart';
+import '../../widgets/fit_segmented.dart';
 import 'focus/focus_cards.dart';
 import 'focus/focus_screen.dart';
 import 'focus/focus_service.dart';
 import 'focus/focus_setup.dart';
 import 'study_stats.dart';
+import 'session_bar.dart';
 import 'study_timer.dart';
 import 'study_widgets.dart';
 import '../../core/i18n/lang.dart';
@@ -189,7 +192,10 @@ class _StudySessionsTabState extends State<StudySessionsTab> {
       if (!mounted) return;
       final card = _clockKey.currentContext;
       if (card != null) {
-        if (ModalRoute.of(context)?.isCurrent ?? true) {
+        // in cima alla sua pila e nella sezione visibile (su desktop la
+        // pagina in cima a una sezione nascosta è comunque «corrente»)
+        if ((ModalRoute.of(context)?.isCurrent ?? true) &&
+            SectionActive.of(context)) {
           StudySessionsTab._stopwatchPendingAt = null;
         }
         // le card sopra finiscono di caricarsi dopo (file, moduli): per un
@@ -212,6 +218,38 @@ class _StudySessionsTabState extends State<StudySessionsTab> {
       _revealStopwatch(attempt + 1);
     });
     WidgetsBinding.instance.scheduleFrame();
+  }
+
+  /// Elenco (per sapere se i comandi del cronometro sono sullo schermo).
+  final _listKey = GlobalKey();
+
+  /// I comandi in fondo alla card del cronometro sono sullo schermo.
+  bool _clockInView = false;
+  bool _clockCheckQueued = false;
+
+  /// Dopo il prossimo disegno: la card del cronometro (con i suoi comandi,
+  /// in fondo) è tutta nell'elenco visibile? Se no compare la barra.
+  void _scheduleClockCheck() {
+    if (_clockCheckQueued) return;
+    _clockCheckQueued = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _clockCheckQueued = false;
+      if (!mounted) return;
+      final card = _clockKey.currentContext?.findRenderObject();
+      final list = _listKey.currentContext?.findRenderObject();
+      var inView = false;
+      if (card is RenderBox &&
+          list is RenderBox &&
+          card.attached &&
+          card.hasSize &&
+          list.hasSize) {
+        final c = card.localToGlobal(Offset.zero) & card.size;
+        final l = list.localToGlobal(Offset.zero) & list.size;
+        // i comandi stanno negli ultimi ~120 px della card
+        inView = c.bottom <= l.bottom + 1 && c.bottom - 120 >= l.top;
+      }
+      if (inView != _clockInView) setState(() => _clockInView = inView);
+    });
   }
 
   /// Fino a quando la card del cronometro resta in vista se l'elenco cambia
@@ -346,11 +384,38 @@ class _StudySessionsTabState extends State<StudySessionsTab> {
             ],
           );
         }
+        // cronometro in corso con la sua card fuori schermo: in
+        // fondo la barra con tempo e comandi (Pausa, Riprendi, Salva…)
+        final running = _sw.isActive;
+        if (running) _scheduleClockCheck();
         return NotificationListener<Notification>(
-          onNotification: _keepClockInView,
-          child: ListView(
-            padding: const EdgeInsets.only(top: 8, bottom: 32),
-            children: [goal, choice, files, clockCard],
+          onNotification: (n) {
+            if (n is ScrollMetricsNotification ||
+                n is ScrollUpdateNotification ||
+                n is ScrollEndNotification) {
+              _scheduleClockCheck();
+            }
+            return _keepClockInView(n);
+          },
+          child: Stack(
+            key: _listKey,
+            children: [
+              ListView(
+                padding: EdgeInsets.only(
+                  top: 8,
+                  bottom: 32 + (running ? SessionBar.reserve : 0),
+                ),
+                children: [goal, choice, files, clockCard],
+              ),
+              // tutta l'altezza dell'elenco: la barra sta in fondo e, se
+              // non ci sta, si rimpicciolisce (telefono basso girato)
+              Positioned.fill(
+                child: SessionBar(
+                  visible: running && !_clockInView,
+                  onSave: saveStopwatch,
+                ),
+              ),
+            ],
           ),
         );
       },
@@ -712,18 +777,19 @@ class _ClockCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            SegmentedButton<StudyClock>(
+            // non va mai a capo (al 200% era «Cronomet-ro»)
+            FitSegmentedButton<StudyClock>(
               showSelectedIcon: false,
               segments: [
-                ButtonSegment(
+                FitSegment(
                   value: StudyClock.stopwatch,
-                  icon: const Icon(Icons.timer_outlined),
-                  label: Text(tr('Cronometro', 'Stopwatch')),
+                  icon: Icons.timer_outlined,
+                  label: tr('Cronometro', 'Stopwatch'),
                 ),
-                ButtonSegment(
+                FitSegment(
                   value: StudyClock.timer,
-                  icon: const Icon(Icons.hourglass_bottom_rounded),
-                  label: Text(tr('Timer', 'Timer')),
+                  icon: Icons.hourglass_bottom_rounded,
+                  label: tr('Timer', 'Timer'),
                 ),
               ],
               selected: {clock},
@@ -805,47 +871,48 @@ class _LapList extends StatelessWidget {
 }
 
 /// Cronometro: tempo grande, Avvia/Pausa; sotto Elimina e Salva.
-class _StopwatchPanel extends StatelessWidget {
-  const _StopwatchPanel({super.key});
-
-  Future<void> _save(BuildContext context) async {
-    final timer = StudyTimer.instance;
-    final session = timer.stop();
-    if (session == null) {
+/// «Salva» del cronometro (card e barra della sessione).
+Future<void> saveStopwatch(BuildContext context) async {
+  final timer = StudyTimer.instance;
+  final session = timer.stop();
+  if (session == null) {
+    showSnack(
+      context,
+      tr(
+        'Sessione inferiore a un minuto: non salvata.',
+        'Session shorter than a minute: not saved.',
+      ),
+    );
+    return;
+  }
+  final s = context.read<AppServices>();
+  try {
+    await s.study.insertSession(session);
+  } catch (e) {
+    // il tempo torna nel cronometro: si può riprovare
+    timer.putBack(session);
+    if (context.mounted) {
       showSnack(
         context,
-        tr(
-          'Sessione inferiore a un minuto: non salvata.',
-          'Session shorter than a minute: not saved.',
-        ),
-      );
-      return;
-    }
-    final s = context.read<AppServices>();
-    try {
-      await s.study.insertSession(session);
-    } catch (e) {
-      // il tempo torna nel cronometro: si può riprovare
-      timer.putBack(session);
-      if (context.mounted) {
-        showSnack(
-          context,
-          tr('Sessione non salvata: $e', 'Session not saved: $e'),
-        );
-      }
-      return;
-    }
-    s.revision.bump();
-    if (context.mounted) {
-      showSuccessSnack(
-        context,
-        tr(
-          'Sessione salvata: ${formatMinutes(session.durationMinutes)}',
-          'Session saved: ${formatMinutes(session.durationMinutes)}',
-        ),
+        tr('Sessione non salvata: $e', 'Session not saved: $e'),
       );
     }
+    return;
   }
+  s.revision.bump();
+  if (context.mounted) {
+    showSuccessSnack(
+      context,
+      tr(
+        'Sessione salvata: ${formatMinutes(session.durationMinutes)}',
+        'Session saved: ${formatMinutes(session.durationMinutes)}',
+      ),
+    );
+  }
+}
+
+class _StopwatchPanel extends StatelessWidget {
+  const _StopwatchPanel({super.key});
 
   Future<void> _discard(BuildContext context) async {
     final ok = await confirmDialog(
@@ -875,6 +942,7 @@ class _StopwatchPanel extends StatelessWidget {
       children: [
         Text(
           formatElapsed(timer.elapsed),
+          key: const Key('stopwatch-time'),
           textAlign: TextAlign.center,
           style: theme.textTheme.displayMedium?.copyWith(
             fontFeatures: const [FontFeature.tabularFigures()],
@@ -944,7 +1012,7 @@ class _StopwatchPanel extends StatelessWidget {
             Expanded(
               child: FilledButton.tonalIcon(
                 key: const Key('stopwatch-save'),
-                onPressed: timer.isActive ? () => _save(context) : null,
+                onPressed: timer.isActive ? () => saveStopwatch(context) : null,
                 icon: const Icon(Icons.save_outlined),
                 label: Text(tr('Salva', 'Save')),
               ),

@@ -53,6 +53,19 @@ END
 // Icon with lowest ID value placed first to ensure application icon
 // remains consistent on all systems.
 IDI_APP_ICON            ICON                    "resources\\app_icon.ico"
+// Pulsanti dell'anteprima della barra delle applicazioni (media_controls.cpp).
+IDI_MEDIA_INDIETRO30_CHIARO ICON "resources\\media_indietro30_chiaro.ico"
+IDI_MEDIA_INDIETRO15_CHIARO ICON "resources\\media_indietro15_chiaro.ico"
+IDI_MEDIA_PLAY_CHIARO ICON "resources\\media_play_chiaro.ico"
+IDI_MEDIA_PAUSA_CHIARO ICON "resources\\media_pausa_chiaro.ico"
+IDI_MEDIA_AVANTI15_CHIARO ICON "resources\\media_avanti15_chiaro.ico"
+IDI_MEDIA_AVANTI30_CHIARO ICON "resources\\media_avanti30_chiaro.ico"
+IDI_MEDIA_INDIETRO30_SCURO ICON "resources\\media_indietro30_scuro.ico"
+IDI_MEDIA_INDIETRO15_SCURO ICON "resources\\media_indietro15_scuro.ico"
+IDI_MEDIA_PLAY_SCURO ICON "resources\\media_play_scuro.ico"
+IDI_MEDIA_PAUSA_SCURO ICON "resources\\media_pausa_scuro.ico"
+IDI_MEDIA_AVANTI15_SCURO ICON "resources\\media_avanti15_scuro.ico"
+IDI_MEDIA_AVANTI30_SCURO ICON "resources\\media_avanti30_scuro.ico"
 
 
 /////////////////////////////////////////////////////////////////////////////

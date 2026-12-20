@@ -12,11 +12,10 @@ import 'package:university_notes/core/theme/app_theme.dart';
 import 'package:university_notes/features/exams/exams_screen.dart';
 import 'package:university_notes/features/study/study_screen.dart';
 
-/// Schede in alto di Studio su un iPhone stretto (06/12/2026, iPhone 6s a
-/// 375 pt): con le scritte che non stanno a larghezza uguale la barra
-/// diventa scorrevole e stava tutta a sinistra. Se ci stanno, restano
-/// centrate; se non ci stanno (caratteri grandi) partono da sinistra e
-/// scorrono, senza tagli.
+/// Schede in alto di Studio ed Esami sui telefoni stretti (06/12/2026,
+/// iPhone 6s a 375 pt; C-2 del 19/12/2026): tre parti uguali, tutte sullo
+/// schermo, scritte intere (rimpicciolite con i caratteri grandi invece di
+/// far scorrere la barra e nascondere «Medie» o «Statistiche»).
 
 Future<void> _settle(WidgetTester tester) async {
   for (var i = 0; i < 8; i++) {
@@ -70,28 +69,29 @@ void main() {
     return s;
   }
 
-  testWidgets('Studio a 375 px: schede centrate', (tester) async {
+  testWidgets('Studio a 375 px: tre schede intere sullo schermo', (
+    tester,
+  ) async {
     final s = await pumpStudy(tester, 375);
     final bar = tester.widget<TabBar>(find.byType(TabBar));
-    expect(bar.isScrollable, isTrue, reason: 'a 375 px la barra scorre');
+    expect(bar.isScrollable, isFalse, reason: 'la barra non scorre');
     final first = tester.getRect(find.widgetWithText(Tab, 'Argomenti'));
     final last = tester.getRect(find.widgetWithText(Tab, 'Statistiche'));
-    final left = first.left;
-    final right = 375 - last.right;
-    expect(left, greaterThan(4), reason: 'non attaccate a sinistra');
-    expect((left - right).abs(), lessThan(2), reason: 'centrate');
+    expect(first.left, greaterThanOrEqualTo(0));
+    expect(last.right, lessThanOrEqualTo(375));
     expect(tester.takeException(), isNull);
     await tester.runAsync(s.database.close);
   });
 
-  testWidgets('Studio a 300 px con caratteri grandi: partono da sinistra e '
-      'scorrono', (tester) async {
+  testWidgets('Studio a 300 px con caratteri grandi: tutte e tre sullo '
+      'schermo', (tester) async {
     tester.platformDispatcher.textScaleFactorTestValue = 1.6;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     final s = await pumpStudy(tester, 300);
     final first = tester.getRect(find.widgetWithText(Tab, 'Argomenti'));
-    expect(first.left, lessThan(60), reason: 'la prima scheda si vede');
+    final last = tester.getRect(find.widgetWithText(Tab, 'Statistiche'));
     expect(first.left, greaterThanOrEqualTo(0));
+    expect(last.right, lessThanOrEqualTo(300), reason: 'Statistiche si vede');
     expect(tester.takeException(), isNull);
     await tester.runAsync(s.database.close);
   });

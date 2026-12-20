@@ -30,7 +30,9 @@ class FitSegmentedButton<T> extends StatelessWidget {
 
   final List<FitSegment<T>> segments;
   final Set<T> selected;
-  final void Function(Set<T>) onSelectionChanged;
+
+  /// null: segmenti disattivati, come in [SegmentedButton].
+  final void Function(Set<T>)? onSelectionChanged;
   final bool emptySelectionAllowed;
   final bool multiSelectionEnabled;
   final bool showSelectedIcon;

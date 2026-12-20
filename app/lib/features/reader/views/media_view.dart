@@ -8,9 +8,11 @@ import 'package:media_kit_video/media_kit_video.dart';
 import 'package:path/path.dart' as p;
 
 import '../../../core/services/media_guard.dart';
+import '../../../core/services/now_playing.dart';
 import '../../../core/i18n/lang.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../../../widgets/glass.dart';
+import '../../../widgets/playback_presence.dart';
 import '../parsers/text_formats.dart' show formatClock;
 import '../reader_controller.dart';
 import '../reader_document.dart';
@@ -67,6 +69,14 @@ class _MediaViewState extends State<MediaView> {
   double _rate = 1;
   double? _dragging;
   final _transcriptCtl = ReaderPaneController();
+
+  /// La riproduzione per il riquadro «In riproduzione» (desktop: la pagina
+  /// resta viva nella sua sezione mentre se ne guarda un'altra).
+  late final PlaybackEntry _entry = PlaybackEntry(
+    title: () => p.basename(widget.path),
+    onToggle: () => unawaited(_player?.playOrPause()),
+    onPause: () => unawaited(_player?.pause()),
+  );
 
   ReaderPaneController get _c => widget.controller;
 
@@ -131,6 +141,7 @@ class _MediaViewState extends State<MediaView> {
         ..add(
           player.stream.position.listen((d) {
             if (!mounted) return;
+            _entry.setPosition(d);
             setState(() => _pos = d);
             if ((d.inSeconds - _c.position).abs() >= 2) {
               _c.update(() => _c.position = d.inSeconds);
@@ -138,14 +149,18 @@ class _MediaViewState extends State<MediaView> {
           }),
         )
         ..add(
-          player.stream.duration.listen(
-            (d) => mounted ? setState(() => _dur = d) : null,
-          ),
+          player.stream.duration.listen((d) {
+            if (!mounted) return;
+            _entry.setTotal(d);
+            setState(() => _dur = d);
+          }),
         )
         ..add(
-          player.stream.playing.listen(
-            (v) => mounted ? setState(() => _playing = v) : null,
-          ),
+          player.stream.playing.listen((v) {
+            if (!mounted) return;
+            _entry.playing.value = v;
+            setState(() => _playing = v);
+          }),
         )
         ..add(
           player.stream.rate.listen(
@@ -190,6 +205,7 @@ class _MediaViewState extends State<MediaView> {
       ..removeListener(_mirrorFind)
       ..dispose();
     _player?.dispose();
+    _entry.dispose();
     super.dispose();
   }
 
@@ -359,7 +375,10 @@ class _MediaViewState extends State<MediaView> {
       : r.toString().replaceAll('.', tr(',', '.'));
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      PlaybackPresence(entry: _entry, child: _view(context));
+
+  Widget _view(BuildContext context) {
     final player = Column(
       mainAxisSize: MainAxisSize.min,
       children: [

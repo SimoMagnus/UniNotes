@@ -148,11 +148,18 @@ class StudyRepository {
     required String newName,
     String? oldTitle,
     String? newTitle,
+    String? oldShown,
+    String? newShown,
   }) async {
     // [oldTitle]/[newTitle]: il nome come lo vede l'utente (orario con «:»),
     // con cui si salvano i titoli degli allegati nuovi; i titoli di prima
     // finiscono con il nome del file
+    // [oldShown]/[newShown]: data e ora (e il nome scelto dall'utente) come
+    // nei titoli salvati dal 20/12/2026 («Riassunto 16-12-2026, 10:30»)
     String retitle(String title) {
+      if (oldShown != null && newShown != null && title.endsWith(oldShown)) {
+        return title.substring(0, title.length - oldShown.length) + newShown;
+      }
       for (final old in {oldName, ?oldTitle}) {
         if (title.endsWith(old)) {
           return title.substring(0, title.length - old.length) +

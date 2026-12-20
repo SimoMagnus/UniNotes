@@ -319,71 +319,96 @@ void main() {
     h.dispose();
   });
 
-  testWidgets('shell: Impostazioni (Slider) aperta, nascosta e riaperta, poi '
-      'una pagina sopra: nessun aggiornamento rifiutato', (t) async {
-    AppShell.prefetchSections = true;
-    t.view.physicalSize = const Size(1280, 800);
-    t.view.devicePixelRatio = 1;
-    addTearDown(t.view.reset);
-    final h = t.ensureSemantics();
-    final s = AppServices((await t.runAsync(AppDatabase.openInMemory))!);
-    final nav = GlobalKey<NavigatorState>();
-    await t.pumpWidget(
-      Provider<AppServices>.value(
-        value: s,
-        child: MaterialApp(
-          navigatorKey: nav,
-          theme: ThemeData(pageTransitionsTheme: kIosPageTransitions),
-          locale: const Locale('it', 'IT'),
-          supportedLocales: const [Locale('it', 'IT')],
-          localizationsDelegates: const [
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
-          home: const AppShell(),
-        ),
-      ),
-    );
-    await _settle(t, 12);
-    for (final sezione in [
-      'Impostazioni',
-      'Home',
-      'Impostazioni',
-      'Esami',
-      'Impostazioni',
-      'Home',
-    ]) {
-      s.openRoute.call('sezione:$sezione');
-      await _settle(t);
-      if (sezione == 'Impostazioni') {
-        // lo Slider di Aspetto c'è davvero (altrimenti la prova non prova)
-        expect(
-          find.descendant(
-            of: find.byType(SettingsScreen),
-            matching: find.byType(Slider),
-          ),
-          findsWidgets,
-        );
+  // pile: una pila di pagine per sezione (desktop, decisione C-4), con una
+  // pagina con lo Slider aperta in Impostazioni e poi nascosta con lei
+  for (final pile in [false, true]) {
+    testWidgets('shell${pile ? ' con le pile delle sezioni' : ''}: '
+        'Impostazioni (Slider) aperta, nascosta e riaperta, poi '
+        'una pagina sopra: nessun aggiornamento rifiutato', (t) async {
+      AppShell.prefetchSections = true;
+      if (pile) {
+        AppShell.sectionNavigatorsOverride = true;
+        addTearDown(() => AppShell.sectionNavigatorsOverride = null);
       }
-    }
-    // una pagina sopra la shell e ritorno
-    nav.currentState!.push(
-      MaterialPageRoute<void>(
-        builder: (_) => Scaffold(body: Center(child: _slider())),
-      ),
-    );
-    await _settle(t);
-    nav.currentState!.pop();
-    await _settle(t);
-    s.openRoute.call('sezione:Impostazioni');
-    await _settle(t);
-    expect(_controllo.lotti, greaterThan(5));
-    expect(_controllo, _nessunErrore);
-    expect(t.takeException(), isNull);
-    h.dispose();
-    await t.pumpWidget(const SizedBox());
-    await t.pump(const Duration(seconds: 2));
-    await t.runAsync(() => s.database.close());
-  });
+      t.view.physicalSize = const Size(1280, 800);
+      t.view.devicePixelRatio = 1;
+      addTearDown(t.view.reset);
+      final h = t.ensureSemantics();
+      final s = AppServices((await t.runAsync(AppDatabase.openInMemory))!);
+      final nav = GlobalKey<NavigatorState>();
+      await t.pumpWidget(
+        Provider<AppServices>.value(
+          value: s,
+          child: MaterialApp(
+            navigatorKey: nav,
+            theme: ThemeData(pageTransitionsTheme: kIosPageTransitions),
+            locale: const Locale('it', 'IT'),
+            supportedLocales: const [Locale('it', 'IT')],
+            localizationsDelegates: const [
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            home: const AppShell(),
+          ),
+        ),
+      );
+      await _settle(t, 12);
+      for (final sezione in [
+        'Impostazioni',
+        'Home',
+        'Impostazioni',
+        'Esami',
+        'Impostazioni',
+        'Home',
+      ]) {
+        s.openRoute.call('sezione:$sezione');
+        await _settle(t);
+        if (sezione == 'Impostazioni') {
+          // lo Slider di Aspetto c'è davvero (altrimenti la prova non prova)
+          expect(
+            find.descendant(
+              of: find.byType(SettingsScreen),
+              matching: find.byType(Slider),
+            ),
+            findsWidgets,
+          );
+        }
+      }
+      if (pile) {
+        // una pagina con lo Slider nella pila di Impostazioni, poi nascosta
+        s.openRoute.call('sezione:Impostazioni');
+        await _settle(t);
+        Navigator.of(t.element(find.byType(SettingsScreen))).push(
+          MaterialPageRoute<void>(
+            builder: (_) => Scaffold(body: Center(child: _slider())),
+          ),
+        );
+        await _settle(t);
+        expect(nav.currentState!.canPop(), isFalse);
+        for (final sezione in ['Home', 'Impostazioni', 'Esami']) {
+          s.openRoute.call('sezione:$sezione');
+          await _settle(t);
+        }
+      }
+      // una pagina sopra la shell e ritorno
+      nav.currentState!.push(
+        MaterialPageRoute<void>(
+          builder: (_) => Scaffold(body: Center(child: _slider())),
+        ),
+      );
+      await _settle(t);
+      nav.currentState!.pop();
+      await _settle(t);
+      s.openRoute.call('sezione:Impostazioni');
+      await _settle(t);
+      expect(_controllo.lotti, greaterThan(5));
+      expect(_controllo, _nessunErrore);
+      expect(t.takeException(), isNull);
+      h.dispose();
+      await t.pumpWidget(const SizedBox());
+      await t.pump(const Duration(seconds: 2));
+      await t.runAsync(() => s.database.close());
+    });
+  }
 }

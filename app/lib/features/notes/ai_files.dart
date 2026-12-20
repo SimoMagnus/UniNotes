@@ -7,6 +7,7 @@ import '../../core/services/app_services.dart';
 import '../../models/course.dart';
 import '../../models/study.dart';
 import '../study/attachments.dart';
+import 'lesson_names.dart';
 import 'lesson_transcripts.dart';
 import 'notes_store.dart';
 import 'safe_files.dart';
@@ -81,7 +82,7 @@ Future<List<File>> collectAiFiles(
         continue;
       }
       md.writeln(
-        '\n---\n\n## ${n.folder.dirName} – ${n.title}\n\n'
+        '\n---\n\n## ${n.folder.dirName} – ${(await lessonTitleOf(n)).line}\n\n'
         '${stripTranscriptTimes(body)}',
       );
     }

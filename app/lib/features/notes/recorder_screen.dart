@@ -15,6 +15,7 @@ import '../../core/services/app_services.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../models/course.dart';
 import '../../widgets/common.dart';
+import '../../widgets/docked_controls.dart';
 import '../../widgets/glass.dart';
 import '../../widgets/undo_snack_bar.dart';
 import '../study/course_catalog.dart';
@@ -478,258 +479,256 @@ class _RecorderScreenState extends State<RecorderScreen> {
         final active = _rec.active;
         final paused = _rec.paused;
         final saving = _rec.saving;
-        return Scaffold(
-          appBar: AppBar(title: Text(tr('Registra lezione', 'Record lecture'))),
-          body: _catalog == null
-              ? const Center(child: CircularProgressIndicator())
-              : Center(
-                  child: ConstrainedBox(
-                    constraints: BoxConstraints(maxWidth: _maxContentWidth),
-                    child: ListView(
-                      padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
-                      children: [
-                        DropdownButtonFormField<int>(
-                          style: theme.textTheme.bodyLarge,
-                          isExpanded: true,
-                          // insegnamento della registrazione non più nella
-                          // lista (es. eliminato mentre si registra): menù
-                          // vuoto invece dell'errore
-                          initialValue: switch (active
-                              ? _rec.courseId
-                              : _course?.id) {
-                            final id?
-                                when _catalog!.courses.any((c) => c.id == id) =>
-                              id,
-                            _ => null,
-                          },
-                          decoration: InputDecoration(
-                            labelText: tr('Corso', 'Course'),
-                          ),
-                          items: [
-                            for (final c in _catalog!.courses)
-                              DropdownMenuItem(
-                                value: c.id,
-                                child: Text(
-                                  c.name,
-                                  overflow: TextOverflow.ellipsis,
-                                ),
-                              ),
-                          ],
-                          onChanged: active
-                              ? null
-                              : (id) {
-                                  setState(() => _course = _catalog!.byId[id]);
-                                  unawaited(_loadLanguage());
-                                },
-                        ),
-                        const SizedBox(height: 12),
-                        _LanguagePicker(
-                          value: active
-                              ? (_rec.live?.language ?? _lang)
-                              : _lang,
-                          onChanged: active ? null : _setLanguage,
-                        ),
-                        const SizedBox(height: 24),
-                        Semantics(
-                          label: tr(
-                            'Durata della registrazione',
-                            'Recording length',
-                          ),
-                          child: Text(
-                            _clock(active ? _rec.elapsed : Duration.zero),
-                            textAlign: TextAlign.center,
-                            style: theme.textTheme.displayMedium?.copyWith(
-                              fontFamily: 'IBMPlexMono',
-                              fontFeatures: const [
-                                FontFeature.tabularFigures(),
-                              ],
-                            ),
-                          ),
-                        ),
-                        Padding(
-                          padding: const EdgeInsets.only(top: 4),
-                          child: Text(
-                            saving
-                                ? tr('Salvataggio…', 'Saving…')
-                                : (!active
-                                      ? tr(
-                                          'Pronto a registrare',
-                                          'Ready to record',
-                                        )
-                                      : (paused
-                                            ? tr('In pausa', 'Paused')
-                                            : tr(
-                                                'Registrazione in corso',
-                                                'Recording',
-                                              ))),
-                            textAlign: TextAlign.center,
-                            style: theme.textTheme.bodyMedium?.copyWith(
-                              color: active && !paused
-                                  ? context.tokens.cyanSoft
-                                  : theme.colorScheme.onSurfaceVariant,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                        ),
-                        if (_rec.reopening)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 8),
-                            child: Text(
-                              tr(
-                                'Riprendo il microfono…',
-                                'Reconnecting the microphone…',
-                              ),
-                              key: const Key('recorder-reopening'),
-                              textAlign: TextAlign.center,
-                            ),
-                          )
-                        else if (_rec.writeError != null)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 8),
-                            child: Text(
-                              tr(
-                                '${_rec.writeError} L\'audio fin qui è al sicuro: '
-                                    '${_rec.micLost ? 'premi «Riprendi» per continuare '
-                                              'nello stesso file, o «Salva».' : 'premi «Salva».'}',
-                                '${_rec.writeError} The audio so far is safe: '
-                                    '${_rec.micLost ? 'press "Resume" to continue '
-                                              'in the same file, or "Save".' : 'press "Save".'}',
-                              ),
-                              textAlign: TextAlign.center,
-                              style: TextStyle(color: theme.colorScheme.error),
-                            ),
-                          ),
-                        const SizedBox(height: 16),
-                        ExcludeSemantics(
-                          child: SizedBox(
-                            height: 72,
-                            child: CustomPaint(
-                              painter: LiveWavePainter(
-                                levels: active ? _rec.history : const [],
-                                color: theme.colorScheme.primary,
-                                idle: theme.colorScheme.outlineVariant,
-                              ),
-                            ),
-                          ),
-                        ),
-                        const SizedBox(height: 28),
-                        // i due pulsanti laterali dividono lo spazio che resta
-                        // accanto a quello grande (con caratteri grandi la
-                        // scritta si accorcia, non esce dalla riga)
-                        Row(
-                          children: [
-                            Expanded(
-                              child: Center(
-                                child: _SideButton(
-                                  key: const Key('recorder-mark'),
-                                  icon: Icons.bookmark_add_outlined,
-                                  label: tr('Segna', 'Mark'),
-                                  semantics: tr(
-                                    'Aggiungi un segnalibro al tempo attuale',
-                                    'Add a bookmark at the current time',
-                                  ),
-                                  onPressed: active && !saving ? _mark : null,
-                                ),
-                              ),
-                            ),
-                            _RecordButton(
-                              active: active,
-                              paused: paused,
-                              busy: _busy || saving || _rec.reopening,
-                              onPressed: active ? _togglePause : _start,
-                            ),
-                            Expanded(
-                              child: Center(
-                                child: _SideButton(
-                                  key: const Key('recorder-save'),
-                                  icon: Icons.check_rounded,
-                                  label: tr('Salva', 'Save'),
-                                  semantics: tr(
-                                    'Ferma e salva la registrazione',
-                                    'Stop and save the recording',
-                                  ),
-                                  blue: true,
-                                  onPressed: active && !_busy && !saving
-                                      ? _save
-                                      : null,
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                        // «Elimina» la registrazione in corso (va in
-                        // «Eliminati di recente», recuperabile)
-                        if (active)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 12),
-                            child: Center(
-                              child: TextButton.icon(
-                                key: const Key('recorder-delete'),
-                                style: TextButton.styleFrom(
-                                  foregroundColor: theme.colorScheme.error,
-                                  minimumSize: const Size(48, 48),
-                                ),
-                                onPressed: !_busy && !saving ? _delete : null,
-                                icon: const Icon(Icons.delete_outline),
-                                label: Text(tr('Elimina', 'Delete')),
-                              ),
-                            ),
-                          ),
-                        if (_rec.bookmarks.isNotEmpty) ...[
-                          const SizedBox(height: 20),
-                          Wrap(
-                            spacing: 8,
-                            runSpacing: 8,
-                            alignment: WrapAlignment.center,
-                            children: [
-                              for (final b in _rec.bookmarks)
-                                ActionChip(
-                                  avatar: Icon(
-                                    Icons.bookmark,
-                                    size: 18,
-                                    color: context.tokens.orangeGradient.first,
-                                  ),
-                                  label: Text(
-                                    b.note.isEmpty
-                                        ? clockLabel(b.at)
-                                        : '${clockLabel(b.at)} · ${b.note}',
-                                    overflow: TextOverflow.ellipsis,
-                                  ),
-                                  tooltip: tr(
-                                    'Nota o rimozione del segnalibro',
-                                    'Note or remove the bookmark',
-                                  ),
-                                  onPressed: () => _editMark(b),
-                                ),
-                            ],
-                          ),
-                        ],
-                        const SizedBox(height: 20),
-                        _LiveTranscriptCard(
-                          live: _rec.live,
-                          recording: active,
-                          formulas: _formulas,
-                          onFormulas: _setFormulas,
-                        ),
-                        if (Platform.isAndroid || Platform.isIOS) ...[
-                          const SizedBox(height: 20),
-                          Text(
-                            tr(
-                              'Puoi spegnere lo schermo, usare altre app o tornare '
-                                  'alle altre sezioni: la registrazione continua.',
-                              'You can turn off the screen, use other apps or go '
-                                  'back to the other sections: the recording continues.',
-                            ),
-                            textAlign: TextAlign.center,
-                            style: theme.textTheme.bodySmall?.copyWith(
-                              color: theme.colorScheme.onSurfaceVariant,
-                            ),
-                          ),
-                        ],
-                      ],
+        // tempo e stato: sempre con i comandi (sopra in verticale, nella
+        // colonna di lato in orizzontale), interi senza scorrere a ogni
+        // grandezza del testo
+        final clock = Column(
+          key: const Key('recorder-time'),
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Semantics(
+              label: tr('Durata della registrazione', 'Recording length'),
+              // su una riga sola: con i caratteri grandi il tempo si
+              // rimpicciolisce invece di spezzarsi («00:03:5» / «4»)
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  _clock(active ? _rec.elapsed : Duration.zero),
+                  maxLines: 1,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.displayMedium?.copyWith(
+                    fontFamily: 'IBMPlexMono',
+                    fontFeatures: const [FontFeature.tabularFigures()],
+                  ),
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: Text(
+                saving
+                    ? tr('Salvataggio…', 'Saving…')
+                    : (!active
+                          ? tr('Pronto a registrare', 'Ready to record')
+                          : (paused
+                                ? tr('In pausa', 'Paused')
+                                : tr('Registrazione in corso', 'Recording'))),
+                textAlign: TextAlign.center,
+                style: theme.textTheme.bodyMedium?.copyWith(
+                  color: active && !paused
+                      ? context.tokens.cyanSoft
+                      : theme.colorScheme.onSurfaceVariant,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
+          ],
+        );
+        // Segna, Registra/Pausa/Riprendi, Salva: fissi, sempre visibili; su
+        // PC e Mac raccolti al centro (non agli estremi della finestra)
+        final controls = Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Center(
+                    child: _SideButton(
+                      key: const Key('recorder-mark'),
+                      icon: Icons.bookmark_add_outlined,
+                      label: tr('Segna', 'Mark'),
+                      semantics: tr(
+                        'Aggiungi un segnalibro al tempo attuale',
+                        'Add a bookmark at the current time',
+                      ),
+                      onPressed: active && !saving ? _mark : null,
                     ),
                   ),
                 ),
+                _RecordButton(
+                  key: const Key('recorder-record'),
+                  active: active,
+                  paused: paused,
+                  busy: _busy || saving || _rec.reopening,
+                  onPressed: active ? _togglePause : _start,
+                ),
+                Expanded(
+                  child: Center(
+                    child: _SideButton(
+                      key: const Key('recorder-save'),
+                      icon: Icons.check_rounded,
+                      label: tr('Salva', 'Save'),
+                      semantics: tr(
+                        'Ferma e salva la registrazione',
+                        'Stop and save the recording',
+                      ),
+                      blue: true,
+                      onPressed: active && !_busy && !saving ? _save : null,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        );
+        final appBar = AppBar(
+          title: Text(tr('Registra lezione', 'Record lecture')),
+          actions: [
+            // «Elimina» la registrazione in corso (va in «Eliminati di
+            // recente», recuperabile): in alto, lontano da Pausa e Salva
+            if (active)
+              IconButton(
+                key: const Key('recorder-delete'),
+                tooltip: tr('Elimina la registrazione', 'Delete the recording'),
+                color: theme.colorScheme.error,
+                onPressed: !_busy && !saving ? _delete : null,
+                icon: const Icon(Icons.delete_outline),
+              ),
+          ],
+        );
+        if (_catalog == null) {
+          return Scaffold(
+            appBar: appBar,
+            body: const Center(child: CircularProgressIndicator()),
+          );
+        }
+        // comandi nello spazio in basso dello Scaffold: i messaggi
+        // (segnalibro, microfono) compaiono sopra, non li coprono
+        return DockedScaffold(
+          appBar: appBar,
+          sideWidth: 340,
+          controls: (context, side) => Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              clock,
+              SizedBox(height: side ? 16 : 8),
+              controls,
+            ],
+          ),
+          content: (context, side) => Center(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: _maxContentWidth),
+              child: ListView(
+                padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+                children: [
+                  DropdownButtonFormField<int>(
+                    style: theme.textTheme.bodyLarge,
+                    isExpanded: true,
+                    // insegnamento della registrazione non più nella
+                    // lista (es. eliminato mentre si registra): menù
+                    // vuoto invece dell'errore
+                    initialValue: switch (active
+                        ? _rec.courseId
+                        : _course?.id) {
+                      final id? when _catalog!.courses.any((c) => c.id == id) =>
+                        id,
+                      _ => null,
+                    },
+                    decoration: InputDecoration(
+                      labelText: tr('Corso', 'Course'),
+                    ),
+                    items: [
+                      for (final c in _catalog!.courses)
+                        DropdownMenuItem(
+                          value: c.id,
+                          child: Text(c.name, overflow: TextOverflow.ellipsis),
+                        ),
+                    ],
+                    onChanged: active
+                        ? null
+                        : (id) {
+                            setState(() => _course = _catalog!.byId[id]);
+                            unawaited(_loadLanguage());
+                          },
+                  ),
+                  const SizedBox(height: 12),
+                  _LanguagePicker(
+                    value: active ? (_rec.live?.language ?? _lang) : _lang,
+                    onChanged: active ? null : _setLanguage,
+                  ),
+                  if (_rec.reopening)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 8),
+                      child: Text(
+                        tr(
+                          'Riprendo il microfono…',
+                          'Reconnecting the microphone…',
+                        ),
+                        key: const Key('recorder-reopening'),
+                        textAlign: TextAlign.center,
+                      ),
+                    )
+                  else if (_rec.writeError != null)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 8),
+                      child: Text(
+                        tr(
+                          '${_rec.writeError} L\'audio fin qui è al sicuro: '
+                              '${_rec.micLost ? 'premi «Riprendi» per continuare '
+                                        'nello stesso file, o «Salva».' : 'premi «Salva».'}',
+                          '${_rec.writeError} The audio so far is safe: '
+                              '${_rec.micLost ? 'press "Resume" to continue '
+                                        'in the same file, or "Save".' : 'press "Save".'}',
+                        ),
+                        textAlign: TextAlign.center,
+                        style: TextStyle(color: theme.colorScheme.error),
+                      ),
+                    ),
+                  const SizedBox(height: 16),
+                  ExcludeSemantics(
+                    child: SizedBox(
+                      height: 72,
+                      child: CustomPaint(
+                        painter: LiveWavePainter(
+                          levels: active ? _rec.history : const [],
+                          color: theme.colorScheme.primary,
+                          idle: theme.colorScheme.outlineVariant,
+                        ),
+                      ),
+                    ),
+                  ),
+                  if (_rec.bookmarks.isNotEmpty) ...[
+                    const SizedBox(height: 20),
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 8,
+                      alignment: WrapAlignment.center,
+                      children: [
+                        for (final b in _rec.bookmarks)
+                          ActionChip(
+                            avatar: Icon(
+                              Icons.bookmark,
+                              size: 18,
+                              color: context.tokens.orangeGradient.first,
+                            ),
+                            label: Text(
+                              b.note.isEmpty
+                                  ? clockLabel(b.at)
+                                  : '${clockLabel(b.at)} · ${b.note}',
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                            tooltip: tr(
+                              'Nota o rimozione del segnalibro',
+                              'Note or remove the bookmark',
+                            ),
+                            onPressed: () => _editMark(b),
+                          ),
+                      ],
+                    ),
+                  ],
+                  const SizedBox(height: 20),
+                  _LiveTranscriptCard(
+                    live: _rec.live,
+                    recording: active,
+                    formulas: _formulas,
+                    onFormulas: _setFormulas,
+                  ),
+                ],
+              ),
+            ),
+          ),
         );
       },
     );
@@ -1068,10 +1067,6 @@ class _LanguagePicker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final muted = theme.textTheme.bodySmall?.copyWith(
-      color: theme.colorScheme.onSurfaceVariant,
-    );
-    final words = value == 'en' ? 'in inglese' : 'in italiano';
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -1107,16 +1102,6 @@ class _LanguagePicker extends StatelessWidget {
                     },
             ),
           ],
-        ),
-        const SizedBox(height: 4),
-        Text(
-          tr(
-            'La trascrizione usa solo parole $words, salvo nomi e termini '
-                'tecnici.',
-            'The transcript uses only ${value == 'en' ? 'English' : 'Italian'} '
-                'words, except names and technical terms.',
-          ),
-          style: muted,
         ),
       ],
     );
@@ -1308,6 +1293,7 @@ class _SideButton extends StatelessWidget {
 
 class _RecordButton extends StatelessWidget {
   const _RecordButton({
+    super.key,
     required this.active,
     required this.paused,
     required this.busy,

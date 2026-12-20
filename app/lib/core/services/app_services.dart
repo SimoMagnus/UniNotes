@@ -31,6 +31,8 @@ import 'app_state.dart';
 import 'backup_service.dart';
 import 'book_library.dart';
 import 'datapack_importer.dart';
+import 'now_playing.dart';
+import 'system_media.dart';
 import 'store_review.dart';
 import 'whisper_service.dart';
 
@@ -310,6 +312,15 @@ class AppServices {
     this,
     timer: _focusTimerOverride?.call(),
   );
+
+  /// Riproduzioni aperte nelle pagine delle sezioni (riquadro «In
+  /// riproduzione», desktop).
+  final NowPlaying nowPlaying = NowPlaying();
+
+  /// Notifica multimediale e controlli del sistema (schermata di blocco,
+  /// pannello multimediale) per le registrazioni riascoltate.
+  late final SystemMediaControls systemMedia =
+      SystemMediaControls.forPlatform();
 
   /// Notifica del cronometro di Sessioni Studio con l'app in background.
   late final StopwatchNotification stopwatchNotification =

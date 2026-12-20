@@ -66,14 +66,16 @@ class _RecordingRow extends StatelessWidget {
     return ListTile(
       leading: Icon(Icons.play_circle_outline, color: t.tintNotes),
       title: Text(
-        item.file.title,
+        item.title.title,
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
       ),
       subtitle: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // solo il nome dell'insegnamento
+          // il nome scelto dall'utente, poi quello dell'insegnamento
+          if (item.title.own case final own?)
+            Text(own, maxLines: 1, overflow: TextOverflow.ellipsis),
           Text(item.course.name, maxLines: 1, overflow: TextOverflow.ellipsis),
           const SizedBox(height: 4),
           Wrap(

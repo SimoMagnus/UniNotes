@@ -524,7 +524,9 @@ void main() {
       for (final f in Directory('lib').listSync(recursive: true)) {
         if (f is! File || !f.path.endsWith('.dart')) continue;
         final src = f.readAsStringSync();
-        if (!src.contains('Media(')) continue;
+        // `Media(` di media_kit, non nomi che finiscono così
+        // (SystemMedia() dei controlli multimediali del sistema)
+        if (!RegExp(r'(?<![A-Za-z0-9_])Media\(').hasMatch(src)) continue;
         // media_guard.dart apre i file nei lettori di newPlayer (openLocal)
         final ok =
             src.contains('MediaGuard.newPlayer()') ||

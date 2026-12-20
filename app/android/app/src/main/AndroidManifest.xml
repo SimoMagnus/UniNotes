@@ -16,6 +16,10 @@
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <!-- Registrazioni riascoltate: notifica multimediale con play/pausa e
+         salti di 15 e 30 secondi; il servizio in primo piano «riproduzione»
+         tiene viva l'app mentre suona a schermo spento (PlaybackControls.kt). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <!-- Notifiche pianificate delle prove (flutter_local_notifications):
@@ -190,6 +194,17 @@
             android:name="com.pravera.flutter_foreground_task.service.ForegroundService"
             android:foregroundServiceType="microphone"
             android:stopWithTask="true"
+            android:exported="false" />
+        <!-- Riproduzione delle registrazioni con la notifica multimediale
+             (PlaybackControls.kt): servizio in primo piano mentre suona e
+             pulsanti della notifica. -->
+        <service
+            android:name=".PlaybackService"
+            android:foregroundServiceType="mediaPlayback"
+            android:stopWithTask="true"
+            android:exported="false" />
+        <receiver
+            android:name=".PlaybackCommandReceiver"
             android:exported="false" />
         <!-- Sincronizzazione con OneDrive e Google Drive anche ad app chiusa
              (JobScheduler del sistema, BackgroundSync.kt): lavoro periodico,

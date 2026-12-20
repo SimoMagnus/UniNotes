@@ -18,6 +18,7 @@ import '../../core/router/safe_pop.dart';
 import '../../core/services/app_services.dart';
 import '../../core/services/audio_codec.dart';
 import '../../core/services/media_guard.dart';
+import '../../core/services/now_playing.dart';
 import '../../core/services/whisper_service.dart'
     show WhisperModelInfo, whisperModelLabel;
 import '../../core/theme/app_theme.dart';
@@ -26,6 +27,7 @@ import '../../models/course.dart';
 import '../../widgets/common.dart';
 import '../../widgets/find_bar.dart';
 import '../../widgets/math_text.dart';
+import '../../widgets/playback_presence.dart';
 import '../../widgets/share_files.dart';
 import '../../widgets/undo_snack_bar.dart';
 import '../reader/views/media_view.dart' show readerMediaEnabled;
@@ -33,6 +35,7 @@ import '../study/study_widgets.dart' show promptText;
 import 'background_jobs.dart';
 import 'job_stop_button.dart';
 import 'course_notes_screen.dart' show ReferenceAiButton, TranscriptButton;
+import 'lesson_names.dart';
 import 'lesson_transcripts.dart';
 import 'note_viewer_screen.dart';
 import 'notes_actions.dart';
@@ -174,6 +177,16 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
 
   Player? _player;
   String? _playerError;
+
+  /// La riproduzione per il riquadro «In riproduzione» (desktop: la pagina
+  /// resta viva nella sua sezione mentre se ne guarda un'altra).
+  late final PlaybackEntry _entry = PlaybackEntry(
+    title: () => _title,
+    onToggle: () => unawaited(_player?.playOrPause()),
+    onPause: () => unawaited(_player?.pause()),
+    subtitle: () => widget.course.name,
+    onSeek: (to) => unawaited(_seek(to)),
+  );
   final _subs = <StreamSubscription<Object?>>[];
   late final PlaybackClock _clock = PlaybackClock(this);
   Duration _dur = Duration.zero;
@@ -202,11 +215,21 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
   int _match = 0;
 
   NoteFile get _note =>
-      NoteFile(_file, NoteFolder.recordings, DateTime.now(), 0);
+      NoteFile(_file, NoteFolder.recordings, _when ?? DateTime.now(), 0);
   String get _name => p.basenameWithoutExtension(_file.path);
 
-  /// Nome come lo vede l'utente (orario con «:»).
-  String get _title => NotesStore.displayName(_name);
+  /// Inizio della registrazione (dal `.json`, o la data del file): data e
+  /// ora del nome quando l'utente l'ha rinominata. null finché non è letto.
+  DateTime? _when;
+
+  /// Nome come nell'elenco delle registrazioni («16-12-2026, 10:30», sotto il
+  /// nome scelto dall'utente): titolo, oggetto della condivisione, lavoro
+  /// «Taglio» e cestino; sul disco resta [_name]. Con un nome scelto
+  /// dall'utente, finché l'inizio non è letto, solo quel nome.
+  LessonTitle get _lesson => _when == null && needsLessonStart(_note)
+      ? LessonTitle(NotesStore.displayName(_name))
+      : lessonTitleFor(_name, NoteFolder.recordings, _when ?? DateTime.now());
+  String get _title => _lesson.line;
   Duration get _pos => _clock.value;
   Duration get _total =>
       _dur > Duration.zero ? _dur : (_meta.duration ?? Duration.zero);
@@ -226,6 +249,8 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
       _searchOpen = true;
       _query.text = q;
     }
+    // notifica multimediale e controlli del sistema (SystemMediaControls)
+    _s.systemMedia.attach(_entry);
     _load();
     _initPlayer();
     if (widget.justRecorded) {
@@ -242,6 +267,8 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
     _s.revision.removeListener(_reload);
     _clock.removeListener(_onClock);
     _closePlayer();
+    _s.systemMedia.detach(_entry);
+    _entry.dispose();
     _clock.dispose();
     _scrub.dispose();
     _scroll.dispose();
@@ -274,6 +301,7 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
         if (!mounted) return;
         setState(() {
           _meta = meta;
+          _when ??= meta.started?.toLocal();
           _metaLoaded = true;
           if (meta.peaks != null && meta.peaks!.isNotEmpty) {
             _peaks = meta.peaks!;
@@ -286,6 +314,7 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
   Future<void> _loadData() async {
     if (!await _file.exists()) return;
     final meta = await RecordingMeta.load(_file.path);
+    final when = meta.started?.toLocal() ?? await _file.lastModified();
     final dir = await _s.notes.courseDir(widget.course, NoteFolder.transcripts);
     final transcripts = await loadLessonTranscripts(
       dir,
@@ -321,6 +350,7 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
                 if (!meta.bookmarks.any((x) => x.at == b.at)) b,
             ];
       _meta = meta;
+      _when = when;
       if (added.isNotEmpty) {
         _meta.bookmarks = [..._meta.bookmarks, ...added]
           ..sort((a, b) => a.at.compareTo(b.at));
@@ -456,18 +486,21 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
         ..add(
           player.stream.duration.listen((d) {
             _clock.total = d;
+            if (mounted) _entry.setTotal(d);
             if (mounted && d != _dur) setState(() => _dur = d);
           }),
         )
         ..add(
           player.stream.playing.listen((v) {
             _clock.playing = v;
+            if (mounted) _entry.playing.value = v;
             if (mounted && v != _playing) setState(() => _playing = v);
           }),
         )
         ..add(
           player.stream.rate.listen((v) {
             _clock.rate = v;
+            if (mounted) _entry.rate.value = v;
             if (mounted && v != _rate) setState(() => _rate = v);
           }),
         )
@@ -495,6 +528,7 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
   Future<void> _closePlayer() async {
     _playerGen++;
     _clock.playing = false;
+    if (mounted) _entry.playing.value = false;
     final subs = [..._subs];
     _subs.clear();
     for (final s in subs) {
@@ -510,6 +544,9 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
   void _onPosition(Duration d) {
     if (!mounted) return;
     _clock.report(d);
+    // il riquadro legge da qui: con la sezione nascosta l'orologio della
+    // pagina (a ogni fotogramma) è fermo
+    _entry.setPosition(d);
     if (_skipSilence && _playing && _peaks.isNotEmpty) {
       final target = silenceSkipTarget(_peaks, _meta.peakEvery, d);
       if (target != null) unawaited(_player?.seek(target));
@@ -766,6 +803,7 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
         _file = File(
           p.join(p.dirname(_file.path), '$n${p.extension(_file.path)}'),
         );
+        _s.systemMedia.titleChanged(_entry);
       }
       // schermata chiusa durante il riquadro: nessun lettore da riaprire
       if (!mounted) return;
@@ -796,7 +834,15 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
         await shareFiles(context, [_file], subject: _title);
       case _Menu.shareText:
         if (_transcript != null) {
-          await shareFiles(context, [_transcript!], subject: _title);
+          await shareFiles(
+            context,
+            [_transcript!],
+            subject: lessonTitleFor(
+              _name,
+              NoteFolder.transcripts,
+              _when ?? DateTime.now(),
+            ).line,
+          );
         }
       case _Menu.shareBoth:
         await shareFiles(context, [_file, ?_transcript], subject: _title);
@@ -906,8 +952,8 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
           await _s.trash.trash(
             [_file, RecordingMeta.sidecarOf(_file.path)],
             title: tr(
-              '${NotesStore.displayName(name)} (prima del taglio)',
-              '${NotesStore.displayName(name)} (before trimming)',
+              '$_title (prima del taglio)',
+              '$_title (before trimming)',
             ),
             course: widget.course.name,
           );
@@ -962,7 +1008,10 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
   // ---------------------------------------------------------- interfaccia
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      PlaybackPresence(entry: _entry, child: _page(context));
+
+  Widget _page(BuildContext context) {
     final wide = context.isWide;
     return Scaffold(
       appBar: AppBar(
@@ -973,12 +1022,27 @@ class _RecordingPlayerScreenState extends State<RecordingPlayerScreen>
             onTap: _rename,
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 2),
-              child: Text(
-                _title,
-                overflow: TextOverflow.ellipsis,
-                semanticsLabel: tr(
+              // come nell'elenco delle registrazioni: «16-12-2026, 10:30»,
+              // sotto il nome scelto dall'utente
+              child: Semantics(
+                label: tr(
                   '$_title, tocca per rinominare',
                   '$_title, tap to rename',
+                ),
+                excludeSemantics: true,
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(_lesson.title, overflow: TextOverflow.ellipsis),
+                    if (_lesson.own case final own?)
+                      Text(
+                        own,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
+                  ],
                 ),
               ),
             ),

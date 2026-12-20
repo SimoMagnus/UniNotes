@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:path/path.dart' as p;
 import 'package:provider/provider.dart';
 
 import '../../core/feedback/app_modals.dart';
@@ -10,6 +11,7 @@ import '../../core/services/app_services.dart';
 import '../../widgets/common.dart';
 import '../../widgets/glass.dart';
 import '../../widgets/undo_snack_bar.dart';
+import 'lesson_names.dart';
 import 'recycle_bin.dart';
 
 /// «Eliminati di recente»: registrazioni e appunti eliminati negli ultimi
@@ -25,13 +27,30 @@ class RecentlyDeletedScreen extends StatefulWidget {
 
 class _RecentlyDeletedScreenState extends State<RecentlyDeletedScreen> {
   late final AppServices _s = context.read<AppServices>();
-  late Future<List<TrashEntry>> _items = _s.trash.list();
+  late Future<List<TrashEntry>> _items = _load();
+
+  /// Nomi mostrati, per id dell'elemento ([trashTitle]).
+  Map<String, LessonTitle> _titles = const {};
+
+  Future<List<TrashEntry>> _load() async {
+    final items = await _s.trash.list();
+    final bin = await _s.trash.dir();
+    final titles = <String, LessonTitle>{};
+    for (final e in items) {
+      titles[e.id] = await trashTitle(e, Directory(p.join(bin.path, e.id)));
+    }
+    _titles = titles;
+    return items;
+  }
+
+  /// Nome di [e] su una riga (avvisi e conferme).
+  String _line(TrashEntry e) => (_titles[e.id] ?? LessonTitle(e.title)).line;
 
   /// Dopo un'operazione (anche a schermata già chiusa: niente setState).
   void _reload() {
     if (!mounted) return;
     setState(() {
-      _items = _s.trash.list();
+      _items = _load();
     });
   }
 
@@ -58,11 +77,11 @@ class _RecentlyDeletedScreenState extends State<RecentlyDeletedScreen> {
         } else {
           showUndoSnackBar(
             context,
-            tr('«${e.title}» ripristinato.', '«${e.title}» restored.'),
+            tr('«${_line(e)}» ripristinato.', '«${_line(e)}» restored.'),
             messenger: messenger,
             undoneMessage: tr(
-              '«${e.title}» di nuovo in «Eliminati di recente».',
-              '«${e.title}» is back in «Recently deleted».',
+              '«${_line(e)}» di nuovo in «Eliminati di recente».',
+              '«${_line(e)}» is back in «Recently deleted».',
             ),
             onUndo: () => _undoRestore(e, files),
           );
@@ -94,7 +113,10 @@ class _RecentlyDeletedScreenState extends State<RecentlyDeletedScreen> {
 
   Future<void> _delete(TrashEntry e) async {
     if (!await _confirm(
-      tr('Eliminare per sempre «${e.title}»?', 'Delete «${e.title}» forever?'),
+      tr(
+        'Eliminare per sempre «${_line(e)}»?',
+        'Delete «${_line(e)}» forever?',
+      ),
       tr(
         'Il file viene cancellato subito e non si potrà recuperare.',
         'The file is deleted right away and cannot be recovered.',
@@ -266,16 +288,20 @@ class _RecentlyDeletedScreenState extends State<RecentlyDeletedScreen> {
                       e.isAudio ? Icons.graphic_eq : Icons.article_outlined,
                       color: theme.colorScheme.primary,
                     ),
-                    title: Text(e.title),
+                    title: Text((_titles[e.id] ?? LessonTitle(e.title)).title),
                     subtitle: Text(
                       [
-                        ?e.course,
-                        tr(
-                          'eliminato il ${date.format(e.deletedAt)}',
-                          'deleted on ${date.format(e.deletedAt)}',
-                        ),
-                        _left(RecycleBin.daysLeft(e.deletedAt, now)),
-                      ].join(' · '),
+                        // il nome scelto dall'utente, sotto data e ora
+                        ?_titles[e.id]?.own,
+                        [
+                          ?e.course,
+                          tr(
+                            'eliminato il ${date.format(e.deletedAt)}',
+                            'deleted on ${date.format(e.deletedAt)}',
+                          ),
+                          _left(RecycleBin.daysLeft(e.deletedAt, now)),
+                        ].join(' · '),
+                      ].join('\n'),
                     ),
                     trailing: PopupMenuButton<String>(
                       tooltip: tr('Azioni', 'Actions'),

@@ -19,6 +19,12 @@ class SectionActive extends InheritedWidget {
       context.dependOnInheritedWidgetOfExactType<SectionActive>()?.active ??
       true;
 
+  /// Come [of], ma null fuori dalle sezioni (pagine sopra tutta l'app,
+  /// telefono): solo le pagine dentro la pila di una sezione (desktop)
+  /// possono restare vive nascoste.
+  static bool? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<SectionActive>()?.active;
+
   @override
   bool updateShouldNotify(SectionActive old) => old.active != active;
 }

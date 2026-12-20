@@ -101,34 +101,31 @@ class _ExamsScreenState extends State<ExamsScreen>
   @override
   Widget build(BuildContext context) {
     final wide = context.isWide;
-    final scrollTabs = tabsNeedScroll(context, [
-      tr('Da sostenere', 'To take'),
-      tr('Sostenuti', 'Taken'),
-      tr('Medie', 'Averages'),
-    ], MediaQuery.sizeOf(context).width);
     return Scaffold(
       appBar: AppBar(
         title: Text(tr('Esami', 'Exams')),
-        bottom: TabBar(
-          controller: _tabs,
-          // le scritte restano intere: con poco spazio le schede scorrono
-          isScrollable: scrollTabs,
-          // centrate se ci stanno, scorrono da sinistra solo se non ci stanno
-          tabAlignment: scrollTabs ? TabAlignment.center : null,
-          tabs: [
-            Tab(
-              text: tr('Da sostenere', 'To take'),
-              icon: const Icon(Icons.event_note_outlined),
-            ),
-            Tab(
-              text: tr('Sostenuti', 'Taken'),
-              icon: const Icon(Icons.assignment_turned_in_outlined),
-            ),
-            Tab(
-              text: tr('Medie', 'Averages'),
-              icon: const Icon(Icons.calculate_outlined),
-            ),
-          ],
+        // tre schede sempre visibili, con le parole intere (C-2)
+        bottom: FitTabBar(
+          tabBar: TabBar(
+            controller: _tabs,
+            // margine interno 8 (non 16): a 360 dp e caratteri ×1
+            // «Sessioni Studio» resta a grandezza piena
+            labelPadding: const EdgeInsets.symmetric(horizontal: 8),
+            tabs: [
+              Tab(
+                icon: const Icon(Icons.event_note_outlined),
+                child: FitTabLabel(tr('Da sostenere', 'To take')),
+              ),
+              Tab(
+                icon: const Icon(Icons.assignment_turned_in_outlined),
+                child: FitTabLabel(tr('Sostenuti', 'Taken')),
+              ),
+              Tab(
+                icon: const Icon(Icons.calculate_outlined),
+                child: FitTabLabel(tr('Medie', 'Averages')),
+              ),
+            ],
+          ),
         ),
       ),
       floatingActionButton: GlowFab(

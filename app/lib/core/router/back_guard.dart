@@ -22,6 +22,11 @@ class BackGuard with WidgetsBindingObserver {
   /// Rinvii di fila al massimo.
   static const maxDeferrals = 3;
 
+  /// Navigator della sezione visibile, se le sezioni hanno una pila di
+  /// pagine (desktop, vedi `AppShell`): anche la pagina in cima a quella
+  /// deve essere costruita prima dell'«Indietro».
+  static NavigatorState? Function()? innerNavigator;
+
   int _deferrals = 0;
 
   /// Vero se la pagina in cima al Navigator è aperta ma non ancora
@@ -43,7 +48,11 @@ class BackGuard with WidgetsBindingObserver {
   Future<bool> didPopRoute() async {
     final nav = navigatorKey.currentState;
     if (nav == null || !nav.mounted) return false;
-    if (!topRouteUnbuilt(nav) || _deferrals >= maxDeferrals) {
+    final inner = innerNavigator?.call();
+    final unbuilt =
+        topRouteUnbuilt(nav) ||
+        (inner != null && inner.mounted && topRouteUnbuilt(inner));
+    if (!unbuilt || _deferrals >= maxDeferrals) {
       _deferrals = 0;
       return false;
     }

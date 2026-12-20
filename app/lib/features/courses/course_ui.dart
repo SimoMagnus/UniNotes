@@ -106,6 +106,20 @@ double? parseCfu(String? text) {
   return n;
 }
 
+/// Ore di lezione scritte con il punto delle migliaia («1.000», «1.500»):
+/// si leggerebbero come 1 o 1,5 ore, e «1.500» può voler dire 1,5 o 1500.
+/// Invece di indovinare si chiede di scriverle senza punto; null = va bene.
+/// «48», «37,5», «37.5» e «1000» passano.
+String? lectureHoursAmbiguity(String? text) {
+  if (!RegExp(r'^\d{1,3}(\.\d{3})+$').hasMatch((text ?? '').trim())) {
+    return null;
+  }
+  return tr(
+    'Scrivi le ore senza il punto delle migliaia (es. 1000)',
+    'Write the hours without a thousands separator (e.g. 1000)',
+  );
+}
+
 String formatCfu(double? cfu) => cfu == null || !cfu.isFinite
     ? tr('CFU n.d.', 'Credits n/a')
     : tr('${formatNumber(cfu)} CFU', '${formatNumber(cfu)} credits');

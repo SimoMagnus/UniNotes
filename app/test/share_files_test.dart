@@ -2,6 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:share_plus/share_plus.dart';
+
+import 'dart:io';
+
+import 'package:university_notes/features/notes/notes_actions.dart';
+import 'package:university_notes/features/notes/notes_store.dart';
 import 'package:university_notes/widgets/share_files.dart';
 
 void main() {
@@ -57,6 +62,27 @@ void main() {
     expect(args['uri'], '');
     expect(args['title'], 'Condividi da UniNotes');
     expect(args['paths'], [r'C:\Appunti\lezione.m4a']);
+  });
+
+  testWidgets('«Condividi» un riassunto: oggetto «Riassunto 16-12-2026, '
+      '10:30»', (t) async {
+    // l'app che riceve il file risponde: niente ripiego
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(channel, (call) async {
+          calls.add(call);
+          return 'com.example.mail';
+        });
+    final ctx = await host(t);
+    final stem = NotesStore.lessonBaseName(DateTime(2026, 12, 16, 10, 30));
+    final note = NoteFile(
+      File('Riassunti/$stem.md'),
+      NoteFolder.summaries,
+      DateTime(2026),
+      0,
+    );
+    await t.runAsync(() => shareNote(ctx, note));
+    final args = calls.single.arguments as Map;
+    expect(args['subject'], 'Riassunto 16-12-2026, 10:30');
   });
 
   testWidgets('altri sistemi: «non disponibile» porta al ripiego', (t) async {

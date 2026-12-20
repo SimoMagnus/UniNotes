@@ -75,47 +75,40 @@ class _StudyScreenState extends State<StudyScreen> {
 
   @override
   Widget build(BuildContext context) {
-    // caratteri grandi: le schede scorrono invece di tagliare il testo
-    // (o quando una scritta non sta intera nella sua scheda, come «Sessioni
-    // Studio» a 360 dp)
-    final big =
-        MediaQuery.textScalerOf(context).scale(13) > 13 * 1.15 ||
-        tabsNeedScroll(context, [
-          tr('Argomenti', 'Topics'),
-          tr('Sessioni Studio', 'Study sessions'),
-          tr('Statistiche', 'Statistics'),
-        ], MediaQuery.sizeOf(context).width);
     return DefaultTabController(
       length: 3,
       initialIndex: _initialTab,
-      child: Builder(builder: (context) => _scaffold(context, big)),
+      child: Builder(builder: _scaffold),
     );
   }
 
-  Widget _scaffold(BuildContext context, bool big) {
+  Widget _scaffold(BuildContext context) {
     _tabs = DefaultTabController.of(context);
     return Scaffold(
       appBar: AppBar(
         title: Text(tr('Studio', 'Study')),
-        bottom: TabBar(
-          isScrollable: big,
-          // centrate se ci stanno, scorrono da sinistra solo se non ci stanno
-          tabAlignment: big ? TabAlignment.center : null,
-          onTap: (_) => AppFeedback.of(context).toggle(),
-          tabs: [
-            Tab(
-              icon: const Icon(Icons.account_tree_outlined),
-              text: tr('Argomenti', 'Topics'),
-            ),
-            Tab(
-              icon: const Icon(Icons.timer_outlined),
-              text: tr('Sessioni Studio', 'Study sessions'),
-            ),
-            Tab(
-              icon: const Icon(Icons.insights_outlined),
-              text: tr('Statistiche', 'Statistics'),
-            ),
-          ],
+        // tre schede sempre visibili, con le parole intere (C-2)
+        bottom: FitTabBar(
+          tabBar: TabBar(
+            onTap: (_) => AppFeedback.of(context).toggle(),
+            // margine interno 8 (non 16): a 360 dp e caratteri ×1
+            // «Sessioni Studio» resta a grandezza piena
+            labelPadding: const EdgeInsets.symmetric(horizontal: 8),
+            tabs: [
+              Tab(
+                icon: const Icon(Icons.account_tree_outlined),
+                child: FitTabLabel(tr('Argomenti', 'Topics')),
+              ),
+              Tab(
+                icon: const Icon(Icons.timer_outlined),
+                child: FitTabLabel(tr('Sessioni Studio', 'Study sessions')),
+              ),
+              Tab(
+                icon: const Icon(Icons.insights_outlined),
+                child: FitTabLabel(tr('Statistiche', 'Statistics')),
+              ),
+            ],
+          ),
         ),
       ),
       body: RevisionBuilder<CourseCatalog>(

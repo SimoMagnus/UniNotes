@@ -657,7 +657,8 @@ void main() {
       const safe = EdgeInsets.only(top: 40, bottom: 30);
       final d = defaultPillOffset(screen, pill, safe);
       expect(d.dx, 12);
-      expect(d.dy, 40 + 56 + 8);
+      // sotto la barra del titolo e le schede di Esami e Studio
+      expect(d.dy, 40 + 56 + 72 + 8);
       // trascinato fuori: torna dentro, sopra la barra in basso
       final o = clampPillOffset(
         const Offset(-50, 2000),
@@ -840,6 +841,9 @@ void main() {
         NoteFolder.recordings.dirName,
         'Lezione.m4a',
       );
+      // registrazione rinominata «Lezione», iniziata il 16/12 alle 10:30
+      Directory(p.dirname(audio)).createSync(recursive: true);
+      await RecordingMeta(started: DateTime(2026, 12, 16, 10, 30)).save(audio);
       final f = await writeTranscriptFor(
         audio,
         [seg(0, 4, 'Buongiorno.'), seg(130, 140, 'Seconda parte.')],
@@ -848,13 +852,15 @@ void main() {
       );
       expect(f.path, p.join(tmp.path, 'Corso', 'Trascrizioni', 'Lezione.md'));
       final md = f.readAsStringSync();
-      expect(md, contains('# Trascrizione – Lezione'));
+      expect(md, startsWith('# Trascrizione 16-12-2026, 10:30\n'));
       expect(md, contains('_Fisica · trascrizione dal vivo_'));
       // niente orari delle frasi: i tempi restano nel .json
       expect(md, contains('Buongiorno.'));
       expect(md, contains('Seconda parte.'));
       expect(md, isNot(contains('[00:')));
       expect(segmentsFromMarkdown(md), isEmpty);
+      // senza il .json di prova il nome «Lezione» è di nuovo libero
+      RecordingMeta.sidecarOf(audio).deleteSync();
       expect(
         await uniqueLessonName(
           Directory(p.dirname(audio))..createSync(recursive: true),

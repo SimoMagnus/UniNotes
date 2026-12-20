@@ -11,6 +11,7 @@ import '../../utils/safe_text.dart';
 import '../../widgets/common.dart';
 import '../../widgets/glass.dart';
 import '../study/course_catalog.dart';
+import 'lesson_names.dart';
 import 'note_viewer_screen.dart';
 import 'notes_store.dart';
 import 'recording_player_screen.dart';
@@ -49,13 +50,16 @@ String transcriptBody(String md) => md
     .trim();
 
 class _Item {
-  _Item(this.course, this.transcript, this.audio, this.text)
+  _Item(this.course, this.transcript, this.audio, this.text, this.shown)
     : lower = text.toLowerCase(),
-      name = transcript.title.toLowerCase();
+      name = '${transcript.title} ${shown.line}'.toLowerCase();
   final Course course;
   final NoteFile transcript;
   final NoteFile? audio;
   final String text;
+
+  /// Nome come nelle card del corso: «Trascrizione 16-12-2026, 10:30».
+  final LessonTitle shown;
 
   /// Testo e nome in minuscolo, calcolati una volta: a ogni lettera
   /// scritta si cercava rifacendo il minuscolo di tutte le trascrizioni
@@ -101,7 +105,7 @@ class _TranscriptSearchScreenState extends State<TranscriptSearchScreen> {
         } on FileSystemException {
           continue;
         }
-        out.add(_Item(c, t, audio[t.name], text));
+        out.add(_Item(c, t, audio[t.name], text, await lessonTitleOf(t)));
       }
     }
     return out;
@@ -212,10 +216,11 @@ class _TranscriptSearchScreenState extends State<TranscriptSearchScreen> {
                               : Icons.article_outlined,
                           color: theme.colorScheme.primary,
                         ),
-                        title: Text(it.transcript.title),
+                        title: Text(it.shown.title),
                         subtitle: Text(
-                          // solo il nome dell'insegnamento
-                          [it.course.name, ?snip].join('\n'),
+                          // il nome scelto dall'utente e quello
+                          // dell'insegnamento
+                          [?it.shown.own, it.course.name, ?snip].join('\n'),
                           maxLines: 3,
                           overflow: TextOverflow.ellipsis,
                         ),

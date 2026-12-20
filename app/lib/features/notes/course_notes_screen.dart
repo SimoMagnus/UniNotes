@@ -1,3 +1,13 @@
+export 'lesson_names.dart'
+    show
+        LessonTitle,
+        lessonTitle,
+        lessonTitleNow,
+        lessonTitleOf,
+        noteListTitle,
+        recordingListTitle,
+        transcriptHeading;
+
 import 'dart:io' show FileSystemException;
 
 import 'package:flutter/foundation.dart' show defaultTargetPlatform;
@@ -21,11 +31,13 @@ import 'background_jobs.dart';
 import 'job_stop_button.dart';
 import '../links/link_settings.dart';
 import 'ai_prompts.dart';
+import 'lesson_names.dart';
 import 'lesson_transcripts.dart';
 import 'note_viewer_screen.dart';
 import 'notes_actions.dart';
 import 'notes_screen.dart';
 import 'notes_store.dart';
+import 'recorder/recording_meta.dart';
 import 'recording_player_screen.dart';
 import 'safe_files.dart';
 import '../../core/constants/text_limits.dart';
@@ -110,6 +122,13 @@ class _CourseNotesScreenState extends State<CourseNotesScreen> {
   Future<_NotesView> _load(AppServices s) async {
     final files = await s.notes.list(course);
     final transcripts = <String, LessonTranscripts>{};
+    final durations = <String, Duration>{};
+    // nomi mostrati: per un nome scelto dall'utente serve l'inizio della
+    // registrazione della lezione (primi byte del suo .json)
+    final titles = <String, LessonTitle>{
+      for (final list in files.values)
+        for (final f in list) f.file.path: await lessonTitleOf(f),
+    };
     final recs = files[NoteFolder.recordings]!.where((f) => f.isAudio);
     if (recs.isNotEmpty) {
       final dir = await s.notes.courseDir(course, NoteFolder.transcripts);
@@ -119,6 +138,8 @@ class _CourseNotesScreenState extends State<CourseNotesScreen> {
           r.name,
           audioPath: r.file.path,
         );
+        final d = await readRecordingDuration(r.file.path);
+        if (d != null) durations[r.file.path] = d;
       }
     }
     // trascrizioni del vecchio formato senza registrazione: via gli orari
@@ -134,7 +155,16 @@ class _CourseNotesScreenState extends State<CourseNotesScreen> {
       }
     }
     final q = _searchOpen ? _query.text.trim().toLowerCase() : '';
-    if (q.isEmpty) return _NotesView(files, transcripts, null, whisperModel);
+    if (q.isEmpty) {
+      return _NotesView(
+        files,
+        transcripts,
+        durations,
+        titles,
+        null,
+        whisperModel,
+      );
+    }
     final hits = <String, String?>{};
     for (final list in files.values) {
       for (final f in list) {
@@ -159,12 +189,20 @@ class _CourseNotesScreenState extends State<CourseNotesScreen> {
         }
         if (snippet != null ||
             f.name.toLowerCase().contains(q) ||
-            f.title.toLowerCase().contains(q)) {
+            f.title.toLowerCase().contains(q) ||
+            titles[f.file.path]!.line.toLowerCase().contains(q)) {
           hits[f.file.path] = snippet;
         }
       }
     }
-    return _NotesView(files, transcripts, hits, whisperModel);
+    return _NotesView(
+      files,
+      transcripts,
+      durations,
+      titles,
+      hits,
+      whisperModel,
+    );
   }
 
   static String _snippet(String text, int i, int len) {
@@ -283,6 +321,8 @@ class _CourseNotesScreenState extends State<CourseNotesScreen> {
             files: shown(f),
             all: files,
             transcripts: v.transcripts,
+            durations: v.durations,
+            titles: v.titles,
             empty: hits == null
                 ? empty
                 : tr('Nessun risultato.', 'No results.'),
@@ -362,8 +402,22 @@ class _CourseNotesScreenState extends State<CourseNotesScreen> {
 }
 
 class _NotesView {
-  const _NotesView(this.files, this.transcripts, this.hits, this.whisperModel);
+  const _NotesView(
+    this.files,
+    this.transcripts,
+    this.durations,
+    this.titles,
+    this.hits,
+    this.whisperModel,
+  );
   final Map<NoteFolder, List<NoteFile>> files;
+
+  /// Durata delle registrazioni (percorso → durata) scritta nel loro file
+  /// `.json`; manca per l'audio importato senza quel file.
+  final Map<String, Duration> durations;
+
+  /// Nome mostrato di ogni file (percorso → [LessonTitle]).
+  final Map<String, LessonTitle> titles;
 
   /// Modello che userebbe «Trascrivi con Whisper» (null = nessuno).
   final WhisperModelInfo? whisperModel;
@@ -448,6 +502,8 @@ class _Section extends StatelessWidget {
     required this.files,
     required this.all,
     required this.transcripts,
+    required this.durations,
+    required this.titles,
     required this.empty,
     this.action,
     this.query,
@@ -461,6 +517,8 @@ class _Section extends StatelessWidget {
   final List<NoteFile> files;
   final Map<NoteFolder, List<NoteFile>> all;
   final Map<String, LessonTranscripts> transcripts;
+  final Map<String, Duration> durations;
+  final Map<String, LessonTitle> titles;
   final String empty;
   final Widget? action;
 
@@ -517,6 +575,8 @@ class _Section extends StatelessWidget {
                         file: f,
                         transcripts:
                             transcripts[f.name] ?? LessonTranscripts.none,
+                        duration: durations[f.file.path],
+                        title: titles[f.file.path] ?? lessonTitle(f),
                         summarized: _has(NoteFolder.summaries, f),
                         query: query,
                         highlighted:
@@ -541,6 +601,10 @@ class _Section extends StatelessWidget {
     ];
     final snippet = snippets?[f.file.path];
     final actions = running != null ? const <Widget>[] : _actions(context, f);
+    final name = titles[f.file.path] ?? lessonTitle(f);
+    final details = snippet != null
+        ? Text(snippet, maxLines: 2, overflow: TextOverflow.ellipsis)
+        : (chips.isEmpty ? null : Text(chips.join(' · ')));
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -549,10 +613,21 @@ class _Section extends StatelessWidget {
             f.isAudio ? Icons.graphic_eq : Icons.article_outlined,
             color: Theme.of(context).colorScheme.primary,
           ),
-          title: Text(f.title),
-          subtitle: snippet != null
-              ? Text(snippet, maxLines: 2, overflow: TextOverflow.ellipsis)
-              : (chips.isEmpty ? null : Text(chips.join(' · '))),
+          title: Text(name.title),
+          // il nome scelto dall'utente (o del file allegato) sotto il titolo
+          subtitle: name.own == null
+              ? details
+              : Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      name.own!,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    ?details,
+                  ],
+                ),
           trailing: running != null
               ? const SizedBox.square(
                   dimension: 20,
@@ -642,7 +717,11 @@ class _Section extends StatelessWidget {
           await openRecording(context, course, f, query: query);
         } else if (f.extension != '.md') {
           // Altri file: il programma scelto, o la scheda per sceglierlo.
-          await openChoosingInReader(context, f.file.path, title: f.title);
+          await openChoosingInReader(
+            context,
+            f.file.path,
+            title: (titles[f.file.path] ?? lessonTitle(f)).line,
+          );
         } else {
           await openNote(context, course, f, query: query);
         }
@@ -650,7 +729,7 @@ class _Section extends StatelessWidget {
         await openChoosingInReader(
           context,
           f.file.path,
-          title: f.title,
+          title: (titles[f.file.path] ?? lessonTitle(f)).line,
           change: true,
         );
       case _Act.rename:
@@ -692,6 +771,27 @@ Future<void> openRecording(
   ),
 );
 
+/// «1 h 32 min», «45 min», «40 s».
+String recordingDurationLabel(Duration d) {
+  if (d.isNegative) d = Duration.zero;
+  if (d.inMinutes == 0) return '${d.inSeconds} s';
+  final h = d.inHours;
+  final m = d.inMinutes % 60;
+  if (h == 0) return '$m min';
+  return m == 0 ? '$h h' : '$h h $m min';
+}
+
+/// Durata scritta nel `.json` accanto all'audio: «durataMs» è la seconda
+/// chiave (RecordingMeta.toJson), quindi bastano i primi byte; il resto
+/// (forma d'onda, segmenti) può pesare centinaia di KB e non si legge.
+/// null se il file non c'è o non la contiene.
+Future<Duration?> readRecordingDuration(String audioPath) async {
+  final head = await readHead(RecordingMeta.sidecarOf(audioPath), 200);
+  final m = RegExp(r'"durataMs"\s*:\s*(\d+)').firstMatch(head);
+  final ms = m == null ? null : int.tryParse(m[1]!);
+  return ms == null ? null : Duration(milliseconds: ms);
+}
+
 /// «12 MB» o «640 KB».
 String fileSizeLabel(int bytes) {
   final mb = bytes / (1024 * 1024);
@@ -706,6 +806,8 @@ class _RecordingTile extends StatelessWidget {
     required this.course,
     required this.file,
     required this.transcripts,
+    required this.duration,
+    required this.title,
     required this.summarized,
     required this.query,
     required this.highlighted,
@@ -715,6 +817,12 @@ class _RecordingTile extends StatelessWidget {
   final Course course;
   final NoteFile file;
   final LessonTranscripts transcripts;
+
+  /// Durata dal file `.json` (null = non nota: si mostra il peso).
+  final Duration? duration;
+
+  /// Nome mostrato: data e ora, e sotto il nome scelto dall'utente.
+  final LessonTitle title;
   final bool summarized;
   final String? query;
   final bool highlighted;
@@ -742,7 +850,10 @@ class _RecordingTile extends StatelessWidget {
         .failedOn(f.file.path, kind: JobKind.whisper)
         .lastOrNull;
     final info = [
-      fileSizeLabel(f.size),
+      if (duration case final d?)
+        recordingDurationLabel(d)
+      else
+        fileSizeLabel(f.size),
       if (summarized) tr('riassunta', 'summarized'),
     ];
     return Container(
@@ -789,17 +900,24 @@ class _RecordingTile extends StatelessWidget {
                                   vertical: 4,
                                 ),
                                 child: Text(
-                                  f.title,
+                                  title.title,
                                   style: theme.textTheme.bodyLarge,
                                   semanticsLabel: tr(
-                                    '${f.title}, tocca per rinominare',
-                                    '${f.title}, tap to rename',
+                                    '${title.line}, tocca per rinominare',
+                                    '${title.line}, tap to rename',
                                   ),
                                 ),
                               ),
                             ),
                           ),
                         ),
+                        if (title.own case final own?)
+                          Text(
+                            own,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: theme.textTheme.bodyMedium,
+                          ),
                         Text(
                           info.join(' · '),
                           style: theme.textTheme.bodySmall?.copyWith(
@@ -876,34 +994,52 @@ class _RecordingTile extends StatelessWidget {
                   child: JobStopButton(job: running),
                 ),
               ] else
-                Row(
-                  children: [
-                    for (final k in TranscriptKind.values) ...[
-                      if (k != TranscriptKind.values.first)
-                        const SizedBox(width: 8),
-                      Expanded(
-                        child: TranscriptButton(
-                          kind: k,
-                          done: transcripts.of(k) != null,
-                          model: k != TranscriptKind.whisper
-                              ? null
-                              : (transcripts.whisper != null
-                                    ? whisperModelShort(
-                                        transcripts.whisperModel,
-                                      )
-                                    : whisperModelShort(whisperModel?.id)),
-                          onLongPress: k == TranscriptKind.whisper
-                              ? () => _chooseModel(context)
-                              : null,
-                          onPressed: () => transcripts.of(k) != null
-                              ? openRecording(context, course, f, transcript: k)
-                              : (k == TranscriptKind.whisper
-                                    ? transcribeWithWhisper(context, course, f)
-                                    : transcribeWithGemini(context, course, f)),
-                        ),
-                      ),
-                    ],
-                  ],
+                // con i caratteri grandi i due pulsanti vanno uno sotto
+                // l'altro, a tutta larghezza: affiancati le scritte non ci
+                // stanno («Vedi tras-crizione»)
+                Builder(
+                  builder: (context) {
+                    Widget button(TranscriptKind k) => TranscriptButton(
+                      kind: k,
+                      done: transcripts.of(k) != null,
+                      model: k != TranscriptKind.whisper
+                          ? null
+                          : (transcripts.whisper != null
+                                ? whisperModelShort(transcripts.whisperModel)
+                                : whisperModelShort(whisperModel?.id)),
+                      onLongPress: k == TranscriptKind.whisper
+                          ? () => _chooseModel(context)
+                          : null,
+                      onPressed: () => transcripts.of(k) != null
+                          ? openRecording(context, course, f, transcript: k)
+                          : (k == TranscriptKind.whisper
+                                ? transcribeWithWhisper(context, course, f)
+                                : transcribeWithGemini(context, course, f)),
+                    );
+                    final stack =
+                        MediaQuery.textScalerOf(context).scale(10) >= 15;
+                    if (stack) {
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          for (final k in TranscriptKind.values) ...[
+                            if (k != TranscriptKind.values.first)
+                              const SizedBox(height: 8),
+                            button(k),
+                          ],
+                        ],
+                      );
+                    }
+                    return Row(
+                      children: [
+                        for (final k in TranscriptKind.values) ...[
+                          if (k != TranscriptKind.values.first)
+                            const SizedBox(width: 8),
+                          Expanded(child: button(k)),
+                        ],
+                      ],
+                    );
+                  },
                 ),
               if (failed != null && running == null)
                 Padding(
@@ -998,17 +1134,23 @@ class TranscriptButton extends StatelessWidget {
       icon: Icon(done ? Icons.article_outlined : icon, size: 18),
       // fatta la trascrizione solo «Vedi trascrizione» (il modello si legge
       // nella registrazione: «Trascrizione con Whisper · small»)
-      label: m == null || done
-          ? Text(
-              label,
-              textAlign: TextAlign.center,
-              semanticsLabel: done
-                  ? tr(
-                      'Vedi la trascrizione di ${kind.label}',
-                      'View the ${kind.label} transcript',
-                    )
-                  : null,
+      label: done
+          // una riga sola: con i caratteri grandi si rimpicciolisce invece
+          // di spezzare la parola («Vedi tras-crizione»)
+          ? FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                label,
+                maxLines: 1,
+                softWrap: false,
+                semanticsLabel: tr(
+                  'Vedi la trascrizione di ${kind.label}',
+                  'View the ${kind.label} transcript',
+                ),
+              ),
             )
+          : m == null
+          ? Text(label, textAlign: TextAlign.center)
           : Semantics(
               label: tr(
                 '$label, modello $m. Tieni premuto per sceglierne un altro',
@@ -1087,18 +1229,6 @@ class _AiSection extends StatelessWidget {
               ),
               style: theme.textTheme.titleMedium,
             ),
-            const SizedBox(height: 4),
-            Text(
-              tr(
-                'Invia i materiali e gli appunti del corso alla tua AI di '
-                    'riferimento, incolla anche il prompt suggerito in app in base a '
-                    'ciò che vuoi ottenere',
-                'Send the course materials and notes to your preferred AI, '
-                    'and also paste the prompt suggested in the app based on '
-                    'what you want to get',
-              ),
-              style: theme.textTheme.bodySmall,
-            ),
             const SizedBox(height: 8),
             Wrap(
               spacing: 8,
@@ -1129,7 +1259,12 @@ class _AiSection extends StatelessWidget {
                   Icons.article_outlined,
                   color: theme.colorScheme.primary,
                 ),
-                title: Text(f.title),
+                // «Risposta AI 05-10-2026, 08:30», sotto il nome del file
+                title: Text(lessonTitle(f).title),
+                subtitle: switch (lessonTitle(f).own) {
+                  final own? => Text(own),
+                  null => null,
+                },
                 onTap: () => openNote(context, course, f),
                 trailing: Wrap(
                   children: [

@@ -31,16 +31,23 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
 import 'package:path/path.dart' as p;
 import 'package:university_notes/core/database/app_database.dart';
+import 'package:university_notes/core/router/app_shell.dart' show AppShell;
+import 'package:university_notes/widgets/playback_presence.dart';
 import 'package:university_notes/core/services/app_services.dart';
 import 'package:university_notes/features/notes/recorder/recording_overlay.dart'
     show appNavigatorKey;
 import 'package:university_notes/features/exams/exam_detail.dart';
+import 'package:university_notes/features/exams/exam_status.dart'
+    show changeExamStatus;
+import 'package:university_notes/features/study/study_sessions_tab.dart'
+    show StudyClock, StudySessionsTab;
 import 'package:university_notes/features/notes/recorder_screen.dart';
 import 'package:university_notes/features/notes/course_notes_screen.dart';
 import 'package:university_notes/features/notes/note_viewer_screen.dart';
 import 'package:university_notes/features/notes/notes_store.dart';
 import 'package:university_notes/features/notes/recording_player_screen.dart';
 import 'package:university_notes/models/course.dart';
+import 'package:university_notes/models/study.dart' show StudySession;
 import 'package:university_notes/core/constants/enums.dart' show ActivityType;
 import 'package:university_notes/features/study/focus/focus_plan.dart'
     show FocusSettings;
@@ -55,12 +62,37 @@ import 'package:university_notes/main.dart';
 import 'package:university_notes/repositories/settings_repository.dart';
 
 import '../support/catalog_fixtures.dart' show fakeCatalog;
+import '../support/flutter_a11y_kit.dart'
+    show cutTexts, isVisibleNow, tappableNames;
 import '../support/monkey_harness.dart';
+import 'design_dati.dart';
 import 'portfolio_dati.dart';
 
 final _attivo = Platform.environment['UNINOTES_SCREENSHOT'] == '1';
 final _solo = Platform.environment['UNINOTES_SCREENSHOT_SOLO'] ?? '';
 final _formato = Platform.environment['UNINOTES_SCREENSHOT_FORMATO'] ?? '';
+
+// Giri di design e usabilità (sessione «Design e UX»), tutto facoltativo:
+// - UNINOTES_SCREENSHOT_DATI=reale|pesante|vuoto: quantità vera
+//   (design_dati.dart: 120 voci, 600 voci, nessun dato) al posto del portfolio;
+// - UNINOTES_SCREENSHOT_SCALA=1,1.3,2: dimensione del testo di sistema, un
+//   giro per valore (nome del file con _x100, _x130, _x200);
+// - UNINOTES_SCREENSHOT_MARGINI=1: tacca in alto (24) e barra dei tasti in
+//   basso (48) come su un telefono vero;
+// - UNINOTES_SCREENSHOT_SENZA_ANIMAZIONI=1: preferenza «riduci animazioni».
+// Con una di queste una scena che non riesce non ferma le altre: si scatta
+// ciò che c'è e si scrive l'errore (anche quello è un risultato).
+final _dati = Platform.environment['UNINOTES_SCREENSHOT_DATI'] ?? '';
+final _scale = [
+  for (final v
+      in (Platform.environment['UNINOTES_SCREENSHOT_SCALA'] ?? '').split(','))
+    if (double.tryParse(v.trim()) != null) double.parse(v.trim()),
+];
+final _margini = Platform.environment['UNINOTES_SCREENSHOT_MARGINI'] == '1';
+final _senzaAnimazioni =
+    Platform.environment['UNINOTES_SCREENSHOT_SENZA_ANIMAZIONI'] == '1';
+bool get _giroDesign =>
+    _dati.isNotEmpty || _scale.isNotEmpty || _margini || _senzaAnimazioni;
 
 Directory get _uscita => Directory(
   Platform.environment['UNINOTES_SCREENSHOT_DIR'] ??
@@ -174,6 +206,16 @@ const _esplora = Formato('esplora', Size(360, 3600), 1.2, 'android');
 /// Samsung Galaxy A55 (1080×2340 a 450 dpi → 384×832 dp): solo a richiesta.
 const _a55 = Formato('a55', Size(384, 832), 2.8125, 'android');
 
+/// Giri di design: il telefono più stretto e basso (azienda-app, 360×640) e lo
+/// stesso girato. Solo a richiesta.
+const _piccolo = Formato('piccolo', Size(360, 640), 2, 'android');
+const _orizzontale = Formato('orizzontale', Size(640, 360), 2, 'android');
+
+/// Giri di design: telefono stretto (320×568, come con «dimensioni
+/// schermo» al massimo su Android) e lo stesso girato. Solo a richiesta.
+const _stretto = Formato('stretto', Size(320, 568), 2, 'android');
+const _basso = Formato('basso', Size(568, 320), 2, 'android');
+
 // Formati richiesti dagli store (16/11/2026, risoluzioni alzate il 07/12/2026):
 // - Google Play: lato lungo al massimo il doppio del corto → 1440×2880 (2K);
 // - App Store, iPhone 6,9": 1320×2868 (l'iPad 13" è già «tablet», 2048×2732);
@@ -213,6 +255,9 @@ class Ctx {
   final MonkeyChannels channels;
   String tema = 'chiaro';
 
+  /// Aggiunto al nome del file (giri di design: «_x200»).
+  String extra = '';
+
   /// La scena ha già salvato da sé le sue immagini.
   bool giaScattato = false;
   int numero = 0;
@@ -239,6 +284,17 @@ class Ctx {
 
   Future<void> tocca(Finder f, {int giri = 14}) async {
     expect(f, findsWidgets, reason: 'elemento da toccare non trovato');
+    // giri di design: un tocco su qualcosa fuori schermo (scheda «Medie» al
+    // 200%) non deve scattare la schermata sbagliata in silenzio. Si annota
+    // (è un risultato: non si vede senza scorrere) e si porta in vista.
+    if (_giroDesign && !isVisibleNow(t, f.first)) {
+      // ignore: avoid_print
+      print('NON VISIBILE SENZA SCORRERE: $f');
+      try {
+        await t.ensureVisible(f.first);
+        await attendi(giri: 4);
+      } catch (_) {}
+    }
     await t.tap(f.first, warnIfMissed: false);
     await attendi(giri: giri);
   }
@@ -286,6 +342,10 @@ class Ctx {
 
   Future<void> riparti() async {
     appNavigatorKey.currentState?.popUntil((r) => r.isFirst);
+    // desktop: anche le pile delle sezioni (decisione C-4)
+    for (final n in AppShell.debugSectionNavigators) {
+      n.popUntil((r) => r.isFirst);
+    }
     await attendi(giri: 6);
   }
 
@@ -295,12 +355,16 @@ class Ctx {
     await attendi();
   }
 
-  Future<void> apri(Widget schermata) async {
+  /// Apre [schermata]. Con [sezione], su desktop, nella pila di quella
+  /// sezione (colonna di navigazione visibile, come nell'app); altrimenti
+  /// sopra tutta l'app.
+  Future<void> apri(Widget schermata, {String? sezione}) async {
     await riparti();
-    // ignore: unawaited_futures
-    appNavigatorKey.currentState!.push(
-      MaterialPageRoute<void>(builder: (_) => schermata),
-    );
+    final route = MaterialPageRoute<void>(builder: (_) => schermata);
+    if (sezione == null || !AppShell.openInSection(sezione, route)) {
+      // ignore: unawaited_futures
+      appNavigatorKey.currentState!.push(route);
+    }
     await attendi(giri: 20);
   }
 
@@ -313,8 +377,8 @@ class Ctx {
   /// Salva lo schermo com'è.
   Future<void> scatta(String scena, int n) async {
     final nome =
-        '${n.toString().padLeft(2, '0')}_${scena}_${formato.nome}_$tema.png';
-    if (_solo.isNotEmpty && !nome.contains(_solo)) return;
+        '${n.toString().padLeft(2, '0')}_${scena}_${formato.nome}_$tema$extra.png';
+    if (_solo.isNotEmpty && !_solo.split('|').any(nome.contains)) return;
     await attendi(giri: 4);
     await t.runAsync(() async {
       final b = key.currentContext!.findRenderObject() as RenderRepaintBoundary;
@@ -327,6 +391,123 @@ class Ctx {
     });
     // ignore: avoid_print
     print('screenshot: $nome');
+    if (_giroDesign) await _controlla(nome);
+  }
+
+  /// Giri di design: le prove del kit di azienda-app sullo stato appena
+  /// fotografato (testo tagliato, bersagli 48 con nome, contrasto) e i nomi
+  /// che leggerebbe il lettore di schermo. Scrive, non ferma: il giudizio si
+  /// dà guardando le immagini. Il contrasto del tema scuro è solo annotato.
+  /// L'elemento si vede tutto senza scorrere: dentro lo schermo e dentro
+  /// ogni riquadro che scorre che lo contiene, non nascosto (sfumato o
+  /// spento); per i comandi anche raggiungibile al tocco.
+  bool _intero(Finder f, {bool tocco = true}) {
+    final el = f.evaluate().first;
+    final box = el.renderObject;
+    if (box is! RenderBox || !box.hasSize || !box.attached) return false;
+    // con le trasformazioni (FittedBox rimpicciolito, scorrimenti): il
+    // rettangolo che si vede davvero
+    Rect onScreen(RenderBox b) =>
+        MatrixUtils.transformRect(b.getTransformTo(null), Offset.zero & b.size);
+    final r = onScreen(box);
+    if (r.isEmpty) return false;
+    var bounds = Offset.zero & t.view.physicalSize / t.view.devicePixelRatio;
+    el.visitAncestorElements((a) {
+      if (a.widget is Scrollable) {
+        final sb = a.renderObject;
+        if (sb is RenderBox && sb.hasSize) {
+          bounds = bounds.intersect(onScreen(sb));
+        }
+      }
+      final w = a.widget;
+      if ((w is AnimatedOpacity && w.opacity == 0) ||
+          (w is Opacity && w.opacity == 0) ||
+          (w is IgnorePointer && w.ignoring)) {
+        bounds = Rect.zero;
+        return false;
+      }
+      return true;
+    });
+    const eps = 0.5;
+    if (r.left < bounds.left - eps ||
+        r.top < bounds.top - eps ||
+        r.right > bounds.right + eps ||
+        r.bottom > bounds.bottom + eps) {
+      return false;
+    }
+    return !tocco || isVisibleNow(t, f.first);
+  }
+
+  Future<void> _controlla(String nome) async {
+    final righe = <String>[];
+    try {
+      righe.addAll(cutTexts(t).map((x) => 'TAGLIATO $x'));
+      // comandi di timer, cronometro, registrazione e onboarding: se ci
+      // sono, almeno uno per gruppo è sullo schermo senza scorrere
+      for (final gruppo in _comandiSempreVisibili) {
+        final presenti = [
+          for (final k in gruppo)
+            if (find.byKey(Key(k)).evaluate().isNotEmpty) k,
+        ];
+        if (presenti.isEmpty) continue;
+        // la barra del cronometro c'è sempre (nascosta): conta solo con il
+        // cronometro avviato
+        if (gruppo.any((k) => k.startsWith('session-bar')) &&
+            !StudyTimer.instance.isActive) {
+          continue;
+        }
+        if (!presenti.any((k) => _intero(find.byKey(Key(k))))) {
+          righe.add('COMANDO FUORI SCHERMO ${presenti.join(' / ')}');
+        }
+      }
+      // tempo di timer, cronometro e registrazione: intero, senza scorrere,
+      // a ogni grandezza del testo e dello schermo
+      for (final gruppo in _timerSempreInteri) {
+        final presenti = [
+          for (final k in gruppo)
+            if (find.byKey(Key(k)).evaluate().isNotEmpty) k,
+        ];
+        if (presenti.isEmpty) continue;
+        if (gruppo.any((k) => k.startsWith('s')) &&
+            !StudyTimer.instance.isActive) {
+          continue;
+        }
+        final interi = [
+          for (final k in presenti)
+            if (_intero(find.byKey(Key(k)), tocco: false)) k,
+        ];
+        righe.add(
+          interi.isEmpty
+              ? 'TIMER NON INTERO ${presenti.join(' / ')}'
+              : 'timer intero ${interi.join(' / ')}',
+        );
+      }
+      for (final g in [
+        androidTapTargetGuideline,
+        labeledTapTargetGuideline,
+        textContrastGuideline,
+      ]) {
+        final r = await g.evaluate(t);
+        if (!r.passed) {
+          for (final l in (r.reason ?? '').split('\n')) {
+            if (l.trim().isNotEmpty) righe.add('${g.description}: ${l.trim()}');
+          }
+        }
+      }
+    } catch (e) {
+      righe.add('CONTROLLO NON RIUSCITO: $e');
+    }
+    dir.createSync(recursive: true);
+    File(p.join(dir.path, 'controlli.txt')).writeAsStringSync(
+      '== $nome (${righe.length})\n${righe.map((r) => '  $r\n').join()}',
+      mode: FileMode.append,
+    );
+    if (extra.isEmpty || extra == '_x100') {
+      File(p.join(dir.path, 'nomi.txt')).writeAsStringSync(
+        '== $nome\n${tappableNames(t).map((n) => '  «$n»\n').join()}',
+        mode: FileMode.append,
+      );
+    }
   }
 }
 
@@ -391,7 +572,7 @@ Future<void> _prova(Ctx c) async {
       );
       return (await c.s.exams.finalOf(corso.id!))!.id!;
     });
-    await c.apri(ExamDetailScreen(examId: id!));
+    await c.apri(ExamDetailScreen(examId: id!), sezione: 'Esami');
   } else {
     await c.vai('Esami');
     await c.tocca(_testo('Algoritmi e strutture dati'));
@@ -590,7 +771,10 @@ Future<void> _lezione(Ctx c) async {
     NoteFolder.recordings,
     parte: kLezioneAvl.quando.day.toString().padLeft(2, '0'),
   );
-  await c.apri(RecordingPlayerScreen(course: corso, file: file.file));
+  await c.apri(
+    RecordingPlayerScreen(course: corso, file: file.file),
+    sezione: 'Registra',
+  );
   for (var i = 0; i < 60; i++) {
     await c.t.runAsync(
       () => Future<void>.delayed(const Duration(milliseconds: 60)),
@@ -615,6 +799,7 @@ Future<void> _appunti(Ctx c) async {
       // telefono: la barra del titolo non ha posto per titolo e ricerca
       query: c.formato.logico.width < 700 ? null : 'rotazion',
     ),
+    sezione: 'Registra',
   );
 }
 
@@ -625,7 +810,7 @@ Future<void> _corso(Ctx c) async {
     NoteFolder.notes,
     parte: 'AVL',
   );
-  await c.apri(CourseNotesScreen(course: corso));
+  await c.apri(CourseNotesScreen(course: corso), sezione: 'Registra');
 }
 
 /// Primo avvio: aspetto, ricerca dell'ateneo e scelta del corso (catalogo
@@ -633,6 +818,17 @@ Future<void> _corso(Ctx c) async {
 Future<void> _onboarding(Ctx c) async {
   await c.attendi(giri: 20);
   await c.scatta('onboarding_aspetto', 20);
+  // schermo basso o testo grande: «Continua» è sotto la piega (nei giri di
+  // design questo stesso fatto è un risultato, vedi la foto 20)
+  if (_testo('Continua').evaluate().isEmpty) {
+    await c.t.scrollUntilVisible(
+      _testo('Continua'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await c.attendi(giri: 4);
+    await c.scatta('onboarding_aspetto_fondo', 27);
+  }
   await c.tocca(_testo('Continua'));
   await c.t.enterText(find.byKey(const Key('onboarding-search')), 'Milano');
   await c.attendi(giri: 10);
@@ -648,8 +844,50 @@ Future<void> _onboarding(Ctx c) async {
   await c.scatta('onboarding_corso', 22);
 }
 
+/// Comandi che devono stare sullo schermo senza scorrere (gruppi: basta
+/// uno dei tasti del gruppo, es. quello della card o quello della barra).
+const _comandiSempreVisibili = <List<String>>[
+  ['focus-pause', 'focus-resume'],
+  ['focus-skip-break'],
+  ['focus-stop'],
+  ['recorder-record'],
+  ['recorder-mark'],
+  ['recorder-save'],
+  [
+    'stopwatch-pause',
+    'stopwatch-start',
+    'session-bar-pause',
+    'session-bar-resume',
+  ],
+  ['stopwatch-save', 'session-bar-save'],
+  ['onboarding-language'],
+  ['onboarding-appearance-next'],
+];
+
+/// Tempo di timer, cronometro e registrazione (gruppi come sopra).
+const _timerSempreInteri = <List<String>>[
+  ['focus-ring'],
+  ['recorder-time'],
+  ['stopwatch-time', 'session-bar-time'],
+];
+
 /// Sessione Focus a 23 minuti da una sessione di 60.
-Future<void> _focus(Ctx c) async {
+Future<void> _focus(Ctx c) => _focusIn(c, 'focus', 12);
+
+/// Giri di design: la stessa sessione in pausa (Riprendi).
+Future<void> _focusPausa(Ctx c) => _focusIn(c, 'focus_pausa', 27, pausa: true);
+
+/// Giri di design: durante la pausa di 5 minuti (Salta pausa).
+Future<void> _focusRiposo(Ctx c) =>
+    _focusIn(c, 'focus_riposo', 28, offset: const Duration(minutes: 26));
+
+Future<void> _focusIn(
+  Ctx c,
+  String id,
+  int n, {
+  bool pausa = false,
+  Duration offset = const Duration(minutes: 23, seconds: 12),
+}) async {
   final corso = (await c.t.runAsync(() async {
     final corsi = await c.s.courses.all();
     return corsi.firstWhere((x) => x.name == 'Algoritmi e strutture dati');
@@ -666,15 +904,99 @@ Future<void> _focus(Ctx c) async {
     ),
   );
   await c.attendi(giri: 10);
-  c.fakes.clockOffset = const Duration(minutes: 23, seconds: 12);
+  c.fakes.clockOffset = offset;
   unawaited(openFocusScreen(appNavigatorKey.currentContext!));
   await c.attendi(giri: 10);
   await c.t.pump(const Duration(seconds: 2));
-  await c.scatta('focus', 12);
+  if (pausa) {
+    c.s.focus.pause();
+    await c.attendi(giri: 4);
+  }
+  await c.scatta(id, n);
   c.giaScattato = true;
   await c.pilota(() => c.s.focus.discard());
   c.fakes.clockOffset = Duration.zero;
   await c.riparti();
+}
+
+/// Giri di design: «Segna come…» su una prova prenotata (foglio degli stati),
+/// poi «Sostenuto» (finestra dell'esito con il voto).
+Future<void> _esameVoto(Ctx c) async {
+  final esame = (await c.t.runAsync(() async {
+    final corsi = await c.s.courses.all();
+    final corso = corsi.firstWhere(
+      (x) => x.name == 'Algoritmi e strutture dati',
+    );
+    return c.s.exams.finalOf(corso.id!);
+  }))!;
+  await c.apri(ExamDetailScreen(examId: esame.id!), sezione: 'Esami');
+  final ctx = c.t.element(find.byType(ExamDetailScreen));
+  unawaited(changeExamStatus(ctx, esame));
+  await c.attendi(giri: 10);
+  await c.scatta('esame_stato', 24);
+  await c.tocca(find.byKey(const ValueKey('status-taken')));
+  await c.scatta('esame_voto', 25);
+  c.giaScattato = true;
+  await c.riparti();
+}
+
+/// Giri di design: Studio → Sessioni con il timer (scelta rapida Pomodoro).
+Future<void> _studioTimer(Ctx c) async {
+  StudySessionsTab.clock.value = StudyClock.timer;
+  try {
+    await _studioSessioni(c);
+    await c.scatta('studio_timer', 26);
+    c.giaScattato = true;
+  } finally {
+    StudySessionsTab.clock.value = StudyClock.stopwatch;
+  }
+}
+
+/// Giri di design: cronometro in corso da 42 minuti, Sessioni Studio dall'alto
+/// (la card del cronometro è in fondo: compare la barra con i comandi).
+Future<void> _cronometro(Ctx c) async {
+  final sw = StudyTimer.instance;
+  StudySessionsTab.clock.value = StudyClock.stopwatch;
+  sw.putBack(
+    StudySession(
+      start: DateTime.now().subtract(const Duration(minutes: 42)),
+      durationMinutes: 42,
+    ),
+  );
+  sw.start();
+  try {
+    await _studioSessioni(c);
+    await c.attendi(giri: 6);
+    await c.scatta('cronometro', 29);
+    c.giaScattato = true;
+  } finally {
+    sw.reset();
+  }
+}
+
+/// Giri di design: la lezione che suona in Registra mentre si guarda Studio
+/// (desktop): il riquadro «In riproduzione» sopra le schermate (D9). Nelle
+/// prove il lettore vero non c'è: si accende la sua voce nel riquadro.
+Future<void> _riproduzione(Ctx c) async {
+  await _lezione(c);
+  final presenza = find.byType(PlaybackPresence);
+  if (presenza.evaluate().isEmpty) return;
+  final entry = c.t.widget<PlaybackPresence>(presenza.first).entry!;
+  entry
+    ..setTotal(const Duration(hours: 1, minutes: 38, seconds: 12))
+    ..setPosition(const Duration(minutes: 41, seconds: 22))
+    ..playing.value = true;
+  try {
+    c.sezione('Studio');
+    await c.attendi(giri: 10);
+    await c.scatta('riproduzione', 30);
+    entry.playing.value = false;
+    await c.attendi(giri: 4);
+    await c.scatta('riproduzione_pausa', 31);
+    c.giaScattato = true;
+  } finally {
+    entry.playing.value = false;
+  }
 }
 
 List<Scena> _scene(Formato f) {
@@ -697,6 +1019,14 @@ List<Scena> _scene(Formato f) {
     (id: 'collegamenti_ai', n: 15, prepara: _collegamentiAi),
     (id: 'impostazioni', n: 16, prepara: _impostazioni),
     (id: 'corso', n: 17, prepara: _corso),
+    if (_giroDesign) ...[
+      (id: 'esame_voto', n: 24, prepara: _esameVoto),
+      (id: 'studio_timer', n: 26, prepara: _studioTimer),
+      (id: 'focus_pausa', n: 27, prepara: _focusPausa),
+      (id: 'focus_riposo', n: 28, prepara: _focusRiposo),
+      (id: 'cronometro', n: 29, prepara: _cronometro),
+      (id: 'riproduzione', n: 30, prepara: _riproduzione),
+    ],
     // 'registra' (6 e 7) per ultima: la registrazione in corso si scarta
     (id: 'registra', n: 6, prepara: _registra),
   ];
@@ -726,7 +1056,8 @@ List<Scena> _scene(Formato f) {
       'libri',
     },
   };
-  final scelte = perFormato[f.nome];
+  // giri di design: tutte le scene in ogni formato
+  final scelte = _giroDesign ? null : perFormato[f.nome];
   return [
     for (final sc in tutte)
       if (scelte == null || scelte.contains(sc.id)) sc,
@@ -734,6 +1065,32 @@ List<Scena> _scene(Formato f) {
 }
 
 // ------------------------------------------------------------------ test
+
+SemanticsHandle? _semantica;
+
+void _chiudiSemantica() {
+  _semantica?.dispose();
+  _semantica = null;
+}
+
+/// Margini di sistema e «riduci animazioni» dei giri di design.
+void _vistaDesign(WidgetTester t, Formato f) {
+  // la scala del testo si sceglie dentro la prova: tolta anche se si ferma
+  addTearDown(t.platformDispatcher.clearTextScaleFactorTestValue);
+  // i controlli del kit leggono l'albero del lettore di schermo (chiuso a
+  // fine prova da _chiudiSemantica: un addTearDown arriva troppo tardi)
+  if (_giroDesign) _semantica ??= t.ensureSemantics();
+  if (_margini) {
+    final m = FakeViewPadding(top: 24 * f.dpr, bottom: 48 * f.dpr);
+    t.view.padding = m;
+    t.view.viewPadding = m;
+  }
+  if (_senzaAnimazioni) {
+    t.platformDispatcher.accessibilityFeaturesTestValue =
+        const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(t.platformDispatcher.clearAccessibilityFeaturesTestValue);
+  }
+}
 
 /// Testo da cercare: in inglese quello tradotto dal testo italiano [it].
 Finder _testo(String it) => find.text(AppLang.recordPairs?[it] ?? it);
@@ -762,9 +1119,17 @@ void main() {
     ..._formatiStore,
     _esplora,
     _a55,
+    _piccolo,
+    _orizzontale,
+    _stretto,
+    _basso,
   ]) {
     if (formato == _esplora && _formato != 'esplora') continue;
     if (formato == _a55 && _formato != 'a55') continue;
+    if (formato == _piccolo && _formato != 'piccolo') continue;
+    if (formato == _orizzontale && _formato != 'orizzontale') continue;
+    if (formato == _stretto && _formato != 'stretto') continue;
+    if (formato == _basso && _formato != 'basso') continue;
     if (_formato.isNotEmpty && !formato.nome.contains(_formato)) continue;
     testWidgets(
       'screenshot ${formato.nome}',
@@ -775,6 +1140,13 @@ void main() {
         );
         t.view.devicePixelRatio = formato.dpr;
         addTearDown(t.view.reset);
+        // Windows e macOS: una pila di pagine per sezione, come nell'app
+        // (decisione C-4); i formati Android e iOS restano senza
+        if (formato.piattaforma case 'windows' || 'macos') {
+          AppShell.sectionNavigatorsOverride = true;
+          addTearDown(() => AppShell.sectionNavigatorsOverride = null);
+        }
+        _vistaDesign(t, formato);
         final tmp = await t.runAsync(
           () => Directory.systemTemp.createTemp('portfolio_'),
         );
@@ -791,7 +1163,14 @@ void main() {
             ),
           ),
         ))!;
-        await t.runAsync(() => riempiPortfolio(s));
+        await t.runAsync(
+          () => switch (_dati) {
+            'reale' => riempiReale(s),
+            'pesante' => riempiReale(s, voci: 600),
+            'vuoto' => riempiVuoto(s),
+            _ => riempiPortfolio(s),
+          },
+        );
         final channels = MonkeyChannels(tmp!)..speech = true;
         final messenger =
             TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -809,17 +1188,37 @@ void main() {
         final c = Ctx(t, s, key, formato, _uscita, channels, fakes);
         await c.attendi(giri: 20);
 
-        for (final tema in const ['chiaro', 'scuro']) {
-          await c.imposta(tema);
-          for (final sc in _scene(formato)) {
-            final nome = '${sc.n}_${sc.id}_${formato.nome}_$tema';
-            if (_solo.isNotEmpty && !nome.contains(_solo)) continue;
-            c.giaScattato = false;
-            await sc.prepara(c);
-            if (!c.giaScattato) await c.scatta(sc.id, sc.n);
-            c.s.selectYear(2);
+        for (final scala in _scale.isEmpty ? const [0.0] : _scale) {
+          if (scala > 0) {
+            t.platformDispatcher.textScaleFactorTestValue = scala;
+            c.extra = '_x${(scala * 100).round()}';
+            await c.attendi(giri: 6);
+          }
+          for (final tema in const ['chiaro', 'scuro']) {
+            await c.imposta(tema);
+            for (final sc in _scene(formato)) {
+              final nome = '${sc.n}_${sc.id}_${formato.nome}_$tema${c.extra}';
+              if (_solo.isNotEmpty && !_solo.split('|').any(nome.contains)) {
+                continue;
+              }
+              c.giaScattato = false;
+              if (_giroDesign) {
+                try {
+                  await sc.prepara(c);
+                } catch (e) {
+                  // ignore: avoid_print
+                  print('SCENA NON RIUSCITA: $nome: $e');
+                }
+              } else {
+                await sc.prepara(c);
+              }
+              if (!c.giaScattato) await c.scatta(sc.id, sc.n);
+              c.s.selectYear(2);
+            }
           }
         }
+        t.platformDispatcher.clearTextScaleFactorTestValue();
+        _chiudiSemantica();
 
         // chiusura: nessun timer o servizio vivo
         await _registraFine(c);
@@ -873,22 +1272,39 @@ void main() {
         messenger.allMessagesHandler = channels.handle;
         addTearDown(() => messenger.allMessagesHandler = null);
         final fakes = MonkeyFakes();
-        for (final tema in const ['chiaro', 'scuro']) {
-          s.themeMode.value = tema == 'scuro'
-              ? ThemeMode.dark
-              : ThemeMode.light;
-          final key = GlobalKey();
-          await t.pumpWidget(
-            RepaintBoundary(
-              key: key,
-              child: UniversityNotesApp(services: s),
-            ),
-          );
-          final c = Ctx(t, s, key, formato, _uscita, channels, fakes)
-            ..tema = tema;
-          await _onboarding(c);
-          await t.pumpWidget(const SizedBox());
+        _vistaDesign(t, formato);
+        for (final scala in _scale.isEmpty ? const [0.0] : _scale) {
+          if (scala > 0) t.platformDispatcher.textScaleFactorTestValue = scala;
+          for (final tema in const ['chiaro', 'scuro']) {
+            s.themeMode.value = tema == 'scuro'
+                ? ThemeMode.dark
+                : ThemeMode.light;
+            final key = GlobalKey();
+            await t.pumpWidget(
+              RepaintBoundary(
+                key: key,
+                child: UniversityNotesApp(services: s),
+              ),
+            );
+            final c = Ctx(t, s, key, formato, _uscita, channels, fakes)
+              ..tema = tema
+              ..extra = scala > 0 ? '_x${(scala * 100).round()}' : '';
+            if (_giroDesign) {
+              try {
+                await _onboarding(c);
+              } catch (e) {
+                // ignore: avoid_print
+                print('SCENA NON RIUSCITA: onboarding_${c.tema}${c.extra}: $e');
+                await c.scatta('onboarding_errore', 29);
+              }
+            } else {
+              await _onboarding(c);
+            }
+            await t.pumpWidget(const SizedBox());
+          }
         }
+        t.platformDispatcher.clearTextScaleFactorTestValue();
+        _chiudiSemantica();
         await t.pump(const Duration(seconds: 1));
         await t.runAsync(s.database.close);
         await t.runAsync(() async {

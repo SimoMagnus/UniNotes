@@ -624,6 +624,9 @@ void main() {
       if (i > 8 && find.text('Nessuna trascrizione.').evaluate().isEmpty) break;
     }
     expect(find.textContaining('Trascrizione'), findsWidgets);
+    // titolo come nell'elenco delle registrazioni (il file resta
+    // «2026-10-12 08꞉30.wav»)
+    expect(find.text('12-10-2026, 08:30'), findsOneWidget);
     final problems = <String>[];
     if (found.isNotEmpty) problems.add('568x320 ×2: $found');
     found.clear();

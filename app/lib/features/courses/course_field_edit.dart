@@ -213,7 +213,8 @@ Future<bool> editCourseField(
         initial: _plain(course.lectureHours),
         maxLength: 7,
         keyboard: const TextInputType.numberWithOptions(decimal: true),
-        validate: (t) => _number(t, max: 2000).$2,
+        validate: (t) =>
+            lectureHoursAmbiguity(t) ?? _number(t, max: 2000).$2,
       );
       if (v == null) return false;
       m['lecture_hours'] = _number(v, max: 2000).$1;

@@ -14,6 +14,7 @@ import '../../../models/attachment.dart';
 import '../../../models/course.dart';
 import '../../../models/study.dart';
 import '../../../widgets/common.dart';
+import '../../../widgets/docked_controls.dart';
 import '../../../widgets/glass.dart';
 import '../attachments.dart' show openAttachment;
 import '../study_stats.dart';
@@ -40,7 +41,9 @@ Future<void> openFocusScreen(BuildContext context) async {
   final route = MaterialPageRoute<void>(builder: (_) => const FocusScreen());
   FocusScreen.openRoute = route;
   try {
-    await Navigator.of(context).push(route);
+    // sopra tutta l'app anche su desktop, dove le sezioni hanno una pila
+    // di pagine (AppShell): una sola schermata, sempre in vista
+    await Navigator.of(context, rootNavigator: true).push(route);
   } finally {
     if (FocusScreen.openRoute == route) FocusScreen.openRoute = null;
   }
@@ -204,24 +207,27 @@ class _FocusScreenState extends State<FocusScreen> {
         final done = _f.completed.value;
         if (active) _syncContext();
         final ctx = _ctx;
-        return Scaffold(
-          appBar: AppBar(
-            title: Text(
-              active ? tr('Sessione Focus', 'Focus session') : 'Focus',
-              overflow: TextOverflow.ellipsis,
-            ),
+        final appBar = AppBar(
+          title: Text(
+            active ? tr('Sessione Focus', 'Focus session') : 'Focus',
+            overflow: TextOverflow.ellipsis,
           ),
+        );
+        if (active) {
+          return _Running(
+            appBar: appBar,
+            focus: _f,
+            onFinish: _finish,
+            header: FocusContextHeader(ctx: ctx, link: _f.current),
+            files: ctx?.course == null
+                ? null
+                : FocusFilesPanel(ctx: ctx!, onOpen: _openFile),
+          );
+        }
+        return Scaffold(
+          appBar: appBar,
           body: SafeArea(
-            child: active
-                ? _Running(
-                    focus: _f,
-                    onFinish: _finish,
-                    header: FocusContextHeader(ctx: ctx, link: _f.current),
-                    files: ctx?.course == null
-                        ? null
-                        : FocusFilesPanel(ctx: ctx!, onOpen: _openFile),
-                  )
-                : done != null
+            child: done != null
                 ? _Completed(result: done, focus: _f)
                 : Center(
                     child: Text(
@@ -240,11 +246,13 @@ class _FocusScreenState extends State<FocusScreen> {
 
 class _Running extends StatelessWidget {
   const _Running({
+    required this.appBar,
     required this.focus,
     required this.onFinish,
     required this.header,
     required this.files,
   });
+  final PreferredSizeWidget appBar;
   final FocusService focus;
   final VoidCallback onFinish;
 
@@ -297,123 +305,192 @@ class _Running extends StatelessWidget {
       1 => tr('1 pausa rimasta', '1 break left'),
       final n => tr('$n pause rimaste', '$n breaks left'),
     };
-    return LayoutBuilder(
-      builder: (context, c) {
-        final files = this.files;
-        final side = files != null && c.maxWidth >= sidePanelFrom;
-        // con il pannello a destra il timer ha la sua colonna
-        final timerWidth = side ? c.maxWidth - sidePanelWidth : c.maxWidth;
-        // anello grande quanto la larghezza permette (fino a 380 px)
-        final ring = math.min(timerWidth - 48, 380.0).clamp(200.0, 380.0);
-        final column = SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(24, 16, 24, 32),
-          child: Center(
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 520),
-              child: Column(
-                children: [
-                  header,
-                  const SizedBox(height: 20),
-                  FocusRing(
-                    size: ring,
-                    value: p.segmentProgress,
-                    rest: rest,
-                    label: rest
-                        ? tr('Pausa', 'Break')
-                        : tr('Concentrazione', 'Focus'),
-                    time: formatCountdown(p.segmentRemaining),
-                    caption: caption,
-                    dimmed: paused,
-                  ),
-                  const SizedBox(height: 20),
-                  _PlanStrip(plan: timer.plan, position: p),
-                  const SizedBox(height: 8),
-                  Text(
-                    tr(
-                      '${formatMinutes(p.focusDone.inMinutes)} di '
-                          'concentrazione · $breaksLeft',
-                      '${formatMinutes(p.focusDone.inMinutes)} of '
-                          'focus · $breaksLeft',
-                    ),
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.bodySmall,
-                  ),
-                  const SizedBox(height: 24),
-                  Wrap(
-                    alignment: WrapAlignment.center,
-                    spacing: 12,
-                    runSpacing: 12,
-                    children: [
-                      // una sola azione arancione: Riprendi o Salta pausa
-                      if (paused)
-                        Pressable(
-                          child: FilledButton.icon(
-                            onPressed: () {
-                              AppFeedback.of(context).tap();
-                              focus.resume();
-                            },
-                            icon: const Icon(Icons.play_arrow_rounded),
-                            label: Text(tr('Riprendi', 'Resume')),
-                          ),
-                        )
-                      else ...[
-                        if (rest)
-                          Pressable(
-                            child: FilledButton.icon(
-                              key: const Key('focus-skip-break'),
-                              onPressed: focus.skipBreak,
-                              icon: const Icon(Icons.skip_next_rounded),
-                              label: Text(tr('Salta pausa', 'Skip break')),
-                            ),
-                          ),
-                        Pressable(
-                          child: OutlinedButton.icon(
-                            onPressed: () {
-                              AppFeedback.of(context).tap();
-                              focus.pause();
-                            },
-                            icon: const Icon(Icons.pause_rounded),
-                            label: Text(tr('Pausa', 'Pause')),
-                          ),
-                        ),
-                      ],
-                      TextButton.icon(
-                        key: const Key('focus-stop'),
-                        onPressed: onFinish,
-                        icon: const Icon(Icons.stop_rounded),
-                        label: Text(tr('Termina', 'End')),
-                      ),
-                    ],
-                  ),
-                  // schermi stretti: i file sotto i comandi, prima delle
-                  // righe sul silenzio
-                  if (files != null && !side) ...[
-                    const SizedBox(height: 24),
-                    files,
-                  ],
-                  const SizedBox(height: 24),
-                  _QuietInfo(focus: focus, hint: hint, color: t.textMuted),
-                ],
-              ),
+    // righe sul silenzio solo se dicono qualcosa sullo stato di adesso
+    final quiet = focus.systemQuiet || hint != null || focus.windowsFailed;
+    // comandi fissi: sempre visibili senza scorrere (DockedScaffold)
+    List<Widget> buttons(BuildContext context) => [
+      // una sola azione arancione: Riprendi o Salta pausa
+      if (paused)
+        Pressable(
+          child: FilledButton.icon(
+            key: const Key('focus-resume'),
+            onPressed: () {
+              AppFeedback.of(context).tap();
+              focus.resume();
+            },
+            icon: const Icon(Icons.play_arrow_rounded),
+            label: Text(tr('Riprendi', 'Resume')),
+          ),
+        )
+      else ...[
+        if (rest)
+          Pressable(
+            child: FilledButton.icon(
+              key: const Key('focus-skip-break'),
+              onPressed: focus.skipBreak,
+              icon: const Icon(Icons.skip_next_rounded),
+              label: Text(tr('Salta pausa', 'Skip break')),
             ),
           ),
-        );
-        if (!side) return column;
-        return Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(child: column),
-            const VerticalDivider(width: 1),
-            SizedBox(
-              width: sidePanelWidth - 1,
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-                child: files,
+        Pressable(
+          child: OutlinedButton.icon(
+            key: const Key('focus-pause'),
+            onPressed: () {
+              AppFeedback.of(context).tap();
+              focus.pause();
+            },
+            icon: const Icon(Icons.pause_rounded),
+            label: Text(tr('Pausa', 'Pause')),
+          ),
+        ),
+      ],
+      TextButton.icon(
+        key: const Key('focus-stop'),
+        onPressed: onFinish,
+        icon: const Icon(Icons.stop_rounded),
+        label: Text(tr('Termina', 'End')),
+      ),
+    ];
+    // telefono in orizzontale: il nome del corso sta sopra i comandi, così
+    // il cerchio a sinistra prende tutta l'altezza (al 200% su un telefono
+    // basso diventava minuscolo)
+    Widget controls(BuildContext context, bool side) => side
+        ? Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              header,
+              const SizedBox(height: 16),
+              for (final b in buttons(context))
+                Padding(padding: const EdgeInsets.only(bottom: 8), child: b),
+            ],
+          )
+        : Wrap(
+            alignment: WrapAlignment.center,
+            spacing: 12,
+            runSpacing: 8,
+            children: buttons(context),
+          );
+    // comandi nello spazio in basso dello Scaffold (i messaggi compaiono
+    // sopra, non li coprono); sul telefono in orizzontale di lato
+    return DockedScaffold(
+      appBar: appBar,
+      controls: controls,
+      content: (context, side) => LayoutBuilder(
+        builder: (context, c) {
+          final files = this.files;
+          final sidePanel = files != null && c.maxWidth >= sidePanelFrom;
+          // con il pannello a destra il timer ha la sua colonna
+          final timerWidth = sidePanel
+              ? c.maxWidth - sidePanelWidth
+              : c.maxWidth;
+          final ring = LayoutBuilder(
+            builder: (context, area) {
+              // anello grande quanto larghezza e altezza permettono (fino a
+              // 380 px), nello spazio sopra i comandi fissi
+              final width = side ? area.maxWidth : timerWidth;
+              final byHeight = area.maxHeight.isFinite
+                  ? (side ? area.maxHeight - 36 : area.maxHeight * 0.5)
+                  : 380.0;
+              final ring = math
+                  .min(math.min(width - 48, byHeight), 380.0)
+                  .clamp(150.0, 380.0);
+              // nome del corso e cerchio sempre interi nella prima
+              // schermata, a ogni grandezza del testo: il cerchio prende al
+              // più l'altezza che resta sotto il nome (che ha al massimo due
+              // righe); il resto (piano, file) si raggiunge scorrendo
+              final top = area.maxHeight.isFinite
+                  ? math.max(0.0, area.maxHeight - 36)
+                  : double.infinity;
+              return SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 520),
+                    child: Column(
+                      children: [
+                        ConstrainedBox(
+                          constraints: BoxConstraints(maxHeight: top),
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              if (!side) ...[
+                                header,
+                                const SizedBox(height: 16),
+                              ],
+                              Flexible(
+                                child: LayoutBuilder(
+                                  builder: (context, left) => FocusRing(
+                                    key: const Key('focus-ring'),
+                                    size: math.max(
+                                      0.0,
+                                      math.min(ring, left.maxHeight),
+                                    ),
+                                    value: p.segmentProgress,
+                                    rest: rest,
+                                    label: rest
+                                        ? tr('Pausa', 'Break')
+                                        : tr('Concentrazione', 'Focus'),
+                                    time: formatCountdown(p.segmentRemaining),
+                                    caption: caption,
+                                    statusCaption: true,
+                                    dimmed: paused,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        _PlanStrip(plan: timer.plan, position: p),
+                        const SizedBox(height: 8),
+                        Text(
+                          tr(
+                            '${formatMinutes(p.focusDone.inMinutes)} di '
+                                'concentrazione · $breaksLeft',
+                            '${formatMinutes(p.focusDone.inMinutes)} of '
+                                'focus · $breaksLeft',
+                          ),
+                          textAlign: TextAlign.center,
+                          style: theme.textTheme.bodySmall,
+                        ),
+                        // schermi stretti: i file sotto il timer, prima delle
+                        // righe sul silenzio
+                        if (files != null && !sidePanel) ...[
+                          const SizedBox(height: 24),
+                          files,
+                        ],
+                        if (quiet) ...[
+                          const SizedBox(height: 24),
+                          _QuietInfo(
+                            focus: focus,
+                            hint: hint,
+                            color: t.textMuted,
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                ),
+              );
+            },
+          );
+          if (!sidePanel) return ring;
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(child: ring),
+              const VerticalDivider(width: 1),
+              SizedBox(
+                width: sidePanelWidth - 1,
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+                  child: files,
+                ),
               ),
-            ),
-          ],
-        );
-      },
+            ],
+          );
+        },
+      ),
     );
   }
 }
@@ -434,10 +511,6 @@ class _QuietInfo extends StatelessWidget {
   Widget build(BuildContext context) {
     final style = Theme.of(context).textTheme.bodySmall?.copyWith(color: color);
     final lines = <String?>[
-      tr(
-        'Gli avvisi non urgenti di UniNotes arrivano a fine sessione.',
-        'Non-urgent UniNotes alerts arrive when the session ends.',
-      ),
       if (focus.systemQuiet)
         switch (focus.system.kind) {
           FocusSystemKind.windowsFocus => tr(
@@ -578,6 +651,7 @@ class FocusRing extends StatelessWidget {
     required this.caption,
     this.rest = false,
     this.dimmed = false,
+    this.statusCaption = false,
   });
 
   final double size;
@@ -587,6 +661,11 @@ class FocusRing extends StatelessWidget {
   final String caption;
   final bool rest;
   final bool dimmed;
+
+  /// [caption] è una riga di stato («Pausa alle 18:05»): sempre intera su
+  /// una riga, rimpicciolita se serve. Altrimenti (il nome di un corso) va
+  /// a capo e si accorcia con i puntini.
+  final bool statusCaption;
 
   @override
   Widget build(BuildContext context) {
@@ -624,6 +703,7 @@ class FocusRing extends StatelessWidget {
               caption: caption,
               rest: rest,
               dimmed: dimmed,
+              statusCaption: statusCaption,
             ),
           ),
         ),
@@ -641,6 +721,7 @@ class _RingFace extends StatelessWidget {
     required this.caption,
     required this.rest,
     required this.dimmed,
+    required this.statusCaption,
   });
 
   final double size;
@@ -649,6 +730,7 @@ class _RingFace extends StatelessWidget {
   final String caption;
   final bool rest;
   final bool dimmed;
+  final bool statusCaption;
 
   @override
   Widget build(BuildContext context) {
@@ -672,18 +754,21 @@ class _RingFace extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
+            // intera: si rimpicciolisce invece di diventare «CONCENTRAZI…»
             SizedBox(
               width: textWidth,
-              child: Text(
-                label.toUpperCase(),
-                textAlign: TextAlign.center,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                textScaler: scaler,
-                style: theme.textTheme.labelLarge?.copyWith(
-                  color: rest ? t.cyanSoft : t.textSecondary,
-                  fontWeight: FontWeight.w600,
-                  letterSpacing: 1.4,
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  label.toUpperCase(),
+                  textAlign: TextAlign.center,
+                  maxLines: 1,
+                  textScaler: scaler,
+                  style: theme.textTheme.labelLarge?.copyWith(
+                    color: rest ? t.cyanSoft : t.textSecondary,
+                    fontWeight: FontWeight.w600,
+                    letterSpacing: 1.4,
+                  ),
                 ),
               ),
             ),
@@ -713,17 +798,34 @@ class _RingFace extends StatelessWidget {
             SizedBox(height: size * 0.02),
             SizedBox(
               width: textWidth,
-              child: Text(
-                caption,
-                textAlign: TextAlign.center,
-                maxLines: size >= 240 ? 2 : 1,
-                overflow: TextOverflow.ellipsis,
-                textScaler: scaler,
-                style: theme.textTheme.bodyMedium?.copyWith(
-                  color: t.textSecondary,
-                  height: 1.3,
-                ),
-              ),
+              // riga di stato («Pausa alle 18:05», «In pausa · 1 h 36 min
+              // rimasti»): intera, rimpicciolita se serve (al 200% era
+              // «Pausa alle 18:…»); il nome di un corso resta su due righe
+              // con i puntini
+              child: statusCaption
+                  ? FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(
+                        caption,
+                        maxLines: 1,
+                        textScaler: scaler,
+                        style: theme.textTheme.bodyMedium?.copyWith(
+                          color: t.textSecondary,
+                          height: 1.3,
+                        ),
+                      ),
+                    )
+                  : Text(
+                      caption,
+                      textAlign: TextAlign.center,
+                      maxLines: size >= 240 ? 2 : 1,
+                      overflow: TextOverflow.ellipsis,
+                      textScaler: scaler,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: t.textSecondary,
+                        height: 1.3,
+                      ),
+                    ),
             ),
           ],
         ),

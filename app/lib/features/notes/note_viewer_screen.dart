@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -9,6 +10,7 @@ import '../../core/router/safe_pop.dart';
 import '../../core/services/app_services.dart';
 import '../../models/course.dart';
 import '../../widgets/common.dart';
+import 'lesson_names.dart';
 import 'formula_dialog.dart';
 import 'lesson_transcripts.dart';
 import 'markdown_view.dart';
@@ -64,6 +66,23 @@ class NoteViewerScreen extends StatefulWidget {
 class _NoteViewerScreenState extends State<NoteViewerScreen> {
   late Future<String> _text = _read();
 
+  /// Nome come nelle card del corso («Riassunto 16-12-2026, 10:30», sotto il
+  /// nome scelto dall'utente). Con un nome scelto dall'utente, finché l'inizio
+  /// della registrazione non è letto, solo quel nome.
+  late LessonTitle _lesson = needsLessonStart(widget.note)
+      ? LessonTitle(widget.note.title)
+      : lessonTitle(widget.note);
+
+  @override
+  void initState() {
+    super.initState();
+    if (needsLessonStart(widget.note)) {
+      lessonTitleOf(widget.note).then((t) {
+        if (mounted) setState(() => _lesson = t);
+      });
+    }
+  }
+
   /// Testo del file; le trascrizioni del vecchio formato senza gli orari.
   Future<String> _read() =>
       readTextLenient(widget.note.file).then(stripTranscriptTimes);
@@ -116,14 +135,24 @@ class _NoteViewerScreenState extends State<NoteViewerScreen> {
     final style =
         Theme.of(context).appBarTheme.titleTextStyle ??
         Theme.of(context).textTheme.titleLarge;
-    final p = TextPainter(
-      text: TextSpan(text: widget.note.title, style: style),
-      textDirection: Directionality.of(context),
-      textScaler: MediaQuery.textScalerOf(context),
-      maxLines: 1,
-    )..layout();
-    final titleWidth = p.width;
-    p.dispose();
+    double widthOf(String text, TextStyle? style) {
+      final p = TextPainter(
+        text: TextSpan(text: text, style: style),
+        textDirection: Directionality.of(context),
+        textScaler: MediaQuery.textScalerOf(context),
+        maxLines: 1,
+      )..layout();
+      final w = p.width;
+      p.dispose();
+      return w;
+    }
+
+    // il titolo e, sotto, il nome scelto dall'utente: conta il più largo
+    final own = _lesson.own;
+    final titleWidth = math.max(
+      widthOf(_lesson.title, style),
+      own == null ? 0.0 : widthOf(own, Theme.of(context).textTheme.bodySmall),
+    );
     // indietro (56) + distanza dal titolo (16) + un po' di margine
     final room = width - 56 - 16 - 8;
     bool fits(int visible, bool menu) =>
@@ -141,7 +170,26 @@ class _NoteViewerScreenState extends State<NoteViewerScreen> {
     final visible = _visibleActions(context, all.length);
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.note.title, overflow: TextOverflow.ellipsis),
+        // come nelle card della pagina del corso: «Riassunto 16-12-2026,
+        // 10:30», sotto il nome scelto dall'utente
+        title: Semantics(
+          label: _lesson.line,
+          excludeSemantics: true,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(_lesson.title, overflow: TextOverflow.ellipsis),
+              if (_lesson.own case final own?)
+                Text(
+                  own,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+            ],
+          ),
+        ),
         actions: [
           for (final a in all.take(visible))
             IconButton(

@@ -49,7 +49,13 @@ class AppErrorWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final nav = appNavigatorKey.currentState;
+    // il Navigator della pagina rotta: su desktop una pagina di una
+    // sezione sta nella pila della sezione (AppShell), non in quello
+    // dell'app; se lì non c'è nulla da chiudere, quello dell'app
+    final near = Navigator.maybeOf(context);
+    final nav = near != null && near.mounted && near.canPop()
+        ? near
+        : appNavigatorKey.currentState;
     final canPop = nav != null && nav.mounted && nav.canPop();
     return Directionality(
       textDirection: TextDirection.ltr,
@@ -116,8 +122,7 @@ class AppErrorWidget extends StatelessWidget {
                     if (canPop) ...[
                       const SizedBox(height: 10),
                       TextButton.icon(
-                        onPressed: () =>
-                            appNavigatorKey.currentState?.maybePop(),
+                        onPressed: () => nav.maybePop(),
                         icon: const Icon(Icons.arrow_back),
                         label: Text(tr('Torna indietro', 'Go back')),
                       ),

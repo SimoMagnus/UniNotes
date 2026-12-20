@@ -9,10 +9,8 @@ import '../../core/catalog/catalog_search.dart';
 import '../../core/catalog/catalog_service.dart';
 import '../../core/catalog/curricula.dart';
 import '../../core/catalog/path_setup.dart';
-import '../../core/constants/build_flags.dart';
 import '../../core/constants/text_limits.dart';
 import '../../core/feedback/feedback_service.dart';
-import '../../core/reminders/notification_prefs.dart';
 import '../../core/router/safe_pop.dart';
 import '../../core/services/app_services.dart';
 import '../../core/theme/app_tokens.dart';
@@ -20,9 +18,9 @@ import '../../core/theme/display_prefs.dart';
 import '../../repositories/settings_repository.dart';
 import '../../widgets/catalog_download.dart';
 import '../../widgets/common.dart';
+import '../../widgets/docked_controls.dart';
 import '../../widgets/fit_segmented.dart';
 import '../../widgets/glass.dart';
-import '../exams/exam_form.dart' show kCalendarOfferedKey;
 import '../exams/previous_years.dart' show PreviousYearsPrompt;
 import '../links/ai_assistants.dart';
 import '../links/link_settings.dart';
@@ -53,15 +51,13 @@ enum OnboardingStep {
   percorso,
   fine,
 
-  /// Dopo l'import del piano (solo al primo avvio): AI di riferimento,
-  /// avvisi (permesso delle notifiche), calendario del telefono, gruppi da
-  /// nascondere.
+  /// Dopo l'import del piano (solo al primo avvio): AI di riferimento e
+  /// gruppi da nascondere. Avvisi e calendario si chiedono quando servono
+  /// (primo timer, prima prova con una data), non all'avvio (C-6).
   ai,
 
   /// Lingua delle lezioni (italiano o inglese) per la trascrizione.
   lingua,
-  notifiche,
-  calendario,
   esclusioni,
 }
 
@@ -134,10 +130,9 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   ];
   OnboardingStep get _step => _history.last;
 
-  /// Passi dopo l'import (primo avvio): avvisi solo se il sistema li ha e
-  /// non sono già stati chiesti, calendario solo sul telefono (su Windows
-  /// Outlook si collega da Impostazioni o al primo esame con una data).
-  List<OnboardingStep> _tail = const [
+  /// Passi dopo l'import (primo avvio). Avvisi e calendario non ci sono:
+  /// si chiedono al primo timer e alla prima prova con una data (C-6).
+  static const _tail = [
     OnboardingStep.ai,
     OnboardingStep.lingua,
     OnboardingStep.esclusioni,
@@ -163,34 +158,6 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   int get _position {
     final i = _order.indexOf(_step.slot);
     return (i >= 0 ? i : _order.indexOf(OnboardingStep.fine)) + 1;
-  }
-
-  @override
-  void initState() {
-    super.initState();
-    if (_full) _loadTail();
-  }
-
-  Future<void> _loadTail() async {
-    final r = _s.reminders;
-    final notif =
-        r.notificationsSupported &&
-        await _s.settings.get(NotificationKeys.consent) == null &&
-        await _s.settings.get(NotificationKeys.asked) == null;
-    final cal =
-        r.calendar.backend?.id == 'device' &&
-        !await r.calendar.enabled() &&
-        await _s.settings.get(kCalendarOfferedKey) == null;
-    if (!mounted) return;
-    setState(() {
-      _tail = [
-        OnboardingStep.ai,
-        OnboardingStep.lingua,
-        if (notif) OnboardingStep.notifiche,
-        if (cal) OnboardingStep.calendario,
-        OnboardingStep.esclusioni,
-      ];
-    });
   }
 
   TipoAteneo? _tipo;
@@ -430,9 +397,10 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
                   onPressed: _busy ? null : _back,
                 )
               : null,
-          title: Text(tr('Il tuo percorso', 'Your path')),
-          bottom: PreferredSize(
-            preferredSize: const Size.fromHeight(22),
+          // una riga sola: l'avanzamento al posto del titolo «Il tuo
+          // percorso», così resta più spazio per la domanda e le scelte
+          title: Semantics(
+            label: tr('Il tuo percorso', 'Your path'),
             child: _Progress(position: _position, total: _order.length),
           ),
         ),
@@ -494,12 +462,6 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     OnboardingStep.ai => _AiStep(onNext: () => _nextTail(OnboardingStep.ai)),
     OnboardingStep.lingua => _LectureLanguageStep(
       onNext: () => _nextTail(OnboardingStep.lingua),
-    ),
-    OnboardingStep.notifiche => _NotificationsStep(
-      onNext: () => _nextTail(OnboardingStep.notifiche),
-    ),
-    OnboardingStep.calendario => _CalendarStep(
-      onNext: () => _nextTail(OnboardingStep.calendario),
     ),
     _ => _ExclusionsStep(onDone: _finish),
   };
@@ -617,11 +579,10 @@ class _Progress extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = context.tokens;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+      padding: const EdgeInsets.only(right: 4),
       child: Row(
         children: [
           Expanded(
-            flex: 2,
             child: ClipRRect(
               borderRadius: BorderRadius.circular(4),
               child: LinearProgressIndicator(
@@ -633,13 +594,20 @@ class _Progress extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 12),
-          // flessibile: con caratteri grandi cede spazio invece di uscire
-          Flexible(
-            child: Text(
-              tr('Passo $position di $total', 'Step $position of $total'),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: TextStyle(fontSize: 11, color: t.textMuted),
+          // intera: con caratteri grandi si accorcia la barra, non la scritta
+          // (al 200% era «Passo 1 …»); se nemmeno così ci sta (320 px, ×3)
+          // si rimpicciolisce
+          ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: MediaQuery.sizeOf(context).width * 0.6,
+            ),
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                tr('Passo $position di $total', 'Step $position of $total'),
+                maxLines: 1,
+                style: TextStyle(fontSize: 13, color: t.textMuted),
+              ),
             ),
           ),
         ],
@@ -661,7 +629,10 @@ class _StepHeader extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: theme.textTheme.headlineSmall),
+          MediaQuery.withClampedTextScaling(
+            maxScaleFactor: 1.6,
+            child: Text(title, style: theme.textTheme.headlineSmall),
+          ),
           if (subtitle != null && subtitle!.isNotEmpty) ...[
             const SizedBox(height: 4),
             Text(subtitle!, style: theme.textTheme.bodyMedium),
@@ -746,12 +717,7 @@ class _TipoStepState extends State<_TipoStep> {
       children: [
         _StepHeader(
           tr('Che università frequenti?', 'Which university are you in?'),
-          tr(
-            'Cerca il nome, la sigla o la città, oppure scegli il tipo di '
-                'università.',
-            'Search by name, acronym or city, or choose the type of '
-                'university.',
-          ),
+          null,
         ),
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
@@ -1220,21 +1186,13 @@ class _PercorsoStepState extends State<_PercorsoStep> {
     final p = widget.percorsi;
     final errore = _errore;
     final nome = widget.selection.degreeName;
-    return ListView(
-      padding: const EdgeInsets.only(bottom: 24),
-      children: [
+    return _StepPage(
+      content: [
         _StepHeader(
           p != null && p.daScegliere
               ? tr('Quale percorso segui?', 'Which path are you following?')
               : tr('Controllo il tuo corso', 'Checking your program'),
-          p != null && p.daScegliere
-              ? tr(
-                  '$nome · il corso ha più percorsi: nel piano entreranno solo '
-                      'gli insegnamenti di quello che frequenti.',
-                  '$nome · the program has several paths: only the courses of '
-                      'the one you attend will go into the plan.',
-                )
-              : nome,
+          nome,
         ),
         if (_carico) ...[
           const CatalogDownloadProgress(
@@ -1287,23 +1245,24 @@ class _PercorsoStepState extends State<_PercorsoStep> {
               ),
             ),
           ),
-        if (errore != null || (p != null && p.daScegliere))
-          _StepButtons(
-            primary: FilledButton.icon(
-              key: const Key('onboarding-percorso-next'),
-              onPressed: widget.onNext,
-              icon: const Icon(Icons.arrow_forward),
-              label: Text(
-                errore != null
-                    ? tr(
-                        'Continua senza scegliere',
-                        'Continue without choosing',
-                      )
-                    : tr('Continua', 'Continue'),
-              ),
-            ),
-          ),
       ],
+      buttons: errore != null || (p != null && p.daScegliere)
+          ? _StepButtons(
+              primary: FilledButton.icon(
+                key: const Key('onboarding-percorso-next'),
+                onPressed: widget.onNext,
+                icon: const Icon(Icons.arrow_forward),
+                label: Text(
+                  errore != null
+                      ? tr(
+                          'Continua senza scegliere',
+                          'Continue without choosing',
+                        )
+                      : tr('Continua', 'Continue'),
+                ),
+              ),
+            )
+          : null,
     );
   }
 }
@@ -1482,35 +1441,17 @@ class _SummaryStepState extends State<_SummaryStep> {
           result == null
               ? tr('Tutto giusto?', 'All good?')
               : tr('Pronto!', 'Ready!'),
-          result == null
-              ? [
-                  sel.isManual
-                      ? tr(
-                          'Con «Conferma» salvo il tuo percorso: gli '
-                              'insegnamenti potrai aggiungerli tu.',
-                          'With "Confirm" I save your path: you can add the '
-                              'courses yourself.',
-                        )
-                      : tr(
-                          'Con «Scarica il piano di studi» scarico gli '
-                              'insegnamenti, i libri e le date d\'esame del '
-                              'tuo corso: potrai cambiare tutto più tardi.',
-                          'With "Download the study plan" I download the '
-                              'courses, books and exam dates of your program: '
-                              'you can change everything later.',
-                        ),
-                  if (widget.changing)
-                    tr(
-                      'Se cambi corso di laurea, insegnamenti, esami, voti, '
-                          'studio e libri del corso precedente restano salvati '
-                          'ma l\'app mostra solo il nuovo corso; tornando a '
-                          'quello precedente ricompaiono.',
-                      'If you change degree program, the courses, exams, '
-                          'grades, study and books of the previous program '
-                          'stay saved but the app shows only the new program; '
-                          'if you go back to the previous one they reappear.',
-                    ),
-                ].join('\n\n')
+          result == null && widget.changing
+              ? tr(
+                  'Se cambi corso di laurea, insegnamenti, esami, voti, '
+                      'studio e libri del corso precedente restano salvati '
+                      'ma l\'app mostra solo il nuovo corso; tornando a '
+                      'quello precedente ricompaiono.',
+                  'If you change degree program, the courses, exams, '
+                      'grades, study and books of the previous program '
+                      'stay saved but the app shows only the new program; '
+                      'if you go back to the previous one they reappear.',
+                )
               : null,
         ),
         GlassCard(

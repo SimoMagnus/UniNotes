@@ -214,6 +214,16 @@ void main() {
       expect(parseCfu('0'), 0);
     });
 
+    test('ore di lezione con il punto delle migliaia: si chiede senza punto',
+        () {
+      for (final t in ['1.000', ' 1.500 ', '12.000', '1.000.000']) {
+        expect(lectureHoursAmbiguity(t), isNotNull, reason: t);
+      }
+      for (final t in ['48', '37,5', '37.5', '1000', '1.5', '1.50', '', null]) {
+        expect(lectureHoursAmbiguity(t), isNull, reason: '$t');
+      }
+    });
+
     test('intervallo del selettore di date con data salvata fuori', () {
       final now = DateTime(2026, 10, 22, 15, 30);
       var r = safeDateRange(DateTime(1900), DateTime(2016), DateTime(2031));

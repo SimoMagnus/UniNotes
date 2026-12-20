@@ -65,12 +65,16 @@ double pillWidth(double? chosen, double screenWidth) {
   return v < kPillMinWidth ? kPillMinWidth : (v > max ? max : v);
 }
 
-/// Posizione iniziale: in alto al centro, sotto la barra del titolo (lontano
-/// dal pulsante «Registra» e dalla barra in basso).
+/// Altezza della barra del titolo più quella delle schede con icona e
+/// scritta (Esami, Studio): il riquadro parte sotto, senza coprirle.
+const double kPillTopNavigation = 56 + 72;
+
+/// Posizione iniziale: in alto al centro, sotto la barra del titolo e le
+/// schede delle sezioni che le hanno (prima copriva «Sessioni Studio» e
+/// «Sostenuti»), lontano dal pulsante «Registra» e dalla barra in basso.
 Offset defaultPillOffset(Size screen, Size pill, EdgeInsets safe) {
-  const toolbar = 56.0;
   final x = (screen.width - pill.width) / 2;
-  final y = safe.top + toolbar + 8;
+  final y = safe.top + kPillTopNavigation + 8;
   return clampPillOffset(Offset(x, y), screen, pill, safe: safe);
 }
 

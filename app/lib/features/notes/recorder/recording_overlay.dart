@@ -11,6 +11,7 @@ import '../../../widgets/app_snack_action.dart';
 import '../../../core/feedback/app_modals.dart';
 import '../../../core/i18n/lang.dart';
 import '../../../core/feedback/motion.dart';
+import '../../../core/router/app_shell.dart' show AppShell;
 import '../../../core/services/app_services.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/theme/app_tokens.dart';
@@ -25,6 +26,7 @@ import '../notes_screen.dart' show openRecorder;
 import '../recycle_bin.dart' show TrashEntry;
 import 'better_transcription.dart';
 import 'overlay_logic.dart';
+import 'playback_pill.dart';
 import 'recording_meta.dart';
 import 'recording_save.dart';
 import 'recording_session.dart';
@@ -94,6 +96,7 @@ class _RecordingOverlayHostState extends State<RecordingOverlayHost>
     _commands = _rec.commands.listen(_onCommand);
     _rec.addListener(_changed);
     _s.focus.addListener(_changed);
+    _s.nowPlaying.addListener(_changed);
     _s.focus.completed.addListener(_focusCompleted);
     WidgetsBinding.instance.addPostFrameCallback((_) => _checkOrphans());
     // modello Whisper integrato: copiato dall'app nella cartella dei
@@ -129,6 +132,7 @@ class _RecordingOverlayHostState extends State<RecordingOverlayHost>
     _commands?.cancel();
     _rec.removeListener(_changed);
     _s.focus.removeListener(_changed);
+    _s.nowPlaying.removeListener(_changed);
     _s.focus.completed.removeListener(_focusCompleted);
     _offset.dispose();
     _builtInCopy?.cancel();
@@ -252,14 +256,18 @@ class _RecordingOverlayHostState extends State<RecordingOverlayHost>
               ? null
               : AppSnackBarAction(
                   label: tr('Apri', 'Open'),
-                  onPressed: () => appNavigatorKey.currentState?.push(
-                    MaterialPageRoute<void>(
+                  onPressed: () {
+                    final page = MaterialPageRoute<void>(
                       builder: (_) => CourseNotesScreen(
                         course: course,
                         justSaved: saved.path,
                       ),
-                    ),
-                  ),
+                    );
+                    // desktop: nella pila di Registra; telefono: sopra l'app
+                    if (!AppShell.openInSection('Registra', page)) {
+                      appNavigatorKey.currentState?.push(page);
+                    }
+                  },
                 ),
         ),
       );
@@ -424,7 +432,8 @@ class _RecordingOverlayHostState extends State<RecordingOverlayHost>
     final media = MediaQuery.of(context);
     final screen = media.size;
     final safe = media.padding;
-    // un solo gruppo trascinabile: registrazione sopra, Focus sotto
+    // un solo gruppo trascinabile: registrazione sopra, Focus sotto, poi
+    // le riproduzioni rimaste in una sezione nascosta (desktop)
     final pills = <Widget Function(ValueChanged<Offset> drag)>[
       if (showRecordingPill(
         recording: _rec.active,
@@ -444,6 +453,16 @@ class _RecordingOverlayHostState extends State<RecordingOverlayHost>
         screenVisible: focus.screenVisible,
       ))
         (drag) => FocusPill(focus: focus, onDrag: drag),
+      for (final entry in _s.nowPlaying.shown)
+        (drag) => PlaybackPill(
+          key: ObjectKey(entry),
+          entry: entry,
+          onOpen: () {
+            if (entry.route case final r?) AppShell.reveal(r);
+          },
+          onClose: () => _s.nowPlaying.dismiss(entry),
+          onDrag: drag,
+        ),
     ];
     if (pills.isEmpty) return widget.child;
     const pillHeight = 64.0, gap = 8.0;

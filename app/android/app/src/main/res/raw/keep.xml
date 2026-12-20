@@ -4,4 +4,4 @@
      registrazione) o dai widget: non vanno tolte dalla riduzione delle
      risorse delle build di rilascio. -->
 <resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@drawable/ic_stat_uninotes,@drawable/ic_notif_*,@drawable/ic_widget_*,@drawable/widget_*,@layout/widget_*,@xml/widget_*" />
+    tools:keep="@drawable/ic_stat_uninotes,@drawable/ic_notif_*,@drawable/ic_widget_*,@drawable/ic_media_*,@drawable/widget_*,@layout/widget_*,@xml/widget_*" />

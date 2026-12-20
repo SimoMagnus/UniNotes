@@ -9,6 +9,7 @@ import '../../../core/services/app_services.dart';
 import '../../../core/services/audio_codec.dart';
 import '../../../core/services/whisper_service.dart';
 import '../../../models/course.dart';
+import '../lesson_names.dart';
 import '../notes_store.dart';
 import '../recycle_bin.dart';
 import '../safe_files.dart';
@@ -61,7 +62,9 @@ Future<File> writeTranscriptFor(
   await dir.create(recursive: true);
   final md = segmentsToMarkdown(
     [for (final s in segments) WhisperSegment(s.start, s.text, end: s.end)],
-    title: 'Trascrizione – ${NotesStore.displayName(name)}',
+    // come il nome nell'elenco: «Trascrizione 16-12-2026, 10:30», in inglese
+    // «Transcript 12-16-2026, 10:30 AM»
+    title: transcriptHeading(name, when: await recordingStart(audio)),
     subtitle: [if (course.isNotEmpty) course, source].join(' · '),
   );
   final f = File(p.join(dir.path, '$name.md'));
@@ -278,7 +281,11 @@ Future<TrashEntry?> trashSession(
     // il ripristino la rimette nella cartella Registrazioni del corso
     entry = await s.trash.trash(
       [wav, RecordingMeta.sidecarOf(wav.path)],
-      title: NotesStore.displayName(session.baseName),
+      title: lessonTitleFor(
+        session.baseName,
+        NoteFolder.recordings,
+        session.started,
+      ).line,
       course: session.course,
       originDir: await currentTargetDir(s, session),
     );

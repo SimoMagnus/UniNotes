@@ -2,50 +2,57 @@ part of 'onboarding_flow.dart';
 
 // Passi dell'onboarding fuori dalla scelta del percorso: aspetto (prima
 // della ricerca dell'ateneo) e, dopo l'import del piano, AI di riferimento,
-// avvisi, calendario e gruppi da nascondere. Ognuno ha al massimo due
-// pulsanti.
+// lingua delle lezioni e gruppi da nascondere.
 
-/// Pulsanti in fondo a un passo: [secondary] (testo) a sinistra di
-/// [primary] (pieno), allineati a destra.
+/// Pulsante in fondo a un passo, allineato a destra.
 class _StepButtons extends StatelessWidget {
-  const _StepButtons({required this.primary, this.secondary});
+  const _StepButtons({required this.primary});
   final Widget primary;
-  final Widget? secondary;
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
-      child: Wrap(
-        alignment: WrapAlignment.end,
-        crossAxisAlignment: WrapCrossAlignment.center,
-        spacing: 8,
-        runSpacing: 8,
-        children: [?secondary, primary],
-      ),
+    // i margini li mette [DockedControls]
+    return Wrap(
+      alignment: WrapAlignment.end,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 8,
+      runSpacing: 8,
+      children: [primary],
     );
   }
 }
 
-/// Riga con icona e testo dentro una card di spiegazione.
-class _Point extends StatelessWidget {
-  const _Point(this.icon, this.text);
-  final IconData icon;
-  final String text;
+/// Passo con i pulsanti fissi ([DockedControls]): il contenuto scorre e
+/// «Continua» resta sempre visibile, in fondo o, sul telefono in
+/// orizzontale, a destra (così la domanda e le prime scelte restano nella
+/// prima schermata anche con i caratteri grandi).
+class _StepPage extends StatelessWidget {
+  const _StepPage({required this.content, this.buttons});
+  final List<Widget> content;
+  final Widget? buttons;
 
   @override
   Widget build(BuildContext context) {
-    final t = context.tokens;
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 6),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(icon, size: 20, color: t.cyanSoft),
-          const SizedBox(width: 12),
-          Expanded(child: Text(text)),
-        ],
+    final list = ListView(
+      padding: const EdgeInsets.only(bottom: 16),
+      children: content,
+    );
+    final buttons = this.buttons;
+    if (buttons == null) return list;
+    return DockedControls(
+      sideWidth: 260,
+      // telefono basso girato (meno di 220 punti per il passo): caratteri
+      // fino a ×1,3, così la domanda e la prima scelta restano nella prima
+      // schermata anche al 200%
+      content: (context, side) => LayoutBuilder(
+        builder: (context, c) => c.maxHeight < 220
+            ? MediaQuery.withClampedTextScaling(
+                maxScaleFactor: DockedControls.maxControlsScale,
+                child: list,
+              )
+            : list,
       ),
+      controls: (context, side) => buttons,
     );
   }
 }
@@ -66,17 +73,11 @@ class _AppearanceStep extends StatelessWidget {
     final theme = Theme.of(context);
     return ValueListenableBuilder<DisplayPrefs>(
       valueListenable: s.display,
-      builder: (context, p, _) => ListView(
-        padding: const EdgeInsets.only(bottom: 24),
-        children: [
+      builder: (context, p, _) => _StepPage(
+        content: [
           _StepHeader(
             tr('Come preferisci leggere?', 'How do you prefer to read?'),
-            tr(
-              'Scegli lingua, tema, contrasto e grandezza del testo. Potrai '
-                  'cambiarli in Impostazioni → Aspetto.',
-              'Choose language, theme, contrast and text size. You can change '
-                  'them in Settings → Appearance.',
-            ),
+            null,
           ),
           GlassCard(
             margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
@@ -124,16 +125,6 @@ class _AppearanceStep extends StatelessWidget {
                       );
                     },
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    tr(
-                      'Alto contrasto: testi più chiari, bordi più marcati e '
-                          'card meno trasparenti.',
-                      'High contrast: lighter text, bolder borders and less '
-                          'transparent cards.',
-                    ),
-                    style: theme.textTheme.bodySmall,
-                  ),
                   const SizedBox(height: 16),
                   Text(
                     tr('Grandezza del testo', 'Text size'),
@@ -164,15 +155,15 @@ class _AppearanceStep extends StatelessWidget {
               ),
             ),
           ),
-          _StepButtons(
-            primary: FilledButton.icon(
-              key: const Key('onboarding-appearance-next'),
-              onPressed: onNext,
-              icon: const Icon(Icons.arrow_forward),
-              label: Text(tr('Continua', 'Continue')),
-            ),
-          ),
         ],
+        buttons: _StepButtons(
+          primary: FilledButton.icon(
+            key: const Key('onboarding-appearance-next'),
+            onPressed: onNext,
+            icon: const Icon(Icons.arrow_forward),
+            label: Text(tr('Continua', 'Continue')),
+          ),
+        ),
       ),
     );
   }
@@ -204,19 +195,11 @@ class _AiStep extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = context.read<AppServices>();
-    return ListView(
-      padding: const EdgeInsets.only(bottom: 24),
-      children: [
+    return _StepPage(
+      content: [
         _StepHeader(
           tr('Con quale AI studi?', 'Which AI do you study with?'),
-          tr(
-            'UniNotes prepara il prompt e i file da allegare (trascrizioni, '
-                'appunti, argomenti) e apre la tua AI con il tuo account. Puoi '
-                'cambiarla in Collegamenti.',
-            'UniNotes prepares the prompt and the files to attach '
-                '(transcripts, notes, topics) and opens your AI with your '
-                'account. You can change it in Connections.',
-          ),
+          null,
         ),
         for (final a in ReferenceAi.values)
           _OptionTile(
@@ -232,14 +215,14 @@ class _AiStep extends StatelessWidget {
               onNext();
             },
           ),
-        _StepButtons(
-          primary: TextButton(
-            key: const Key('onboarding-ai-skip'),
-            onPressed: onNext,
-            child: Text(tr('Decido più tardi', 'Decide later')),
-          ),
-        ),
       ],
+      buttons: _StepButtons(
+        primary: TextButton(
+          key: const Key('onboarding-ai-skip'),
+          onPressed: onNext,
+          child: Text(tr('Decido più tardi', 'Decide later')),
+        ),
+      ),
     );
   }
 }
@@ -274,278 +257,17 @@ class _LectureLanguageStep extends StatelessWidget {
             'In che lingua sono le tue lezioni?',
             'What language are your lectures in?',
           ),
-          tr(
-            'Scegli la lingua della maggior parte delle lezioni che '
-                'registrerai: la trascrizione userà solo parole di questa lingua '
-                '(nomi e termini tecnici a parte). Puoi cambiarla in Registra '
-                'prima di ogni registrazione.',
-            'Choose the language of most of the lectures you will record: the '
-                'transcript will only use words of this language (names and '
-                'technical terms aside). You can change it in Record before '
-                'each recording.',
-          ),
+          null,
         ),
         _OptionTile(
           icon: Icons.record_voice_over_outlined,
           title: tr('Italiano', 'Italian'),
-          subtitle: tr(
-            'Quasi tutte le lezioni sono in italiano',
-            'Almost all lectures are in Italian',
-          ),
           onTap: () => pick('it'),
         ),
         _OptionTile(
           icon: Icons.translate,
           title: tr('Inglese', 'English'),
-          subtitle: tr(
-            'Quasi tutte le lezioni sono in inglese',
-            'Almost all lectures are in English',
-          ),
           onTap: () => pick('en'),
-        ),
-      ],
-    );
-  }
-}
-
-// -------------------------------------------------------------- avvisi
-
-/// Permesso delle notifiche al primo ingresso, spiegato prima del dialogo
-/// del sistema: cosa arriva e perché. «Non ora» non chiede più nulla
-/// (resta l'interruttore in Impostazioni → Notifiche).
-class _NotificationsStep extends StatefulWidget {
-  const _NotificationsStep({required this.onNext});
-  final VoidCallback onNext;
-
-  @override
-  State<_NotificationsStep> createState() => _NotificationsStepState();
-}
-
-class _NotificationsStepState extends State<_NotificationsStep> {
-  late final AppServices _s = context.read<AppServices>();
-  bool _busy = false;
-
-  Future<void> _enable() async {
-    if (_busy) return;
-    setState(() => _busy = true);
-    var ok = false;
-    try {
-      ok = await _s.reminders.enableNotifications();
-    } catch (e) {
-      // senza questo i due pulsanti resterebbero spenti per sempre
-      debugPrint('Onboarding: notifiche: $e');
-    }
-    if (!mounted) return;
-    setState(() => _busy = false);
-    if (!ok) {
-      showSnack(
-        context,
-        tr(
-          'Permesso non concesso: puoi attivare le notifiche dalle '
-              'impostazioni del sistema.',
-          'Permission not granted: you can turn on notifications in the '
-              'system settings.',
-        ),
-      );
-    }
-    widget.onNext();
-  }
-
-  Future<void> _later() async {
-    if (_busy) return;
-    setState(() => _busy = true);
-    try {
-      await _s.settings.set(NotificationKeys.asked, '1');
-    } catch (e) {
-      debugPrint('Onboarding: notifiche: $e');
-    }
-    if (!mounted) return;
-    setState(() => _busy = false);
-    widget.onNext();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.only(bottom: 24),
-      children: [
-        _StepHeader(
-          tr('Vuoi gli avvisi?', 'Want reminders?'),
-          tr(
-            'UniNotes avvisa solo per lo studio. Toccando «Attiva gli avvisi» '
-                'il sistema ti chiede il permesso.',
-            'UniNotes only notifies you about studying. When you tap "Turn on '
-                'reminders" the system asks for permission.',
-          ),
-        ),
-        GlassCard(
-          margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                _Point(
-                  Icons.event_outlined,
-                  tr(
-                    'Esami, prove in itinere ed esoneri: 7 giorni prima e il '
-                        'giorno prima.',
-                    'Exams, midterms and partial exams: 7 days before and the '
-                        'day before.',
-                  ),
-                ),
-                _Point(
-                  Icons.timer_outlined,
-                  tr(
-                    'Fine delle sessioni di studio con il timer e delle pause, '
-                        'anche con il Non disturbare attivo.',
-                    'End of study sessions with the timer and of breaks, even '
-                        'with Do Not Disturb on.',
-                  ),
-                ),
-                _Point(
-                  Icons.mic_none_outlined,
-                  tr(
-                    'Registrazione delle lezioni in corso quando esci dall\'app.',
-                    'Lecture recording in progress when you leave the app.',
-                  ),
-                ),
-                if (kShowDonationLink)
-                  _Point(
-                    Icons.volunteer_activism_outlined,
-                    tr(
-                      'Al massimo ogni sei mesi, l\'invito facoltativo a '
-                          'sostenere il progetto.',
-                      'At most every six months, the optional invitation to '
-                          'support the project.',
-                    ),
-                  ),
-                const SizedBox(height: 4),
-                Text(
-                  tr(
-                    'Puoi cambiare tutto in Impostazioni → Notifiche.',
-                    'You can change everything in Settings → Notifications.',
-                  ),
-                  style: Theme.of(context).textTheme.bodySmall,
-                ),
-              ],
-            ),
-          ),
-        ),
-        _StepButtons(
-          secondary: TextButton(
-            key: const Key('onboarding-notifications-later'),
-            onPressed: _busy ? null : _later,
-            child: Text(tr('Non ora', 'Not now')),
-          ),
-          primary: FilledButton.icon(
-            key: const Key('onboarding-notifications-on'),
-            onPressed: _busy ? null : _enable,
-            icon: const Icon(Icons.notifications_active_outlined),
-            label: Text(tr('Attiva gli avvisi', 'Turn on reminders')),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-// ----------------------------------------------------------- calendario
-
-/// Calendario del telefono (Android, iOS): proposto una volta qui, così
-/// il primo esame con una data non lo richiede di nuovo
-/// ([kCalendarOfferedKey]). Su Windows e macOS resta in Impostazioni.
-class _CalendarStep extends StatefulWidget {
-  const _CalendarStep({required this.onNext});
-  final VoidCallback onNext;
-
-  @override
-  State<_CalendarStep> createState() => _CalendarStepState();
-}
-
-class _CalendarStepState extends State<_CalendarStep> {
-  late final AppServices _s = context.read<AppServices>();
-  bool _busy = false;
-
-  Future<void> _answer(bool yes) async {
-    if (_busy) return;
-    setState(() => _busy = true);
-    try {
-      await _s.settings.set(kCalendarOfferedKey, '1');
-    } catch (e) {
-      // solo il «già chiesto»: si va avanti lo stesso
-      debugPrint('Onboarding: calendario: $e');
-    }
-    if (yes) {
-      try {
-        await _s.reminders.enableCalendar();
-      } catch (e) {
-        if (mounted) showSnack(context, '$e');
-      }
-    }
-    if (!mounted) return;
-    setState(() => _busy = false);
-    widget.onNext();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.only(bottom: 24),
-      children: [
-        _StepHeader(
-          tr('Vuoi le prove nel calendario?', 'Want tests in your calendar?'),
-          tr(
-            'UniNotes scrive esami, prove in itinere ed esoneri nel calendario '
-                '«UniNotes» del telefono e li aggiorna quando cambi data o '
-                'stato. Le altre date le aggiungi tu, a mano, in Esami.',
-            'UniNotes writes exams, midterms and partial exams to the '
-                '"UniNotes" calendar on your phone and updates them when you '
-                'change the date or status. You add the other dates yourself, '
-                'by hand, in Exams.',
-          ),
-        ),
-        GlassCard(
-          margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                _Point(
-                  Icons.lock_outline,
-                  tr(
-                    'Il sistema ti chiede il permesso del calendario: l\'app '
-                        'tocca solo il calendario «UniNotes».',
-                    'The system asks for calendar permission: the app only '
-                        'touches the "UniNotes" calendar.',
-                  ),
-                ),
-                _Point(
-                  Icons.settings_outlined,
-                  tr(
-                    'Puoi scollegarlo in Impostazioni → Calendario: le prove '
-                        'si tolgono dal calendario.',
-                    'You can disconnect it in Settings → Calendar: the tests '
-                        'are removed from the calendar.',
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-        _StepButtons(
-          secondary: TextButton(
-            key: const Key('onboarding-calendar-later'),
-            onPressed: _busy ? null : () => _answer(false),
-            child: Text(tr('Non ora', 'Not now')),
-          ),
-          primary: FilledButton.icon(
-            key: const Key('onboarding-calendar-on'),
-            onPressed: _busy ? null : () => _answer(true),
-            icon: const Icon(Icons.event_available_outlined),
-            label: Text(tr('Collega il calendario', 'Connect the calendar')),
-          ),
         ),
       ],
     );
@@ -604,18 +326,15 @@ class _ExclusionsStepState extends State<_ExclusionsStep> {
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.only(bottom: 24),
-      children: [
+    return _StepPage(
+      content: [
         _StepHeader(
           tr('Vuoi nascondere qualcosa?', 'Want to hide anything?'),
           tr(
             'Lezioni, esami e libri di questi gruppi spariscono da Esami, '
-                'Studio e Libri. Puoi cambiare idea in Impostazioni → '
-                'Esclusioni.',
+                'Studio e Libri.',
             'Lectures, exams and books of these groups disappear from Exams, '
-                'Study and Books. You can change your mind in Settings → '
-                'Exclusions.',
+                'Study and Books.',
           ),
         ),
         GlassCard(
@@ -640,15 +359,15 @@ class _ExclusionsStepState extends State<_ExclusionsStep> {
             ],
           ),
         ),
-        _StepButtons(
-          primary: FilledButton.icon(
-            key: const Key('onboarding-done'),
-            onPressed: _busy ? null : _done,
-            icon: const Icon(Icons.arrow_forward),
-            label: Text(tr('Vai all\'app', 'Go to the app')),
-          ),
-        ),
       ],
+      buttons: _StepButtons(
+        primary: FilledButton.icon(
+          key: const Key('onboarding-done'),
+          onPressed: _busy ? null : _done,
+          icon: const Icon(Icons.arrow_forward),
+          label: Text(tr('Vai all\'app', 'Go to the app')),
+        ),
+      ),
     );
   }
 }

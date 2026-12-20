@@ -176,8 +176,9 @@ Future<void> _fullFlow(WidgetTester tester, Size size) async {
   final (s, finished) = await _start(tester, size, skipAppearance: false);
   // 1. aspetto, prima della ricerca dell'ateneo
   expect(find.text('Come preferisci leggere?'), findsOneWidget);
-  // aspetto, 7 passi del percorso, AI, avvisi, calendario, esclusioni
-  expect(find.text('Passo 1 di 13'), findsOneWidget);
+  // aspetto, 7 passi del percorso, AI, lingua, esclusioni (avvisi e
+  // calendario si chiedono al primo uso, C-6)
+  expect(find.text('Passo 1 di 11'), findsOneWidget);
   await _tap(tester, find.text('Alto contrasto'));
   expect(s.display.value.highContrast, isTrue);
   expect(
@@ -187,7 +188,7 @@ Future<void> _fullFlow(WidgetTester tester, Size size) async {
   await _tap(tester, find.byKey(const Key('onboarding-appearance-next')));
 
   expect(find.text('Che università frequenti?'), findsOneWidget);
-  expect(find.text('Passo 2 di 13'), findsOneWidget);
+  expect(find.text('Passo 2 di 11'), findsOneWidget);
 
   await _tap(tester, find.text('Statale'));
   expect(find.text('In quale regione?'), findsOneWidget);
@@ -219,7 +220,7 @@ Future<void> _fullFlow(WidgetTester tester, Size size) async {
   // un solo percorso: il passo del percorso si salta da solo
   await _settleUntil(tester, find.text('Tutto giusto?'));
   expect(find.text('Tutto giusto?'), findsOneWidget);
-  expect(find.text('Passo 8 di 13'), findsOneWidget);
+  expect(find.text('Passo 8 di 11'), findsOneWidget);
   // niente più casella del calendario (.ics) nel riepilogo
   expect(find.byKey(const Key('onboarding-calendar')), findsNothing);
 
@@ -231,7 +232,7 @@ Future<void> _fullFlow(WidgetTester tester, Size size) async {
   // 9. AI di riferimento: la scelta va in Collegamenti
   await _tap(tester, find.byKey(const Key('onboarding-next')));
   expect(find.text('Con quale AI studi?'), findsOneWidget);
-  expect(find.text('Passo 9 di 13'), findsOneWidget);
+  expect(find.text('Passo 9 di 11'), findsOneWidget);
   await _tap(tester, find.text('Claude'));
   expect(
     await tester.runAsync(() => s.settings.referenceAi()),
@@ -240,7 +241,7 @@ Future<void> _fullFlow(WidgetTester tester, Size size) async {
 
   // 10. lingua delle lezioni: due opzioni, la scelta va nelle impostazioni
   expect(find.text('In che lingua sono le tue lezioni?'), findsOneWidget);
-  expect(find.text('Passo 10 di 13'), findsOneWidget);
+  expect(find.text('Passo 10 di 11'), findsOneWidget);
   expect(find.byType(FilledButton), findsNothing);
   expect(find.byType(TextButton), findsNothing);
   await _tap(tester, find.text('Inglese'));
@@ -249,24 +250,11 @@ Future<void> _fullFlow(WidgetTester tester, Size size) async {
     'en',
   );
 
-  // 11. avvisi: spiegazione, poi il permesso del sistema
-  expect(find.text('Vuoi gli avvisi?'), findsOneWidget);
-  expect(find.byType(FilledButton), findsOneWidget);
-  await _tap(tester, find.byKey(const Key('onboarding-notifications-on')));
-  await _settleUntil(tester, find.text('Vuoi le prove nel calendario?'));
-  expect(
-    await tester.runAsync(() => s.settings.get(NotificationKeys.consent)),
-    '1',
-  );
-
-  // 12. calendario del telefono: proposto qui, non al primo esame
-  await _tap(tester, find.byKey(const Key('onboarding-calendar-on')));
+  // 11. gruppi da nascondere: avvisi e calendario non si chiedono qui
   await _settleUntil(tester, find.text('Vuoi nascondere qualcosa?'));
-  expect(await tester.runAsync(() => s.settings.get(kCalendarOfferedKey)), '1');
-  expect(await tester.runAsync(s.reminders.calendar.enabled), isTrue);
-
-  // 13. gruppi da nascondere
-  expect(find.text('Passo 13 di 13'), findsOneWidget);
+  expect(find.text('Vuoi gli avvisi?'), findsNothing);
+  expect(find.text('Vuoi le prove nel calendario?'), findsNothing);
+  expect(find.text('Passo 11 di 11'), findsOneWidget);
   await _tap(tester, find.byKey(const Key('onboarding-exclude-ofa')));
   await _tap(tester, find.byKey(const Key('onboarding-done')));
   await _settle(tester, 20);
@@ -371,7 +359,7 @@ void main() {
     expect(find.text('Statale'), findsNothing);
     await _tap(tester, find.text('Università degli Studi di Milano “Bicocca”'));
     expect(find.text('Che tipo di corso frequenti?'), findsOneWidget);
-    expect(find.text('Passo 5 di 13'), findsOneWidget);
+    expect(find.text('Passo 5 di 11'), findsOneWidget);
     await _tap(tester, find.text('Laurea (triennale)'));
     expect(find.text('Scienze psicologiche'), findsOneWidget);
     // Indietro torna alla ricerca.
@@ -680,7 +668,7 @@ void main() {
   });
 
   testWidgets(
-    'avvisi e calendario «Non ora»: niente permessi, una volta sola',
+    'avvisi e calendario non chiesti all\'avvio: restano per il primo uso',
     (tester) async {
       final (s, finished) = await _start(tester, _phone);
       await _tap(tester, find.text('Statale'));
@@ -697,20 +685,16 @@ void main() {
       expect(find.byTooltip('Indietro'), findsNothing);
       await _tap(tester, find.byKey(const Key('onboarding-ai-skip')));
       await _tap(tester, find.text('Italiano'));
-      await _tap(
-        tester,
-        find.byKey(const Key('onboarding-notifications-later')),
-      );
-      await _settleUntil(tester, find.text('Vuoi le prove nel calendario?'));
-      await _tap(tester, find.byKey(const Key('onboarding-calendar-later')));
       await _settleUntil(tester, find.byKey(const Key('onboarding-done')));
       await _tap(tester, find.byKey(const Key('onboarding-done')));
       await _settle(tester, 20);
       expect(finished, [true]);
       final settings = (await tester.runAsync(s.settings.allSettings))!;
-      expect(settings[NotificationKeys.asked], '1');
+      // non chiesti: li propongono il primo timer e la prima prova con
+      // una data (offerExamReminders, offerExamCalendar)
+      expect(settings[NotificationKeys.asked], isNull);
       expect(settings[NotificationKeys.consent], isNull);
-      expect(settings[kCalendarOfferedKey], '1');
+      expect(settings[kCalendarOfferedKey], isNull);
       expect(await tester.runAsync(s.reminders.calendar.enabled), isFalse);
       expect(await tester.runAsync(s.settings.exclusionPatterns), isEmpty);
       expect(settings[kLectureLanguageKey], 'it');
@@ -759,13 +743,8 @@ void main() {
     );
     await _settle(tester);
     expect(find.text('Come preferisci leggere?'), findsOneWidget);
-    expect(
-      find.text(
-        'Scegli lingua, tema, contrasto e grandezza del testo. Potrai '
-        'cambiarli in Impostazioni → Aspetto.',
-      ),
-      findsOneWidget,
-    );
+    // niente spiegazioni sotto la domanda: lo spazio va alle scelte
+    expect(find.textContaining('Impostazioni → Aspetto'), findsNothing);
     final selector = find.byKey(const Key('onboarding-theme'));
     // la sezione del tema viene prima del contrasto
     expect(
@@ -858,6 +837,14 @@ void main() {
         );
         await _settle(tester);
         final selector = find.byKey(const Key('onboarding-theme'));
+        // «Continua» è fisso in fondo: con i caratteri al massimo il
+        // selettore del tema può stare sotto, si scorre fino a lui
+        await tester.scrollUntilVisible(
+          selector,
+          120,
+          scrollable: find.byType(Scrollable).first,
+        );
+        await _settle(tester);
         // scala più grande possibile (sistema × «Massimo», entro il limite)
         expect(
           MediaQuery.textScalerOf(tester.element(selector)).scale(14),

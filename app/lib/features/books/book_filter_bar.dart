@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../core/constants/enums.dart';
 import '../../core/i18n/lang.dart';
 import '../study/course_catalog.dart';
+import '../../widgets/fit_segmented.dart';
 import 'book_filters.dart';
 import '../../core/constants/text_limits.dart';
 
@@ -78,12 +79,13 @@ class _BookFilterBarState extends State<BookFilterBar> {
           Row(
             children: [
               Flexible(
-                child: SegmentedButton<BookAvailability>(
+                // non va mai a capo (al 200% era «Scaricat-i»)
+                child: FitSegmentedButton<BookAvailability>(
                   showSelectedIcon: false,
                   emptySelectionAllowed: true,
                   segments: [
                     for (final a in BookAvailability.values)
-                      ButtonSegment(value: a, label: Text(a.label)),
+                      FitSegment(value: a, label: a.label),
                   ],
                   selected: {?_f.availability},
                   onSelectionChanged: (s) => widget.onChanged(

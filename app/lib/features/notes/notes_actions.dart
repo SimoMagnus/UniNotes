@@ -23,6 +23,7 @@ import 'ai_prompts.dart';
 import '../../core/services/power.dart';
 import 'ai_request_dialog.dart';
 import 'background_jobs.dart';
+import 'lesson_names.dart';
 import 'lesson_transcripts.dart';
 import 'markdown_view.dart';
 import 'notes_store.dart';
@@ -40,8 +41,6 @@ import '../links/link_settings.dart';
 /// Sul PC Whisper usa `whisper-cli`; sul telefono il motore incluso.
 bool get isDesktop =>
     Platform.isWindows || Platform.isLinux || Platform.isMacOS;
-
-String _date(NoteFile f) => f.title;
 
 /// Trascrizione locale con Whisper (PC, Mac e telefono), in background e
 /// annullabile. Se non riesce, l'errore non diventa una card a parte: la
@@ -79,7 +78,7 @@ void transcribeWithWhisper(
   final before = s.jobs.runningOn(rec.file.path);
   s.jobs.start(
     '${model == kNemotronId ? tr('Trascrizione Nemotron', 'Nemotron transcription') : tr('Trascrizione Whisper', 'Whisper transcription')}'
-    ' · ${rec.title}',
+    ' · ${lessonTitleNow(rec).line}',
     courseId: course.id,
     target: rec.file.path,
     kind: JobKind.whisper,
@@ -188,9 +187,11 @@ void transcribeWithWhisper(
           ),
         );
       }
+      final when = await recordingStart(rec.file.path);
+      final heading = transcriptHeading(rec.name, when: when);
       final md = segmentsToMarkdown(
         segs,
-        title: 'Trascrizione – ${_date(rec)}',
+        title: heading,
         subtitle:
             '${course.name} · trascritta con ${transcriptionEngineLabel(used)}',
       );
@@ -201,7 +202,7 @@ void transcribeWithWhisper(
         if (await old.exists()) {
           await s.trash.trash(
             [old],
-            title: 'Trascrizione – ${rec.title}',
+            title: lessonTitleFor(rec.name, NoteFolder.transcripts, when).line,
             course: course.name,
           );
         }
@@ -630,7 +631,10 @@ Future<void> openNoteInAi(
           children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
-              child: Text(note.title, style: Theme.of(c).textTheme.titleMedium),
+              child: Text(
+                lessonTitleNow(note).line,
+                style: Theme.of(c).textTheme.titleMedium,
+              ),
             ),
             for (final t in AiTask.values)
               ListTile(
@@ -673,7 +677,7 @@ Future<void> exportPdf(
     // trascrizioni del vecchio formato: senza gli orari delle frasi
     final bytes = await markdownToPdf(
       stripTranscriptTimes(await readTextLenient(note.file)),
-      title: note.title,
+      title: lessonTitleNow(note).line,
       subtitle: subtitle,
     );
     if (isDesktop) {
@@ -727,7 +731,7 @@ Future<void> saveCopy(BuildContext context, NoteFile note) async {
 }
 
 Future<void> shareNote(BuildContext context, NoteFile note) =>
-    shareFiles(context, [note.file], subject: note.title);
+    shareFiles(context, [note.file], subject: lessonTitleNow(note).line);
 
 /// Rinomina un file degli appunti. Una lezione si rinomina insieme a
 /// trascrizione, riassunto e PDF con lo stesso nome; gli allegati di Studio
@@ -774,6 +778,13 @@ Future<String?> renameNote(
     initial: f.title,
   );
   if (name == null || !context.mounted) return null;
+  // data e ora della lezione, lette prima che il .json cambi nome
+  final when = lessonWhenNow(f);
+  // la lezione si rinomina insieme (registrazione, trascrizione, riassunto):
+  // senza parola davanti la parte uguale per tutti e tre
+  final shownStyle = isLessonFolder(f.folder)
+      ? NoteFolder.recordings
+      : f.folder;
   try {
     final moves = await s.notes.rename(course, f, name);
     if (moves.isEmpty) return null;
@@ -788,6 +799,11 @@ Future<String?> renameNote(
       newName: newName,
       oldTitle: f.title,
       newTitle: NotesStore.displayName(newName),
+      // titoli salvati come le card («Riassunto 16-12-2026, 10:30 · …»): si
+      // cambia la parte dopo la parola, uguale per registrazione,
+      // trascrizione e riassunto
+      oldShown: lessonTitleFor(f.name, shownStyle, when).line,
+      newShown: lessonTitleFor(newName, shownStyle, when).line,
     );
     // il programma scelto per aprire il file segue il nuovo nome
     final choices = OpenChoiceStore(s.settings);
@@ -830,11 +846,14 @@ Future<bool> trashNote(BuildContext context, Course course, NoteFile f) async {
     );
     return false;
   }
+  // nome come nelle card: «Riassunto 16-12-2026, 10:30 · Appunti Rossi»
+  final shown = (await lessonTitleOf(f)).line;
+  if (!context.mounted) return false;
   final ok = f.isAudio
-      ? await confirmDeleteRecording(context, name: f.title)
+      ? await confirmDeleteRecording(context, name: shown)
       : await confirmDialog(
           context,
-          tr('Eliminare "${f.title}"?', 'Delete "${f.title}"?'),
+          tr('Eliminare "$shown"?', 'Delete "$shown"?'),
           tr(
             'Il file va in «Eliminati di recente» per 30 giorni.',
             'The file goes to «Recently deleted» for 30 days.',
@@ -849,7 +868,7 @@ Future<bool> trashNote(BuildContext context, Course course, NoteFile f) async {
   try {
     entry = await s.trash.trash(
       [f.file, if (f.isAudio) RecordingMeta.sidecarOf(f.file.path)],
-      title: f.title,
+      title: shown,
       course: course.name,
     );
   } catch (e) {
@@ -874,7 +893,7 @@ Future<bool> trashNote(BuildContext context, Course course, NoteFile f) async {
       context,
       tr('Spostato in «Eliminati di recente».', 'Moved to «Recently deleted».'),
       messenger: messenger,
-      undoneMessage: tr('«${f.title}» ripristinato.', '«${f.title}» restored.'),
+      undoneMessage: tr('«$shown» ripristinato.', '«$shown» restored.'),
       onUndo: () async {
         await s.trash.restore(done);
         s.revision.bump();

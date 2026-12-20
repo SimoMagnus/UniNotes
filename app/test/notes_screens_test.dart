@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:path/path.dart' as p;
 import 'package:provider/provider.dart';
 import 'package:university_notes/core/database/app_database.dart';
@@ -11,6 +12,7 @@ import 'package:university_notes/core/services/book_library.dart';
 import 'package:university_notes/core/theme/app_theme.dart';
 import 'package:university_notes/core/theme/app_tokens.dart';
 import 'package:university_notes/features/notes/course_notes_screen.dart';
+import 'package:university_notes/features/notes/note_viewer_screen.dart';
 import 'package:university_notes/features/notes/notes_screen.dart';
 import 'package:university_notes/features/notes/recently_deleted_screen.dart';
 import 'package:university_notes/features/notes/notes_store.dart';
@@ -71,6 +73,9 @@ void main() {
         '.flac',
       );
       await File(rec).writeAsBytes(List.filled(2048, 0));
+      // durata nel .json accanto all'audio: l'elenco la mostra al posto dei KB
+      await File(p.setExtension(rec, '.json'))
+          .writeAsString('{"versione":1,"durataMs":5520000}');
       await store.writeText(
         course,
         NoteFolder.transcripts,
@@ -124,8 +129,13 @@ void main() {
     // da «Vedi trascrizione» sulla card della registrazione.
     expect(find.text('Trascrizioni'), findsNothing);
     expect(find.textContaining('riassunta'), findsOneWidget);
-    // il nome si vede con i due punti veri nell'orario, senza «Lezione»
-    expect(find.text('2026-10-05 08:30'), findsNWidgets(2));
+    // la registrazione si vede come «05-10-2026, 08:30» con la durata, il
+    // riassunto della stessa lezione con «Riassunto» davanti
+    expect(find.text('05-10-2026, 08:30'), findsOneWidget);
+    expect(find.textContaining('1 h 32 min'), findsOneWidget);
+    expect(find.textContaining('KB'), findsNothing);
+    expect(find.text('Riassunto 05-10-2026, 08:30'), findsOneWidget);
+    expect(find.text('2026-10-05 08:30'), findsNothing);
     expect(find.textContaining('Lezione'), findsNothing);
     expect(find.text("Domande d'esame"), findsOneWidget);
     expect(find.text('Studia con la tua AI di riferimento'), findsOneWidget);
@@ -151,17 +161,98 @@ void main() {
     // la ricerca legge i file: su Windows ci vuole un po'
     await _settle(t);
     await _settle(t);
-    expect(find.text('2026-10-05 08:30'), findsOneWidget);
+    expect(find.text('Riassunto 05-10-2026, 08:30'), findsOneWidget);
     expect(find.textContaining('==chiave=='), findsOneWidget);
     // la ricerca trova anche il testo delle trascrizioni
     await t.enterText(find.byType(TextField), 'ciao');
     await _settle(t);
     await _settle(t);
     expect(find.text('Trascrizioni'), findsOneWidget);
+    expect(find.text('Trascrizione 05-10-2026, 08:30'), findsOneWidget);
+    // si trova anche con la data come si vede
+    await t.enterText(find.byType(TextField), 'riassunto 05-10');
+    await _settle(t);
+    await _settle(t);
+    expect(find.text('Riassunto 05-10-2026, 08:30'), findsOneWidget);
     await t.enterText(find.byType(TextField), 'introvabile');
     await _settle(t);
     await _settle(t);
     expect(find.text('Nessun file contiene questo testo.'), findsOneWidget);
+  });
+
+  testWidgets('riassunto allegato: data del file e il suo nome sotto', (
+    t,
+  ) async {
+    await setUpData(t);
+    await t.runAsync(() async {
+      final dir = await s.notes.courseDir(course, NoteFolder.summaries);
+      File(p.join(dir.path, 'Appunti Rossi.md'))
+        ..writeAsStringSync('# Appunti')
+        ..setLastModifiedSync(DateTime(2026, 12, 20, 9));
+    });
+    t.view.physicalSize = const Size(900, 2000);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    await t.pumpWidget(
+      Provider.value(
+        value: s,
+        child: MaterialApp(home: CourseNotesScreen(course: course)),
+      ),
+    );
+    await _settle(t);
+    expect(find.text('Riassunto 20-12-2026, 09:00'), findsOneWidget);
+    expect(find.text('Appunti Rossi'), findsOneWidget);
+    // il riassunto della lezione: nessun nome sotto
+    expect(find.text('Riassunto 05-10-2026, 08:30'), findsOneWidget);
+  });
+
+  testWidgets('Eliminati di recente: data e ora, il nome scelto sotto', (
+    t,
+  ) async {
+    await setUpData(t);
+    await t.runAsync(() async {
+      await initializeDateFormatting('it_IT');
+      final dir = await s.notes.courseDir(course, NoteFolder.summaries);
+      final pdf = File(p.join(dir.path, 'Appunti Rossi.md'))
+        ..writeAsStringSync('# Appunti')
+        ..setLastModifiedSync(DateTime(2026, 12, 20, 9));
+      // titolo salvato come prima del 20/12/2026
+      await s.trash.trash([pdf], title: 'Appunti Rossi', course: course.name);
+    });
+    await t.pumpWidget(
+      Provider.value(
+        value: s,
+        child: const MaterialApp(home: RecentlyDeletedScreen()),
+      ),
+    );
+    await _settle(t);
+    expect(find.text('Riassunto 20-12-2026, 09:00'), findsOneWidget);
+    expect(
+      find.textContaining(RegExp('^Appunti Rossi\nAnalisi matematica I')),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('lettore: titolo «Riassunto 05-10-2026, 08:30»', (t) async {
+    await setUpData(t);
+    final files = (await t.runAsync(() => s.notes.list(course)))!;
+    final summary = files[NoteFolder.summaries]!.single;
+    await t.pumpWidget(
+      Provider.value(
+        value: s,
+        child: MaterialApp(
+          home: NoteViewerScreen(course: course, note: summary),
+        ),
+      ),
+    );
+    await _settle(t);
+    expect(
+      find.descendant(
+        of: find.byType(AppBar),
+        matching: find.text('Riassunto 05-10-2026, 08:30'),
+      ),
+      findsOneWidget,
+    );
   });
 
   test('«Svuota» leggibile: colori di errore del tema, contrasto AA', () {
@@ -189,12 +280,7 @@ void main() {
     )..writeAsStringSync('a');
     final tr = await store.writeText(c, NoteFolder.transcripts, _lesson, 'x');
     File(p.setExtension(tr.path, '.pdf')).writeAsStringSync('pdf');
-    await store.writeText(
-      c,
-      NoteFolder.transcripts,
-      '$_lesson (Gemini)',
-      'g',
-    );
+    await store.writeText(c, NoteFolder.transcripts, '$_lesson (Gemini)', 'g');
     await store.writeText(c, NoteFolder.notes, _lesson, 'y');
     final files = await store.list(c);
     final moves = await store.rename(
@@ -224,10 +310,7 @@ void main() {
       store.rename(c, after[NoteFolder.recordings]!.single, 'Occupato'),
       throwsA(isA<FileSystemException>()),
     );
-    expect(
-      (await store.list(c))[NoteFolder.recordings]!.single.name,
-      onDisk,
-    );
+    expect((await store.list(c))[NoteFolder.recordings]!.single.name, onDisk);
   });
 
   group('nome della lezione con l\'orario', () {
@@ -235,7 +318,11 @@ void main() {
       final t = DateTime(2026, 10, 5, 14, 4);
       final base = NotesStore.lessonBaseName(t);
       // sul disco «꞉» (U+A789): i due punti veri non sono ammessi da Windows
-      expect(base, '2026-10-05 14꞉' '04');
+      expect(
+        base,
+        '2026-10-05 14꞉'
+        '04',
+      );
       expect(base, isNot(contains(':')));
       expect(base, isNot(contains('Lezione')));
       expect(NotesStore.displayName(base), '2026-10-05 14:04');
@@ -259,8 +346,14 @@ void main() {
       );
       expect(NotesStore.displayName('2026-10-05 14-04'), '2026-10-05 14:04');
       // un nome qualunque non cambia
-      expect(NotesStore.displayName('Analisi 2-3 esercizi'), 'Analisi 2-3 esercizi');
-      expect(NotesStore.displayName('2026-10-05 Lezione'), '2026-10-05 Lezione');
+      expect(
+        NotesStore.displayName('Analisi 2-3 esercizi'),
+        'Analisi 2-3 esercizi',
+      );
+      expect(
+        NotesStore.displayName('2026-10-05 Lezione'),
+        '2026-10-05 Lezione',
+      );
       expect(NotesStore.displayName('2026-10-05 14-045'), '2026-10-05 14-045');
     });
 
@@ -286,7 +379,11 @@ void main() {
         DateTime(2026, 10, 5, 14, 4),
         '.m4a',
       );
-      expect(p.basename(a), '2026-10-05 14꞉' '04.m4a');
+      expect(
+        p.basename(a),
+        '2026-10-05 14꞉'
+        '04.m4a',
+      );
       File(a).writeAsStringSync('a');
       // stesso minuto: « (2)», niente sovrascrittura
       final b = await store.newRecordingPath(
@@ -294,7 +391,11 @@ void main() {
         DateTime(2026, 10, 5, 14, 4),
         '.m4a',
       );
-      expect(p.basename(b), '2026-10-05 14꞉' '04 (2).m4a');
+      expect(
+        p.basename(b),
+        '2026-10-05 14꞉'
+        '04 (2).m4a',
+      );
       final listed = (await store.list(c))[NoteFolder.recordings]!.single;
       expect(listed.title, '2026-10-05 14:04');
     });
@@ -310,9 +411,8 @@ void main() {
       s = AppServices(db, notes: store);
       const c = Course(id: 1, universityId: 'polito', name: 'Chimica');
       final dir = await store.courseDir(c, NoteFolder.recordings);
-      File(
-        p.join(dir.path, '2026-10-05 14-04 Lezione.m4a'),
-      ).writeAsStringSync('a');
+      File(p.join(dir.path, '2026-10-05 14-04 Lezione.m4a'))
+          .writeAsStringSync('a');
       final old = (await store.list(c))[NoteFolder.recordings]!.single;
       // l'utente la vede come «14:04» e la apre in «Rinomina»
       expect(old.title, '2026-10-05 14:04 Lezione');

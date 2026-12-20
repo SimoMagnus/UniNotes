@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 // Difetti di impaginazione emersi dagli screenshot del portfolio (telefono
 // 360×800 dp): testi spezzati o con i puntini e numeri che toccano il bordo.
 // Si provano con i caratteri veri (IBM Plex), a 360 e 320 dp, con caratteri
@@ -256,8 +258,18 @@ void main() {
       await t.pump(const Duration(milliseconds: 400));
       expect(find.text('Esporta PDF'), findsOneWidget);
       expect(find.text('Condividi'), findsOneWidget);
-      // cerca e modifica restano a vista
-      expect(find.byTooltip('Modifica'), findsOneWidget);
+      // con il titolo «Nota 25-10-2026, 00:00» a 360 px e ×1,3 tutte le
+      // azioni passano nel menu, perché il titolo resti intero
+      expect(find.text('Trova nel testo (Ctrl+F)'), findsOneWidget);
+      expect(find.text('Modifica'), findsOneWidget);
+      _intero(
+        t,
+        find.descendant(
+          of: find.byType(AppBar),
+          matching: find.text('Nota 25-10-2026, 00:00'),
+        ),
+        'titolo con il menu',
+      );
       _noErrors(t, 'menu appunti');
     });
   });
@@ -531,14 +543,28 @@ void main() {
             ),
           }.entries) {
             await _pump(t, entry.value.$1, scuro: false, services: s);
+            // C-2 (19/12/2026): tre schede sempre sullo schermo, scritte
+            // intere su una riga; a grandezza piena con i caratteri ×1 da
+            // 360 dp; altrimenti (caratteri fino a ×1,3, poi rimpiccioliti)
+            // mai sotto il 90% della grandezza normale
             for (final testo in entry.value.$2) {
+              final f = find.descendant(
+                of: find.byType(TabBar),
+                matching: find.text(testo),
+              );
               _intero(
                 t,
-                find.descendant(
-                  of: find.byType(TabBar),
-                  matching: find.text(testo),
-                ),
+                f,
                 '$testo (${entry.key}) $w ×$scale',
+                minScale: scale == 1.0 && w >= 360
+                    ? 1.0
+                    : 0.9 / math.min(scale, 1.3),
+              );
+              final r = t.getRect(f);
+              expect(
+                r.left >= 0 && r.right <= w,
+                isTrue,
+                reason: '$testo (${entry.key}) $w ×$scale: fuori schermo',
               );
             }
             _noErrors(t, 'schede ${entry.key} $w ×$scale');

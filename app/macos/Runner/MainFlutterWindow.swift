@@ -1,6 +1,7 @@
 import Cocoa
 import EventKit
 import FlutterMacOS
+import MediaPlayer
 import UniformTypeIdentifiers
 import WidgetKit
 
@@ -23,6 +24,8 @@ class MainFlutterWindow: NSWindow {
   private var openWith: UniNotesOpenWith?
   /// Registrazione in corso: niente App Nap (UniNotesActivity, sotto).
   private var activity: UniNotesActivity?
+  /// Riascolto: «In riproduzione» della barra dei menu (UniNotesNowPlaying).
+  private var nowPlaying: UniNotesNowPlaying?
 
   override func awakeFromNib() {
     let flutterViewController = FlutterViewController()
@@ -91,6 +94,8 @@ class MainFlutterWindow: NSWindow {
     openWith = UniNotesOpenWith(
       messenger: flutterViewController.engine.binaryMessenger, window: self)
     activity = UniNotesActivity(messenger: flutterViewController.engine.binaryMessenger)
+    nowPlaying = UniNotesNowPlaying(
+      messenger: flutterViewController.engine.binaryMessenger)
 
     super.awakeFromNib()
   }
@@ -737,5 +742,140 @@ final class UniNotesOpenWith: NSObject {
     } else {
       finish(panel.runModal())
     }
+  }
+}
+
+// ------------------------------------------------------------ riascolto
+
+/// «In riproduzione» del sistema per le registrazioni riascoltate (canale
+/// `io.github.simomagnus.universitynotes/riproduzione`, vedi
+/// lib/core/services/system_media.dart): titolo, corso, durata e posizione
+/// con −15, play/pausa, +15 e la barra della posizione (iPhone: schermata di
+/// blocco e Centro di Controllo; Mac: «In riproduzione» della barra dei menu
+/// e tasti multimediali della tastiera). Il sistema mostra un solo salto per
+/// lato: 15 secondi. Non tocca la sessione audio (la usa il lettore).
+///
+/// Metodi: `update {title, subtitle, durationMs, positionMs, playing, rate}`
+/// e `clear`; verso Flutter `command {action, seconds?, positionMs?}`.
+final class UniNotesNowPlaying: NSObject {
+  static let channelName = "io.github.simomagnus.universitynotes/riproduzione"
+  static let jumpSeconds = 15
+
+  private let channel: FlutterMethodChannel
+  private var targets: [(MPRemoteCommand, Any)] = []
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(
+      name: UniNotesNowPlaying.channelName, binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let self = self else {
+        result(nil)
+        return
+      }
+      switch call.method {
+      case "update":
+        self.update(call.arguments as? [String: Any] ?? [:])
+        result(true)
+      case "clear":
+        self.clear()
+        result(true)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+  }
+
+  private func send(_ args: [String: Any]) {
+    channel.invokeMethod("command", arguments: args)
+  }
+
+  private func add(
+    _ command: MPRemoteCommand,
+    _ handler: @escaping (MPRemoteCommandEvent) -> MPRemoteCommandHandlerStatus
+  ) {
+    command.isEnabled = true
+    targets.append((command, command.addTarget(handler: handler)))
+  }
+
+  private func enableCommands() {
+    guard targets.isEmpty else { return }
+    let center = MPRemoteCommandCenter.shared()
+    add(center.playCommand) { [weak self] _ in
+      self?.send(["action": "play"])
+      return .success
+    }
+    add(center.pauseCommand) { [weak self] _ in
+      self?.send(["action": "pause"])
+      return .success
+    }
+    add(center.togglePlayPauseCommand) { [weak self] _ in
+      self?.send(["action": "toggle"])
+      return .success
+    }
+    let jump = NSNumber(value: UniNotesNowPlaying.jumpSeconds)
+    center.skipBackwardCommand.preferredIntervals = [jump]
+    center.skipForwardCommand.preferredIntervals = [jump]
+    add(center.skipBackwardCommand) { [weak self] event in
+      let s = (event as? MPSkipIntervalCommandEvent)?.interval
+        ?? TimeInterval(UniNotesNowPlaying.jumpSeconds)
+      self?.send(["action": "seekBy", "seconds": -Int(s.rounded())])
+      return .success
+    }
+    add(center.skipForwardCommand) { [weak self] event in
+      let s = (event as? MPSkipIntervalCommandEvent)?.interval
+        ?? TimeInterval(UniNotesNowPlaying.jumpSeconds)
+      self?.send(["action": "seekBy", "seconds": Int(s.rounded())])
+      return .success
+    }
+    add(center.changePlaybackPositionCommand) { [weak self] event in
+      guard let e = event as? MPChangePlaybackPositionCommandEvent else {
+        return .commandFailed
+      }
+      self?.send(["action": "seekTo", "positionMs": Int(e.positionTime * 1000)])
+      return .success
+    }
+    // niente brano precedente e successivo: al loro posto i salti
+    center.previousTrackCommand.isEnabled = false
+    center.nextTrackCommand.isEnabled = false
+  }
+
+  private func disableCommands() {
+    for (command, target) in targets {
+      command.removeTarget(target)
+      command.isEnabled = false
+    }
+    targets.removeAll()
+  }
+
+  private func number(_ v: Any?) -> Double {
+    (v as? NSNumber)?.doubleValue ?? 0
+  }
+
+  private func update(_ args: [String: Any]) {
+    enableCommands()
+    let playing = args["playing"] as? Bool ?? false
+    let rate = (args["rate"] as? NSNumber)?.doubleValue ?? 1
+    let info: [String: Any] = [
+      MPMediaItemPropertyTitle: args["title"] as? String ?? "",
+      MPMediaItemPropertyArtist: args["subtitle"] as? String ?? "",
+      MPMediaItemPropertyPlaybackDuration: number(args["durationMs"]) / 1000,
+      MPNowPlayingInfoPropertyElapsedPlaybackTime: number(args["positionMs"]) / 1000,
+      MPNowPlayingInfoPropertyPlaybackRate: playing ? rate : 0.0,
+      MPNowPlayingInfoPropertyDefaultPlaybackRate: 1.0,
+      MPNowPlayingInfoPropertyMediaType: MPNowPlayingInfoMediaType.audio.rawValue,
+    ]
+    MPNowPlayingInfoCenter.default().nowPlayingInfo = info
+    #if os(macOS)
+      MPNowPlayingInfoCenter.default().playbackState = playing ? .playing : .paused
+    #endif
+  }
+
+  private func clear() {
+    disableCommands()
+    MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
+    #if os(macOS)
+      MPNowPlayingInfoCenter.default().playbackState = .stopped
+    #endif
   }
 }

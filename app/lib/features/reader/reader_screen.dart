@@ -11,6 +11,7 @@ import '../../widgets/app_snack_action.dart';
 import '../../core/feedback/app_modals.dart';
 import '../../core/i18n/lang.dart';
 import '../../core/reminders/notification_plan.dart' show AppRoutes;
+import '../../core/router/app_shell.dart' show AppShell;
 import '../../core/services/app_services.dart';
 import '../../core/services/external_launcher.dart';
 import '../../core/theme/app_tokens.dart';
@@ -18,6 +19,7 @@ import '../../widgets/common.dart';
 import '../../widgets/share_files.dart';
 import '../../widgets/undo_snack_bar.dart';
 import '../../widgets/find_bar.dart';
+import '../../widgets/section_active.dart';
 import '../cloud/cloud_open.dart';
 import '../cloud/onenote_screen.dart';
 import 'open_choice_card.dart';
@@ -149,6 +151,10 @@ class ReaderScreenState extends State<ReaderScreen> {
 
   bool _findOpen = false;
   bool _fullscreen = false;
+
+  /// Lo schermo intero è stato chiesto anche alla shell (pagina dentro una
+  /// sezione, desktop): colonna delle sezioni nascosta.
+  bool _shellFullscreen = false;
   bool _noticeHidden = false;
   List<ReaderBookmark> _bookmarks = const [];
 
@@ -226,6 +232,7 @@ class ReaderScreenState extends State<ReaderScreen> {
   void initState() {
     super.initState();
     pane.addListener(_onPane);
+    AppShell.fullscreenOwner.addListener(_onShellFullscreen);
     _store = widget.store ?? _appStore();
     _future = _prepare();
     _loadCloud();
@@ -321,6 +328,8 @@ class ReaderScreenState extends State<ReaderScreen> {
     _query.dispose();
     _queryFocus.dispose();
     _cloud.dispose();
+    AppShell.fullscreenOwner.removeListener(_onShellFullscreen);
+    if (_shellFullscreen) AppShell.setFullscreen(this, false);
     if (_fullscreen) {
       SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     }
@@ -420,6 +429,24 @@ class ReaderScreenState extends State<ReaderScreen> {
     SystemChrome.setEnabledSystemUIMode(
       _fullscreen ? SystemUiMode.immersiveSticky : SystemUiMode.edgeToEdge,
     );
+    // dentro una sezione (desktop) si nasconde anche la colonna delle sezioni
+    if (_fullscreen && SectionActive.maybeOf(context) != null) {
+      _shellFullscreen = true;
+      AppShell.setFullscreen(this, true);
+    } else if (!_fullscreen && _shellFullscreen) {
+      _shellFullscreen = false;
+      AppShell.setFullscreen(this, false);
+    }
+  }
+
+  /// La shell ha spento lo schermo intero (cambio di sezione, un'altra
+  /// pagina l'ha chiesto): si torna normali.
+  void _onShellFullscreen() {
+    if (!_shellFullscreen || AppShell.fullscreenOwner.value == this) return;
+    _shellFullscreen = false;
+    if (!mounted || !_fullscreen) return;
+    setState(() => _fullscreen = false);
+    SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   }
 
   Future<void> _goToDialog() async {

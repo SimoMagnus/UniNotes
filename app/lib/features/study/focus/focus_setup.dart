@@ -81,8 +81,7 @@ class _FocusTimerSetupState extends State<FocusTimerSetup> {
       if (mounted) setState(() => _starting = false);
     }
     if (!open || !mounted) return;
-    await Navigator.of(context)
-        .push(MaterialPageRoute<void>(builder: (_) => const FocusScreen()));
+    await openFocusScreen(context);
   }
 
   @override

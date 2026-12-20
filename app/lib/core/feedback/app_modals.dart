@@ -40,7 +40,10 @@ Future<T?> showAppSheet<T>({
   bool useSafeArea = false,
   bool isDismissible = true,
   bool enableDrag = true,
-  bool useRootNavigator = false,
+  // sopra tutta l'app, come le finestre di dialogo: su desktop le sezioni
+  // hanno una pila di pagine (AppShell) e il foglio coprirebbe solo la
+  // sezione, con la colonna di navigazione ancora toccabile
+  bool useRootNavigator = true,
   BoxConstraints? constraints,
   Color? backgroundColor,
 }) => showModalBottomSheet<T>(

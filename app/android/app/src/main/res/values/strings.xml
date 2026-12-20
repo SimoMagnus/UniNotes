@@ -25,6 +25,8 @@
     <!-- Notifica della registrazione (canale) e scelta dell'app -->
     <string name="canale_registrazione_nome">Registrazione lezione</string>
     <string name="canale_registrazione_descrizione">Notifica mostrata mentre registri una lezione, con il tempo e i pulsanti Pausa e Salva.</string>
+    <string name="canale_riproduzione_nome">Riascolto lezione</string>
+    <string name="canale_riproduzione_descrizione">Notifica mostrata mentre riascolti una registrazione, con play, pausa e i salti di 15 e 30 secondi.</string>
     <string name="apri_con">Apri con</string>
     <plurals name="widget_altre_prove">
         <item quantity="one">Un\'altra prova</item>

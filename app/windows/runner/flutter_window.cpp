@@ -93,6 +93,8 @@ bool FlutterWindow::OnCreate() {
   notification_identity_channel_ =
       std::make_unique<NotificationIdentityChannel>(
           flutter_controller_->engine()->messenger());
+  media_channel_ = std::make_unique<MediaControlsChannel>(
+      flutter_controller_->engine()->messenger(), GetHandle());
   window_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
           flutter_controller_->engine()->messenger(), kWindowChannel,
@@ -148,6 +150,7 @@ void FlutterWindow::OnDestroy() {
   spell_channel_ = nullptr;
   open_with_channel_ = nullptr;
   notification_identity_channel_ = nullptr;
+  media_channel_ = nullptr;
   window_channel_ = nullptr;
   if (flutter_controller_) {
     flutter_controller_ = nullptr;
@@ -267,6 +270,11 @@ LRESULT
 FlutterWindow::MessageHandler(HWND hwnd, UINT const message,
                               WPARAM const wparam,
                               LPARAM const lparam) noexcept {
+  // Pulsanti del riascolto (anteprima sulla barra, pannello multimediale).
+  if (media_channel_ &&
+      media_channel_->HandleMessage(message, wparam, lparam)) {
+    return 0;
+  }
   // Prima dei plugin: window_manager ferma WM_SIZE con SIZE_MINIMIZED e il
   // runner non lo vedrebbe.
   switch (message) {

@@ -1,7 +1,9 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter_foreground_task/flutter_foreground_task.dart';
 import 'package:provider/provider.dart';
 
@@ -11,7 +13,8 @@ import '../../features/courses/courses_screen.dart';
 import '../../features/dashboard/dashboard_screen.dart';
 import '../../features/exams/exam_detail.dart';
 import '../../features/exams/exams_screen.dart';
-import '../../features/exams/previous_years_screen.dart' show openPreviousYears;
+import '../../features/exams/previous_years_screen.dart'
+    show PreviousYearsScreen, openPreviousYears;
 import '../../features/links/links_screen.dart';
 import '../../features/links/whisper_card.dart' show WhisperCard;
 import '../../features/notes/notes_screen.dart';
@@ -31,6 +34,7 @@ import '../reminders/notification_plan.dart';
 import '../services/app_services.dart';
 import '../theme/app_theme.dart';
 import '../theme/app_tokens.dart';
+import 'back_guard.dart';
 import 'section_stack.dart';
 
 class AppDestination {
@@ -149,6 +153,76 @@ class AppShell extends StatefulWidget {
   @visibleForTesting
   static bool quickStartFromWidget = Platform.isAndroid;
 
+  /// Pila di pagine per sezione (decisione C-4): su desktop (Windows, macOS,
+  /// Linux) ogni sezione ha il suo Navigator, a qualunque larghezza della
+  /// finestra, così l'albero non cambia ridimensionandola. Su telefono e
+  /// tablet no: le pagine si aprono sul Navigator dell'app, come prima.
+  /// Le prove e il banco delle schermate lo possono forzare.
+  @visibleForTesting
+  static bool? sectionNavigatorsOverride;
+
+  static bool get _sectionNavigators =>
+      sectionNavigatorsOverride ??
+      switch (defaultTargetPlatform) {
+        TargetPlatform.windows ||
+        TargetPlatform.macOS ||
+        TargetPlatform.linux => true,
+        _ => false,
+      };
+
+  /// Apre [route] nella sezione [label], da fuori delle sezioni (avvisi,
+  /// riquadri flottanti): la sezione diventa visibile e la pagina va nella
+  /// sua pila. False se non c'è la shell o le sezioni non hanno una pila
+  /// (telefono): chi chiama apre la pagina sul Navigator dell'app.
+  static bool openInSection(String label, Route<void> route) {
+    final shell = _AppShellState._live;
+    if (shell == null || !shell.mounted || !shell._nested) return false;
+    final i = kDestinations.indexWhere((d) => d.label == label);
+    if (i < 0) return false;
+    shell._inSection(i, (nav) => unawaited(nav.push(route)));
+    return true;
+  }
+
+  /// Riporta in vista la pagina [route] di una sezione (tocco sul riquadro
+  /// «In riproduzione»): la sua sezione diventa visibile e si chiudono le
+  /// pagine aperte sopra di lei. Le schermate sopra tutta l'app (Focus,
+  /// registratore) si chiudono: continuano nei loro riquadri.
+  static void reveal(Route<dynamic> route) {
+    final shell = _AppShellState._live;
+    final nav = route.navigator;
+    if (shell == null || !shell.mounted || nav == null || !route.isActive) {
+      return;
+    }
+    final i = shell._navs?.indexWhere((n) => n.state == nav) ?? -1;
+    if (i < 0) return;
+    final root = Navigator.of(shell.context);
+    if (root != nav) root.popUntil((r) => r.isFirst);
+    shell._select(i);
+    nav.popUntil((r) => r == route);
+  }
+
+  /// Chi ha chiesto lo schermo intero da una pagina di sezione (lettore,
+  /// F11): finché c'è, la colonna delle sezioni (o la barra in basso, con la
+  /// finestra stretta) è nascosta. Cambiando sezione si spegne: chi l'ha
+  /// chiesto ascolta e torna normale.
+  static final ValueNotifier<Object?> fullscreenOwner = ValueNotifier(null);
+
+  /// Accende o spegne lo schermo intero per [owner] (spegne solo il suo).
+  static void setFullscreen(Object owner, bool on) {
+    if (on) {
+      fullscreenOwner.value = owner;
+    } else if (fullscreenOwner.value == owner) {
+      fullscreenOwner.value = null;
+    }
+  }
+
+  /// Navigator delle sezioni già costruite (vuoto senza pile, telefono).
+  @visibleForTesting
+  static List<NavigatorState> get debugSectionNavigators => [
+    for (final n in _AppShellState._live?._navs ?? const <SectionNavigator>[])
+      if (n.state case final s? when s.mounted) s,
+  ];
+
   @override
   State<AppShell> createState() => _AppShellState();
 }
@@ -178,15 +252,106 @@ class _AppShellState extends State<AppShell> {
   /// nascoste si ricostruiscono da zero (filtri e scelte del corso di prima).
   Object? _resetKey;
 
-  /// [user]: tocco sulla barra o sulla colonna; sulla voce già attiva riporta
-  /// la sezione in cima (come su iOS).
+  /// Shell montata (per [AppShell.openInSection]).
+  static _AppShellState? _live;
+
+  /// Pila di pagine per sezione (desktop), decisa una volta all'avvio.
+  late final bool _nested = AppShell._sectionNavigators;
+
+  /// Navigator di ogni sezione (solo con [_nested]).
+  late final List<SectionNavigator>? _navs = _nested
+      ? [
+          for (var i = 0; i < kDestinations.length; i++)
+            SectionNavigator()..addListener(_onSectionPages),
+        ]
+      : null;
+
+  /// Navigator della sezione visibile, se ha una pila e già esiste.
+  NavigatorState? get _activeNav {
+    final s = _navs?[_index].state;
+    return s != null && s.mounted ? s : null;
+  }
+
+  /// Una pagina aperta o chiusa in una sezione: l'«Indietro» di sistema
+  /// cambia (vedi [build]).
+  void _onSectionPages() {
+    if (mounted) setState(() {});
+  }
+
+  /// [user]: tocco sulla barra o sulla colonna. Sulla voce già attiva: se la
+  /// sezione ha pagine aperte torna alla sua prima schermata, altrimenti la
+  /// riporta in cima (come su iOS).
   void _select(int i, {bool user = false}) {
     if (i < 0) return;
     if (i == _index) {
-      if (user) _stack.currentState?.scrollToTop();
+      if (!user) return;
+      final nav = _activeNav;
+      if (nav != null && nav.canPop()) {
+        nav.popUntil((r) => r.isFirst);
+      } else {
+        _stack.currentState?.scrollToTop();
+      }
       return;
     }
+    // lo schermo intero è della pagina che si lascia
+    AppShell.fullscreenOwner.value = null;
     setState(() => _index = i);
+  }
+
+  /// Si chiama anche mentre si chiude una pagina (albero bloccato): allora
+  /// il ridisegno va al fotogramma dopo.
+  void _onFullscreen() {
+    if (!mounted) return;
+    if (SchedulerBinding.instance.schedulerPhase ==
+        SchedulerPhase.persistentCallbacks) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) setState(() {});
+      });
+    } else {
+      setState(() {});
+    }
+  }
+
+  /// Fa vedere la sezione [i] e chiama [open] con il suo Navigator. La
+  /// sezione si costruisce alla prima apertura: se il suo Navigator non c'è
+  /// ancora si riprova ai fotogrammi successivi. Solo con [_nested].
+  void _inSection(int i, void Function(NavigatorState nav) open) {
+    _select(i);
+    void attempt(int n) {
+      if (!mounted) return;
+      final nav = _navs?[i].state;
+      if (nav != null && nav.mounted) {
+        open(nav);
+      } else if (n < 10) {
+        WidgetsBinding.instance
+          ..addPostFrameCallback((_) => attempt(n + 1))
+          ..scheduleFrame();
+      }
+    }
+
+    attempt(0);
+  }
+
+  /// Pagine aperte da notifiche e widget nelle pile delle sezioni (una sola
+  /// per richiesta, anche con due tocchi ravvicinati).
+  final Map<Object, Route<void>> _linkPages = {};
+
+  /// Apre (o riporta in vista) la pagina [key] nella pila della sezione [i].
+  void _openLinkPage(int i, Object key, Route<void> Function() build) {
+    _inSection(i, (nav) {
+      final open = _linkPages[key];
+      if (open != null && open.isActive && open.navigator == nav) {
+        nav.popUntil((r) => r == open);
+        return;
+      }
+      final page = build();
+      _linkPages[key] = page;
+      unawaited(
+        nav.push(page).whenComplete(() {
+          if (_linkPages[key] == page) _linkPages.remove(key);
+        }),
+      );
+    });
   }
 
   Object _currentResetKey() {
@@ -210,10 +375,13 @@ class _AppShellState extends State<AppShell> {
   @override
   void initState() {
     super.initState();
+    _live = this;
+    if (_nested) BackGuard.innerNavigator = () => _activeNav;
     _resetKey = _currentResetKey();
     _services.profile.addListener(_onProfile);
     _services.selectedYear.addListener(_onProfile);
     _services.openRoute.addListener(_openRequested);
+    AppShell.fullscreenOwner.addListener(_onFullscreen);
     // richiesta arrivata prima della shell (app aperta da una notifica)
     WidgetsBinding.instance.addPostFrameCallback((_) => _openRequested());
     // card di Whisper in Collegamenti già pronta alla prima apertura
@@ -232,8 +400,14 @@ class _AppShellState extends State<AppShell> {
 
   @override
   void dispose() {
+    if (_live == this) _live = null;
+    if (_nested) BackGuard.innerNavigator = null;
+    for (final n in _navs ?? const <SectionNavigator>[]) {
+      n.dispose();
+    }
     _whisperPrefetch?.cancel();
     _services.openRoute.removeListener(_openRequested);
+    AppShell.fullscreenOwner.removeListener(_onFullscreen);
     _services.profile.removeListener(_onProfile);
     _services.selectedYear.removeListener(_onProfile);
     for (final c in _scrollers) {
@@ -250,12 +424,16 @@ class _AppShellState extends State<AppShell> {
     int byLabel(String l) => kDestinations.indexWhere((d) => d.label == l);
     final examId = AppRoutes.examId(route);
     if (examId != null) {
-      _select(byLabel('Esami'));
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => ExamDetailScreen(examId: examId),
-        ),
+      MaterialPageRoute<void> page() => MaterialPageRoute<void>(
+        builder: (_) => ExamDetailScreen(examId: examId),
       );
+      if (_nested) {
+        // desktop: il dettaglio nella pila di Esami
+        _openLinkPage(byLabel('Esami'), ('esame', examId), page);
+      } else {
+        _select(byLabel('Esami'));
+        Navigator.of(context).push(page());
+      }
     } else if (route == AppRoutes.focus) {
       // notifica della sessione Focus: Studio → Focus e la sessione in corso
       StudyScreen.initialTab = StudyScreen.focusTab;
@@ -279,27 +457,45 @@ class _AppShellState extends State<AppShell> {
       StudySessionsTab.showStopwatch();
       StudyScreen.initialTab = StudyScreen.focusTab;
       _select(byLabel('Studio'));
+      final studio = byLabel('Studio');
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (!mounted || ModalRoute.of(context)?.isCurrent != false) return;
-        // una pagina sopra le sezioni: Sessioni Studio in una pagina a sé
-        // sopra (una sola, anche con due tocchi ravvicinati)
+        if (!mounted) return;
+        // una pagina sopra tutta l'app (Focus, registratore) o, su desktop,
+        // sopra la prima schermata di Studio: Sessioni Studio in una pagina
+        // a sé sopra (una sola, anche con due tocchi ravvicinati)
+        final overApp = ModalRoute.of(context)?.isCurrent == false;
+        final sectionNav = _navs?[studio];
+        final overSection = sectionNav?.hasPages ?? false;
+        if (!overApp && !overSection) return;
         if (_stopwatchPage?.isActive ?? false) return;
         final page = MaterialPageRoute<void>(
           builder: (_) => const StudySessionsPage(),
         );
         _stopwatchPage = page;
+        final nav = overApp ? Navigator.of(context) : sectionNav!.state!;
         unawaited(
-          Navigator.of(context).push(page).whenComplete(() {
+          nav.push(page).whenComplete(() {
             if (_stopwatchPage == page) _stopwatchPage = null;
           }),
         );
       });
     } else if (route == AppRoutes.previousYears) {
       // promemoria degli esami degli anni precedenti: Esami → Anni precedenti
-      _select(byLabel('Esami'));
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) openPreviousYears(context);
-      });
+      if (_nested) {
+        // desktop: nella pila di Esami
+        _openLinkPage(
+          byLabel('Esami'),
+          'anni precedenti',
+          () => MaterialPageRoute<void>(
+            builder: (_) => const PreviousYearsScreen(),
+          ),
+        );
+      } else {
+        _select(byLabel('Esami'));
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) openPreviousYears(context);
+        });
+      }
     } else if (route == AppRoutes.record || route == AppRoutes.recordStart) {
       // widget «Registra lezione» (Android): la schermata del registratore
       // avvia subito la registrazione e poi torna alla schermata Home
@@ -327,10 +523,21 @@ class _AppShellState extends State<AppShell> {
       builder: (context, child) {
         // anche una sessione Focus continua con l'app in background
         final recording = recorder.active || focus.active;
+        // desktop: prima si chiude una pagina della sezione visibile
+        final sectionNav = _activeNav;
+        final sectionPages = sectionNav?.canPop() ?? false;
         return PopScope(
-          canPop: _index == 0 && !(recording && Platform.isAndroid),
+          canPop:
+              _index == 0 &&
+              !(recording && Platform.isAndroid) &&
+              !sectionPages,
           onPopInvokedWithResult: (didPop, _) {
             if (didPop) return;
+            final nav = _activeNav;
+            if (nav != null && nav.canPop()) {
+              unawaited(nav.maybePop());
+              return;
+            }
             switch (rootBackAction(
               index: _index,
               recording: recording,
@@ -366,6 +573,7 @@ class _AppShellState extends State<AppShell> {
       count: kDestinations.length,
       builder: (context, i) => kDestinations[i].builder(context),
       controllers: _scrollers,
+      navigators: _navs,
       resetKey: _resetKey,
       prefetch: AppShell.prefetchSections ? _prefetch : const [],
     );
@@ -379,47 +587,54 @@ class _AppShellState extends State<AppShell> {
   }
 
   Widget _frame(BuildContext context, Widget body) {
+    // schermo intero di una pagina di sezione: colonna e barra nascoste
+    // (Offstage: l'albero resta lo stesso, le sezioni non si ricostruiscono)
+    final full = AppShell.fullscreenOwner.value != null;
     if (context.isWide) {
       final t = context.tokens;
       return Scaffold(
         body: Row(
           children: [
-            DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: t.navGradient,
+            Offstage(
+              offstage: full,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: t.navGradient,
+                  ),
+                  border: Border(right: BorderSide(color: t.navBorder)),
                 ),
-                border: Border(right: BorderSide(color: t.navBorder)),
-              ),
-              child: SafeArea(
-                // dieci voci con le etichette: con i caratteri grandi o la
-                // finestra bassa la colonna scorre invece di uscire dallo
-                // schermo (la rail non scorre da sola)
-                child: LayoutBuilder(
-                  builder: (context, constraints) => SingleChildScrollView(
-                    // non è la lista della sezione: fuori dallo scorrimento
-                    // principale (barra di stato, «torna in cima»)
-                    primary: false,
-                    child: ConstrainedBox(
-                      constraints: BoxConstraints(
-                        minHeight: constraints.maxHeight,
-                      ),
-                      child: IntrinsicHeight(
-                        child: NavigationRail(
-                          selectedIndex: _index,
-                          onDestinationSelected: (i) => _select(i, user: true),
-                          labelType: NavigationRailLabelType.all,
-                          minWidth: 84,
-                          destinations: [
-                            for (final d in kDestinations)
-                              NavigationRailDestination(
-                                icon: Icon(d.icon),
-                                selectedIcon: Icon(d.selectedIcon),
-                                label: Text(d.display),
-                              ),
-                          ],
+                child: SafeArea(
+                  // dieci voci con le etichette: con i caratteri grandi o la
+                  // finestra bassa la colonna scorre invece di uscire dallo
+                  // schermo (la rail non scorre da sola)
+                  child: LayoutBuilder(
+                    builder: (context, constraints) => SingleChildScrollView(
+                      // non è la lista della sezione: fuori dallo scorrimento
+                      // principale (barra di stato, «torna in cima»)
+                      primary: false,
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(
+                          minHeight: constraints.maxHeight,
+                        ),
+                        child: IntrinsicHeight(
+                          child: NavigationRail(
+                            selectedIndex: _index,
+                            onDestinationSelected: (i) =>
+                                _select(i, user: true),
+                            labelType: NavigationRailLabelType.all,
+                            minWidth: 84,
+                            destinations: [
+                              for (final d in kDestinations)
+                                NavigationRailDestination(
+                                  icon: Icon(d.icon),
+                                  selectedIcon: Icon(d.selectedIcon),
+                                  label: Text(d.display),
+                                ),
+                            ],
+                          ),
                         ),
                       ),
                     ),
@@ -437,25 +652,33 @@ class _AppShellState extends State<AppShell> {
     return Scaffold(
       extendBody: false,
       body: body,
-      bottomNavigationBar: GlassNavBar(
-        selectedIndex: inMore ? _mobilePrimary : _index,
-        onSelected: (i) {
-          if (i < _mobilePrimary) {
-            _select(i, user: true);
-          } else {
-            _openMore();
-          }
-        },
-        items: [
-          for (final d in kDestinations.take(_mobilePrimary))
-            (icon: d.icon, selectedIcon: d.selectedIcon, label: d.display),
-          (
-            icon: Icons.more_horiz,
-            selectedIcon: Icons.more_horiz,
-            label: inMore ? kDestinations[_index].display : tr('Altro', 'More'),
-          ),
-        ],
-      ),
+      bottomNavigationBar: full
+          ? null
+          : GlassNavBar(
+              selectedIndex: inMore ? _mobilePrimary : _index,
+              onSelected: (i) {
+                if (i < _mobilePrimary) {
+                  _select(i, user: true);
+                } else {
+                  _openMore();
+                }
+              },
+              items: [
+                for (final d in kDestinations.take(_mobilePrimary))
+                  (
+                    icon: d.icon,
+                    selectedIcon: d.selectedIcon,
+                    label: d.display,
+                  ),
+                (
+                  icon: Icons.more_horiz,
+                  selectedIcon: Icons.more_horiz,
+                  label: inMore
+                      ? kDestinations[_index].display
+                      : tr('Altro', 'More'),
+                ),
+              ],
+            ),
     );
   }
 
@@ -517,7 +740,9 @@ class GlassNavBar extends StatelessWidget {
           border: Border.all(color: t.navBorder),
           boxShadow: t.floatShadows,
         ),
-        padding: const EdgeInsets.all(5),
+        // 4 sopra e sotto: voci alte 48, la misura minima di un tocco
+        // (con 5 erano 46)
+        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 4),
         child: LayoutBuilder(
           builder: (context, c) {
             final widths = navItemWidths(context, items, c.maxWidth);

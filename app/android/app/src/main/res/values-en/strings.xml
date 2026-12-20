@@ -25,6 +25,8 @@
     <!-- Recording notification (channel) and app chooser -->
     <string name="canale_registrazione_nome">Lecture recording</string>
     <string name="canale_registrazione_descrizione">Shown while you record a lecture, with the time and the Pause and Save buttons.</string>
+    <string name="canale_riproduzione_nome">Lecture playback</string>
+    <string name="canale_riproduzione_descrizione">Shown while you listen to a recording, with play, pause and 15 and 30 second jumps.</string>
     <string name="apri_con">Open with</string>
     <plurals name="widget_altre_prove">
         <item quantity="one">One more exam</item>

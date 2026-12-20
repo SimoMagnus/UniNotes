@@ -685,7 +685,8 @@ class _CourseFormPageState extends State<CourseFormPage> {
               decoration: InputDecoration(
                 labelText: tr('Ore di lezione totali', 'Total lecture hours'),
               ),
-              validator: (v) => _validateNumber(v, max: 2000),
+              validator: (v) =>
+                  lectureHoursAmbiguity(v) ?? _validateNumber(v, max: 2000),
             ),
             gap,
             _difficultyRow(context),

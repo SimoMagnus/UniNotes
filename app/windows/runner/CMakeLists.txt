@@ -11,6 +11,7 @@ add_executable(${BINARY_NAME} WIN32
   "audio_transcoder.cpp"
   "focus_session.cpp"
   "live_speech.cpp"
+  "media_controls.cpp"
   "notification_identity.cpp"
   "open_with.cpp"
   "raw_mic.cpp"
@@ -52,6 +53,7 @@ target_link_libraries(${BINARY_NAME} PRIVATE "mfplat.lib" "mfreadwrite.lib"
 # Anche per la trascrizione istantanea delle lezioni con
 # Windows.Media.SpeechRecognition (runner/live_speech.cpp).
 # E per togliere i toast dell'AUMID vecchio (runner/notification_identity.cpp).
+# E per il pannello multimediale del riascolto (runner/media_controls.cpp).
 target_link_libraries(${BINARY_NAME} PRIVATE "runtimeobject.lib")
 # Icone dei programmi nella scheda «Apri con» (runner/assoc_handlers.cpp):
 # WIC per il PNG, SHLoadIndirectString per i loghi delle app dello Store.

@@ -241,7 +241,10 @@ Future<String?> openRecorder(
   final s = context.read<AppServices>();
   String? saved;
   try {
-    saved = await Navigator.of(context).push<String>(
+    // sopra tutta l'app anche su desktop, dove le sezioni hanno una pila
+    // di pagine (AppShell): il riquadro «Registrazione in corso» conta sul
+    // registratore aperto in vista
+    saved = await Navigator.of(context, rootNavigator: true).push<String>(
       MaterialPageRoute<String>(
         builder: (_) => RecorderScreen(
           initialCourse: course,
