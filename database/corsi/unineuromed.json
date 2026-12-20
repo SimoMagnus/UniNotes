@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unineuromed",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://unineuromed.it/didattica/scienza-dei-materiali/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -37,7 +37,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-idoneita-di-lingua-inglese-b1",
      "stato_esami": "da_aggiungere"
@@ -56,7 +56,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-chimica-generale",
      "stato_esami": "da_aggiungere"
@@ -75,7 +75,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-fisica",
      "stato_esami": "da_aggiungere"
@@ -94,7 +94,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-matematica-1",
      "stato_esami": "da_aggiungere"
@@ -113,7 +113,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-informatica",
      "stato_esami": "da_aggiungere"
@@ -132,7 +132,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-matematica-2",
      "stato_esami": "da_aggiungere"
@@ -151,7 +151,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-scienza-dei-materiali",
      "stato_esami": "da_aggiungere"
@@ -170,7 +170,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-chimica-fisica-dei-materiali",
      "stato_esami": "da_aggiungere"
@@ -189,7 +189,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-chimica-inorganica-e-analitica",
      "stato_esami": "da_aggiungere"
@@ -208,7 +208,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-chimica-organica",
      "stato_esami": "da_aggiungere"
@@ -227,7 +227,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-data-science",
      "stato_esami": "da_aggiungere"
@@ -246,7 +246,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-elementi-di-teoria-quantistica-della-mat",
      "stato_esami": "da_aggiungere"
@@ -265,7 +265,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-caratterizzazione-dei-materiali-spettros",
      "stato_esami": "da_aggiungere"
@@ -284,7 +284,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-caratterizzazione-dei-materiali-tecniche",
      "stato_esami": "da_aggiungere"
@@ -303,7 +303,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-fondamenti-di-biologia-anatomia-e-fisiol",
      "stato_esami": "da_aggiungere"
@@ -322,7 +322,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-laboratorio-di-fisica-per-materiali",
      "stato_esami": "da_aggiungere"
@@ -341,7 +341,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-materiali-polimerici",
      "stato_esami": "da_aggiungere"
@@ -360,7 +360,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-biomateriali-con-laboratorio",
      "stato_esami": "da_aggiungere"
@@ -379,7 +379,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-materiali-ceramici-metallici-e-compositi",
      "stato_esami": "da_aggiungere"
@@ -398,7 +398,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-modellazione-dei-materiali",
      "stato_esami": "da_aggiungere"
@@ -417,7 +417,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-nanomateriali",
      "stato_esami": "da_aggiungere"
@@ -436,7 +436,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-bionanotecnologie",
      "stato_esami": "da_aggiungere"
@@ -455,7 +455,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-gestione-sostenibile-dei-materiali",
      "stato_esami": "da_aggiungere"
@@ -474,7 +474,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-impresa-e-sicurezza",
      "stato_esami": "da_aggiungere"
@@ -493,7 +493,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -512,7 +512,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienza-dei-materiali/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-l-sc-mat-scienza-dei-materiali-tirocinio",
      "stato_esami": "da_aggiungere"
@@ -536,7 +536,7 @@
    "url": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -552,7 +552,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-epistemologia-ed-etica-delle-scienze-cog",
      "stato_esami": "da_aggiungere"
@@ -571,7 +571,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-fisiologia",
      "stato_esami": "da_aggiungere"
@@ -590,7 +590,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-genetica",
      "stato_esami": "da_aggiungere"
@@ -609,7 +609,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-principi-di-neuroscienze-cognitive",
      "stato_esami": "da_aggiungere"
@@ -628,7 +628,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-intelligenza-artificiale",
      "stato_esami": "da_aggiungere"
@@ -647,7 +647,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-lingua-inglese",
      "stato_esami": "da_aggiungere"
@@ -666,7 +666,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-neurologia",
      "stato_esami": "da_aggiungere"
@@ -685,7 +685,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-statistica-per-la-ricerca-sperimentale",
      "stato_esami": "da_aggiungere"
@@ -704,7 +704,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-bioingegneria-elettronica",
      "stato_esami": "da_aggiungere"
@@ -723,7 +723,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-fondamenti-di-brain-imaging",
      "stato_esami": "da_aggiungere"
@@ -742,7 +742,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-neuromodulazione-e-neurostimolazione",
      "stato_esami": "da_aggiungere"
@@ -761,7 +761,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-neuropsicologia",
      "stato_esami": "da_aggiungere"
@@ -780,7 +780,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-pedagogia-speciale",
      "stato_esami": "da_aggiungere"
@@ -799,7 +799,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-progettazione-sociale-e-gestione-dei-pro",
      "stato_esami": "da_aggiungere"
@@ -818,7 +818,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-psichiatria-e-neuropsicofarmacologia",
      "stato_esami": "da_aggiungere"
@@ -837,7 +837,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-psicologia-cognitiva",
      "stato_esami": "da_aggiungere"
@@ -856,7 +856,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-attivita-a-scelta-dello-studente",
      "stato_esami": "da_aggiungere"
@@ -875,7 +875,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-tesi",
      "stato_esami": "da_aggiungere"
@@ -894,7 +894,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/scienze-cognitive-e-studi-sulla-mente/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-55-scienze-cognitive-e-studi-sulla-mente-tirocinio",
      "stato_esami": "da_aggiungere"
@@ -922,7 +922,7 @@
    "url": "https://unineuromed.it/didattica/medicine-and-surgery",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -938,7 +938,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-abilita-informatiche",
      "stato_esami": "da_aggiungere"
@@ -957,7 +957,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-chimica-e-biochimica",
      "stato_esami": "da_aggiungere"
@@ -976,7 +976,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-citologia-istologia-ed-embriologia",
      "stato_esami": "da_aggiungere"
@@ -995,7 +995,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-fisica-medica-e-metodo-scientifico",
      "stato_esami": "da_aggiungere"
@@ -1014,7 +1014,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-anatomia-umana",
      "stato_esami": "da_aggiungere"
@@ -1033,7 +1033,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-genetica-e-biologia-molecolare",
      "stato_esami": "da_aggiungere"
@@ -1052,7 +1052,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-inglese-scientifico-1",
      "stato_esami": "da_aggiungere"
@@ -1071,7 +1071,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tirocinio-i",
      "stato_esami": "da_aggiungere"
@@ -1090,7 +1090,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-afass-attivita-formative-a-scelta-dello",
      "stato_esami": "da_aggiungere"
@@ -1109,7 +1109,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-basi-morfofunzionali-del-sistema-nervoso",
      "stato_esami": "da_aggiungere"
@@ -1128,7 +1128,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-bioetica-ed-evoluzione-della-medicina",
      "stato_esami": "da_aggiungere"
@@ -1147,7 +1147,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-inglese-scientifico-2",
      "stato_esami": "da_aggiungere"
@@ -1166,7 +1166,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-fisiologia-umana",
      "stato_esami": "da_aggiungere"
@@ -1185,7 +1185,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-microbiologia-e-immunologia-clinica",
      "stato_esami": "da_aggiungere"
@@ -1204,7 +1204,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tirocinio-ii",
      "stato_esami": "da_aggiungere"
@@ -1223,7 +1223,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-afass-attivita-formative-a-scelta-dello-a3",
      "stato_esami": "da_aggiungere"
@@ -1242,7 +1242,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-patologia-e-fisiopatologia",
      "stato_esami": "da_aggiungere"
@@ -1261,7 +1261,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-statistica-ed-analisi-dei-dati",
      "stato_esami": "da_aggiungere"
@@ -1280,7 +1280,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-diagnostica-di-laboratorio",
      "stato_esami": "da_aggiungere"
@@ -1299,7 +1299,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-metodologia-medico-chirurgica",
      "stato_esami": "da_aggiungere"
@@ -1318,7 +1318,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tirocinio-iii",
      "stato_esami": "da_aggiungere"
@@ -1337,7 +1337,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-anatomia-patologica",
      "stato_esami": "da_aggiungere"
@@ -1356,7 +1356,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-farmacologia-e-tossicologia-medica-i",
      "stato_esami": "da_aggiungere"
@@ -1375,7 +1375,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-dellapparato-gastrointestinale",
      "stato_esami": "da_aggiungere"
@@ -1394,7 +1394,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-endocrino-metaboliche-autoimmun",
      "stato_esami": "da_aggiungere"
@@ -1413,7 +1413,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-cardiovascolari-e-respiratorie",
      "stato_esami": "da_aggiungere"
@@ -1432,7 +1432,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-infettive",
      "stato_esami": "da_aggiungere"
@@ -1451,7 +1451,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-neoplastiche-ed-ematologiche",
      "stato_esami": "da_aggiungere"
@@ -1470,7 +1470,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tirocinio-iv",
      "stato_esami": "da_aggiungere"
@@ -1489,7 +1489,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tpves-tirocinio-pratico-valutativo-per-l",
      "stato_esami": "da_aggiungere"
@@ -1508,7 +1508,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-diagnostica-per-immagini-e-radioterapia",
      "stato_esami": "da_aggiungere"
@@ -1527,7 +1527,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-farmacologia-e-tossicologia-medica-ii",
      "stato_esami": "da_aggiungere"
@@ -1546,7 +1546,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-del-rene-e-delle-vie-urinarie",
      "stato_esami": "da_aggiungere"
@@ -1565,7 +1565,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-dell-apparato-locomotore",
      "stato_esami": "da_aggiungere"
@@ -1584,7 +1584,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-sanita-e-sostenibilita-del-sistema-sanit",
      "stato_esami": "da_aggiungere"
@@ -1603,7 +1603,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-neurologiche",
      "stato_esami": "da_aggiungere"
@@ -1622,7 +1622,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-malattie-testa-collo",
      "stato_esami": "da_aggiungere"
@@ -1641,7 +1641,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-salute-mentale",
      "stato_esami": "da_aggiungere"
@@ -1660,7 +1660,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tirocinio-v",
      "stato_esami": "da_aggiungere"
@@ -1679,7 +1679,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tpves-tirocinio-pratico-valutativo-per-l-a6",
      "stato_esami": "da_aggiungere"
@@ -1698,7 +1698,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-tirocinio-vi",
      "stato_esami": "da_aggiungere"
@@ -1717,7 +1717,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-chirurgia-generale-e-tecnologie-avanzate",
      "stato_esami": "da_aggiungere"
@@ -1736,7 +1736,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-medicina-interna-e-geriatria",
      "stato_esami": "da_aggiungere"
@@ -1755,7 +1755,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-medicina-legale-e-del-lavoro-deontologia",
      "stato_esami": "da_aggiungere"
@@ -1774,7 +1774,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-ostetricia-e-ginecologia",
      "stato_esami": "da_aggiungere"
@@ -1793,7 +1793,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-emergenze-medico-chirurgiche",
      "stato_esami": "da_aggiungere"
@@ -1812,7 +1812,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-pediatria-generale-e-specialistica",
      "stato_esami": "da_aggiungere"
@@ -1831,7 +1831,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unineuromed.it/corsi-di-laurea/medicine-and-surgery/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unineuromed-lm-41-medicine-and-surgery-prova-finale",
      "stato_esami": "da_aggiungere"

@@ -75,7 +75,7 @@ def _righe(corpo: str, anno: int | None, curriculum: str | None, coorte: str) ->
         if pezzo.startswith('<div class="yyy'):
             gruppo_titolo = "a scelta"
             continue
-        if "titoletto" in pezzo[:40]:
+        if re.match(r'\s*<div class="(?:top30 )?titoletto">', pezzo):
             # il titoletto è il periodo ("Primo semestre") o, nelle pagine in
             # inglese, il tipo di attività ("Compulsory"); «Anno di corso a scelta dello
             # studente» introduce i piani non divisi per anni

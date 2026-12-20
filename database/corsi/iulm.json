@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "iulm",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-04",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/arti-eventi-culturali/arti-eventi-culturali",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SCELTA",
@@ -38,7 +38,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/arti-eventi-culturali/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-arti-ed-eventi-culturali-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -138,7 +138,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14210",
@@ -670,7 +670,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14209",
@@ -744,7 +744,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-5981",
@@ -830,7 +830,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14193",
@@ -1367,7 +1367,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/arti-eventi-culturali/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-arti-ed-eventi-culturali-scelta-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -1690,18 +1690,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1923_21236_6719/2023/1923?coorte=2024)",
        "citazione": "RAMAJOLI Margherita, Cinema e libertà: dalla censura preventiva al movie rating system, in Aedon, 2018, 1."
-      },
-      {
-       "titolo": "IMMORDINO Maria, CONTIERI Alfredo, La disciplina giuridica dello spettacolo, Giappichelli Editore, Torino, 2023.",
-       "autori": null,
-       "editore": "Giappichelli Editore",
-       "anno": 2023,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1923_21236_6719/2023/1923?coorte=2024)",
-       "citazione": "IMMORDINO Maria, CONTIERI Alfredo, La disciplina giuridica dello spettacolo, Giappichelli Editore, Torino, 2023."
       }
      ],
      "esami": [
@@ -1866,7 +1854,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-13793",
@@ -2368,7 +2356,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-7562",
@@ -2418,7 +2406,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14227",
@@ -2504,7 +2492,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-13905",
@@ -2565,7 +2553,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14228",
@@ -2881,7 +2869,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-5981-a2",
@@ -2967,7 +2955,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14193-a2",
@@ -3101,7 +3089,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-12179",
@@ -3238,7 +3226,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-13904",
@@ -3336,7 +3324,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14085",
@@ -3521,7 +3509,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-1752",
@@ -3665,7 +3653,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-13906",
@@ -3686,7 +3674,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/arti-eventi-culturali/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-arti-ed-eventi-culturali-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -3705,7 +3693,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/arti-eventi-culturali/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-arti-ed-eventi-culturali-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -3921,7 +3909,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-6718",
@@ -4021,7 +4009,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-347",
@@ -4095,7 +4083,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-6937",
@@ -4267,7 +4255,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14229",
      "stato_esami": "completo",
@@ -4451,7 +4439,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-5257",
@@ -4671,7 +4659,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-7200",
@@ -4869,7 +4857,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-7201",
@@ -4932,7 +4920,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-14242",
@@ -5090,7 +5078,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-6420",
@@ -5249,7 +5237,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-3-arti-ed-eventi-culturali-3107",
@@ -5263,7 +5251,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/474",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "363",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/474"
@@ -5284,7 +5272,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-impresa-relazioni-pubbliche/comunicazione-impresa-relazioni-pubbliche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "6238",
@@ -5492,6 +5480,18 @@
        "tipo": "appello",
        "data": "2027-01-11",
        "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "SYLWAN AUGUSTO FELIPE GABARDI EMANUELE CARLO MARIA BARDELLINI MARA ANITA ALAIMO GAIA PELLOSO GIOVANNI",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "12:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-12-12",
@@ -6846,7 +6846,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13902",
@@ -7125,7 +7125,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-impresa-relazioni-pubbliche/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -7475,7 +7475,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6765",
@@ -7786,7 +7786,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6783",
@@ -7873,7 +7873,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8587",
@@ -8234,7 +8234,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-14240",
@@ -8308,7 +8308,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8177",
@@ -8395,7 +8395,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8586",
@@ -8565,7 +8565,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13865",
@@ -8711,7 +8711,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13898",
@@ -8797,7 +8797,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-7460",
@@ -9200,7 +9200,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13601",
@@ -9299,7 +9299,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8182",
@@ -9433,7 +9433,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-11379",
@@ -9519,7 +9519,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13813",
@@ -9617,7 +9617,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13817",
@@ -9791,7 +9791,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13902-a2",
@@ -9866,7 +9866,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6262",
@@ -9941,7 +9941,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8585",
@@ -10027,7 +10027,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-1697",
@@ -10197,7 +10197,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13906",
@@ -10218,7 +10218,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-impresa-relazioni-pubbliche/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -10304,7 +10304,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-323",
@@ -10380,7 +10380,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-3695",
@@ -10492,7 +10492,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13818",
@@ -10569,7 +10569,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-4591",
@@ -10659,7 +10659,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-1437",
@@ -10680,7 +10680,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-impresa-relazioni-pubbliche/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -10754,7 +10754,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6783-a3",
@@ -10901,7 +10901,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6780",
@@ -10975,7 +10975,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13864",
@@ -11050,7 +11050,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6776",
@@ -11126,7 +11126,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8178",
@@ -11213,7 +11213,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-11779",
@@ -11288,7 +11288,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6778",
@@ -11399,7 +11399,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-8179",
@@ -11474,7 +11474,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-5897",
@@ -11550,7 +11550,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-2627",
@@ -11708,7 +11708,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6782",
@@ -11806,7 +11806,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6781",
@@ -11905,7 +11905,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-3029",
@@ -12066,7 +12066,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-13814",
@@ -12253,7 +12253,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6860",
@@ -12327,7 +12327,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6877",
@@ -12414,7 +12414,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6777",
@@ -12464,6 +12464,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "MURTARELLI GRAZIA COLLEONI ELANOR CAZZANIGA MARIA GRAZIA ROMENTI STEFANIA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "13:00",
        "luogo": null,
@@ -12488,7 +12500,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-6779",
@@ -12622,7 +12634,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-2502",
@@ -12683,7 +12695,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-d-impresa-e-relazioni-pubbliche-3107",
@@ -12701,7 +12713,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/488",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "362",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/488"
@@ -12722,7 +12734,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-media-pubblicita/comunicazione-media-pubblicita",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "7220",
@@ -13455,6 +13467,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "CORNARA GUIDO GUENZATI BARBARA TAMBURINI VIRGINIA FORMICA ANGELO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:00",
        "luogo": null,
@@ -13850,7 +13874,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-6617",
@@ -13924,7 +13948,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13379",
      "stato_esami": "completo",
@@ -14220,7 +14244,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-1789",
      "stato_esami": "completo",
@@ -14241,7 +14265,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-media-pubblicita/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -14424,7 +14448,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13909",
@@ -14520,13 +14544,50 @@
        "citazione": "RUSSO V., GABRIELLI G, Neuroselling, Hoepli, Milano, 2022."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "RUSSO VINCENZO MISSAGLIA ANNA LAURA FRANCESCA CAMPO CARMELO PASCULLI VALERIA MICHELETTO VALERIA BRIVIO ELEONORA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-01",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-02",
+       "iscrizioni_al": "2027-01-29",
+       "docenti": "RUSSO VINCENZO MISSAGLIA ANNA LAURA FRANCESCA CAMPO CARMELO PASCULLI VALERIA MICHELETTO VALERIA BRIVIO ELEONORA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "RUSSO VINCENZO MISSAGLIA ANNA LAURA FRANCESCA CAMPO CARMELO PASCULLI VALERIA MICHELETTO VALERIA BRIVIO ELEONORA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14197",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "1752",
@@ -14707,7 +14768,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-1752",
@@ -15079,7 +15140,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-8781",
@@ -15177,7 +15238,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7517",
@@ -15226,7 +15287,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14217",
@@ -15300,7 +15361,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13379-a2",
      "stato_esami": "completo",
@@ -15720,7 +15781,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-5920",
@@ -15831,7 +15892,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-2759",
@@ -16028,7 +16089,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7459",
@@ -16209,7 +16270,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14235",
@@ -16331,7 +16392,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-1789-a2",
      "stato_esami": "completo",
@@ -16502,7 +16563,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13812",
@@ -16526,7 +16587,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13906",
@@ -16547,7 +16608,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-media-pubblicita/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -16732,7 +16793,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-912",
@@ -16835,7 +16896,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-2319",
@@ -16856,7 +16917,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/comunicazione-media-pubblicita/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -16978,7 +17039,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-2221",
@@ -17099,7 +17160,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14106",
@@ -17198,7 +17259,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-4857",
@@ -17296,7 +17357,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-6977",
@@ -17382,7 +17443,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13592",
@@ -17456,6 +17517,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-22",
+       "iscrizioni_al": "2027-01-18",
+       "docenti": "BARETTA MARCELLO MARIA LOCATI STEFANO GIPPONI ELENA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-02",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-01-03",
+       "iscrizioni_al": "2027-01-30",
+       "docenti": "BARETTA MARCELLO MARIA LOCATI STEFANO GIPPONI ELENA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-05",
        "ora": "15:00",
        "luogo": null,
@@ -17465,10 +17550,22 @@
        "docenti": "BARETTA MARCELLO MARIA LOCATI STEFANO GIPPONI ELENA",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-02-09",
+       "docenti": "BARETTA MARCELLO MARIA LOCATI STEFANO GIPPONI ELENA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-13881",
@@ -17554,7 +17651,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-5318",
@@ -17737,7 +17834,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-359",
@@ -17911,7 +18008,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7224",
@@ -17985,7 +18082,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-3088",
@@ -18071,7 +18168,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7223",
@@ -18206,7 +18303,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7458",
@@ -18316,7 +18413,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7538",
@@ -18341,7 +18438,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14241",
@@ -18390,7 +18487,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14201",
@@ -18488,7 +18585,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7921",
@@ -18574,7 +18671,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7920",
@@ -18781,7 +18878,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-7017",
@@ -18805,7 +18902,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-14247",
@@ -18866,7 +18963,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-20-comunicazione-media-e-pubblicita-3107",
@@ -18880,7 +18977,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/477",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "364",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/477"
@@ -18901,7 +18998,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/lingue-cultura-e-comunicazione-digitale/lingue-cultura-e-comunicazione-digitale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SCELTA",
@@ -18918,7 +19015,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/lingue-cultura-e-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -19459,6 +19556,18 @@
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-02-07",
        "docenti": "ZANGRANDI SILVIA TERESA POERIO GIULIA BOCCHI CATERINA CASTELLOZZI MASSIMO ALONZO GIUSEPPE",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-11",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "ZANGRANDI SILVIA TERESA BOCCHI CATERINA ALONZO GIUSEPPE",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
@@ -21190,7 +21299,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/lingue-cultura-e-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-scelta-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -22845,10 +22954,47 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14067",
+     "stato_esami": "da_aggiungere"
+    },
+    {
+     "codice": "14065",
+     "nome": "Competenze Comunicative Lingua Inglese II",
+     "anno": 2,
+     "periodo": "annuale",
+     "periodo_inizio": "21/09/2026",
+     "periodo_fine": "22/05/2027",
+     "cfu": 6,
+     "ssd": "L-LIN/12",
+     "obbligatorio": true,
+     "curriculum": null,
+     "docenti": [
+      "Bartolini Anna"
+     ],
+     "url": "https://iulm.coursecatalogue.cineca.it/insegnamenti/2026/1978_22399_14089/2025/1978?coorte=2025",
+     "libri": [
+      {
+       "titolo": "Speakout B2 Student's Book with e-book",
+       "autori": "Wilson, J. and Clare, Antonia",
+       "editore": "Pearson",
+       "anno": null,
+       "edizione": null,
+       "isbn": "9781292359540",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Wilson, J. and Clare, Antonia, Speakout B2 Student's Book with e-book, Pearson"
+      }
+     ],
+     "esami": [],
+     "fonte": "https://iulm.coursecatalogue.cineca.it",
+     "verificato_il": "2026-12-20",
+     "stato_libri": "completo",
+     "modalita_esame": "orale",
+     "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14065",
      "stato_esami": "da_aggiungere"
     },
     {
@@ -22882,7 +23028,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14069",
@@ -22931,47 +23077,10 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14071",
-     "stato_esami": "da_aggiungere"
-    },
-    {
-     "codice": "14065",
-     "nome": "Competenze Comunicative Lingue Inglese II",
-     "anno": 2,
-     "periodo": "annuale",
-     "periodo_inizio": "21/09/2026",
-     "periodo_fine": "22/05/2027",
-     "cfu": 6,
-     "ssd": "L-LIN/12",
-     "obbligatorio": true,
-     "curriculum": null,
-     "docenti": [
-      "Bartolini Anna"
-     ],
-     "url": "https://iulm.coursecatalogue.cineca.it/insegnamenti/2026/1978_22399_14089/2025/1978?coorte=2025",
-     "libri": [
-      {
-       "titolo": "Speakout B2 Student's Book with e-book",
-       "autori": "Wilson, J. and Clare, Antonia",
-       "editore": "Pearson",
-       "anno": null,
-       "edizione": null,
-       "isbn": "9781292359540",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Wilson, J. and Clare, Antonia, Speakout B2 Student's Book with e-book, Pearson"
-      }
-     ],
-     "esami": [],
-     "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
-     "stato_libri": "completo",
-     "modalita_esame": "orale",
-     "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14065",
      "stato_esami": "da_aggiungere"
     },
     {
@@ -23005,7 +23114,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14068",
@@ -23042,7 +23151,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14066",
@@ -23079,7 +23188,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14070",
@@ -23130,7 +23239,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-14072",
@@ -23151,7 +23260,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/lingue-cultura-e-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -23170,7 +23279,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/lingue-cultura-e-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -23291,7 +23400,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-7903",
@@ -23389,7 +23498,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-7977",
@@ -23488,7 +23597,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-9379",
@@ -23832,7 +23941,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-7978",
@@ -23967,7 +24076,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-13900",
@@ -24101,7 +24210,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-1185",
@@ -24163,7 +24272,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-1192",
@@ -24225,7 +24334,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-1208",
@@ -24287,7 +24396,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-11-lingue-cultura-e-comunicazione-digitale-1213",
@@ -24301,7 +24410,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/478",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "388",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/478"
@@ -24322,7 +24431,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/interpretariato-comunicazione/mediazione-interpretariato-comunicazioneinterculturale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "13966",
@@ -24440,7 +24549,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13966",
@@ -24539,7 +24648,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13967",
@@ -24685,7 +24794,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13968",
@@ -24807,7 +24916,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13971",
@@ -24931,7 +25040,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13973",
@@ -25054,7 +25163,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13970",
@@ -25237,7 +25346,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13965",
@@ -25544,10 +25653,22 @@
        "docenti": "SEBASTIANI ALBERTO BOCCHI CATERINA ZANGRANDI SILVIA TERESA ALONZO GIUSEPPE",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-11",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "SEBASTIANI ALBERTO BOCCHI CATERINA ZANGRANDI SILVIA TERESA ALONZO GIUSEPPE",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-2509",
@@ -25645,7 +25766,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-1269",
@@ -25898,7 +26019,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13958",
@@ -25971,7 +26092,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13955",
@@ -26020,7 +26141,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13961",
@@ -26069,7 +26190,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-13964",
@@ -26090,7 +26211,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/interpretariato-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -26234,7 +26355,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14215",
@@ -26356,7 +26477,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-142017",
@@ -26529,7 +26650,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-2037",
@@ -26604,7 +26725,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14119",
@@ -26665,7 +26786,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14216",
@@ -26763,7 +26884,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14214",
@@ -26896,7 +27017,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14139",
@@ -26920,7 +27041,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14140",
@@ -26969,7 +27090,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14138",
@@ -27030,7 +27151,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14221",
@@ -27079,7 +27200,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14219",
@@ -27290,7 +27411,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14121",
@@ -27327,7 +27448,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14120",
@@ -27364,7 +27485,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14122",
@@ -27401,7 +27522,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14123",
@@ -27463,7 +27584,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-4957",
@@ -27512,7 +27633,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-6097",
@@ -27574,7 +27695,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-4960",
@@ -27722,7 +27843,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14245",
@@ -27772,7 +27893,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14142",
@@ -27882,7 +28003,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14218",
@@ -27919,7 +28040,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14220",
@@ -27956,10 +28077,47 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14067",
+     "stato_esami": "da_aggiungere"
+    },
+    {
+     "codice": "14065",
+     "nome": "Competenze Comunicative Lingua Inglese II",
+     "anno": 2,
+     "periodo": "annuale",
+     "periodo_inizio": "21/09/2026",
+     "periodo_fine": "22/05/2027",
+     "cfu": 6,
+     "ssd": "L-LIN/12",
+     "obbligatorio": true,
+     "curriculum": null,
+     "docenti": [
+      "Bartolini Anna"
+     ],
+     "url": "https://iulm.coursecatalogue.cineca.it/insegnamenti/2026/2005_22583_14089/2025/2005?coorte=2025",
+     "libri": [
+      {
+       "titolo": "Speakout B2 Student's Book with e-book",
+       "autori": "Wilson, J. and Clare, Antonia",
+       "editore": "Pearson",
+       "anno": null,
+       "edizione": null,
+       "isbn": "9781292359540",
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Wilson, J. and Clare, Antonia, Speakout B2 Student's Book with e-book, Pearson"
+      }
+     ],
+     "esami": [],
+     "fonte": "https://iulm.coursecatalogue.cineca.it",
+     "verificato_il": "2026-12-20",
+     "stato_libri": "completo",
+     "modalita_esame": "orale",
+     "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14065",
      "stato_esami": "da_aggiungere"
     },
     {
@@ -27993,7 +28151,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14069",
@@ -28042,47 +28200,10 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14071",
-     "stato_esami": "da_aggiungere"
-    },
-    {
-     "codice": "14065",
-     "nome": "Competenze Comunicative Lingue Inglese II",
-     "anno": 2,
-     "periodo": "annuale",
-     "periodo_inizio": "21/09/2026",
-     "periodo_fine": "22/05/2027",
-     "cfu": 6,
-     "ssd": "L-LIN/12",
-     "obbligatorio": true,
-     "curriculum": null,
-     "docenti": [
-      "Bartolini Anna"
-     ],
-     "url": "https://iulm.coursecatalogue.cineca.it/insegnamenti/2026/2005_22583_14089/2025/2005?coorte=2025",
-     "libri": [
-      {
-       "titolo": "Speakout B2 Student's Book with e-book",
-       "autori": "Wilson, J. and Clare, Antonia",
-       "editore": "Pearson",
-       "anno": null,
-       "edizione": null,
-       "isbn": "9781292359540",
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Wilson, J. and Clare, Antonia, Speakout B2 Student's Book with e-book, Pearson"
-      }
-     ],
-     "esami": [],
-     "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
-     "stato_libri": "completo",
-     "modalita_esame": "orale",
-     "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14065",
      "stato_esami": "da_aggiungere"
     },
     {
@@ -28152,7 +28273,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14110",
@@ -28225,7 +28346,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14108",
@@ -28298,7 +28419,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14112",
@@ -28371,7 +28492,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-14114",
@@ -28392,7 +28513,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/interpretariato-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -28411,7 +28532,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/interpretariato-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -28495,7 +28616,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-302-a3",
@@ -28606,6 +28727,30 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "VITTORINI FABIO TRAININI MARCO BORTOLINI FEDERICO CHIURATO ANDREA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2027-01-10",
+       "docenti": "CHIURATO ANDREA VITTORINI FABIO TRAININI MARCO BORTOLINI FEDERICO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "10:00",
        "luogo": null,
@@ -28613,6 +28758,30 @@
        "iscrizioni_dal": "2026-12-23",
        "iscrizioni_al": "2027-01-19",
        "docenti": "PROIETTI PAOLO SORRENTINO ANITA CASTELLOZZI MASSIMO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "VITTORINI FABIO TRAININI MARCO BORTOLINI FEDERICO CHIURATO ANDREA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-27",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": "CHIURATO ANDREA VITTORINI FABIO TRAININI MARCO BORTOLINI FEDERICO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -28627,10 +28796,34 @@
        "docenti": "PROIETTI PAOLO SORRENTINO ANITA CASTELLOZZI MASSIMO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "VITTORINI FABIO TRAININI MARCO BORTOLINI FEDERICO CHIURATO ANDREA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-10",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-11",
+       "iscrizioni_al": "2027-02-07",
+       "docenti": "CHIURATO ANDREA VITTORINI FABIO TRAININI MARCO BORTOLINI FEDERICO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-976",
@@ -28951,7 +29144,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-1454",
@@ -28969,8 +29162,11 @@
      "obbligatorio": true,
      "curriculum": null,
      "docenti": [
+      "Boeche Chiara",
       "Brivio Eleonora",
-      "Casiraghi Chiara"
+      "Casiraghi Chiara",
+      "Cominelli Alessandra",
+      "Pasculli Valeria"
      ],
      "url": "https://iulm.coursecatalogue.cineca.it/insegnamenti/2026/1932_21432_370/2018/1932?coorte=2024",
      "libri": [
@@ -29050,7 +29246,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-2326",
@@ -29171,7 +29367,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-2930",
@@ -29257,7 +29453,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-2929",
@@ -29331,7 +29527,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-2931",
@@ -29392,7 +29588,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-4976",
@@ -29525,7 +29721,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-6105",
@@ -29574,7 +29770,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3382",
@@ -29611,7 +29807,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3380",
@@ -29648,7 +29844,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-4979",
@@ -29709,7 +29905,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3384",
@@ -29770,7 +29966,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3386",
@@ -29819,7 +30015,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-4977",
@@ -29952,7 +30148,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-6104",
@@ -30001,7 +30197,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3381",
@@ -30038,7 +30234,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3379",
@@ -30075,7 +30271,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-4980",
@@ -30148,7 +30344,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3383",
@@ -30209,7 +30405,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-12-mediazione-interpretariato-e-comunicazione-interculturale-3385",
@@ -30228,7 +30424,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/472",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "361",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/472"
@@ -30249,7 +30445,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/moda-e-industrie-creative/moda-e-industrie-creative",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "4917",
@@ -31514,7 +31710,7 @@
       {
        "tipo": "appello",
        "data": "2027-02-04",
-       "ora": "10:00",
+       "ora": "14:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2027-01-05",
@@ -31815,7 +32011,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/moda-e-industrie-creative/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-moda-e-industrie-creative-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -32083,7 +32279,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-3-moda-e-industrie-creative-14092",
      "stato_esami": "completo",
@@ -32441,7 +32637,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-3-moda-e-industrie-creative-14231",
      "stato_esami": "completo",
@@ -32881,7 +33077,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-3-moda-e-industrie-creative-8210",
      "stato_esami": "completo",
@@ -32980,7 +33176,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-13798",
@@ -33349,7 +33545,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-13906",
@@ -33370,7 +33566,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/moda-e-industrie-creative/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-moda-e-industrie-creative-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -33389,7 +33585,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/moda-e-industrie-creative/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-3-moda-e-industrie-creative-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -33486,6 +33682,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-08",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-09",
+       "iscrizioni_al": "2027-01-05",
+       "docenti": "D'ELIA LUCA SANTI SHARON",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-21",
        "ora": "10:30",
        "luogo": null,
@@ -33510,7 +33718,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-13799",
@@ -33584,7 +33792,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-13879",
@@ -33743,7 +33951,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7417",
@@ -33829,7 +34037,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-10579",
@@ -33929,7 +34137,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-6720",
@@ -34065,7 +34273,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7412",
@@ -34248,7 +34456,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7418",
@@ -34372,7 +34580,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7415",
@@ -34446,7 +34654,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-14230",
@@ -34605,7 +34813,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7421",
@@ -34837,7 +35045,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7420",
@@ -35143,7 +35351,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7399",
@@ -35229,7 +35437,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-7413",
@@ -35350,7 +35558,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-3-moda-e-industrie-creative-3107",
@@ -35368,7 +35576,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/475",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "366",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/475"
@@ -35389,7 +35597,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/turismo-management-cultura/turismo-management-cultura",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "8397",
@@ -35622,18 +35830,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1976_21942_13784/2025/1976?coorte=2025)",
        "citazione": "POLESANA M. A. e VAGNI T., L'influenza digitale. Studi, teorie e ricerche, Guerini, Milano, 2021."
-      },
-      {
-       "titolo": "LOZZA E. e GRAFFIGNA G., Introduzione alla psicologia dei consumatori, il Mulino, Bologna, 2022",
-       "autori": null,
-       "editore": "il Mulino",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1976_21942_13784/2025/1976?coorte=2025)",
-       "citazione": "LOZZA E. e GRAFFIGNA G., Introduzione alla psicologia dei consumatori, il Mulino, Bologna, 2022"
       },
       {
        "titolo": "LEED Eric J., La mente del viaggiatore, Il Mulino, Bologna, 1992",
@@ -35895,7 +36091,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-1752",
@@ -36616,7 +36812,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/turismo-management-cultura/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-15-turismo-management-e-cultura-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -36918,7 +37114,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13946",
@@ -36981,7 +37177,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-14243",
@@ -37177,7 +37373,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-15-turismo-management-e-cultura-5989",
      "stato_esami": "completo",
@@ -37312,7 +37508,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13783",
@@ -37531,7 +37727,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-15-turismo-management-e-cultura-14239",
      "stato_esami": "da_aggiungere",
@@ -37861,7 +38057,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-15-turismo-management-e-cultura-14099",
      "stato_esami": "completo",
@@ -38453,7 +38649,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13804",
@@ -38537,7 +38733,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13906",
@@ -38574,7 +38770,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13912",
@@ -38611,7 +38807,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13913",
@@ -38648,7 +38844,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13914",
@@ -38669,7 +38865,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/turismo-management-cultura/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-15-turismo-management-e-cultura-scelta-a3",
      "stato_esami": "da_aggiungere"
     },
@@ -38688,7 +38884,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/turismo-management-cultura/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-15-turismo-management-e-cultura-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -38707,7 +38903,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-triennali/turismo-management-cultura/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-l-15-turismo-management-e-cultura-stage",
      "stato_esami": "da_aggiungere"
     },
@@ -38792,7 +38988,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13868",
@@ -38869,7 +39065,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-14097",
@@ -38955,7 +39151,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-2577",
@@ -39402,7 +39598,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13789",
@@ -39489,7 +39685,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-8398",
@@ -39575,7 +39771,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13788",
@@ -39710,7 +39906,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13790",
@@ -39784,7 +39980,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-14098",
@@ -39922,6 +40118,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-13",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "QUARATINO LUCA SARRACINO SAMANTHA CASTELLI NICOLA FABBRUCCI GIORGIO MICHELANGELO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "14:00",
        "luogo": null,
@@ -39946,7 +40154,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-2559",
@@ -40095,7 +40303,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-13791",
@@ -40241,7 +40449,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-7759",
@@ -40363,7 +40571,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "iulm-l-15-turismo-management-e-cultura-7117",
      "stato_esami": "completo",
@@ -40424,7 +40632,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-l-15-turismo-management-e-cultura-3107",
@@ -40442,7 +40650,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/476",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "365",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/476"
@@ -40463,7 +40671,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/arte-valorizzazione-mercato/arte-valorizzazione-mercato",
    "stato": "completo",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "7318",
@@ -41669,7 +41877,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/arte-valorizzazione-mercato/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-89-arte-valorizzazione-e-mercato-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -41688,7 +41896,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/arte-valorizzazione-mercato/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-89-arte-valorizzazione-e-mercato-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -41859,7 +42067,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-89-arte-valorizzazione-e-mercato-14232",
@@ -42162,6 +42370,18 @@
        "modalita": ".",
        "iscrizioni_dal": "2027-01-11",
        "iscrizioni_al": "2027-02-07",
+       "docenti": "LIGGERI DOMENICO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-11",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-12",
+       "iscrizioni_al": "2027-02-08",
        "docenti": "LIGGERI DOMENICO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -42989,7 +43209,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-89-arte-valorizzazione-e-mercato-14246",
@@ -43003,7 +43223,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/486",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "396",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/486"
@@ -43024,7 +43244,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/fashion-communication-and-luxury-strategies/fashion-communication-and-luxury-strategies",
    "stato": "completo",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "13838",
@@ -43564,6 +43784,18 @@
        "tipo": "appello",
        "data": "2027-01-11",
        "ora": "15:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "ROVAI SERENA MODENA ELISABETTA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "11:00",
        "luogo": null,
        "modalita": null,
        "iscrizioni_dal": "2026-12-12",
@@ -44363,7 +44595,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/fashion-communication-and-luxury-strategies/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-92-fashion-communication-and-luxury-strategies-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -44382,7 +44614,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/fashion-communication-and-luxury-strategies/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-92-fashion-communication-and-luxury-strategies-field",
      "stato_esami": "da_aggiungere"
     },
@@ -44401,7 +44633,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/fashion-communication-and-luxury-strategies/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-92-fashion-communication-and-luxury-strategies-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -44641,7 +44873,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-92-fashion-communication-and-luxury-strategies-14088",
@@ -45298,6 +45530,18 @@
        "modalita": ".",
        "iscrizioni_dal": "2027-01-12",
        "iscrizioni_al": "2027-02-08",
+       "docenti": "BARBAGELATA ANDREA PONTIGGIA ANGELICA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "12:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-13",
+       "iscrizioni_al": "2027-02-09",
        "docenti": "BARBAGELATA ANDREA PONTIGGIA ANGELICA",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -45999,7 +46243,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-92-fashion-communication-and-luxury-strategies-14233",
@@ -46249,7 +46493,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/463",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "330",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/463"
@@ -46270,7 +46514,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/hospitality-tourism-management/hospitality-tourism-management",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "13920",
@@ -47037,7 +47281,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13922",
@@ -47058,7 +47302,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/hospitality-tourism-management/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-49-hospitality-and-tourism-management-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -47078,7 +47322,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-5707",
@@ -47100,7 +47344,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-5704",
@@ -47122,7 +47366,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-5706",
@@ -47143,7 +47387,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/hospitality-tourism-management/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-49-hospitality-and-tourism-management-field",
      "stato_esami": "da_aggiungere"
     },
@@ -47163,7 +47407,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-5705",
@@ -47184,7 +47428,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/hospitality-tourism-management/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-49-hospitality-and-tourism-management-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -47268,7 +47512,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13935",
@@ -47331,8 +47575,32 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "PISA ALESSIO NEUHOFER BARBARA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-26",
        "ora": "09:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-27",
+       "iscrizioni_al": "2027-01-23",
+       "docenti": "PISA ALESSIO NEUHOFER BARBARA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "10:00",
        "luogo": null,
        "modalita": ".",
        "iscrizioni_dal": "2026-12-27",
@@ -47352,10 +47620,22 @@
        "docenti": "PISA ALESSIO NEUHOFER BARBARA",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-10",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "PISA ALESSIO NEUHOFER BARBARA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13934",
@@ -47416,7 +47696,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13931",
@@ -47526,12 +47806,36 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-09",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "BOSSI RAFFAELLA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-22",
        "ora": "09:00",
        "luogo": null,
        "modalita": ".",
        "iscrizioni_dal": "2026-12-23",
        "iscrizioni_al": "2027-01-19",
+       "docenti": "BOSSI RAFFAELLA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-26",
+       "ora": "10:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-23",
+       "iscrizioni_al": "2027-01-23",
        "docenti": "BOSSI RAFFAELLA",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -47547,10 +47851,22 @@
        "docenti": "BOSSI RAFFAELLA",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-06",
+       "iscrizioni_al": "2027-02-06",
+       "docenti": "BOSSI RAFFAELLA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13929",
@@ -47636,7 +47952,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13927",
@@ -47782,7 +48098,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13936",
@@ -47844,7 +48160,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13928",
@@ -47932,7 +48248,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13932",
@@ -48066,7 +48382,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13858",
@@ -48128,6 +48444,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "ROVAI SERENA MODENA ELISABETTA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-20",
        "ora": "15:00",
        "luogo": null,
@@ -48152,7 +48480,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-13583",
@@ -48201,7 +48529,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-14234",
@@ -48276,7 +48604,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-49-hospitality-and-tourism-management-8141",
@@ -48295,7 +48623,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/479",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "373",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/479"
@@ -48316,7 +48644,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/intelligenza-artificiale-impresa-societa/intelligenza-artificiale-impresa-societa",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SCELTA",
@@ -48333,7 +48661,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/intelligenza-artificiale-impresa-societa/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -48504,7 +48832,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-7858",
@@ -49247,7 +49575,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-7865",
@@ -49305,18 +49633,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1992_22094_7864/2025/1992?coorte=2025)",
        "citazione": "O’Neil C., Armi di distruzione matematica, Saggi Bompiani, 2017"
-      },
-      {
-       "titolo": "Nexus. Breve storia delle reti di informazione dall'età della pietra all'IA",
-       "autori": "Harari, Y.N.",
-       "editore": "Bompiani",
-       "anno": 2024,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1992_22094_7864/2025/1992?coorte=2025)",
-       "citazione": "Harari, Y.N., Nexus. Breve storia delle reti di informazione dall'età della pietra all'IA. Milano, Bompiani, 2024"
       }
      ],
      "esami": [
@@ -49379,7 +49695,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/intelligenza-artificiale-impresa-societa/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-scelta-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -49398,7 +49714,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/intelligenza-artificiale-impresa-societa/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-fieldwork",
      "stato_esami": "da_aggiungere"
     },
@@ -49417,7 +49733,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/intelligenza-artificiale-impresa-societa/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -49436,7 +49752,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/intelligenza-artificiale-impresa-societa/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-stage",
      "stato_esami": "da_aggiungere"
     },
@@ -49974,7 +50290,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-7871",
@@ -50035,7 +50351,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-91-intelligenza-artificiale-impresa-e-societa-7868",
@@ -50148,7 +50464,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/487",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "369",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/487"
@@ -50169,7 +50485,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/marketing-consumi-comunicazione/marketing-consumi-comunicazione",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "5017",
@@ -50274,7 +50590,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/marketing-consumi-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -50418,7 +50734,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-140-3cfu",
@@ -50542,7 +50858,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14320",
@@ -50567,7 +50883,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14303",
@@ -50709,7 +51025,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14301",
@@ -50807,7 +51123,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-13938",
@@ -50869,7 +51185,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14321",
@@ -50943,7 +51259,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14302",
@@ -51189,7 +51505,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-8581",
@@ -51276,7 +51592,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-8580",
@@ -51460,7 +51776,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14318",
@@ -51608,7 +51924,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-140-9cfu",
@@ -51796,7 +52112,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14319",
@@ -51846,7 +52162,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14226",
@@ -51934,7 +52250,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-13872",
@@ -52020,7 +52336,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-13819",
@@ -52131,7 +52447,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-5938",
@@ -52370,7 +52686,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-5425",
@@ -52391,7 +52707,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/marketing-consumi-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-scelta-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -52410,7 +52726,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/marketing-consumi-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-fieldwork",
      "stato_esami": "da_aggiungere"
     },
@@ -52429,7 +52745,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/marketing-consumi-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -52448,7 +52764,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/marketing-consumi-comunicazione/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-stage",
      "stato_esami": "da_aggiungere"
     },
@@ -52768,7 +53084,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-8581-a2",
@@ -52930,7 +53246,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-8580-a2",
@@ -53314,7 +53630,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-13883",
@@ -53782,7 +54098,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14237",
@@ -53944,7 +54260,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-2520",
@@ -54080,7 +54396,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-14236",
@@ -54155,7 +54471,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-3507",
@@ -54229,7 +54545,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-marketing-consumi-e-comunicazione-5425-a2",
@@ -54249,7 +54565,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/483",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "384",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/483"
@@ -54270,7 +54586,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/strategic-communication/strategic-communication",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SCELTA",
@@ -54287,7 +54603,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/strategic-communication/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-strategic-communication-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -54472,7 +54788,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-8980",
@@ -54570,7 +54886,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-14244",
@@ -54644,7 +54960,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-8983",
@@ -54805,7 +55121,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-8984",
@@ -54903,7 +55219,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-5038",
@@ -55100,7 +55416,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-10179",
@@ -55174,7 +55490,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-10181",
@@ -55555,7 +55871,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-8987",
@@ -55576,7 +55892,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/strategic-communication/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-strategic-communication-scelta-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -55595,7 +55911,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/strategic-communication/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-strategic-communication-field",
      "stato_esami": "da_aggiungere"
     },
@@ -55614,7 +55930,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/strategic-communication/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-59-strategic-communication-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -56062,18 +56378,6 @@
        "tipo": null,
        "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1931_21331_9179/2022/1931?coorte=2024)",
        "citazione": "Engelstad, F. (2017). Strategic communication and institutional change. In F. Engelstad, H. Larsen, J. Rogstad and K. Steen-Johnsen (Eds), Institutional Change in the Public Sphere: Views on the Nordic Model, (only pp. 139-141), DeGryter Mouton"
-      },
-      {
-       "titolo": "Fleisher, C. & McGrath C. (2020) Public affairs. A field’s maturation from 2000+ to 2030. Journal of Public Affairs, 20(3), e2218.",
-       "autori": null,
-       "editore": null,
-       "anno": null,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": "Dal programma dell'a.a. 2025/26 dello stesso insegnamento (https://iulm.coursecatalogue.cineca.it/insegnamenti/2025/1931_21331_9179/2022/1931?coorte=2024)",
-       "citazione": "Fleisher, C. & McGrath C. (2020) Public affairs. A field’s maturation from 2000+ to 2030. Journal of Public Affairs, 20(3), e2218."
       },
       {
        "titolo": "Hillman, A. J. & Hitt, M. A. (1999). Corporate political strategy formulation: A model of approach, participation, and strategy decisions. The Academy of Management Review, 24(4), 825-842",
@@ -57250,6 +57554,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-16",
+       "iscrizioni_al": "2027-01-12",
+       "docenti": "ROMENTI STEFANIA TANTERI MATTEO RUTIGLIANO VINCENZA PATRIZIA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-25",
        "ora": "09:00",
        "luogo": null,
@@ -57274,7 +57590,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-9182",
@@ -57678,7 +57994,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-13943",
@@ -57839,7 +58155,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-59-strategic-communication-6398",
@@ -57857,7 +58173,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/484",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "374",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/484"
@@ -57878,7 +58194,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/televisione-cinema-new-media/televisione-cinema-new-media",
    "stato": "completo",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SCELTA",
@@ -57895,7 +58211,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/televisione-cinema-new-media/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -58004,7 +58320,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-8159",
@@ -58435,7 +58751,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-13866",
@@ -58545,7 +58861,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-6384",
@@ -58766,7 +59082,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-8237",
@@ -58865,7 +59181,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-5317",
@@ -59110,7 +59426,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-3596",
@@ -59342,6 +59658,18 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-12",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-13",
+       "iscrizioni_al": "2027-01-09",
+       "docenti": "CANOVA GIAN BATTISTA CONTA ARIEL PELLINO ANNALISA",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-14",
        "ora": "09:00",
        "luogo": null,
@@ -59378,7 +59706,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-13884",
@@ -59396,7 +59724,8 @@
      "obbligatorio": true,
      "curriculum": null,
      "docenti": [
-      "Nichetti Maurizio"
+      "Carrieri Giuseppe",
+      "Scotuzzi Marco"
      ],
      "url": "https://iulm.coursecatalogue.cineca.it/insegnamenti/2026/2091_23118_3488/2026/2091?coorte=2026",
      "libri": [
@@ -59513,7 +59842,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-2723",
@@ -60280,7 +60609,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/televisione-cinema-new-media/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-scelta-a2",
      "stato_esami": "da_aggiungere"
     },
@@ -60299,7 +60628,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/televisione-cinema-new-media/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -60318,7 +60647,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/televisione-cinema-new-media/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-stage",
      "stato_esami": "da_aggiungere"
     },
@@ -60745,7 +61074,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-6378",
@@ -61405,7 +61734,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-65-televisione-cinema-e-new-media-5338",
@@ -63063,7 +63392,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/482",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "368",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/482"
@@ -63084,7 +63413,7 @@
    "url": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/traduzione-interpretariato-comunicazione-digitale/traduzione-interpretariato-comunicazione-digitale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-04",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SCELTA",
@@ -63101,7 +63430,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/traduzione-interpretariato-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-scelta",
      "stato_esami": "da_aggiungere"
     },
@@ -63136,7 +63465,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14009",
@@ -64125,7 +64454,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-5960",
@@ -64505,7 +64834,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14238",
@@ -64561,6 +64890,18 @@
        "modalita": null,
        "iscrizioni_dal": "2026-12-09",
        "iscrizioni_al": "2027-01-05",
+       "docenti": "MUSCARIELLO MARTA GARZONE GIULIANA ELENA MAMBRINI FRANCESCO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-21",
+       "iscrizioni_al": "2027-01-17",
        "docenti": "MUSCARIELLO MARTA GARZONE GIULIANA ELENA MAMBRINI FRANCESCO",
        "note": null,
        "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -64701,6 +65042,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-20",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-21",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": "MUSCARIELLO MARTA MAMBRINI FRANCESCO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-21",
        "ora": "17:00",
        "luogo": null,
@@ -64810,7 +65163,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-13988",
@@ -65249,7 +65602,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-13987",
@@ -66164,7 +66517,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14010",
@@ -66309,13 +66662,50 @@
        "citazione": "Garzone, G. (2020). Specialized communication and popularization in English (Vol. 1226). Bologna: Carocci."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-11",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-12",
+       "iscrizioni_al": "2027-01-08",
+       "docenti": "TAMBORINI MARTA ANNAMARIA SCILABRA JULIA MARY GARZONE GIULIANA ELENA GALLAI FABRIZIO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2026-12-26",
+       "iscrizioni_al": "2027-01-22",
+       "docenti": "TAMBORINI MARTA ANNAMARIA SCILABRA JULIA MARY GARZONE GIULIANA ELENA GALLAI FABRIZIO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-08",
+       "ora": "14:30",
+       "luogo": null,
+       "modalita": ".",
+       "iscrizioni_dal": "2027-01-09",
+       "iscrizioni_al": "2027-02-05",
+       "docenti": "TAMBORINI MARTA ANNAMARIA SCILABRA JULIA MARY GARZONE GIULIANA ELENA GALLAI FABRIZIO",
+       "note": null,
+       "fonte": "https://iulm.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-13998",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "14004",
@@ -66614,7 +67004,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/traduzione-interpretariato-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-pf",
      "stato_esami": "da_aggiungere"
     },
@@ -66634,7 +67024,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14174",
@@ -66656,7 +67046,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14170",
@@ -66678,7 +67068,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14173",
@@ -66699,7 +67089,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://www.iulm.it/it/offerta-formativa/corsi-di-lauree-magistrali/traduzione-interpretariato-comunicazione-digitale/piano-di-studi",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-workexp",
      "stato_esami": "da_aggiungere"
     },
@@ -66920,7 +67310,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14177",
@@ -66996,7 +67386,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14212",
@@ -67072,7 +67462,7 @@
       }
      ],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14213",
@@ -67133,7 +67523,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14181",
@@ -67195,7 +67585,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14166",
@@ -67293,7 +67683,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14178",
@@ -67379,7 +67769,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14180",
@@ -67453,7 +67843,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14162",
@@ -67526,7 +67916,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14165",
@@ -67599,7 +67989,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14150",
@@ -67672,7 +68062,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14147",
@@ -67745,7 +68135,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14153",
@@ -67818,7 +68208,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14156",
@@ -67904,7 +68294,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14161",
@@ -67989,7 +68379,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14164",
@@ -68074,7 +68464,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14149",
@@ -68159,7 +68549,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14146",
@@ -68244,7 +68634,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14152",
@@ -68329,7 +68719,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14155",
@@ -68353,7 +68743,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14175",
@@ -68403,7 +68793,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14169",
@@ -68477,7 +68867,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14171",
@@ -68550,7 +68940,7 @@
      ],
      "esami": [],
      "fonte": "https://iulm.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-04",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "iulm-lm-94-traduzione-interpretariato-e-comunicazione-digitale-14172",
@@ -68568,7 +68958,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://iulm.coursecatalogue.cineca.it/corsi/2026/471",
-    "verificato_il": "2026-12-04"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "360",
    "url_catalogo": "https://iulm.coursecatalogue.cineca.it/corsi/2026/471"

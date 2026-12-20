@@ -454,6 +454,10 @@ def fetch_ateneo(uid: str = "unive", anno: int | None = None, max_cds: int | Non
 
     def build(corso: dict) -> dict | None:
         r = c.get(f"{BASE}/cdl/{_codice(corso['url'])}")
+        if not r and re.match(rf"{re.escape(BASE)}/web/it/\d+/home$", corso.get("url_catalogo") or ""):
+            # il reindirizzamento /cdl/<codice> a volte risponde 500 (errore del server del sito): si usa la home
+            # ufficiale del corso già nota (stessa pagina a cui porta il reindirizzamento)
+            r = c.get(corso["url_catalogo"])
         if not r:
             return None
         m = re.search(r'href="/web/it/(\d+)/insegnamenti-e-orari"', r.text)

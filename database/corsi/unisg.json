@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unisg",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "http://www.unisg.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SG408",
@@ -92,7 +92,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg408",
@@ -215,7 +215,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg409",
@@ -337,7 +337,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg416",
@@ -448,7 +448,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg407",
@@ -654,7 +654,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg411",
@@ -932,6 +932,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-06-16",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-31",
+       "iscrizioni_al": "2027-06-07",
+       "docenti": "ANTONIAZZI LUCA",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-06-22",
        "ora": "09:00",
        "luogo": null,
@@ -956,7 +968,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg410",
@@ -1045,7 +1057,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg413",
@@ -1107,7 +1119,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg415",
@@ -1204,7 +1216,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg414",
@@ -1221,7 +1233,11 @@
      "ssd": "NN",
      "obbligatorio": true,
      "curriculum": null,
-     "docenti": [],
+     "docenti": [
+      "Antoniazzi Luca",
+      "Onorati Maria Giovanna",
+      "Romano Chiara"
+     ],
      "url": "https://unisg.coursecatalogue.cineca.it/insegnamenti/2026/1958/2026/9999?coorte=2026",
      "libri": [
       {
@@ -1251,7 +1267,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg417",
@@ -1310,7 +1326,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg423",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1347,7 +1363,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg419",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1570,7 +1586,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg427",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1592,7 +1608,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg424",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -1627,7 +1643,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg425",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1708,7 +1724,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg428",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1743,7 +1759,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg430",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1780,7 +1796,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg432",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1839,7 +1855,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg431",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -1919,7 +1935,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sgsc177",
@@ -1987,7 +2003,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg435",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -2009,7 +2025,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg436",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -2056,7 +2072,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-l-gastr-food-tech-for-ecological-transition-sg429",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -2070,7 +2086,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10082",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "LSG26",
    "url_catalogo": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10082"
@@ -2091,7 +2107,7 @@
    "url": "http://www.unisg.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "SG994",
@@ -2259,7 +2275,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg994",
@@ -2381,7 +2397,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg439",
@@ -2492,7 +2508,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg438",
@@ -2653,7 +2669,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg366",
@@ -2750,7 +2766,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc99",
@@ -3202,7 +3218,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg369",
@@ -3313,7 +3329,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc141",
@@ -3436,7 +3452,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc164",
@@ -3560,7 +3576,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc101",
@@ -3683,7 +3699,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc150",
@@ -3705,13 +3721,38 @@
      ],
      "url": "https://unisg.coursecatalogue.cineca.it/insegnamenti/2026/1737/2025/9999?coorte=2026",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-14",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2026-12-30",
+       "docenti": "SCAFFIDI CINZIA",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-04-08",
+       "ora": "16:00",
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-03-22",
+       "iscrizioni_al": "2027-03-26",
+       "docenti": "SCAFFIDI CINZIA",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
      "verificato_il": "2026-10-17",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc143",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "SG440",
@@ -4118,7 +4159,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg440",
@@ -4240,7 +4281,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale congiunti",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg391",
@@ -4374,7 +4415,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale congiunti",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg392",
@@ -4582,7 +4623,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale congiunti",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg388",
@@ -4602,6 +4643,7 @@
      "docenti": [
       "D'abramo Flavio",
       "Grisotto Andrea",
+      "Piochi Maria",
       "Proglio Gabriele",
       "Romano Chiara",
       "Sulaiman Naji"
@@ -4636,6 +4678,30 @@
      "esami": [
       {
        "tipo": "appello",
+       "data": "2027-01-22",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2026-12-30",
+       "docenti": "PROGLIO GABRIELE",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-04-09",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2027-03-22",
+       "iscrizioni_al": "2027-03-26",
+       "docenti": "PROGLIO GABRIELE",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-09-16",
        "ora": null,
        "luogo": null,
@@ -4648,7 +4714,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg3lg1f",
@@ -4916,7 +4982,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg370",
@@ -5050,7 +5116,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg401",
@@ -5292,7 +5358,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg402",
@@ -5547,7 +5613,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg306b",
@@ -5705,7 +5771,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg376",
@@ -5887,7 +5953,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg383",
@@ -6009,7 +6075,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale congiunti",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg403",
@@ -6146,7 +6212,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc162",
@@ -6257,7 +6323,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc85",
@@ -6368,7 +6434,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc120",
@@ -6527,7 +6593,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc167",
@@ -6625,7 +6691,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc109",
@@ -6807,7 +6873,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg313",
@@ -6886,7 +6952,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg3lg2c",
@@ -6998,7 +7064,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg379",
@@ -7110,7 +7176,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg397",
@@ -7221,7 +7287,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg396",
@@ -7452,7 +7518,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc140",
@@ -7474,7 +7540,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg3ef",
@@ -7561,7 +7627,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc147",
@@ -7647,7 +7713,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc179",
@@ -7734,13 +7800,25 @@
       },
       {
        "tipo": "appello",
-       "data": "2027-04-08",
-       "ora": "09:00",
+       "data": "2027-04-09",
+       "ora": "14:00",
        "luogo": null,
        "modalita": "scritto e orale",
        "iscrizioni_dal": "2026-03-22",
        "iscrizioni_al": "2027-03-26",
        "docenti": "PIERONI ANDREA SULAIMAN NAJI",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-06-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "scritto e orale",
+       "iscrizioni_dal": "2027-05-31",
+       "iscrizioni_al": "2027-06-07",
+       "docenti": "SULAIMAN NAJI PIERONI ANDREA",
        "note": null,
        "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       },
@@ -7806,7 +7884,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg384",
@@ -7841,13 +7919,26 @@
        "citazione": "Martens, P. (2023). Planetary Health: the recipe for a sustainable future. Inaugural professorial speech, University of Maastricht."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-07",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-12-14",
+       "iscrizioni_al": "2026-12-30",
+       "docenti": "MARTENS PIM",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc171",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "SGSC135",
@@ -7978,7 +8069,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc135",
@@ -8054,7 +8145,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg404",
@@ -8176,7 +8267,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgsc174",
@@ -8278,7 +8369,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sg3lg3b",
@@ -8302,7 +8393,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-l-gastr-scienze-e-culture-gastronomiche-sgdint4",
@@ -8316,7 +8407,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10080",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "LSG18R",
    "url_catalogo": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10080"
@@ -8337,7 +8428,7 @@
    "url": "http://www.unisg.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "LM344",
@@ -8528,7 +8619,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm344",
@@ -8638,7 +8729,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm342",
@@ -8701,6 +8792,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-04-05",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-03-22",
+       "iscrizioni_al": "2027-03-26",
+       "docenti": "BORSATO MADDALENA",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-04-09",
        "ora": "09:00",
        "luogo": null,
@@ -8749,7 +8852,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm343",
@@ -8850,7 +8953,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm345",
@@ -8936,7 +9039,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm361",
@@ -9025,7 +9128,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm348",
@@ -9074,7 +9177,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm349",
@@ -9163,7 +9266,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm352",
@@ -9235,13 +9338,50 @@
        "citazione": "GRANDIN, Temple (ed.). Improving animal welfare: A practical approach. Cabi, 2020."
       }
      ],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-06-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-31",
+       "iscrizioni_al": "2027-06-07",
+       "docenti": "FORTE CLAUDIO BERGERO DOMENICO",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-07-02",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-05-31",
+       "iscrizioni_al": "2027-06-07",
+       "docenti": "FORTE CLAUDIO BERGERO DOMENICO",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-09-10",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": "orale",
+       "iscrizioni_dal": "2027-08-23",
+       "iscrizioni_al": "2027-08-30",
+       "docenti": "FORTE CLAUDIO BERGERO DOMENICO",
+       "note": null,
+       "fonte": "https://unisg.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm351",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "codice": "LM347",
@@ -9299,7 +9439,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm347",
@@ -9360,7 +9500,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm350",
@@ -9458,7 +9598,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm360",
@@ -9507,7 +9647,7 @@
      ],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm356",
      "stato_libri": "completo",
      "stato_esami": "da_aggiungere",
@@ -9531,7 +9671,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm355",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -9625,7 +9765,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-lm-gastr-food-and-planetary-health-lm2ef1",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -9647,7 +9787,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unisg-lm-gastr-food-and-planetary-health-lmtf5",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -9661,7 +9801,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10083",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "LM26",
    "url_catalogo": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10083"
@@ -9682,7 +9822,7 @@
    "url": "http://www.unisg.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "LM357",
@@ -9802,7 +9942,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale congiunti",
      "id": "unisg-lm-gastr-food-industry-management-lm357",
@@ -9924,7 +10064,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm328",
@@ -10107,7 +10247,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm326",
@@ -10230,7 +10370,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm264",
@@ -10280,7 +10420,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-industry-management-lm340",
@@ -10417,7 +10557,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm330",
@@ -10635,7 +10775,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-lm-gastr-food-industry-management-lm331",
@@ -10709,7 +10849,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm358",
@@ -10820,7 +10960,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto e orale separati",
      "id": "unisg-lm-gastr-food-industry-management-lm334",
@@ -10894,7 +11034,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm337",
@@ -10981,7 +11121,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm338",
@@ -11103,7 +11243,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm333",
@@ -11152,7 +11292,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-industry-management-lmst121",
@@ -11250,7 +11390,7 @@
       }
      ],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lm339",
@@ -11274,7 +11414,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "unisg-lm-gastr-food-industry-management-lm2ef1",
@@ -11298,7 +11438,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://unisg.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "scritto",
      "id": "unisg-lm-gastr-food-industry-management-lmtf4",
@@ -11312,7 +11452,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10081",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "LM24R",
    "url_catalogo": "https://unisg.coursecatalogue.cineca.it/corsi/2026/10081"

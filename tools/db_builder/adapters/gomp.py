@@ -67,7 +67,7 @@ LIBERA_EXTRA = {"unicas": re.compile(r"(?i)^\s*(\d+\s*cfu\s+a scelta\b|gruppo a 
 # Atenei passati al nuovo portale pubblico GOMP (da ottobre 2026: pagina React con API REST in GET sotto
 # `/api/Pubblico/...`; `/CourseAPI/*` risponde 404). Stessi dati con chiavi in italiano, tradotti da `ApiNuova`
 # nella forma della vecchia API, così il resto dell'adattatore non cambia.
-NUOVA_API = {"unicas"}
+NUOVA_API = {"unicas", "unitus"}
 # Il nuovo elenco dei corsi non ha il codice GOMP del corso (`code`), su cui si basano ABBINAMENTI_GOMP,
 # CORSI_COORTI_ALIAS e il confronto tra coorti: i codici usati in quelle tabelle si riassegnano dal nome (normalizzato,
 # espressione regolare) e dalla classe; gli altri corsi hanno un codice sintetico «nome|classi», stabile tra gli a.a.
@@ -81,6 +81,9 @@ CODICI_NUOVA_API = {"unicas": [
     ("7006_38^COP^060019", r"^lingue e letterature moderne per i servizi interculturali.*\blm 38\b", None),
     ("7078^GEN^060019", r"^ingegneria dell informazione$", "L-8"),
     ("7120", r"^ingegneria informatica e delle telecomunicazioni$", "L-8"),
+], "unitus": [
+    ("418", r"^economia aziendale sede di civitavecchia$", "L-18"),
+    ("292", r"^economia aziendale sedi di viterbo e civitavecchia$", "L-18"),
 ]}
 
 

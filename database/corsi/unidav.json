@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unidav",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -76,7 +76,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-cinema-e-comunicazione-audiovisiva-per-l",
      "stato_esami": "completo"
@@ -97,7 +97,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-educazione-allimmagine-e-al-disegno-infa",
      "stato_esami": "da_aggiungere"
@@ -118,7 +118,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-etica-delle-relazioni",
      "stato_esami": "da_aggiungere"
@@ -139,7 +139,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-di-osservazione-del-comporta",
      "stato_esami": "da_aggiungere"
@@ -160,7 +160,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-osservazione-nei-contesti-ed",
      "stato_esami": "da_aggiungere"
@@ -218,7 +218,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-lingua-e-traduzione-inglese",
      "stato_esami": "completo"
@@ -239,7 +239,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-dellinclusione-socio-educativa",
      "stato_esami": "da_aggiungere"
@@ -260,7 +260,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-generale",
      "stato_esami": "da_aggiungere"
@@ -318,7 +318,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-generale-e-sociale",
      "stato_esami": "completo"
@@ -376,7 +376,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-speciale-per-la-prima-infanzia",
      "stato_esami": "completo"
@@ -398,7 +398,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-psicologia-dello-sviluppo",
      "stato_esami": "da_aggiungere"
@@ -456,7 +456,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-generale",
      "stato_esami": "completo"
@@ -477,7 +477,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-contemporanea",
      "stato_esami": "da_aggiungere"
@@ -535,7 +535,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-delleducazione",
      "stato_esami": "completo"
@@ -593,7 +593,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-dellinfanzia-e-delleducazione",
      "stato_esami": "completo"
@@ -614,7 +614,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-storia-moderna",
      "stato_esami": "da_aggiungere"
@@ -633,7 +633,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-opzionale-con",
      "stato_esami": "da_aggiungere"
@@ -691,7 +691,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-didattica-del-gioco-e-dellanimazione",
      "stato_esami": "completo"
@@ -712,7 +712,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-etica-delle-relazioni-a2",
      "stato_esami": "da_aggiungere"
@@ -733,7 +733,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-geografia-umana-e-delle-migrazioni",
      "stato_esami": "da_aggiungere"
@@ -791,7 +791,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-letteratura-per-linfanzia",
      "stato_esami": "completo"
@@ -849,7 +849,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-lingua-e-traduzione-inglese-a2",
      "stato_esami": "completo"
@@ -907,7 +907,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-metodologia-della-ricerca-pedagogica",
      "stato_esami": "completo"
@@ -928,7 +928,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-relazione-daiuto",
      "stato_esami": "da_aggiungere"
@@ -949,7 +949,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-interculturale",
      "stato_esami": "da_aggiungere"
@@ -1007,7 +1007,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-progettazione-e-valutazione-degli-interv",
      "stato_esami": "completo"
@@ -1065,7 +1065,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-progettazione-valutazione-documentazione",
      "stato_esami": "completo"
@@ -1086,7 +1086,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-psicologia-dei-processi-comunicativo-rel",
      "stato_esami": "da_aggiungere"
@@ -1107,7 +1107,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-psicologia-del-benessere-e-di-comunita",
      "stato_esami": "da_aggiungere"
@@ -1128,7 +1128,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-della-famiglia",
      "stato_esami": "da_aggiungere"
@@ -1186,7 +1186,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-generale-a2",
      "stato_esami": "completo"
@@ -1244,7 +1244,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-statistica-sociale",
      "stato_esami": "completo"
@@ -1265,7 +1265,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-teatro-educativo-e-sociale",
      "stato_esami": "da_aggiungere"
@@ -1284,7 +1284,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-indiretto",
      "stato_esami": "da_aggiungere"
@@ -1303,7 +1303,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-interno",
      "stato_esami": "da_aggiungere"
@@ -1322,7 +1322,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-opzionale-con-a2",
      "stato_esami": "da_aggiungere"
@@ -1343,7 +1343,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-didattica-dellarte",
      "stato_esami": "da_aggiungere"
@@ -1364,7 +1364,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-diritto-dellamministrazione-penitenziari",
      "stato_esami": "da_aggiungere"
@@ -1422,7 +1422,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-diritto-pubblico",
      "stato_esami": "completo"
@@ -1441,7 +1441,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-due-esami-da-6-cfu-a-scelta-tra-i-seguen",
      "stato_esami": "da_aggiungere"
@@ -1499,7 +1499,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-educazione-al-sonoro",
      "stato_esami": "completo"
@@ -1520,7 +1520,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-educazione-alla-comunicazione-verbale",
      "stato_esami": "da_aggiungere"
@@ -1578,7 +1578,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-igiene",
      "stato_esami": "completo"
@@ -1599,7 +1599,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-informatica",
      "stato_esami": "da_aggiungere"
@@ -1620,7 +1620,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-di-didattica-attiva-ed-inclu",
      "stato_esami": "da_aggiungere"
@@ -1641,7 +1641,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-metodologie-del-gioco-e-dell",
      "stato_esami": "da_aggiungere"
@@ -1663,7 +1663,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-laboratorio-nuove-tecnologie-per-la-form",
      "stato_esami": "da_aggiungere"
@@ -1721,7 +1721,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-legislazione-delle-istituzioni-educative",
      "stato_esami": "completo"
@@ -1742,7 +1742,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-lingua-italiana-e-comunicazione",
      "stato_esami": "da_aggiungere"
@@ -1763,7 +1763,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-cura",
      "stato_esami": "da_aggiungere"
@@ -1821,7 +1821,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-famiglia",
      "stato_esami": "completo"
@@ -1879,7 +1879,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pedagogia-della-marginalita-e-della-devi",
      "stato_esami": "completo"
@@ -1937,7 +1937,7 @@
       }
      ],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-pediatria",
      "stato_esami": "completo"
@@ -1956,7 +1956,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -1977,7 +1977,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-sociologia-della-famiglia-a3",
      "stato_esami": "da_aggiungere"
@@ -1996,7 +1996,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-diretto",
      "stato_esami": "da_aggiungere"
@@ -2015,7 +2015,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-esterno",
      "stato_esami": "da_aggiungere"
@@ -2034,7 +2034,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidav.it/index.php/scienze-delleducazione-e-della-formazione/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidav-l-19-scienze-dell-educazione-e-della-formazione-opzionale-con-a3",
      "stato_esami": "da_aggiungere"
@@ -2062,7 +2062,7 @@
    "url": "http://www.unidav.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "nome": "Abilità informatiche",
@@ -2411,11 +2411,24 @@
      "url": "https://www.unidav.it/index.php/aq/syllabus-scienze-delleconomia/",
      "fonte": "https://www.unidav.it/index.php/aq/syllabus-scienze-delleconomia/",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2026-10-29",
+       "ora": null,
+       "luogo": null,
+       "modalita": "scritto",
+       "iscrizioni_dal": "2026-10-06",
+       "iscrizioni_al": "2026-10-13",
+       "docenti": "",
+       "note": null,
+       "fonte": "https://unidav.esse3.cineca.it/ListaAppelliOfferta.do"
+      }
+     ],
      "verificato_il": "2026-10-17",
      "id": "unidav-lm-56-scienze-dell-economia-lm-56-controllo-di-gestione",
      "stato_libri": "da_aggiungere",
-     "stato_esami": "da_aggiungere"
+     "stato_esami": "completo"
     },
     {
      "nome": "Controllo di gestione nelle aziende sanitarie",

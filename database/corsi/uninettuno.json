@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "uninettuno",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -1141,7 +1141,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -1620,7 +1620,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -3194,7 +3194,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -5426,7 +5426,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -9465,7 +9465,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -10407,7 +10407,7 @@
    "url": "https://www.uninettunouniversity.net/it/culture-linguaggi-e-strategie-per-la-comunicazione-nell-era-digitale.aspx",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -11582,7 +11582,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -12507,7 +12507,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -13822,7 +13822,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -14491,7 +14491,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -15030,7 +15030,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "da_aggiungere",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": []
   },
   {
@@ -15049,7 +15049,7 @@
    "url": "https://www.uninettunouniversity.net/it/default.aspx",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -18253,7 +18253,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -19007,7 +19007,7 @@
    "url": "https://www.uninettunouniversity.net",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,

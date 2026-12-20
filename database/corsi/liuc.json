@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "liuc",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.liuc.it/corsi-di-studio/laurea-triennale/economia-aziendale/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "A86014",
@@ -88,7 +88,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86014",
@@ -173,7 +173,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01113",
@@ -245,7 +245,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01003",
@@ -305,7 +305,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83711",
@@ -378,7 +378,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01038",
@@ -426,7 +426,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01037",
@@ -510,7 +510,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a84271",
@@ -591,10 +591,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-18",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-28",
+       "iscrizioni_al": "2027-02-14",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86012",
@@ -666,7 +678,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86111",
@@ -750,7 +762,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86013",
@@ -810,7 +822,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83703",
@@ -882,7 +894,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83712",
@@ -942,7 +954,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86045",
@@ -1051,7 +1063,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86024",
@@ -1112,7 +1124,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95349",
@@ -1173,7 +1185,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01213",
@@ -1282,7 +1294,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86044",
@@ -1355,7 +1367,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83721",
@@ -1415,7 +1427,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a20030",
@@ -1475,7 +1487,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01000",
@@ -1535,7 +1547,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a20020",
@@ -1595,7 +1607,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86112",
@@ -1655,7 +1667,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86023",
@@ -1715,7 +1727,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83722",
@@ -1738,7 +1750,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56666",
@@ -1838,7 +1850,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95359",
@@ -1910,10 +1922,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01019",
@@ -1988,7 +2012,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95325",
@@ -2087,7 +2111,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95328",
@@ -2164,7 +2188,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78611",
@@ -2254,7 +2278,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a20040",
@@ -2329,7 +2353,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01014",
@@ -2420,7 +2444,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78612",
@@ -2495,7 +2519,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95326",
@@ -2597,7 +2621,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86055",
@@ -2710,7 +2734,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95329",
@@ -2762,7 +2786,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01016",
@@ -2827,7 +2851,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95322",
@@ -2903,7 +2927,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01018",
@@ -2979,7 +3003,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01017",
@@ -3042,7 +3066,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78608",
@@ -3105,7 +3129,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a20011",
@@ -3168,7 +3192,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95323",
@@ -3244,7 +3268,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a22222",
@@ -3321,7 +3345,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95324",
@@ -3384,7 +3408,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a95327",
@@ -3449,7 +3473,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a24444",
@@ -3513,7 +3537,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78613",
@@ -3576,7 +3600,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01009",
@@ -3639,7 +3663,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56111",
@@ -3715,7 +3739,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56221",
@@ -3778,7 +3802,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56331",
@@ -3829,7 +3853,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01015",
@@ -3906,7 +3930,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a84381",
@@ -3994,7 +4018,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78631",
@@ -4081,7 +4105,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83152",
@@ -4168,7 +4192,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83152-scelta",
@@ -4233,7 +4257,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01025",
@@ -4311,7 +4335,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a84301",
@@ -4387,7 +4411,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01006",
@@ -4451,7 +4475,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a83501",
@@ -4539,7 +4563,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a88751",
@@ -4616,7 +4640,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a15004",
@@ -4703,7 +4727,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78618",
@@ -4777,7 +4801,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01001",
@@ -4798,18 +4822,6 @@
        "esami": [
         {
          "tipo": "appello",
-         "data": "2026-12-15",
-         "ora": "17:00",
-         "luogo": null,
-         "modalita": null,
-         "iscrizioni_dal": "2026-11-24",
-         "iscrizioni_al": "2026-12-11",
-         "docenti": null,
-         "note": null,
-         "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
-        },
-        {
-         "tipo": "appello",
          "data": "2027-01-15",
          "ora": "10:00",
          "luogo": null,
@@ -4828,6 +4840,18 @@
          "modalita": null,
          "iscrizioni_dal": "2027-01-15",
          "iscrizioni_al": "2027-02-01",
+         "docenti": null,
+         "note": null,
+         "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+        },
+        {
+         "tipo": "appello",
+         "data": "2026-12-15",
+         "ora": "17:00",
+         "luogo": null,
+         "modalita": null,
+         "iscrizioni_dal": "2026-11-24",
+         "iscrizioni_al": "2026-12-11",
          "docenti": null,
          "note": null,
          "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
@@ -4935,7 +4959,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01040",
@@ -5023,6 +5047,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "09:00",
        "luogo": null,
@@ -5032,10 +5068,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78616",
@@ -5098,7 +5146,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a15000",
@@ -5162,7 +5210,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01012",
@@ -5251,7 +5299,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01024",
@@ -5327,7 +5375,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78627",
@@ -5402,7 +5450,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86099",
@@ -5477,7 +5525,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a86099-scelta",
@@ -5554,7 +5602,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78629",
@@ -5617,7 +5665,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01004",
@@ -5668,7 +5716,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a15007",
@@ -5744,7 +5792,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a84395",
@@ -5785,7 +5833,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01023",
@@ -5849,7 +5897,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a15002",
@@ -5926,7 +5974,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78639",
@@ -5954,7 +6002,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01021",
@@ -6017,7 +6065,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78619",
@@ -6093,7 +6141,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78617",
@@ -6144,7 +6192,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01026",
@@ -6198,7 +6246,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01020",
@@ -6262,7 +6310,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a15003",
@@ -6285,7 +6333,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01002",
@@ -6309,7 +6357,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a90060",
@@ -6375,6 +6423,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "09:00",
        "luogo": null,
@@ -6384,10 +6444,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78605",
@@ -6452,6 +6524,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "09:00",
        "luogo": null,
@@ -6461,10 +6545,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78605-scelta",
@@ -6528,7 +6624,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a78626",
@@ -6540,8 +6636,8 @@
      "nome": "Statistical Learning 4 Business",
      "anno": 3,
      "periodo": "2",
-     "periodo_inizio": null,
-     "periodo_fine": null,
+     "periodo_inizio": "22/02/2027 00:00:00",
+     "periodo_fine": "28/05/2027 00:00:00",
      "cfu": 6,
      "ssd": "SECS-S/03",
      "obbligatorio": true,
@@ -6551,15 +6647,29 @@
       "Gigliarano Chiara"
      ],
      "url": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2026/5446/2024/10001?coorte=2024",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "https://liuc.leganto.exlibrisgroup.com/leganto/public/39LUCC_INST/lists?courseCode=A00036_2026",
+       "autori": "<a href=",
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Bibliografia in Leganto"
+      }
+     ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
-     "stato_libri": "da_aggiungere",
+     "verificato_il": "2026-12-20",
+     "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01022",
      "stato_esami": "da_aggiungere",
-     "periodo_fonte": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2027/5446/2025/10001?coorte=2025"
+     "periodo_fonte": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2027/5446/2025/10001?coorte=2025",
+     "lingua": "en"
     },
     {
      "codice": "A01011",
@@ -6600,18 +6710,6 @@
        "tipo": null,
        "note": null,
        "citazione": "Sono accettate anche eventuali edizioni precedenti o in lingua inglese, secondo le indicazioni comunicate dal docente, purché gli studenti integrino le parti non presenti o aggiornate nell’edizione di riferimento."
-      },
-      {
-       "titolo": "Franco Amatori e Andrea Colli, Storia d’impresa. Complessità e comparazioni, Milano-Torino, Pearson, 2022.",
-       "autori": null,
-       "editore": "Pearson",
-       "anno": 2022,
-       "edizione": null,
-       "isbn": null,
-       "lingua": null,
-       "tipo": null,
-       "note": null,
-       "citazione": "Franco Amatori e Andrea Colli, Storia d’impresa. Complessità e comparazioni, Milano-Torino, Pearson, 2022."
       }
      ],
      "esami": [
@@ -6653,7 +6751,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01011",
@@ -6717,7 +6815,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a88700",
@@ -6805,7 +6903,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a55705",
@@ -6893,7 +6991,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a55705-scelta",
@@ -6957,7 +7055,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a01010",
@@ -7017,7 +7115,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56111-a3",
@@ -7090,7 +7188,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56221-a3",
@@ -7150,7 +7248,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a56331-a3",
@@ -7173,7 +7271,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-18-economia-e-management-a90066",
@@ -7207,7 +7305,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10157",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "L18C",
    "url_catalogo": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10157"
@@ -7228,7 +7326,7 @@
    "url": "https://www.liuc.it/corsi-di-studio/laurea-triennale/ingegneria-gestionale/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "IL0001",
@@ -7271,7 +7369,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-il0001",
@@ -7294,7 +7392,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91453",
@@ -7317,7 +7415,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91453-scelta",
@@ -7402,7 +7500,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91543",
@@ -7462,7 +7560,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91554",
@@ -7511,7 +7609,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91555",
@@ -7597,7 +7695,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n70020",
@@ -7658,7 +7756,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91611",
@@ -7754,7 +7852,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91334",
@@ -7803,7 +7901,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91483",
@@ -7864,7 +7962,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-a20030",
@@ -7913,7 +8011,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91484",
@@ -7987,7 +8085,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-a95324",
@@ -8085,7 +8183,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91622",
@@ -8133,7 +8231,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91544",
@@ -8193,7 +8291,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90200",
@@ -8253,7 +8351,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n13202",
@@ -8338,7 +8436,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n14201",
@@ -8423,7 +8521,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n13734",
@@ -8481,10 +8579,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-28",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-07",
+       "iscrizioni_al": "2027-01-24",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91542",
@@ -8532,7 +8642,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n56111",
@@ -8594,7 +8704,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n56221",
@@ -8643,7 +8753,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n56331",
@@ -8692,7 +8802,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91483-a2",
@@ -8740,7 +8850,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91484-a2",
@@ -8825,7 +8935,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n70020-a2",
@@ -8921,7 +9031,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91334-a2",
@@ -8969,7 +9079,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n56111-a2",
@@ -9030,7 +9140,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n56221-a2",
@@ -9078,7 +9188,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n56331-a2",
@@ -9139,10 +9249,34 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "11:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-12",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-22",
+       "iscrizioni_al": "2027-02-08",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91550",
@@ -9207,7 +9341,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91547",
@@ -9295,7 +9429,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91549",
@@ -9394,7 +9528,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91548",
@@ -9529,7 +9663,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91546",
@@ -9580,7 +9714,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91563",
@@ -9659,7 +9793,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90401",
@@ -9772,7 +9906,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90302",
@@ -9798,7 +9932,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91545",
@@ -9824,7 +9958,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91564",
@@ -9852,7 +9986,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91551",
@@ -9916,7 +10050,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n70051",
@@ -9981,7 +10115,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n13058",
@@ -10032,7 +10166,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91447",
@@ -10097,7 +10231,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90308",
@@ -10137,7 +10271,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91448",
@@ -10164,7 +10298,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91565",
@@ -10230,7 +10364,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n70087",
@@ -10305,7 +10439,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n13314",
@@ -10353,7 +10487,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91483-a3",
@@ -10376,7 +10510,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91564-a3",
@@ -10424,7 +10558,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91484-a3",
@@ -10472,7 +10606,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91563-a3",
@@ -10495,7 +10629,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91565-a3",
@@ -10518,7 +10652,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90392",
@@ -10540,7 +10674,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90391",
@@ -10600,7 +10734,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90387",
@@ -10661,7 +10795,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91536",
@@ -10721,7 +10855,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91533",
@@ -10794,7 +10928,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91501",
@@ -10855,7 +10989,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n90305",
@@ -10927,7 +11061,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91492",
@@ -10988,7 +11122,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91489",
@@ -11048,7 +11182,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91493",
@@ -11097,7 +11231,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91534",
@@ -11120,7 +11254,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91552",
@@ -11168,7 +11302,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91486",
@@ -11230,7 +11364,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91537",
@@ -11292,7 +11426,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91445",
@@ -11340,7 +11474,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91446",
@@ -11377,7 +11511,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91535",
@@ -11400,7 +11534,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91553",
@@ -11462,7 +11596,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91491",
@@ -11499,7 +11633,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91505",
@@ -11548,7 +11682,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-l-9-ingegneria-gestionale-n91488",
@@ -11568,7 +11702,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10158",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "L09B",
    "url_catalogo": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10158"
@@ -11589,7 +11723,7 @@
    "url": "https://www.liuc.it/corsi-di-studio/laurea-magistrale/economia-aziendale-e-management/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "A83321",
@@ -11651,7 +11785,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83321",
@@ -11675,7 +11809,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05103",
@@ -11698,7 +11832,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05103-scelta",
@@ -11758,7 +11892,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05091",
@@ -11819,7 +11953,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05092",
@@ -12113,10 +12247,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-09",
+       "ora": "12:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-19",
+       "iscrizioni_al": "2027-02-05",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-n92018",
@@ -12193,6 +12339,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-11",
        "ora": "14:00",
        "luogo": null,
@@ -12202,10 +12360,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83032",
@@ -12282,6 +12452,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-11",
        "ora": "14:00",
        "luogo": null,
@@ -12291,10 +12473,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83042",
@@ -12358,7 +12552,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05022",
@@ -12462,7 +12656,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05000",
@@ -12538,7 +12732,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05013",
@@ -12599,7 +12793,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05101",
@@ -12677,7 +12871,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05003",
@@ -12740,7 +12934,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05028",
@@ -12788,7 +12982,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05060",
@@ -12849,10 +13043,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-16",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-12",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00045",
@@ -13012,7 +13218,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05024",
@@ -13112,7 +13318,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a85334",
@@ -13173,7 +13379,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00063",
@@ -13250,7 +13456,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a93118",
@@ -13325,7 +13531,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a84346",
@@ -13387,7 +13593,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05070",
@@ -13472,7 +13678,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a84256",
@@ -13525,6 +13731,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-18",
+       "ora": "09:30",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-28",
+       "iscrizioni_al": "2027-01-14",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-16",
        "ora": "09:30",
        "luogo": null,
@@ -13537,7 +13755,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05023",
@@ -13614,6 +13832,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-11",
        "ora": "14:00",
        "luogo": null,
@@ -13623,10 +13853,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83033",
@@ -13686,7 +13928,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05088",
@@ -13763,7 +14005,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a86071",
@@ -13838,7 +14080,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00056",
@@ -13914,7 +14156,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05014",
@@ -14016,7 +14258,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05001",
@@ -14106,7 +14348,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05027",
@@ -14145,6 +14387,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2026-12-22",
+       "ora": null,
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-17",
+       "iscrizioni_al": "2026-12-21",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-01-27",
        "ora": "14:00",
        "luogo": null,
@@ -14169,7 +14423,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05007",
@@ -14217,7 +14471,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05054",
@@ -14282,7 +14536,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05050",
@@ -14346,7 +14600,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-n91309",
@@ -14382,7 +14636,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05064",
@@ -14459,7 +14713,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05081",
@@ -14507,7 +14761,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05078",
@@ -14569,7 +14823,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05038",
@@ -14618,7 +14872,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00035",
@@ -14667,7 +14921,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05097",
@@ -14704,7 +14958,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05067",
@@ -14790,7 +15044,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05058",
@@ -14827,7 +15081,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05086",
@@ -14880,7 +15134,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05008",
@@ -14957,7 +15211,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00012",
@@ -15007,7 +15261,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00019",
@@ -15044,7 +15298,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05098",
@@ -15081,7 +15335,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05100",
@@ -15105,7 +15359,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05093",
@@ -15157,7 +15411,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05019",
@@ -15220,7 +15474,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a86039",
@@ -15274,7 +15528,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05006",
@@ -15342,7 +15596,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05004",
@@ -15402,7 +15656,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05061",
@@ -15466,7 +15720,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05011",
@@ -15494,7 +15748,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05082",
@@ -15560,7 +15814,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a40555",
@@ -15624,7 +15878,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05048",
@@ -15688,7 +15942,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05026",
@@ -15737,7 +15991,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00046",
@@ -15814,7 +16068,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "id": "liuc-lm-77-economia-management-e-governance-a05055",
      "stato_esami": "completo",
@@ -15879,7 +16133,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05052",
@@ -15927,7 +16181,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05047",
@@ -15979,7 +16233,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05016",
@@ -16030,7 +16284,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05015",
@@ -16093,7 +16347,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05018",
@@ -16201,7 +16455,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05105",
@@ -16225,7 +16479,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05102",
@@ -16287,7 +16541,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00020",
@@ -16336,7 +16590,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00052",
@@ -16403,7 +16657,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05005",
@@ -16480,7 +16734,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a78609",
@@ -16544,7 +16798,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a93123",
@@ -16593,6 +16847,18 @@
       },
       {
        "tipo": "appello",
+       "data": "2027-01-21",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2026-12-31",
+       "iscrizioni_al": "2027-01-17",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
        "data": "2027-02-09",
        "ora": "09:00",
        "luogo": null,
@@ -16602,10 +16868,22 @@
        "docenti": null,
        "note": null,
        "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "09:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a99002",
@@ -16670,7 +16948,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05010",
@@ -16730,7 +17008,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83067",
@@ -16796,7 +17074,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05017",
@@ -16844,7 +17122,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05089",
@@ -16893,7 +17171,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05025",
@@ -16959,7 +17237,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a14903",
@@ -17019,7 +17297,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a22119",
@@ -17073,7 +17351,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05012",
@@ -17125,7 +17403,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-n90312",
@@ -17161,7 +17439,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05090",
@@ -17198,7 +17476,7 @@
      ],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05085",
@@ -17262,7 +17540,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05020",
@@ -17287,7 +17565,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05104",
@@ -17365,7 +17643,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a14904",
@@ -17418,7 +17696,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a14911",
@@ -17482,7 +17760,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05029",
@@ -17534,7 +17812,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05030",
@@ -17597,7 +17875,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05053",
@@ -17682,7 +17960,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05094",
@@ -17734,7 +18012,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05031",
@@ -17770,7 +18048,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00039",
@@ -17823,7 +18101,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00068",
@@ -17844,7 +18122,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://liuc.coursecatalogue.cineca.it/corsi/2025/10159",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "liuc-lm-77-economia-management-e-governance-scelta-12cfu",
      "stato_esami": "da_aggiungere"
     },
@@ -17863,7 +18141,7 @@
      "esami": [],
      "stato_libri": "nessun_libro",
      "fonte": "https://liuc.coursecatalogue.cineca.it/corsi/2025/10159",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "liuc-lm-77-economia-management-e-governance-scelta-16cfu",
      "stato_esami": "da_aggiungere"
     },
@@ -17911,7 +18189,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05034",
@@ -17989,7 +18267,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83421",
@@ -18088,7 +18366,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05043",
@@ -18151,7 +18429,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05041",
@@ -18227,7 +18505,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05002",
@@ -18303,7 +18581,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00030",
@@ -18379,7 +18657,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00055",
@@ -18442,7 +18720,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a83041",
@@ -18505,7 +18783,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05049",
@@ -18618,7 +18896,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a93109",
@@ -18694,7 +18972,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05051",
@@ -18757,7 +19035,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05035",
@@ -18841,7 +19119,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a84256-a2",
@@ -18893,7 +19171,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05036",
@@ -19005,7 +19283,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05032",
@@ -19093,7 +19371,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00053",
@@ -19168,7 +19446,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a14905",
@@ -19195,13 +19473,38 @@
      ],
      "url": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2026/5455/2025/10000?coorte=2025",
      "libri": [],
-     "esami": [],
+     "esami": [
+      {
+       "tipo": "appello",
+       "data": "2027-01-25",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-04",
+       "iscrizioni_al": "2027-01-21",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      },
+      {
+       "tipo": "appello",
+       "data": "2027-02-15",
+       "ora": "14:00",
+       "luogo": null,
+       "modalita": null,
+       "iscrizioni_dal": "2027-01-25",
+       "iscrizioni_al": "2027-02-11",
+       "docenti": null,
+       "note": null,
+       "fonte": "https://liuc.esse3.cineca.it/Guide/PaginaListaAppelli.do"
+      }
+     ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00073",
-     "stato_esami": "da_aggiungere",
+     "stato_esami": "completo",
      "lingua": "it"
     },
     {
@@ -19273,7 +19576,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05021",
@@ -19373,7 +19676,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05040",
@@ -19449,7 +19752,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05039",
@@ -19536,7 +19839,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00065",
@@ -19600,7 +19903,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05042",
@@ -19651,7 +19954,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05037",
@@ -19726,7 +20029,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a84384",
@@ -19749,7 +20052,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05046",
@@ -19773,7 +20076,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05045",
@@ -19800,7 +20103,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a99125",
@@ -19864,7 +20167,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a00058",
@@ -19888,7 +20191,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a90077",
@@ -19912,7 +20215,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a99121",
@@ -19936,7 +20239,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a99122",
@@ -19960,7 +20263,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a05044",
@@ -19984,7 +20287,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a99124",
@@ -20011,7 +20314,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-a84452",
@@ -20073,7 +20376,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-77-economia-management-e-governance-il1100",
@@ -20097,7 +20400,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10159",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "LM77C",
    "url_catalogo": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10159"
@@ -20118,7 +20421,7 @@
    "url": "https://www.liuc.it/corsi-di-studio/laurea-magistrale/ingegneria-gestionale-laurea-magistrale/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "N91514",
@@ -20161,7 +20464,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91514",
@@ -20234,7 +20537,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92004",
@@ -20294,7 +20597,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91525",
@@ -20354,7 +20657,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91472",
@@ -20414,7 +20717,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90315",
@@ -20461,7 +20764,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91515",
@@ -20509,7 +20812,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "liuc-lm-31-ingegneria-gestionale-n91523",
      "stato_esami": "completo"
@@ -20555,7 +20858,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91513",
@@ -20616,7 +20919,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92006",
@@ -20676,7 +20979,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91326",
@@ -20724,7 +21027,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92005",
@@ -20744,7 +21047,20 @@
      "curriculum": "Supply Chain per Executive",
      "docenti": [],
      "url": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2026/5807/2026/10004?coorte=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Simulation : the practice of model development and use / Stewart Robinson",
+       "autori": null,
+       "editore": null,
+       "anno": null,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Simulation : the practice of model development and use / Stewart Robinson"
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -20772,8 +21088,8 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
-     "stato_libri": "da_aggiungere",
+     "verificato_il": "2026-12-20",
+     "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92013",
      "stato_esami": "completo",
@@ -20832,7 +21148,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91507",
@@ -20905,7 +21221,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90350",
@@ -20928,7 +21244,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92015",
@@ -20948,7 +21264,20 @@
      "curriculum": "Supply Chain per Executive",
      "docenti": [],
      "url": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2026/5808/2026/10004?coorte=2026",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Lantz, Brett. Machine learning with R: learn techniques for building and improving machine learning models, from data preparation to model tuning, evaluation, and working with big data. Packt Publishing Ltd, 2023.",
+       "autori": null,
+       "editore": "and working with big data. Packt Publishing Ltd",
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Lantz, Brett. Machine learning with R: learn techniques for building and improving machine learning models, from data preparation to model tuning, evaluation, and working with big data. Packt Publishing Ltd, 2023."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -20976,8 +21305,8 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
-     "stato_libri": "da_aggiungere",
+     "verificato_il": "2026-12-20",
+     "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92014",
      "stato_esami": "completo",
@@ -21061,7 +21390,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91530",
@@ -21134,7 +21463,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91529",
@@ -21194,7 +21523,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "liuc-lm-31-ingegneria-gestionale-n90309",
      "stato_esami": "completo",
@@ -21253,7 +21582,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91506",
@@ -21313,7 +21642,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91309",
@@ -21361,7 +21690,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91527",
@@ -21410,7 +21739,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91508",
@@ -21458,7 +21787,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91458",
@@ -21506,7 +21835,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91518",
@@ -21555,7 +21884,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90321",
@@ -21603,7 +21932,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90312",
@@ -21651,7 +21980,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n71052",
@@ -21699,7 +22028,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91502",
@@ -21759,7 +22088,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91503",
@@ -21807,7 +22136,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91522",
@@ -21855,7 +22184,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91527-a2",
@@ -21903,7 +22232,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91518-a2",
@@ -21976,7 +22305,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92004-a2",
@@ -22037,7 +22366,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91525-a2",
@@ -22061,7 +22390,20 @@
       "Pirovano Giovanni Luca"
      ],
      "url": "https://liuc.coursecatalogue.cineca.it/insegnamenti/2026/5130/2023/10000?coorte=2025",
-     "libri": [],
+     "libri": [
+      {
+       "titolo": "Lantz, Brett. Machine learning with R: learn techniques for building and improving machine learning models, from data preparation to model tuning, evaluation, and working with big data. Packt Publishing Ltd, 2023.",
+       "autori": null,
+       "editore": "and working with big data. Packt Publishing Ltd",
+       "anno": 2023,
+       "edizione": null,
+       "isbn": null,
+       "lingua": null,
+       "tipo": null,
+       "note": null,
+       "citazione": "Lantz, Brett. Machine learning with R: learn techniques for building and improving machine learning models, from data preparation to model tuning, evaluation, and working with big data. Packt Publishing Ltd, 2023."
+      }
+     ],
      "esami": [
       {
        "tipo": "appello",
@@ -22089,8 +22431,8 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
-     "stato_libri": "da_aggiungere",
+     "verificato_il": "2026-12-20",
+     "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91509",
      "stato_esami": "completo",
@@ -22140,7 +22482,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92008",
@@ -22203,7 +22545,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90508",
@@ -22263,7 +22605,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91472-a2",
@@ -22327,7 +22669,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90315-a2",
@@ -22500,7 +22842,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91471",
@@ -22587,7 +22929,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91510",
@@ -22639,7 +22981,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91540",
@@ -22700,7 +23042,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "completo",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92006-a2",
@@ -22765,7 +23107,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91539",
@@ -22825,7 +23167,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91326-a2",
@@ -22925,7 +23267,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91469",
@@ -22989,7 +23331,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91528",
@@ -23052,7 +23394,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91315",
@@ -23115,7 +23457,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91470",
@@ -23178,7 +23520,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91538",
@@ -23230,7 +23572,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92007",
@@ -23278,7 +23620,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91514-a2",
@@ -23342,7 +23684,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91524",
@@ -23395,7 +23737,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n90507",
@@ -23446,7 +23788,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91515-a2",
@@ -23498,7 +23840,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "liuc-lm-31-ingegneria-gestionale-n91523-a2",
      "stato_esami": "completo",
@@ -23550,7 +23892,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91459",
@@ -23598,7 +23940,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91513-a2",
@@ -23622,7 +23964,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91532",
@@ -23646,7 +23988,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n91531",
@@ -23695,7 +24037,7 @@
       }
      ],
      "fonte": "https://liuc.coursecatalogue.cineca.it",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "modalita_esame": "orale",
      "id": "liuc-lm-31-ingegneria-gestionale-n92005-a2",
@@ -23720,7 +24062,7 @@
     "ofa": null,
     "livello_inglese": null,
     "fonte": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10131",
-    "verificato_il": "2026-12-02"
+    "verificato_il": "2026-12-20"
    },
    "codice_ateneo": "LM31B",
    "url_catalogo": "https://liuc.coursecatalogue.cineca.it/corsi/2026/10131"

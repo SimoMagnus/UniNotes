@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unipegaso",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "http://www.unipegaso.it/website/corsi-di-laurea/economia-aziendale",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0602509IUS04NM",
@@ -37,7 +37,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509ius04nm",
      "stato_esami": "da_aggiungere"
@@ -56,7 +56,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509ius01nm",
      "stato_esami": "da_aggiungere"
@@ -75,7 +75,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp07nm",
      "stato_esami": "da_aggiungere"
@@ -94,7 +94,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp01nm",
      "stato_esami": "da_aggiungere"
@@ -113,7 +113,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602512secss01nm",
      "stato_esami": "da_aggiungere"
@@ -132,7 +132,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp12inm",
      "stato_esami": "da_aggiungere"
@@ -151,7 +151,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secsp08iinm",
      "stato_esami": "da_aggiungere"
@@ -170,7 +170,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secss03nm",
      "stato_esami": "da_aggiungere"
@@ -189,7 +189,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602512secsp07nm",
      "stato_esami": "da_aggiungere"
@@ -208,7 +208,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602512secsp07inm",
      "stato_esami": "da_aggiungere"
@@ -227,7 +227,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secsp08nm",
      "stato_esami": "da_aggiungere"
@@ -246,7 +246,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506ius12nm",
      "stato_esami": "da_aggiungere"
@@ -265,7 +265,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506ius12inm",
      "stato_esami": "da_aggiungere"
@@ -284,7 +284,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506ius12iinm",
      "stato_esami": "da_aggiungere"
@@ -303,7 +303,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp11nm",
      "stato_esami": "da_aggiungere"
@@ -322,7 +322,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp08nm",
      "stato_esami": "da_aggiungere"
@@ -341,7 +341,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp08inm",
      "stato_esami": "da_aggiungere"
@@ -360,7 +360,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602512secsp07iinm",
      "stato_esami": "da_aggiungere"
@@ -379,7 +379,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp11inm",
      "stato_esami": "da_aggiungere"
@@ -398,7 +398,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp08iinm",
      "stato_esami": "da_aggiungere"
@@ -417,7 +417,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secsp08inm",
      "stato_esami": "da_aggiungere"
@@ -436,7 +436,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509agr01nm",
      "stato_esami": "da_aggiungere"
@@ -455,7 +455,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secss03inm",
      "stato_esami": "da_aggiungere"
@@ -474,7 +474,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp10nm",
      "stato_esami": "da_aggiungere"
@@ -493,7 +493,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp10inm",
      "stato_esami": "da_aggiungere"
@@ -512,7 +512,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secsp10nm",
      "stato_esami": "da_aggiungere"
@@ -531,7 +531,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506secss03iinm",
      "stato_esami": "da_aggiungere"
@@ -550,7 +550,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602509secsp11iinm",
      "stato_esami": "da_aggiungere"
@@ -569,7 +569,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602501acunm",
      "stato_esami": "da_aggiungere"
@@ -588,7 +588,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -607,7 +607,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-0602506inf01nm",
      "stato_esami": "da_aggiungere"
@@ -626,7 +626,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -645,7 +645,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -664,7 +664,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -683,7 +683,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -702,7 +702,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -721,7 +721,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/economia-aziendale",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-18-economia-aziendale-tirocini-formativi-e-di-orientamento",
      "stato_esami": "da_aggiungere"
@@ -750,7 +750,7 @@
    "url": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0052509MFIL02NM",
@@ -766,7 +766,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509mfil02nm",
      "stato_esami": "da_aggiungere"
@@ -785,7 +785,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509mfil03nm",
      "stato_esami": "da_aggiungere"
@@ -804,7 +804,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-005269mfil01inm",
      "stato_esami": "da_aggiungere"
@@ -823,7 +823,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506mggr01nm",
      "stato_esami": "da_aggiungere"
@@ -842,7 +842,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052504llin12nm",
      "stato_esami": "da_aggiungere"
@@ -861,7 +861,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052512mfil07nm",
      "stato_esami": "da_aggiungere"
@@ -880,7 +880,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052512mfil08nm",
      "stato_esami": "da_aggiungere"
@@ -899,7 +899,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506acuinm",
      "stato_esami": "da_aggiungere"
@@ -918,7 +918,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509mfil04nm",
      "stato_esami": "da_aggiungere"
@@ -939,7 +939,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506mfil03nm",
      "stato_esami": "da_aggiungere"
@@ -958,7 +958,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-005266mfil01inm",
      "stato_esami": "da_aggiungere"
@@ -977,7 +977,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506mfil05nm",
      "stato_esami": "da_aggiungere"
@@ -996,7 +996,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052503inf01nm",
      "stato_esami": "da_aggiungere"
@@ -1015,7 +1015,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052512mfil06nm",
      "stato_esami": "da_aggiungere"
@@ -1034,7 +1034,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052512mfil06inm",
      "stato_esami": "da_aggiungere"
@@ -1053,7 +1053,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -1072,7 +1072,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-005256mfil01nm",
      "stato_esami": "da_aggiungere"
@@ -1091,7 +1091,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509lfillet15nm",
      "stato_esami": "da_aggiungere"
@@ -1110,7 +1110,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509lfillet08nm",
      "stato_esami": "da_aggiungere"
@@ -1129,7 +1129,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-005259mfil01nm",
      "stato_esami": "da_aggiungere"
@@ -1148,7 +1148,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052609mfil01nm",
      "stato_esami": "da_aggiungere"
@@ -1167,7 +1167,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052609lor17nm",
      "stato_esami": "da_aggiungere"
@@ -1186,7 +1186,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-insegnamento-a-scelta-6-cfu",
      "stato_esami": "da_aggiungere"
@@ -1205,7 +1205,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-insegnamento-a-scelta-9-cfu",
      "stato_esami": "da_aggiungere"
@@ -1224,7 +1224,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -1243,7 +1243,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506lfillet10nm",
      "stato_esami": "da_aggiungere"
@@ -1262,7 +1262,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052609lfillet14nm",
      "stato_esami": "da_aggiungere"
@@ -1281,7 +1281,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506llin12inm",
      "stato_esami": "da_aggiungere"
@@ -1305,7 +1305,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506mfil02nm",
      "stato_esami": "da_aggiungere"
@@ -1324,7 +1324,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -1343,7 +1343,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509secss05nm",
      "stato_esami": "da_aggiungere"
@@ -1362,7 +1362,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-scelta-caratterizzante-ermeneutica-dell",
      "stato_esami": "da_aggiungere"
@@ -1381,7 +1381,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052609msto05nm",
      "stato_esami": "da_aggiungere"
@@ -1400,7 +1400,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052509secsp12nm",
      "stato_esami": "da_aggiungere"
@@ -1419,7 +1419,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506lant02nm",
      "stato_esami": "da_aggiungere"
@@ -1438,7 +1438,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052512msto01nm",
      "stato_esami": "da_aggiungere"
@@ -1457,7 +1457,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052506lant03nm",
      "stato_esami": "da_aggiungere"
@@ -1476,7 +1476,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/filosofia-ed-etica",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-5-filosofia-ed-etica-0052606lor17inm",
      "stato_esami": "da_aggiungere"
@@ -1506,7 +1506,7 @@
    "url": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0312606MAT02NM",
@@ -1522,7 +1522,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606mat02nm",
      "stato_esami": "da_aggiungere"
@@ -1541,7 +1541,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312609mat05xmat02nm",
      "stato_esami": "da_aggiungere"
@@ -1560,7 +1560,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inf01nm",
      "stato_esami": "da_aggiungere"
@@ -1579,7 +1579,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312609mat05nm",
      "stato_esami": "da_aggiungere"
@@ -1598,7 +1598,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inf01inm",
      "stato_esami": "da_aggiungere"
@@ -1617,7 +1617,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -1636,7 +1636,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312609inginf05iiinm",
      "stato_esami": "da_aggiungere"
@@ -1655,7 +1655,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506mat06nm",
      "stato_esami": "da_aggiungere"
@@ -1674,7 +1674,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606chim03xchim06nm",
      "stato_esami": "da_aggiungere"
@@ -1693,7 +1693,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606bio09nm",
      "stato_esami": "da_aggiungere"
@@ -1712,7 +1712,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606fis01nm",
      "stato_esami": "da_aggiungere"
@@ -1731,7 +1731,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312512inf01nm",
      "stato_esami": "da_aggiungere"
@@ -1750,7 +1750,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506ius20nm",
      "stato_esami": "da_aggiungere"
@@ -1769,7 +1769,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606bio12nm",
      "stato_esami": "da_aggiungere"
@@ -1788,7 +1788,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606bio18nm",
      "stato_esami": "da_aggiungere"
@@ -1807,7 +1807,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606inf01nm",
      "stato_esami": "da_aggiungere"
@@ -1826,7 +1826,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inf01iinm",
      "stato_esami": "da_aggiungere"
@@ -1845,7 +1845,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312609inf01ivnm",
      "stato_esami": "da_aggiungere"
@@ -1864,7 +1864,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312512inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -1883,7 +1883,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -1902,7 +1902,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -1921,7 +1921,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-affine-3",
      "stato_esami": "da_aggiungere"
@@ -1940,7 +1940,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312512inginf05inm",
      "stato_esami": "da_aggiungere"
@@ -1959,7 +1959,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312512inf01inm",
      "stato_esami": "da_aggiungere"
@@ -1978,7 +1978,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312609inf01vnm",
      "stato_esami": "da_aggiungere"
@@ -2054,7 +2054,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inf01iiinm",
      "stato_esami": "da_aggiungere"
@@ -2073,7 +2073,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312512inf01iinm",
      "stato_esami": "da_aggiungere"
@@ -2092,7 +2092,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506ius20inm",
      "stato_esami": "da_aggiungere"
@@ -2111,7 +2111,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inginf05inm",
      "stato_esami": "da_aggiungere"
@@ -2130,7 +2130,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606inf01iinm",
      "stato_esami": "da_aggiungere"
@@ -2149,7 +2149,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312509inginf05iinm",
      "stato_esami": "da_aggiungere"
@@ -2168,7 +2168,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -2187,7 +2187,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -2206,7 +2206,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312606inf01inm",
      "stato_esami": "da_aggiungere"
@@ -2225,7 +2225,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -2244,7 +2244,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -2263,7 +2263,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-3",
      "stato_esami": "da_aggiungere"
@@ -2282,7 +2282,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-affine-1-a3",
      "stato_esami": "da_aggiungere"
@@ -2301,7 +2301,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-affine-2-a3",
      "stato_esami": "da_aggiungere"
@@ -2320,7 +2320,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-insegnamento-a-scelta-affine-3-a3",
      "stato_esami": "da_aggiungere"
@@ -2339,7 +2339,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312502lianm",
      "stato_esami": "da_aggiungere"
@@ -2358,7 +2358,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312502lganm",
      "stato_esami": "da_aggiungere"
@@ -2377,7 +2377,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312602nnnm",
      "stato_esami": "da_aggiungere"
@@ -2396,7 +2396,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312502ltdnm",
      "stato_esami": "da_aggiungere"
@@ -2415,7 +2415,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506inginf05inm",
      "stato_esami": "da_aggiungere"
@@ -2434,7 +2434,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312612inginf05iinm",
      "stato_esami": "da_aggiungere"
@@ -2453,7 +2453,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506ingind35nm",
      "stato_esami": "da_aggiungere"
@@ -2472,7 +2472,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -2624,7 +2624,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-31-informatica-per-le-aziende-digitali-0312506inginf05iinm",
      "stato_esami": "da_aggiungere"
@@ -2654,7 +2654,7 @@
    "url": "http://www.unipegaso.it/website/corsi-di-laurea/ingegneria-civile",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0702615MAT05NM",
@@ -2670,7 +2670,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702615mat05nm",
      "stato_esami": "da_aggiungere"
@@ -2689,7 +2689,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar17nm",
      "stato_esami": "da_aggiungere"
@@ -2708,7 +2708,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509fis01nm",
      "stato_esami": "da_aggiungere"
@@ -2727,7 +2727,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702606mat03nm",
      "stato_esami": "da_aggiungere"
@@ -2746,7 +2746,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-insegnamento-a-scelta-affine",
      "stato_esami": "da_aggiungere"
@@ -2765,7 +2765,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -2784,7 +2784,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506secss01nm",
      "stato_esami": "da_aggiungere"
@@ -2803,7 +2803,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar10nm",
      "stato_esami": "da_aggiungere"
@@ -2822,7 +2822,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -2841,7 +2841,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509ingind11nm",
      "stato_esami": "da_aggiungere"
@@ -2860,7 +2860,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506geo04inm",
      "stato_esami": "da_aggiungere"
@@ -2879,7 +2879,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar07nm",
      "stato_esami": "da_aggiungere"
@@ -2898,7 +2898,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702606icar04inm",
      "stato_esami": "da_aggiungere"
@@ -2917,7 +2917,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506icar03nm",
      "stato_esami": "da_aggiungere"
@@ -2936,7 +2936,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702503llin12nm",
      "stato_esami": "da_aggiungere"
@@ -2955,7 +2955,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar08nm",
      "stato_esami": "da_aggiungere"
@@ -2974,7 +2974,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar08inm",
      "stato_esami": "da_aggiungere"
@@ -2993,7 +2993,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506icar20nm",
      "stato_esami": "da_aggiungere"
@@ -3012,7 +3012,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506icar22inm",
      "stato_esami": "da_aggiungere"
@@ -3031,7 +3031,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506ius01nm",
      "stato_esami": "da_aggiungere"
@@ -3050,7 +3050,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar01nm",
      "stato_esami": "da_aggiungere"
@@ -3069,7 +3069,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar07nm-a3",
      "stato_esami": "da_aggiungere"
@@ -3088,7 +3088,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -3107,7 +3107,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -3126,7 +3126,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-insegnamento-a-scelta-affine-a3",
      "stato_esami": "da_aggiungere"
@@ -3145,7 +3145,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-per-stages-e-tirocini-presso-imprese-ent",
      "stato_esami": "da_aggiungere"
@@ -3164,7 +3164,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506icar09nm",
      "stato_esami": "da_aggiungere"
@@ -3183,7 +3183,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506ingind35nm",
      "stato_esami": "da_aggiungere"
@@ -3202,7 +3202,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -3221,7 +3221,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702512icar09nm",
      "stato_esami": "da_aggiungere"
@@ -3240,7 +3240,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702509icar09nm",
      "stato_esami": "da_aggiungere"
@@ -3259,7 +3259,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/ingegneria-civile",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-7-ingegneria-civile-0702506icar20nm-a3",
      "stato_esami": "da_aggiungere"
@@ -3288,7 +3288,7 @@
    "url": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0102506MSTO08NM",
@@ -3304,7 +3304,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506msto08nm",
      "stato_esami": "da_aggiungere"
@@ -3323,7 +3323,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506mped03nm",
      "stato_esami": "da_aggiungere"
@@ -3342,7 +3342,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506mped03inm",
      "stato_esami": "da_aggiungere"
@@ -3361,7 +3361,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506lart05nm",
      "stato_esami": "da_aggiungere"
@@ -3380,7 +3380,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506lfillet13nm",
      "stato_esami": "da_aggiungere"
@@ -3399,7 +3399,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102609lfillet10vnm",
      "stato_esami": "da_aggiungere"
@@ -3418,7 +3418,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102612llin01nm",
      "stato_esami": "da_aggiungere"
@@ -3437,7 +3437,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102503inf01nm",
      "stato_esami": "da_aggiungere"
@@ -3456,7 +3456,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509lfillet10inm",
      "stato_esami": "da_aggiungere"
@@ -3475,7 +3475,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102612lfillet04nm",
      "stato_esami": "da_aggiungere"
@@ -3494,7 +3494,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102512llin01inm",
      "stato_esami": "da_aggiungere"
@@ -3513,7 +3513,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506lart07nm",
      "stato_esami": "da_aggiungere"
@@ -3532,7 +3532,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506mped03iinm",
      "stato_esami": "da_aggiungere"
@@ -3551,7 +3551,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506msto01nm",
      "stato_esami": "da_aggiungere"
@@ -3570,7 +3570,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506msto08inm",
      "stato_esami": "da_aggiungere"
@@ -3589,7 +3589,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102609ius01nm",
      "stato_esami": "da_aggiungere"
@@ -3608,7 +3608,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509mggr01nm",
      "stato_esami": "da_aggiungere"
@@ -3627,7 +3627,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509mggr01inm",
      "stato_esami": "da_aggiungere"
@@ -3646,7 +3646,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -3665,7 +3665,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509lfillet10ivnm",
      "stato_esami": "da_aggiungere"
@@ -3684,7 +3684,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509lfillet10iinm",
      "stato_esami": "da_aggiungere"
@@ -3703,7 +3703,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509lfillet10iiinm",
      "stato_esami": "da_aggiungere"
@@ -3722,7 +3722,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506lart04nm",
      "stato_esami": "da_aggiungere"
@@ -3741,7 +3741,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509lfillet12nm",
      "stato_esami": "da_aggiungere"
@@ -3760,7 +3760,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506lart02nm",
      "stato_esami": "da_aggiungere"
@@ -3779,7 +3779,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102609lfillet12inm",
      "stato_esami": "da_aggiungere"
@@ -3798,7 +3798,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509msto02nm",
      "stato_esami": "da_aggiungere"
@@ -3817,7 +3817,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506msto02nm",
      "stato_esami": "da_aggiungere"
@@ -3836,7 +3836,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102504acunm",
      "stato_esami": "da_aggiungere"
@@ -3855,7 +3855,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509sps08nm",
      "stato_esami": "da_aggiungere"
@@ -3874,7 +3874,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506mped04nm",
      "stato_esami": "da_aggiungere"
@@ -3893,7 +3893,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -3912,7 +3912,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -3931,7 +3931,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506llin03nm",
      "stato_esami": "da_aggiungere"
@@ -3950,7 +3950,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506llin10nm",
      "stato_esami": "da_aggiungere"
@@ -3969,7 +3969,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102606lfillet11nm",
      "stato_esami": "da_aggiungere"
@@ -3988,7 +3988,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102512lart06nm",
      "stato_esami": "da_aggiungere"
@@ -4007,7 +4007,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102606msto04inm",
      "stato_esami": "da_aggiungere"
@@ -4026,7 +4026,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -4045,7 +4045,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102506lfillet12nm",
      "stato_esami": "da_aggiungere"
@@ -4064,7 +4064,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509sps08inm",
      "stato_esami": "da_aggiungere"
@@ -4083,7 +4083,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102606lart03nm",
      "stato_esami": "da_aggiungere"
@@ -4102,7 +4102,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102609lart03nm",
      "stato_esami": "da_aggiungere"
@@ -4121,7 +4121,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/lettere-sapere-umanistico-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-10-lettere-arti-e-umanesimo-0102509msto04nm",
      "stato_esami": "da_aggiungere"
@@ -4150,7 +4150,7 @@
    "url": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0902506MPED03IINM",
@@ -4166,7 +4166,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mped03iinm",
      "stato_esami": "da_aggiungere"
@@ -4187,7 +4187,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mfil03nm",
      "stato_esami": "da_aggiungere"
@@ -4206,7 +4206,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -4225,7 +4225,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506inf01nm",
      "stato_esami": "da_aggiungere"
@@ -4244,7 +4244,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902613mped01nm",
      "stato_esami": "da_aggiungere"
@@ -4263,7 +4263,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902511mped01nm",
      "stato_esami": "da_aggiungere"
@@ -4282,7 +4282,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902507mped03nm",
      "stato_esami": "da_aggiungere"
@@ -4301,7 +4301,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902507mped03inm",
      "stato_esami": "da_aggiungere"
@@ -4320,7 +4320,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mpsi01iinm",
      "stato_esami": "da_aggiungere"
@@ -4339,7 +4339,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506sps08iinm",
      "stato_esami": "da_aggiungere"
@@ -4358,7 +4358,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506sps07nm",
      "stato_esami": "da_aggiungere"
@@ -4377,7 +4377,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mped02nm",
      "stato_esami": "da_aggiungere"
@@ -4396,7 +4396,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902507mped02inm",
      "stato_esami": "da_aggiungere"
@@ -4415,7 +4415,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902512medf01nm",
      "stato_esami": "da_aggiungere"
@@ -4434,7 +4434,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mfil05nm",
      "stato_esami": "da_aggiungere"
@@ -4453,7 +4453,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902606lart06nm",
      "stato_esami": "da_aggiungere"
@@ -4472,7 +4472,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mped04nm",
      "stato_esami": "da_aggiungere"
@@ -4491,7 +4491,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mped04inm",
      "stato_esami": "da_aggiungere"
@@ -4510,7 +4510,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mped03iiinm",
      "stato_esami": "da_aggiungere"
@@ -4529,7 +4529,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902512mped04inm",
      "stato_esami": "da_aggiungere"
@@ -4548,7 +4548,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506med42nm",
      "stato_esami": "da_aggiungere"
@@ -4567,7 +4567,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506med42inm",
      "stato_esami": "da_aggiungere"
@@ -4586,7 +4586,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mpsi04inm",
      "stato_esami": "da_aggiungere"
@@ -4605,7 +4605,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902507mpsi04nm",
      "stato_esami": "da_aggiungere"
@@ -4624,7 +4624,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902507mpsi04inm",
      "stato_esami": "da_aggiungere"
@@ -4643,7 +4643,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902512medf01inm",
      "stato_esami": "da_aggiungere"
@@ -4662,7 +4662,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-nido",
      "stato_esami": "da_aggiungere"
@@ -4681,7 +4681,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-del-ii-anno",
      "stato_esami": "da_aggiungere"
@@ -4700,7 +4700,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506ius01nm",
      "stato_esami": "da_aggiungere"
@@ -4719,7 +4719,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mpsi08nm",
      "stato_esami": "da_aggiungere"
@@ -4738,7 +4738,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mpsi08inm",
      "stato_esami": "da_aggiungere"
@@ -4757,7 +4757,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506mggr01nm",
      "stato_esami": "da_aggiungere"
@@ -4776,7 +4776,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -4795,7 +4795,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -4814,7 +4814,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-insegnamento-a-scelta-3",
      "stato_esami": "da_aggiungere"
@@ -4833,7 +4833,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -4852,7 +4852,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -4871,7 +4871,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902507mped02nm",
      "stato_esami": "da_aggiungere"
@@ -4890,7 +4890,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-0902506ius09nm",
      "stato_esami": "da_aggiungere"
@@ -4909,7 +4909,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-per-stages-e-tirocini-presso-imprese-ent",
      "stato_esami": "da_aggiungere"
@@ -4928,7 +4928,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -4947,7 +4947,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-scelta-caratterizzante-1-diritto-di-fami",
      "stato_esami": "da_aggiungere"
@@ -4966,7 +4966,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-scelta-caratterizzante-2-diritto-di-fami",
      "stato_esami": "da_aggiungere"
@@ -5023,7 +5023,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-educazione-e-formazione",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-19-scienze-dell-educazione-e-della-formazione-tirocinio-del-iii-anno",
      "stato_esami": "da_aggiungere"
@@ -5051,7 +5051,7 @@
    "url": "http://www.unipegaso.it/website/corsi-di-laurea/scienze-motorie",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0502509BIO16NM",
@@ -5067,7 +5067,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509bio16nm",
      "stato_esami": "da_aggiungere"
@@ -5086,7 +5086,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506ius14nm",
      "stato_esami": "da_aggiungere"
@@ -5105,7 +5105,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509bio09nm",
      "stato_esami": "da_aggiungere"
@@ -5124,7 +5124,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502503llin12nm",
      "stato_esami": "da_aggiungere"
@@ -5143,7 +5143,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502503inf01nm",
      "stato_esami": "da_aggiungere"
@@ -5162,7 +5162,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509med42nm",
      "stato_esami": "da_aggiungere"
@@ -5181,7 +5181,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506medf02nm",
      "stato_esami": "da_aggiungere"
@@ -5200,7 +5200,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506mped04nm",
      "stato_esami": "da_aggiungere"
@@ -5219,7 +5219,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506mpsi04nm",
      "stato_esami": "da_aggiungere"
@@ -5238,7 +5238,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506secss01nm",
      "stato_esami": "da_aggiungere"
@@ -5257,7 +5257,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509medf01nm",
      "stato_esami": "da_aggiungere"
@@ -5276,7 +5276,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502508medf01nm",
      "stato_esami": "da_aggiungere"
@@ -5295,7 +5295,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502508medf01inm",
      "stato_esami": "da_aggiungere"
@@ -5314,7 +5314,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506med34nm",
      "stato_esami": "da_aggiungere"
@@ -5333,7 +5333,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506secsp08nm",
      "stato_esami": "da_aggiungere"
@@ -5352,7 +5352,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-insegnamento-a-scelta",
      "stato_esami": "da_aggiungere"
@@ -5371,7 +5371,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506secsp10nm",
      "stato_esami": "da_aggiungere"
@@ -5390,7 +5390,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509medf02nm",
      "stato_esami": "da_aggiungere"
@@ -5409,7 +5409,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509medf02iinm",
      "stato_esami": "da_aggiungere"
@@ -5428,7 +5428,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-tirocini-formativi-e-di-orientamento-ii",
      "stato_esami": "da_aggiungere"
@@ -5447,7 +5447,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-insegnamento-a-scelta-a3",
      "stato_esami": "da_aggiungere"
@@ -5466,7 +5466,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -5485,7 +5485,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -5504,7 +5504,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506mped04nm-a3",
      "stato_esami": "da_aggiungere"
@@ -5523,7 +5523,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509medf01iinm",
      "stato_esami": "da_aggiungere"
@@ -5542,7 +5542,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502506mped03inm",
      "stato_esami": "da_aggiungere"
@@ -5561,7 +5561,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -5580,7 +5580,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502606mpsi01inm",
      "stato_esami": "da_aggiungere"
@@ -5637,7 +5637,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-0502509medf02inm",
      "stato_esami": "da_aggiungere"
@@ -5656,7 +5656,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-triennali/scienze-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-l-22-scienze-motorie-tirocini-formativi-e-di-orientamento-iii",
      "stato_esami": "da_aggiungere"
@@ -5684,7 +5684,7 @@
    "url": "http://www.unipegaso.it/website/corsi-di-laurea/scienze-economiche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0612512SECSP07NM",
@@ -5700,7 +5700,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp07nm",
      "stato_esami": "da_aggiungere"
@@ -5719,7 +5719,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506ius04nm",
      "stato_esami": "da_aggiungere"
@@ -5738,7 +5738,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp07inm",
      "stato_esami": "da_aggiungere"
@@ -5757,7 +5757,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506ius10nm",
      "stato_esami": "da_aggiungere"
@@ -5776,7 +5776,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp12nm",
      "stato_esami": "da_aggiungere"
@@ -5795,7 +5795,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512ius04nm",
      "stato_esami": "da_aggiungere"
@@ -5814,7 +5814,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp06nm",
      "stato_esami": "da_aggiungere"
@@ -5833,7 +5833,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp02nm",
      "stato_esami": "da_aggiungere"
@@ -5852,7 +5852,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp01nm",
      "stato_esami": "da_aggiungere"
@@ -5871,7 +5871,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp02inm",
      "stato_esami": "da_aggiungere"
@@ -5890,7 +5890,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp12nm",
      "stato_esami": "da_aggiungere"
@@ -5909,7 +5909,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp08nm",
      "stato_esami": "da_aggiungere"
@@ -5928,7 +5928,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp08nm",
      "stato_esami": "da_aggiungere"
@@ -5947,7 +5947,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp02nm",
      "stato_esami": "da_aggiungere"
@@ -5966,7 +5966,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp08iiinm",
      "stato_esami": "da_aggiungere"
@@ -5985,7 +5985,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612612secsp07iiinm",
      "stato_esami": "da_aggiungere"
@@ -6004,7 +6004,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp12inm",
      "stato_esami": "da_aggiungere"
@@ -6023,7 +6023,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp12iinm",
      "stato_esami": "da_aggiungere"
@@ -6042,7 +6042,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp11nm",
      "stato_esami": "da_aggiungere"
@@ -6061,7 +6061,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612606llin12inm",
      "stato_esami": "da_aggiungere"
@@ -6080,7 +6080,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secs03nm",
      "stato_esami": "da_aggiungere"
@@ -6121,7 +6121,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-elective-course",
      "stato_esami": "da_aggiungere"
@@ -6140,7 +6140,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-final-dissertation",
      "stato_esami": "da_aggiungere"
@@ -6159,7 +6159,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612606inf01inm",
      "stato_esami": "da_aggiungere"
@@ -6178,7 +6178,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612606inf01nm",
      "stato_esami": "da_aggiungere"
@@ -6197,7 +6197,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp08inm",
      "stato_esami": "da_aggiungere"
@@ -6216,7 +6216,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-insegnamento-a-scelta",
      "stato_esami": "da_aggiungere"
@@ -6235,7 +6235,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506ius13nm",
      "stato_esami": "da_aggiungere"
@@ -6254,7 +6254,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612512secsp08iinm",
      "stato_esami": "da_aggiungere"
@@ -6273,7 +6273,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506ius10inm",
      "stato_esami": "da_aggiungere"
@@ -6292,7 +6292,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -6311,7 +6311,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-economiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-56-economia-digital-data-analysis-amministrazioni-pubbliche-0612506secsp08iinm",
      "stato_esami": "da_aggiungere"
@@ -6340,7 +6340,7 @@
    "url": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0142512LFILLET10NM",
@@ -6356,7 +6356,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142512lfillet10nm",
      "stato_esami": "da_aggiungere"
@@ -6378,7 +6378,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142509lfillet04nm",
      "stato_esami": "da_aggiungere"
@@ -6397,7 +6397,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142509llin12nm",
      "stato_esami": "da_aggiungere"
@@ -6416,7 +6416,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142509lfillet15nm",
      "stato_esami": "da_aggiungere"
@@ -6435,7 +6435,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142512lfillet12nm",
      "stato_esami": "da_aggiungere"
@@ -6454,7 +6454,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142509mped01nm",
      "stato_esami": "da_aggiungere"
@@ -6473,7 +6473,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142503acunm",
      "stato_esami": "da_aggiungere"
@@ -6492,7 +6492,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142506lfillet13nm",
      "stato_esami": "da_aggiungere"
@@ -6511,7 +6511,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-insegnamento-a-scelta-6-cfu",
      "stato_esami": "da_aggiungere"
@@ -6530,7 +6530,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-insegnamento-a-scelta-9-cfu",
      "stato_esami": "da_aggiungere"
@@ -6549,7 +6549,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -6568,7 +6568,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -6587,7 +6587,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142506lfillet14nm",
      "stato_esami": "da_aggiungere"
@@ -6606,7 +6606,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142506lfillet11nm",
      "stato_esami": "da_aggiungere"
@@ -6625,7 +6625,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -6644,7 +6644,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/filologia-moderna-e-comparata",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-14-filologia-moderna-e-comparata-0142506msto02nm",
      "stato_esami": "da_aggiungere"
@@ -6672,7 +6672,7 @@
    "url": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0262506IUS10NM",
@@ -6688,7 +6688,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506ius10nm",
      "stato_esami": "da_aggiungere"
@@ -6707,7 +6707,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509icar09nm",
      "stato_esami": "da_aggiungere"
@@ -6726,7 +6726,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506ingind17nm",
      "stato_esami": "da_aggiungere"
@@ -6745,7 +6745,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506inf01nm",
      "stato_esami": "da_aggiungere"
@@ -6764,7 +6764,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262609ingind10nm",
      "stato_esami": "da_aggiungere"
@@ -6783,7 +6783,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262606ingind10nm",
      "stato_esami": "da_aggiungere"
@@ -6802,7 +6802,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506ingind33nm",
      "stato_esami": "da_aggiungere"
@@ -6821,7 +6821,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -6840,7 +6840,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509icar07nm",
      "stato_esami": "da_aggiungere"
@@ -6859,7 +6859,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509icar07inm",
      "stato_esami": "da_aggiungere"
@@ -6878,7 +6878,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506ingind35nm",
      "stato_esami": "da_aggiungere"
@@ -6897,7 +6897,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509icar20nm",
      "stato_esami": "da_aggiungere"
@@ -6916,7 +6916,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509icar09inm",
      "stato_esami": "da_aggiungere"
@@ -6935,7 +6935,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509ingind17nm",
      "stato_esami": "da_aggiungere"
@@ -6954,7 +6954,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -6973,7 +6973,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -6992,7 +6992,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -7011,7 +7011,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506ingind22nm",
      "stato_esami": "da_aggiungere"
@@ -7030,7 +7030,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506ius10inm",
      "stato_esami": "da_aggiungere"
@@ -7049,7 +7049,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506icar10nm",
      "stato_esami": "da_aggiungere"
@@ -7068,7 +7068,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -7087,7 +7087,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262506icar10inm",
      "stato_esami": "da_aggiungere"
@@ -7106,7 +7106,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262509icar09iinm",
      "stato_esami": "da_aggiungere"
@@ -7125,7 +7125,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-tirocinio",
      "stato_esami": "da_aggiungere"
@@ -7144,7 +7144,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/ingegneria-della-sicurezza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-26-ingegneria-della-sicurezza-0262503uafnm",
      "stato_esami": "da_aggiungere"
@@ -7172,7 +7172,7 @@
    "url": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -7188,7 +7188,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-insegnamento-a-scelta",
      "stato_esami": "da_aggiungere"
@@ -7207,7 +7207,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -7226,7 +7226,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -7245,7 +7245,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392609llin02inm",
      "stato_esami": "da_aggiungere"
@@ -7267,7 +7267,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392512lfillet04nm",
      "stato_esami": "da_aggiungere"
@@ -7286,7 +7286,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392612lfillet12nm",
      "stato_esami": "da_aggiungere",
@@ -7384,7 +7384,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-scelta-caratterizzante-filologia-della-l",
      "stato_esami": "da_aggiungere"
@@ -7403,7 +7403,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392606inginf05nm",
      "stato_esami": "da_aggiungere"
@@ -7422,7 +7422,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392506lfillet14nm",
      "stato_esami": "da_aggiungere"
@@ -7441,7 +7441,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392609mfil05nm",
      "stato_esami": "da_aggiungere"
@@ -7460,7 +7460,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392506lfillet14inm",
      "stato_esami": "da_aggiungere"
@@ -7471,7 +7471,7 @@
      "anno": 2,
      "periodo": null,
      "cfu": 6,
-     "ssd": "NN",
+     "ssd": "L-LIN/12",
      "obbligatorio": null,
      "curriculum": null,
      "docenti": [],
@@ -7479,7 +7479,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -7498,7 +7498,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-insegnamento-a-scelta-a2",
      "stato_esami": "da_aggiungere"
@@ -7517,7 +7517,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -7536,7 +7536,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392509mpsi05nm",
      "stato_esami": "da_aggiungere"
@@ -7555,7 +7555,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392509mpsi05inm",
      "stato_esami": "da_aggiungere"
@@ -7574,7 +7574,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/linguistica-moderna",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-39-linguistica-moderna-0392509mfil05inm",
      "stato_esami": "da_aggiungere"
@@ -7602,7 +7602,7 @@
    "url": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0512513MEDF01INM",
@@ -7618,7 +7618,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512513medf01inm",
      "stato_esami": "da_aggiungere"
@@ -7637,7 +7637,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512509secsp07nm",
      "stato_esami": "da_aggiungere"
@@ -7656,7 +7656,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-insegnamento-a-scelta",
      "stato_esami": "da_aggiungere"
@@ -7675,7 +7675,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512513medf01nm",
      "stato_esami": "da_aggiungere"
@@ -7694,7 +7694,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512513medf02nm",
      "stato_esami": "da_aggiungere"
@@ -7713,7 +7713,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512606mpsi01inm",
      "stato_esami": "da_aggiungere"
@@ -7732,7 +7732,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506sps08nm",
      "stato_esami": "da_aggiungere"
@@ -7751,7 +7751,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512512ius10nm",
      "stato_esami": "da_aggiungere"
@@ -7770,7 +7770,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506ius10nm",
      "stato_esami": "da_aggiungere"
@@ -7789,7 +7789,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506secsp08nm",
      "stato_esami": "da_aggiungere"
@@ -7808,7 +7808,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506bio09nm",
      "stato_esami": "da_aggiungere"
@@ -7827,7 +7827,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-idoneita-di-lingua",
      "stato_esami": "da_aggiungere"
@@ -7846,7 +7846,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506med42nm",
      "stato_esami": "da_aggiungere"
@@ -7865,7 +7865,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-insegnamento-a-scelta-a2",
      "stato_esami": "da_aggiungere"
@@ -7884,7 +7884,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506ius09nm",
      "stato_esami": "da_aggiungere"
@@ -7903,7 +7903,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506secsp08inm",
      "stato_esami": "da_aggiungere"
@@ -7922,7 +7922,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -7941,7 +7941,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-0512506inf01nm",
      "stato_esami": "da_aggiungere"
@@ -7960,7 +7960,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/management-sport-attivita-motorie",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-47-management-dello-sport-e-delle-attivita-motorie-tirocinio",
      "stato_esami": "da_aggiungere"
@@ -7988,7 +7988,7 @@
    "url": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0912506MFIL01NM",
@@ -8004,7 +8004,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506mfil01nm",
      "stato_esami": "da_aggiungere"
@@ -8023,7 +8023,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912503inf01nm",
      "stato_esami": "da_aggiungere"
@@ -8042,7 +8042,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912509mped03inm",
      "stato_esami": "da_aggiungere"
@@ -8061,7 +8061,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506mped01nm",
      "stato_esami": "da_aggiungere"
@@ -8080,7 +8080,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506mped01inm",
      "stato_esami": "da_aggiungere"
@@ -8099,7 +8099,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912509mped04iinm",
      "stato_esami": "da_aggiungere"
@@ -8118,7 +8118,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912606mpsi01nm",
      "stato_esami": "da_aggiungere"
@@ -8137,7 +8137,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912509mpsi04nm",
      "stato_esami": "da_aggiungere"
@@ -8156,7 +8156,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506mpsi05nm",
      "stato_esami": "da_aggiungere"
@@ -8175,7 +8175,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912509sps08nm",
      "stato_esami": "da_aggiungere"
@@ -8194,7 +8194,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506sps08nm",
      "stato_esami": "da_aggiungere"
@@ -8213,7 +8213,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912609msto05nm",
      "stato_esami": "da_aggiungere",
@@ -8235,7 +8235,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506mped03nm",
      "stato_esami": "da_aggiungere"
@@ -8254,7 +8254,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506llin12nm",
      "stato_esami": "da_aggiungere"
@@ -8273,7 +8273,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-insegnamento-a-scelta",
      "stato_esami": "da_aggiungere"
@@ -8292,7 +8292,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-insegnamento-a-scelta-affine-1",
      "stato_esami": "da_aggiungere"
@@ -8311,7 +8311,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-insegnamento-a-scelta-affine-2",
      "stato_esami": "da_aggiungere"
@@ -8330,7 +8330,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -8349,7 +8349,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-0912506mped04nm",
      "stato_esami": "da_aggiungere"
@@ -8444,7 +8444,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali/scienze-pedagogiche",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lm-85-scienze-pedagogiche-tirocinio",
      "stato_esami": "da_aggiungere"
@@ -8472,7 +8472,7 @@
    "url": "http://www.unipegaso.it/website/corsi-di-laurea/giurisprudenza",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": "0802512IUS08NM",
@@ -8488,7 +8488,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802512ius08nm",
      "stato_esami": "da_aggiungere"
@@ -8507,7 +8507,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius20inm",
      "stato_esami": "da_aggiungere"
@@ -8526,7 +8526,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802512ius01inm",
      "stato_esami": "da_aggiungere"
@@ -8545,7 +8545,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius18nm",
      "stato_esami": "da_aggiungere"
@@ -8564,7 +8564,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802512ius19nm",
      "stato_esami": "da_aggiungere",
@@ -8586,7 +8586,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius18nm",
      "stato_esami": "da_aggiungere"
@@ -8605,7 +8605,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802309ius04v",
      "stato_esami": "da_aggiungere",
@@ -8627,7 +8627,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802512ius07nm",
      "stato_esami": "da_aggiungere",
@@ -8649,7 +8649,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius14nm",
      "stato_esami": "da_aggiungere"
@@ -8668,7 +8668,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius13nm",
      "stato_esami": "da_aggiungere"
@@ -8687,7 +8687,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius12nm",
      "stato_esami": "da_aggiungere"
@@ -8706,7 +8706,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius09nm",
      "stato_esami": "da_aggiungere"
@@ -8725,7 +8725,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius20nm",
      "stato_esami": "da_aggiungere"
@@ -8744,7 +8744,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius10inm",
      "stato_esami": "da_aggiungere"
@@ -8763,7 +8763,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802512ius01nm",
      "stato_esami": "da_aggiungere"
@@ -8782,7 +8782,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius05inm",
      "stato_esami": "da_aggiungere"
@@ -8801,7 +8801,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius11nm",
      "stato_esami": "da_aggiungere"
@@ -8820,7 +8820,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius04nm",
      "stato_esami": "da_aggiungere"
@@ -8839,7 +8839,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius17nm",
      "stato_esami": "da_aggiungere"
@@ -8858,7 +8858,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius21nm",
      "stato_esami": "da_aggiungere"
@@ -8877,7 +8877,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius10nm",
      "stato_esami": "da_aggiungere"
@@ -8896,7 +8896,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius17nm",
      "stato_esami": "da_aggiungere"
@@ -8915,7 +8915,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius20nm",
      "stato_esami": "da_aggiungere"
@@ -8934,7 +8934,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802515ius15nm",
      "stato_esami": "da_aggiungere"
@@ -8953,7 +8953,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-insegnamento-a-scelta-affine",
      "stato_esami": "da_aggiungere"
@@ -8972,7 +8972,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-insegnamento-a-scelta-affini-1",
      "stato_esami": "da_aggiungere"
@@ -8991,7 +8991,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-insegnamento-a-scelta-affini-2",
      "stato_esami": "da_aggiungere"
@@ -9010,7 +9010,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802509ius10iinm",
      "stato_esami": "da_aggiungere"
@@ -9029,7 +9029,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802515ius16nm",
      "stato_esami": "da_aggiungere"
@@ -9067,7 +9067,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506ius17inm",
      "stato_esami": "da_aggiungere"
@@ -9086,7 +9086,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506secsp07nm",
      "stato_esami": "da_aggiungere"
@@ -9105,7 +9105,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-0802506secsp01nm",
      "stato_esami": "da_aggiungere"
@@ -9124,7 +9124,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-insegnamento-a-scelta-1",
      "stato_esami": "da_aggiungere"
@@ -9143,7 +9143,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-insegnamento-a-scelta-2",
      "stato_esami": "da_aggiungere"
@@ -9162,7 +9162,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unipegaso-lmg-01-giurisprudenza-insegnamento-a-scelta-affine-a5",
      "stato_esami": "da_aggiungere"
@@ -9178,7 +9178,7 @@
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
      "libri": [],
      "esami": [],
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unipegaso-lmg-01-giurisprudenza-prova-finale",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",
@@ -9215,7 +9215,7 @@
      "fonte": "https://www.unipegaso.it/lauree-magistrali-ciclo-unico/giurisprudenza",
      "libri": [],
      "esami": [],
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "id": "unipegaso-lmg-01-giurisprudenza-ulteriori-attivita-formative",
      "stato_libri": "da_aggiungere",
      "stato_esami": "da_aggiungere",

@@ -2,7 +2,7 @@
  "schema": 1,
  "universita_id": "unidarc",
  "anno_accademico": "2026/27",
- "aggiornato_il": "2026-12-02",
+ "aggiornato_il": "2026-12-20",
  "fonte": "https://universitaly-backend.cineca.it/api/offerta-formativa/cerca-corsi",
  "corsi": [
   {
@@ -21,7 +21,7 @@
    "url": "http://www.unidarc.it",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -52,7 +52,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-diritto-privato-per-i-servizi-sociali",
      "stato_esami": "completo"
@@ -170,7 +170,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-economia-della-societa",
      "stato_esami": "completo"
@@ -189,7 +189,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-inglese",
      "stato_esami": "da_aggiungere"
@@ -235,7 +235,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-metodi-e-tecniche-del-servizio-sociale",
      "stato_esami": "completo"
@@ -256,7 +256,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-principi-e-fondamenti-del-servizio-socia",
      "stato_esami": "da_aggiungere"
@@ -290,7 +290,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-psicologia-generale",
      "stato_esami": "completo"
@@ -324,7 +324,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sociologia-urbana",
      "stato_esami": "completo"
@@ -343,7 +343,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-tirocinio-laboratori-di-servizio-sociale",
      "stato_esami": "da_aggiungere"
@@ -377,7 +377,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-culture-identita-e-comunita-nei-sistemi",
      "stato_esami": "completo"
@@ -421,7 +421,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-diritto-pubblico",
      "stato_esami": "completo"
@@ -455,7 +455,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-elementi-di-economia-aziendale-per-i-ser",
      "stato_esami": "completo"
@@ -487,7 +487,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-francese",
      "stato_esami": "completo"
@@ -519,7 +519,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-inglese-ii",
      "stato_esami": "completo"
@@ -551,7 +551,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-spagnola",
      "stato_esami": "completo"
@@ -583,7 +583,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-tedesca",
      "stato_esami": "completo"
@@ -617,7 +617,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-metodi-e-tecniche-di-ricerca-sociale",
      "stato_esami": "completo"
@@ -649,7 +649,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-metodologia-della-ricerca-sociale",
      "stato_esami": "completo"
@@ -668,7 +668,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-psicologia-sociale",
      "stato_esami": "da_aggiungere"
@@ -702,7 +702,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-rigenerazione-urbana-e-inclusione-social",
      "stato_esami": "completo"
@@ -736,7 +736,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sociolinguistica",
      "stato_esami": "completo"
@@ -755,7 +755,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sociologia-dei-processi-culturali-e-comunicativi-modulo-a",
      "stato_esami": "da_aggiungere"
@@ -774,7 +774,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sociologia-dei-processi-culturali-e-comunicativi-modulo-b",
      "stato_esami": "da_aggiungere"
@@ -806,7 +806,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-storia-del-mediterraneo-medievale",
      "stato_esami": "completo"
@@ -825,7 +825,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-storia-delle-donne-e-dellidentita-di-gen",
      "stato_esami": "da_aggiungere"
@@ -857,7 +857,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-strumenti-di-protezione-del-minore",
      "stato_esami": "completo"
@@ -876,7 +876,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-tirocinio",
      "stato_esami": "da_aggiungere"
@@ -910,7 +910,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-culture-identita-e-comunita-nei-sistemi-a3",
      "stato_esami": "completo"
@@ -944,7 +944,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-elementi-di-economia-aziendale-per-i-ser-a3",
      "stato_esami": "completo"
@@ -963,7 +963,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-laboratorio-informatico-servizio-sociale",
      "stato_esami": "da_aggiungere"
@@ -982,7 +982,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-laboratorio-informatico-per-le-lingue-es",
      "stato_esami": "da_aggiungere"
@@ -1014,7 +1014,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-francese-ii",
      "stato_esami": "completo"
@@ -1033,7 +1033,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-spagnola-ii",
      "stato_esami": "da_aggiungere"
@@ -1052,7 +1052,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-lingua-tedesca-ii",
      "stato_esami": "da_aggiungere"
@@ -1086,7 +1086,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-metodi-e-tecniche-di-ricerca-sociale-a3",
      "stato_esami": "completo"
@@ -1130,7 +1130,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-organizzazione-dei-servizi-sociali",
      "stato_esami": "completo"
@@ -1149,7 +1149,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -1168,7 +1168,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-psicologia-dello-sviluppo-e-delleducazio",
      "stato_esami": "da_aggiungere"
@@ -1202,7 +1202,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-rigenerazione-urbana-e-inclusione-social-a3",
      "stato_esami": "completo"
@@ -1234,7 +1234,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sanita-pubblica-ed-educazione-alla-salut",
      "stato_esami": "completo"
@@ -1268,7 +1268,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-sociolinguistica-a3",
      "stato_esami": "completo"
@@ -1287,7 +1287,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-storia-della-societa-contemporanea",
      "stato_esami": "da_aggiungere"
@@ -1306,7 +1306,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-storia-delle-donne-e-dellidentita-di-gen-a3",
      "stato_esami": "da_aggiungere"
@@ -1338,7 +1338,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-strumenti-di-protezione-del-minore-a3",
      "stato_esami": "completo"
@@ -1357,7 +1357,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/56301_scienze-della-societa-e-del-servizio-sociale-classe-l-39r-l-39r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-39-scienze-della-societa-e-del-servizio-sociale-tirocinio-a3",
      "stato_esami": "da_aggiungere"
@@ -1385,7 +1385,7 @@
    "url": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -1416,7 +1416,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-biologia",
      "stato_esami": "completo"
@@ -1450,7 +1450,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-fondamenti-di-psichiatria",
      "stato_esami": "completo"
@@ -1469,7 +1469,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-la-relazione-di-cura-paziente-care-giver",
      "stato_esami": "da_aggiungere"
@@ -1503,7 +1503,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-lingua-inglese",
      "stato_esami": "completo"
@@ -1535,7 +1535,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-neuropsichiatria-infantile",
      "stato_esami": "completo"
@@ -1569,7 +1569,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-pedagogia-e-didattica-speciale",
      "stato_esami": "completo"
@@ -1601,7 +1601,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psico-oncologia",
      "stato_esami": "completo"
@@ -1635,7 +1635,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-generale",
      "stato_esami": "completo"
@@ -1667,7 +1667,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-della-disabilita-e-della-riab",
      "stato_esami": "completo"
@@ -1699,7 +1699,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-della-sicurezza-dellemergenza",
      "stato_esami": "completo"
@@ -1733,7 +1733,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-dello-sviluppo",
      "stato_esami": "completo"
@@ -1754,7 +1754,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-sociale",
      "stato_esami": "da_aggiungere"
@@ -1798,7 +1798,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicometria",
      "stato_esami": "completo"
@@ -1832,7 +1832,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-fondamenti-di-psichiatria-a2",
      "stato_esami": "completo"
@@ -1851,7 +1851,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-la-relazione-di-cura-paziente-care-giver-a2",
      "stato_esami": "da_aggiungere"
@@ -1883,7 +1883,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-neuropsichiatria-infantile-a2",
      "stato_esami": "completo"
@@ -1917,7 +1917,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-pedagogia-e-didattica-speciale-a2",
      "stato_esami": "completo"
@@ -1936,7 +1936,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-pedagogia-sperimentale",
      "stato_esami": "da_aggiungere"
@@ -1968,7 +1968,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psico-oncologia-a2",
      "stato_esami": "completo"
@@ -1987,7 +1987,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicobiologia-e-psicologia-fisiologica",
      "stato_esami": "da_aggiungere"
@@ -2019,7 +2019,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-clinica",
      "stato_esami": "completo"
@@ -2038,7 +2038,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-del-lavoro-e-delle-organizzaz",
      "stato_esami": "da_aggiungere"
@@ -2070,7 +2070,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-della-disabilita-e-della-riab-a2",
      "stato_esami": "completo"
@@ -2102,7 +2102,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-della-sicurezza-dellemergenza-a2",
      "stato_esami": "completo"
@@ -2113,11 +2113,11 @@
      "anno": 2,
      "periodo": null,
      "cfu": 6,
-     "ssd": null,
+     "ssd": "PSIC-04/B",
      "obbligatorio": true,
      "curriculum": null,
      "docenti": [],
-     "url": "https://www.unidarc.it/materie/54794_psicologia-dinamica-psic-04-ex-m-psi-07/?anno=2027",
+     "url": "https://www.unidarc.it/materie/54794_psicologia-dinamica-psic-04-b-ex-m-psi-07/?anno=2027",
      "libri": [],
      "esami": [
       {
@@ -2134,7 +2134,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-dinamica",
      "stato_esami": "completo"
@@ -2166,7 +2166,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-sociologia-generale",
      "stato_esami": "completo"
@@ -2185,7 +2185,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-abilita-informatiche",
      "stato_esami": "da_aggiungere"
@@ -2204,7 +2204,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-altre-conoscenze-utili-per-linserimento",
      "stato_esami": "da_aggiungere"
@@ -2223,7 +2223,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -2255,7 +2255,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-della-personalita-e-delle-dif",
      "stato_esami": "completo"
@@ -2274,7 +2274,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-psicologia-delleducazione",
      "stato_esami": "da_aggiungere"
@@ -2293,7 +2293,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-teorie-e-tecniche-dei-test-psicologici",
      "stato_esami": "da_aggiungere"
@@ -2312,7 +2312,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-tirocinio-pratico-valutativo-250-ore",
      "stato_esami": "da_aggiungere"
@@ -2331,7 +2331,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54666_scienze-e-tecniche-psicologiche-l-24r-l-24r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-l-24-scienze-e-tecniche-psicologiche-valutazione-e-interventi-in-psicologia-c",
      "stato_esami": "da_aggiungere"
@@ -2355,7 +2355,7 @@
    "url": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r/",
    "stato": "parziale",
    "fonte": "https://www.universitaly.it/cerca-corsi",
-   "verificato_il": "2026-12-02",
+   "verificato_il": "2026-12-20",
    "insegnamenti": [
     {
      "codice": null,
@@ -2396,7 +2396,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-abilita-informatiche-e-telematiche",
      "stato_esami": "completo"
@@ -2430,7 +2430,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-analisi-dei-fenomeni-migratori",
      "stato_esami": "completo"
@@ -2444,7 +2444,9 @@
      "ssd": "GSPS-06/A",
      "obbligatorio": true,
      "curriculum": null,
-     "docenti": [],
+     "docenti": [
+      "Pilozzi Fiammetta"
+     ],
      "url": "https://www.unidarc.it/materie/53961_comunicazione-per-la-salute-gsps-06-a-ex-sps-08/?anno=2027",
      "libri": [],
      "esami": [
@@ -2474,7 +2476,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-comunicazione-per-la-salute",
      "stato_esami": "completo"
@@ -2488,7 +2490,9 @@
      "ssd": null,
      "obbligatorio": true,
      "curriculum": null,
-     "docenti": [],
+     "docenti": [
+      "Stilo Serena"
+     ],
      "url": "https://www.unidarc.it/materie/56569_english-for-international-development-and-global-innovation-angl-01-ex-l-lin-12/?anno=2027",
      "libri": [],
      "esami": [
@@ -2506,7 +2510,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-english-for-international-development-an",
      "stato_esami": "completo"
@@ -2538,7 +2542,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-filosofia-politica-per-le-sfide-globali",
      "stato_esami": "completo"
@@ -2559,7 +2563,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-management-per-linnovazione-e-linclusion",
      "stato_esami": "da_aggiungere"
@@ -2591,7 +2595,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-metodologia-della-valutazione-per-i-serv",
      "stato_esami": "completo"
@@ -2605,7 +2609,9 @@
      "ssd": "GSPS-05/A",
      "obbligatorio": true,
      "curriculum": null,
-     "docenti": [],
+     "docenti": [
+      "Quattrone Giuliana"
+     ],
      "url": "https://www.unidarc.it/materie/47252_progettazione-sociale-gsps-05-a-ex-sps-07/?anno=2027",
      "libri": [],
      "esami": [
@@ -2623,7 +2629,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-progettazione-sociale",
      "stato_esami": "completo"
@@ -2637,12 +2643,14 @@
      "ssd": "PSIC-01/A",
      "obbligatorio": false,
      "curriculum": null,
-     "docenti": [],
+     "docenti": [
+      "Praticò Francesca"
+     ],
      "url": "https://www.unidarc.it/materie/56204_psicologia-dei-processi-cognitivi-psic-01-a/?anno=2027",
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-psicologia-dei-processi-cognitivi",
      "stato_esami": "da_aggiungere"
@@ -2676,7 +2684,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-storia-sociale",
      "stato_esami": "completo"
@@ -2710,7 +2718,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-tecniche-di-scrittura-dei-testi-istituzi",
      "stato_esami": "completo"
@@ -2744,7 +2752,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-analisi-dei-fenomeni-migratori-a2",
      "stato_esami": "completo"
@@ -2776,7 +2784,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-diritto-di-famiglia-e-dei-minori",
      "stato_esami": "completo"
@@ -2810,7 +2818,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-economia-delle-aziende-di-servizi-social",
      "stato_esami": "completo"
@@ -2842,7 +2850,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-metodologia-della-valutazione-per-i-serv-a2",
      "stato_esami": "completo"
@@ -2876,7 +2884,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-politiche-urbane-e-sostenibilita",
      "stato_esami": "completo"
@@ -2895,7 +2903,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/wp-content/uploads/2026/07/manifesto-degli-studi-unida-aa-2026-2027.pdf",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-prova-finale",
      "stato_esami": "da_aggiungere"
@@ -2909,12 +2917,14 @@
      "ssd": "PSIC-01/A",
      "obbligatorio": false,
      "curriculum": null,
-     "docenti": [],
+     "docenti": [
+      "Praticò Francesca"
+     ],
      "url": "https://www.unidarc.it/materie/56204_psicologia-dei-processi-cognitivi-psic-01-a/?anno=2027",
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-psicologia-dei-processi-cognitivi-a2",
      "stato_esami": "da_aggiungere"
@@ -2948,7 +2958,7 @@
       }
      ],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-storia-sociale-a2",
      "stato_esami": "completo"
@@ -2967,7 +2977,7 @@
      "libri": [],
      "esami": [],
      "fonte": "https://www.unidarc.it/corsi/54667_politiche-per-linnovazione-e-linclusione-sociale-polis-lm-87r-lm-87r/",
-     "verificato_il": "2026-12-02",
+     "verificato_il": "2026-12-20",
      "stato_libri": "da_aggiungere",
      "id": "unidarc-lm-87-politiche-per-l-innovazione-e-l-inclusione-sociale-tirocinio",
      "stato_esami": "da_aggiungere"
