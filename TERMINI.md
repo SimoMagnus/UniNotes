@@ -1,6 +1,6 @@
 # Termini e condizioni d'uso di UniNotes
 
-Ultimo aggiornamento: 27 novembre 2026
+Ultimo aggiornamento: 21 dicembre 2026
 
 Questi termini regolano l'uso di UniNotes, l'app per studenti universitari disponibile per Windows, macOS, Android e iOS. Sono scritti per essere letti da chi usa l'app, non solo da chi si occupa di diritto: dove una regola ha un motivo pratico, il motivo è spiegato.
 
@@ -42,7 +42,7 @@ Il codice di UniNotes è distribuito con la licenza **PolyForm Noncommercial 1.0
 
 Puoi usare, copiare e modificare l'app e distribuirne copie, anche modificate, per qualsiasi scopo non commerciale. Rientrano espressamente negli scopi consentiti lo studio personale, la ricerca, gli hobby e l'uso da parte di università, enti di ricerca pubblici, enti pubblici e organizzazioni senza scopo di lucro, indipendentemente da come sono finanziati.
 
-Chi ridistribuisce l'app, modificata o no, deve consegnare insieme a ogni copia il testo della licenza (o il suo indirizzo) e le righe «Required Notice» del file LICENSE. Una di queste righe richiede di citare l'autore originale (Simo-Magnus) e la fonte originale del progetto (il nuovo indirizzo del codice sarà indicato sul sito), e stabilisce che UniNotes non può essere venduto in alcun modo.
+Chi ridistribuisce l'app, modificata o no, deve consegnare insieme a ogni copia il testo della licenza (o il suo indirizzo) e le righe «Required Notice» del file LICENSE. Una di queste righe richiede di citare l'autore originale (Simo-Magnus) e la fonte originale del progetto (il codice è su <https://github.com/SimoMagnus/UniNotes>), e stabilisce che UniNotes non può essere venduto in alcun modo.
 
 Non sono consentiti, per esempio: vendere l'app o una sua versione modificata; pubblicarla a pagamento in uno store; inserirla in un prodotto o servizio a pagamento; distribuirne versioni con pubblicità o abbonamenti; usarla per offrire a terzi servizi a pagamento, come trascrizioni o riassunti di lezioni. Chi vuole usarla per scopi commerciali deve chiedere allo sviluppatore un accordo scritto separato.
 
@@ -106,12 +106,12 @@ Lo stesso vale per le statistiche di studio, che dipendono da quello che registr
 
 Alcune funzioni usano servizi forniti da altre aziende:
 
-- **GitHub** (GitHub, Inc.), da cui l'app scarica il database e, su Windows, il programma whisper.cpp e il convertitore ffmpeg (e, solo se mancano dall'app, i file di Nemotron);
-- **Cloudflare** (Cloudflare, Inc.), che ospita il sito del progetto e da cui l'app scarica il database quando GitHub non risponde;
+- **Cloudflare** (Cloudflare, Inc.), che ospita il sito del progetto e da cui l'app scarica il database;
+- **GitHub** (GitHub, Inc.), da cui l'app scarica il database quando Cloudflare non risponde e, su Windows, il programma whisper.cpp e il convertitore ffmpeg (e, solo se mancano dall'app, i file di Nemotron);
 - **Hugging Face**, da cui l'app scarica i modelli Whisper;
-- **Microsoft**, per OneDrive, OneNote e, su Windows, il calendario Outlook e il riconoscimento vocale online;
+- **Microsoft**, per OneDrive, OneNote e, su Windows, il calendario Outlook;
 - **Google**, per Google Drive, Gemini e NotebookLM;
-- **Apple**, **Google** e **Microsoft** anche per il riconoscimento vocale del sistema che scrive il testo dal vivo durante la registrazione, quando non lavora sul dispositivo;
+- **Apple** e **Google** anche per il riconoscimento vocale del sistema che scrive il testo dal vivo durante la registrazione, quando non lavora sul dispositivo;
 - i fornitori degli assistenti AI che scegli: OpenAI (ChatGPT), Anthropic (Claude), Microsoft (Copilot), Perplexity, Google (Gemini, NotebookLM).
 
 Quando li usi, accetti le condizioni e le informative di quei fornitori, che si aggiungono a questi termini. Lo sviluppatore non controlla questi servizi. Non risponde della loro disponibilità, delle modifiche che vi apportano, dei limiti d'uso, degli eventuali costi (per esempio un abbonamento a un assistente AI o lo spazio su un cloud) né di come trattano i dati che affidi loro. Un fornitore può smettere di offrire un servizio o cambiarne le regole in modo che una funzione dell'app non funzioni più.
@@ -122,7 +122,7 @@ Scaricare modelli, programmi e file sincronizzati può consumare molto traffico.
 
 ## 12. Trascrizioni e intelligenza artificiale
 
-L'app non genera testi con l'intelligenza artificiale sui server dello sviluppatore, perché non ne ha. Le trascrizioni si ottengono così: durante la registrazione, il testo dal vivo di Nemotron su Windows e Mac o del riconoscimento vocale del sistema sul telefono (o di Whisper, dove il sistema non lo offre); dopo, con Nemotron o Whisper, modelli di riconoscimento vocale che girano sul tuo dispositivo, oppure con un assistente esterno che usi con il tuo account.
+L'app non genera testi con l'intelligenza artificiale sui server dello sviluppatore, perché non ne ha. Le trascrizioni si ottengono così: durante la registrazione, il testo dal vivo di Nemotron su Windows e sui Mac con una versione di macOS precedente alla 26, oppure del riconoscimento vocale del sistema sul telefono e sui Mac con macOS 26 o successivo (dove il sistema non lo offre lo fanno Whisper sul telefono e Nemotron sul Mac); dopo, con Nemotron o Whisper, modelli di riconoscimento vocale che girano sul tuo dispositivo, oppure con un assistente esterno che usi con il tuo account.
 
 In entrambi i casi il risultato può essere sbagliato. Capita spesso con nomi propri, termini tecnici, formule, sigle, audio disturbato o più persone che parlano insieme. Gli assistenti AI possono anche omettere parti, inventare contenuti plausibili ma falsi o riassumere in modo impreciso. Controlla sempre trascrizioni e riassunti confrontandoli con la lezione, con i libri e con il materiale del docente prima di studiarli o di usarli in un esame.
 
@@ -175,7 +175,7 @@ Queste limitazioni non valgono, e lo sviluppatore risponde secondo la legge, nei
 
 ## 18. Aggiornamenti e interruzione
 
-Lo sviluppatore può pubblicare aggiornamenti dell'app e del database, che possono aggiungere, cambiare o togliere funzioni. L'app non ha un sistema di aggiornamento automatico proprio: le nuove versioni si scaricano dal sito del progetto oppure arrivano dallo store da cui l'hai installata, secondo le impostazioni dello store. Per il database, l'app ti propone l'aggiornamento quando ne trova uno e lo applica solo se lo accetti; voti, note, registrazioni e libri che hai scelto non vengono toccati.
+Lo sviluppatore può pubblicare aggiornamenti dell'app e del database, che possono aggiungere, cambiare o togliere funzioni. L'app non ha un sistema di aggiornamento automatico proprio: le nuove versioni arrivano dallo store da cui l'hai installata oppure, se usi i pacchetti senza store, si scaricano da GitHub (<https://github.com/SimoMagnus/UniNotes/releases/latest>, con il link anche sul sito del progetto), secondo le impostazioni dello store. Per il database, l'app ti propone l'aggiornamento quando ne trova uno e lo applica solo se lo accetti; voti, note, registrazioni e libri che hai scelto non vengono toccati.
 
 Il progetto è portato avanti da una persona nel tempo libero. Lo sviluppatore può sospendere o interrompere lo sviluppo, gli aggiornamenti del database o l'assistenza in qualsiasi momento, senza preavviso e senza che questo gli faccia sorgere obblighi verso gli utenti. L'app installata continua a funzionare con i dati che hai sul dispositivo, ma le funzioni che dipendono da servizi esterni potrebbero smettere di funzionare.
 
